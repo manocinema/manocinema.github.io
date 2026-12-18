@@ -1,0 +1,4760 @@
+1
+00:00:05,538 --> 00:00:08,641
+– [Narrator] There are no experts or 
+professionals in mutual aid, 
+
+2
+00:00:08,708 --> 00:00:11,978
+and there aren't any right answers 
+or one-size-fits-all solutions.
+
+3
+00:00:12,579 --> 00:00:14,848
+We're all learning how 
+to do this together,
+
+4
+00:00:14,914 --> 00:00:17,650
+and it's essential that we 
+cross-pollinate our efforts.
+
+5
+00:00:18,385 --> 00:00:20,320
+Your skills and perspective,
+
+6
+00:00:20,387 --> 00:00:22,489
+your ability to learn and grow,
+
+7
+00:00:22,555 --> 00:00:25,125
+and the ways you care for 
+your neighbors are important.
+
+8
+00:00:25,792 --> 00:00:29,729
+A world without domination 
+requires each of us to be empowered
+
+9
+00:00:29,796 --> 00:00:32,265
+and have the ability to help make things happen
+
+10
+00:00:32,332 --> 00:00:35,168
+instead of defaulting to 
+the loudest voices in the room.
+
+11
+00:00:36,536 --> 00:00:39,372
+But, what skills do we need 
+exactly in order to do this? 
+
+12
+00:00:40,473 --> 00:00:41,708
+In this chapter, 
+
+13
+00:00:41,775 --> 00:00:44,778
+we'll cover some of the mechanics
+of mutual aid organizing.
+
+14
+00:00:45,378 --> 00:00:46,446
+Things like: 
+
+15
+00:00:46,513 --> 00:00:48,915
+why it's important to 
+make decisions collectively, 
+
+16
+00:00:49,482 --> 00:00:51,618
+managing resources without hoarding them,
+
+17
+00:00:52,118 --> 00:00:54,788
+weighing the pros and cons 
+of formality and scale, 
+
+18
+00:00:55,288 --> 00:00:57,023
+and making projects accessible.
+
+19
+00:00:58,158 --> 00:00:59,259
+Like the wind,
+
+20
+00:00:59,325 --> 00:01:01,094
+our conditions are always shifting. 
+
+21
+00:01:01,928 --> 00:01:04,397
+The spirit of Air teaches us to speak, 
+
+22
+00:01:04,464 --> 00:01:07,700
+listen, strategize, 
+and change with the seasons. 
+
+23
+00:01:09,002 --> 00:01:12,372
+♪ Said, Woke up in the morning 
+and I smelt the fresh pollution ♪
+
+24
+00:01:12,439 --> 00:01:14,774
+♪ Television never try to 
+show my execution ♪
+
+25
+00:01:14,808 --> 00:01:17,811
+♪ Said, who's this? 
+Just a kid from the neighborhood ♪
+
+26
+00:01:17,844 --> 00:01:20,780
+♪ I've been tryna start a 
+revolution for the greater good ♪
+
+27
+00:01:20,847 --> 00:01:23,450
+♪ It's the revolution coming 
+marching on your street ♪
+
+28
+00:01:23,516 --> 00:01:25,885
+♪ Always use your voice 
+for the ones who cannot speak ♪
+
+29
+00:01:25,985 --> 00:01:28,788
+♪ It's the ones who go to war
+From the belly of the beast ♪
+
+30
+00:01:28,855 --> 00:01:31,391
+♪ And I'm coming from the underground 
+you hear it in my speech ♪
+
+31
+00:01:31,491 --> 00:01:34,427
+♪ Yeah, Biddi biddi bomb bomb
+Biddi biddi bang ♪
+
+32
+00:01:34,527 --> 00:01:36,930
+♪ This the type of music 
+that my people gon' sang ♪
+
+33
+00:01:36,996 --> 00:01:40,066
+♪ Say, Biddi biddi bomb bomb
+Biddi biddi bang ♪
+
+34
+00:01:40,100 --> 00:01:42,602
+♪ This the type of music 
+that my people gon' sang ♪♪
+
+35
+00:01:47,440 --> 00:01:49,042
+["Biddi Boom" by Neighborhood Kids ends]
+
+36
+00:01:49,676 --> 00:01:51,277
+[gust of wind]
+
+37
+00:01:51,611 --> 00:01:54,247
+– I think one of the things 
+that's very important
+
+38
+00:01:54,314 --> 00:01:56,683
+and tactically useful about
+
+39
+00:01:56,749 --> 00:01:57,784
+local,
+
+40
+00:01:58,284 --> 00:01:59,152
+small,
+
+41
+00:01:59,719 --> 00:02:02,989
+direct mutual aid projects is that
+
+42
+00:02:03,056 --> 00:02:05,125
+they, in the real world,
+
+43
+00:02:05,191 --> 00:02:07,694
+give grit and context
+
+44
+00:02:07,760 --> 00:02:10,697
+behind the kind of ideas 
+that are so rapidly
+
+45
+00:02:10,763 --> 00:02:14,134
+circulating on social media and online. 
+
+46
+00:02:14,234 --> 00:02:15,969
+And you need both. 
+
+47
+00:02:16,069 --> 00:02:23,276
+It is not enough to declare that 
+we want to decarcerate and 
+
+48
+00:02:23,343 --> 00:02:25,678
+defund and abolish the police
+
+49
+00:02:25,745 --> 00:02:28,715
+and not have people have any 
+sense that we're capable of 
+
+50
+00:02:28,781 --> 00:02:30,250
+anything in our communities.
+
+51
+00:02:30,316 --> 00:02:36,956
+So having something like solidarity
+housing, or community fridges, or
+
+52
+00:02:37,023 --> 00:02:41,794
+community gardens, or just any of 
+those things, free schools... 
+
+53
+00:02:41,861 --> 00:02:45,265
+it gives people a sense that we
+actually can own and control stuff.
+
+54
+00:02:45,331 --> 00:02:47,467
+Or it gives people a sense of 
+what it's gonna take to do it.
+
+55
+00:02:47,534 --> 00:02:48,601
+How to run a good meeting,
+
+56
+00:02:48,668 --> 00:02:50,470
+why even have an agenda,
+
+57
+00:02:50,537 --> 00:02:52,639
+why have a recognized facilitator,
+
+58
+00:02:53,840 --> 00:02:57,410
+why take notes about your 
+next steps or where you left off... 
+
+59
+00:02:57,477 --> 00:02:58,645
+...whatever those things are.
+
+60
+00:02:58,711 --> 00:03:01,581
+It means you need to actually 
+be with your neighbors, 
+
+61
+00:03:01,648 --> 00:03:04,284
+which isn't just like your
+chosen people who you roll with, 
+
+62
+00:03:04,350 --> 00:03:06,352
+who are always gonna 
+get your pronouns right
+
+63
+00:03:06,419 --> 00:03:08,755
+and are always gonna like, they're 
+gonna speak the same movement lingo
+
+64
+00:03:08,821 --> 00:03:10,056
+cause you all share politics.
+
+65
+00:03:10,123 --> 00:03:13,259
+No, it means like you have 
+to deal with normal people 
+
+66
+00:03:13,326 --> 00:03:15,995
+who don't know who bell hooks was.
+
+67
+00:03:16,062 --> 00:03:21,935
+Mutual aid projects help people 
+connect theory and idea
+
+68
+00:03:22,001 --> 00:03:26,206
+to action and also give people a space 
+or community with whom to
+
+69
+00:03:26,272 --> 00:03:28,708
+reflect and assess to continue
+
+70
+00:03:28,775 --> 00:03:31,778
+improving upon projects and to
+start dreaming bigger.
+
+71
+00:03:34,814 --> 00:03:39,719
+– Maybe most fundamentally 
+what helps to build horizontality 
+
+72
+00:03:39,786 --> 00:03:41,955
+is a sense of curiosity
+
+73
+00:03:42,021 --> 00:03:44,457
+about other people's experiences, 
+about their needs,
+
+74
+00:03:44,524 --> 00:03:48,328
+and a willingness to experiment with that
+
+75
+00:03:48,394 --> 00:03:50,797
+and to trust one another enough to
+
+76
+00:03:50,863 --> 00:03:54,033
+get out from underneath the 
+trap of perfectionism.
+
+77
+00:03:54,200 --> 00:03:57,904
+We're not in the world that 
+we would want to see yet and
+
+78
+00:03:57,971 --> 00:04:00,940
+there's lots of ways that we've all
+internalized pieces of that world.
+
+79
+00:04:01,007 --> 00:04:01,975
+Like, how could we not?
+
+80
+00:04:02,041 --> 00:04:05,678
+We're going to fuck it up and it's not 
+going to be perfect the first time 
+
+81
+00:04:05,745 --> 00:04:08,448
+or maybe the 15th time,
+
+82
+00:04:08,514 --> 00:04:12,652
+but when there's 
+enough curiosity to experiment
+
+83
+00:04:13,152 --> 00:04:17,290
+and a shared commitment
+to repairing ruptures, 
+
+84
+00:04:17,357 --> 00:04:19,492
+I don't think we can 
+get anywhere without that.
+
+85
+00:04:21,794 --> 00:04:24,163
+– [Narrator] Whose voices get to 
+contribute to a decision?
+
+86
+00:04:24,664 --> 00:04:26,299
+Just a few people at the top?
+
+87
+00:04:26,366 --> 00:04:28,001
+Or everybody collectively?
+
+88
+00:04:29,202 --> 00:04:33,239
+Let’s take a moment to define
+hierarchical versus horizontal structures
+
+89
+00:04:33,306 --> 00:04:37,010
+and talk about why horizontality 
+is so important in mutual aid. 
+
+90
+00:04:37,844 --> 00:04:40,013
+In hierarchical, or top-down structures,
+
+91
+00:04:40,480 --> 00:04:43,216
+only one or a few people 
+make decisions for the group
+
+92
+00:04:43,283 --> 00:04:45,285
+and everyone else is tasked 
+with carrying them out.
+
+93
+00:04:46,085 --> 00:04:49,555
+– That is the ideology and 
+belief that has been basically 
+
+94
+00:04:49,622 --> 00:04:52,258
+beaten into people
+from a young age,
+
+95
+00:04:52,325 --> 00:04:53,860
+is like the only way 
+that makes sense is
+
+96
+00:04:53,926 --> 00:04:57,230
+we have one person at the top, 
+they lead us
+
+97
+00:04:57,297 --> 00:04:58,398
+and they're going to take us in the
+
+98
+00:04:58,464 --> 00:05:00,800
+right way with our interests
+and all of this stuff.
+
+99
+00:05:00,867 --> 00:05:05,805
+To expect this person to be able to meet
+the needs of every single person
+
+100
+00:05:05,872 --> 00:05:10,176
+within this person's capacity, 
+it's just not doable.
+
+101
+00:05:10,243 --> 00:05:12,712
+We need to be in a society 
+where everyone matters,
+
+102
+00:05:12,779 --> 00:05:14,380
+where everyone can 
+make their own decisions,
+
+103
+00:05:14,447 --> 00:05:15,615
+and we all collaborate.
+
+104
+00:05:16,049 --> 00:05:20,420
+That means it's much messier and that
+means things just take more time.
+
+105
+00:05:20,486 --> 00:05:24,457
+But people are so smart and intelligent
+and they can carry themselves.
+
+106
+00:05:25,692 --> 00:05:27,527
+– [Narrator] In horizontal structures,
+
+107
+00:05:27,593 --> 00:05:29,395
+a group holds power collectively so that
+
+108
+00:05:29,462 --> 00:05:31,731
+more voices contribute to decisions.
+
+109
+00:05:31,831 --> 00:05:35,268
+The people carrying out the solutions
+or those most impacted by them 
+
+110
+00:05:35,334 --> 00:05:37,136
+have an essential voice at the table.
+
+111
+00:05:38,137 --> 00:05:42,575
+Since colonization, many of our 
+collective processes have been lost. 
+
+112
+00:05:42,775 --> 00:05:46,012
+So it'll take some practice to 
+relearn and reclaim these skills. 
+
+113
+00:05:50,917 --> 00:05:54,287
+– A lot of the horizontal
+organizing usually
+
+114
+00:05:54,353 --> 00:05:56,856
+falls on like a couple 
+people or like a few
+
+115
+00:05:56,956 --> 00:05:58,124
+people that are really good.
+
+116
+00:05:58,725 --> 00:06:03,296
+Well, they do and then it ends up not
+being that horizontal in the end so...
+
+117
+00:06:03,863 --> 00:06:10,503
+– And also like, navigating 
+labor and resources because
+
+118
+00:06:10,570 --> 00:06:13,773
+it's natural for some people
+to step in and try and do more,
+
+119
+00:06:13,840 --> 00:06:19,679
+and then it's also natural for others to 
+struggle to find their place in that.
+
+120
+00:06:19,746 --> 00:06:22,048
+Like some people are just 
+naturally either more
+
+121
+00:06:22,115 --> 00:06:25,485
+charismatic or they have
+a tendency to like have
+
+122
+00:06:25,551 --> 00:06:28,121
+a helper mentality where they're
+trying to do too much.
+
+123
+00:06:28,187 --> 00:06:30,456
+And then if that kind of goes 
+unchecked or people just
+
+124
+00:06:30,523 --> 00:06:35,428
+aren't aware of where they're at, 
+things kind of fall over.
+
+125
+00:06:35,495 --> 00:06:37,330
+And especially when you're 
+trying to come from
+
+126
+00:06:37,396 --> 00:06:40,600
+a place of nobody's deciding
+what we're doing,
+
+127
+00:06:41,033 --> 00:06:43,503
+trying to hold a unified
+vision that way is
+
+128
+00:06:43,569 --> 00:06:46,105
+also kind of hard 
+'cuz sometimes people
+
+129
+00:06:46,172 --> 00:06:48,574
+can be going with kind of their
+own vision of things.
+
+130
+00:06:48,875 --> 00:06:53,146
+– I've found a lot of success with the 
+
+131
+00:06:53,246 --> 00:06:56,549
+ad hoc things where people 
+are just like, "Okay,
+
+132
+00:06:56,616 --> 00:06:58,551
+we don't have to like each other,
+
+133
+00:06:58,618 --> 00:07:00,486
+we don't have to agree on every single
+
+134
+00:07:00,553 --> 00:07:05,191
+little thing, but we all do
+not want this thing to happen.
+
+135
+00:07:05,258 --> 00:07:09,395
+So we're just going to do what we need
+to do and make this happen,
+
+136
+00:07:09,462 --> 00:07:10,863
+or not happen, you know?
+
+137
+00:07:11,297 --> 00:07:14,333
+– Oh, and like having 
+actual infrastructure
+
+138
+00:07:14,434 --> 00:07:17,937
+for identifying and making explicit
+
+139
+00:07:18,004 --> 00:07:20,273
+like implicit power structures.
+
+140
+00:07:20,673 --> 00:07:23,176
+That shit will completely implode
+an organization
+
+141
+00:07:23,276 --> 00:07:25,611
+if people do not take that shit seriously.
+
+142
+00:07:25,678 --> 00:07:29,315
+They have no feedback systems
+or whatever.
+
+143
+00:07:30,149 --> 00:07:33,019
+If we want to build these 
+autonomous communities,
+
+144
+00:07:33,085 --> 00:07:35,188
+we have to know 
+how to make decisions together.
+
+145
+00:07:35,488 --> 00:07:37,790
+And this is... I mean it's not simple... 
+
+146
+00:07:37,857 --> 00:07:40,059
+No, you know what, it is simple. Okay?
+
+147
+00:07:40,626 --> 00:07:42,762
+It ain't easy, but it is simple.
+
+148
+00:07:42,829 --> 00:07:47,500
+This is stuff that is so teachable that
+you don't have to be a fucking expert.
+
+149
+00:07:47,567 --> 00:07:49,302
+There are so many tools and stuff,
+
+150
+00:07:49,368 --> 00:07:52,572
+but it just gets, I think, 
+consistently overlooked
+
+151
+00:07:52,638 --> 00:07:55,708
+as something that needs to be 
+a main priority of an organization.
+
+152
+00:07:56,475 --> 00:08:01,147
+– Horizontality is actually in tension 
+with other things that
+
+153
+00:08:01,214 --> 00:08:03,149
+we really want to do in our work.
+
+154
+00:08:03,216 --> 00:08:06,686
+We want to be time efficient and
+like respect people's time.
+
+155
+00:08:06,752 --> 00:08:08,688
+We want to value people
+that actually have
+
+156
+00:08:08,754 --> 00:08:11,924
+more knowledge and experience and we want
+
+157
+00:08:11,991 --> 00:08:15,027
+to value people's commitment to the work.
+
+158
+00:08:15,328 --> 00:08:16,929
+But I don't think any of those things are
+
+159
+00:08:17,129 --> 00:08:20,666
+impossible with being horizontal,
+but I think that there are...
+
+160
+00:08:21,234 --> 00:08:23,336
+there <i>are</i> power dynamics.
+
+161
+00:08:23,402 --> 00:08:28,975
+You always have to be asking, 
+"Is this <i>as</i> horizontal as we can be?"
+
+162
+00:08:29,442 --> 00:08:33,913
+And what goes into the 
+"as we can be" is always changing.
+
+163
+00:08:39,318 --> 00:08:42,488
+– We're here to step up and step out.
+
+164
+00:08:42,855 --> 00:08:49,729
+This clean-up day is for us to demonstrate
+that we care about our community.
+
+165
+00:08:49,829 --> 00:08:53,733
+It's not to give a break
+to city employees
+
+166
+00:08:53,799 --> 00:08:58,538
+and elected officials who
+are paid with our
+
+167
+00:08:58,604 --> 00:08:59,639
+tax dollars.
+
+168
+00:08:59,705 --> 00:09:02,008
+So, thank you again for coming out.
+
+169
+00:09:02,074 --> 00:09:03,509
+Thank you for your time.
+
+170
+00:09:03,576 --> 00:09:04,944
+Thank you for your work.
+
+171
+00:09:05,011 --> 00:09:06,279
+Thank you for caring.
+
+172
+00:09:07,213 --> 00:09:09,448
+[clapping]
+
+173
+00:09:09,515 --> 00:09:12,985
+– This is, I think, the fourth 
+clean-up day that the NAC has had.
+
+174
+00:09:13,853 --> 00:09:16,589
+And why do we keep asking people
+to come out here?
+
+175
+00:09:16,656 --> 00:09:20,126
+One of the main reasons is
+because the City of Houston
+
+176
+00:09:20,192 --> 00:09:22,595
+has not heard us when we tell them
+
+177
+00:09:22,662 --> 00:09:25,364
+over and over again that drainage isn't
+
+178
+00:09:25,431 --> 00:09:27,700
+functioning as it should be 
+in our neighborhoods.
+
+179
+00:09:27,767 --> 00:09:32,104
+After every disaster, the cameras, 
+the big home repair agencies, 
+
+180
+00:09:32,171 --> 00:09:35,341
+and the politicians, 
+they come and they go.
+
+181
+00:09:36,175 --> 00:09:38,844
+But real change and lasting change,
+
+182
+00:09:38,911 --> 00:09:41,647
+we've learned, is found 
+in the power of the people.
+
+183
+00:09:43,649 --> 00:09:45,952
+– We're going to split y'all up
+into neighborhoods.
+
+184
+00:09:46,485 --> 00:09:47,987
+Most of y'all will 
+go into Lakewood,
+
+185
+00:09:48,054 --> 00:09:50,323
+which is the predominant neighborhood
+that we work in, 
+
+186
+00:09:50,389 --> 00:09:53,025
+and helping clean out drains and
+
+187
+00:09:53,092 --> 00:09:55,361
+clearing the path for water 
+to get to the inlets
+
+188
+00:09:55,428 --> 00:09:57,229
+if there's street drainage on that street.
+
+189
+00:09:57,296 --> 00:09:59,632
+Some of the streets don't even have street
+drainage, which we'll go over later.
+
+190
+00:09:59,699 --> 00:10:01,367
+– <i>Felix, get in the photo!</i>
+
+191
+00:10:01,434 --> 00:10:04,403
+[indistinct chatter]
+
+192
+00:10:04,470 --> 00:10:05,571
+– Community!
+
+193
+00:10:08,708 --> 00:10:11,811
+[music]
+
+194
+00:10:17,149 --> 00:10:19,218
+– So there's absolutely nowhere for the
+
+195
+00:10:19,285 --> 00:10:22,088
+water to go or leave 
+other than to stay
+
+196
+00:10:22,154 --> 00:10:24,156
+on the street to go into people's homes.
+
+197
+00:10:24,223 --> 00:10:26,258
+There's excessive over-ponding
+
+198
+00:10:26,325 --> 00:10:28,761
+all over this neighborhood, 
+and this is just from 
+
+199
+00:10:28,828 --> 00:10:30,663
+a hard rain that you're seeing right now.
+
+200
+00:10:30,730 --> 00:10:33,899
+[music continues]
+
+201
+00:10:36,802 --> 00:10:39,105
+So here on Kellett Street, you can see
+
+202
+00:10:39,171 --> 00:10:41,107
+there's huge ponding right here,
+and this is 
+
+203
+00:10:41,173 --> 00:10:44,443
+right in front of one of 
+our neighbor's houses, Billy's.
+
+204
+00:10:44,610 --> 00:10:47,913
+This house right here 
+was one of the first
+
+205
+00:10:47,980 --> 00:10:50,750
+houses that we did a full
+home repair program.
+
+206
+00:10:50,816 --> 00:10:53,152
+We used to meet right there
+on Kellett Street
+
+207
+00:10:53,219 --> 00:10:55,354
+at some of the houses
+that we rebuilt,
+
+208
+00:10:55,421 --> 00:10:58,090
+like Miss Anne Weston's 
+or Billy or Anita's.
+
+209
+00:10:58,557 --> 00:10:59,992
+We said we didn't want to just be a
+
+210
+00:11:00,059 --> 00:11:02,228
+home repair program where we 
+come and change your roof,
+
+211
+00:11:02,762 --> 00:11:05,464
+or we come muck your house and 
+put up new drywall and leave.
+
+212
+00:11:05,531 --> 00:11:07,633
+Like, we wanted there to be something
+
+213
+00:11:07,700 --> 00:11:10,403
+stronger, something deeper,
+and more impactful.
+
+214
+00:11:11,437 --> 00:11:12,705
+[music ends]
+
+215
+00:11:12,772 --> 00:11:18,644
+– Okay, West Street Recovery 
+started back in 2017 
+
+216
+00:11:18,711 --> 00:11:20,613
+when Hurricane Harvey hit Houston.
+
+217
+00:11:21,147 --> 00:11:23,516
+– [Newscaster] For now, more 
+than 30,000 people are 
+
+218
+00:11:23,616 --> 00:11:26,318
+are packed into shelters across Texas. 
+
+219
+00:11:26,419 --> 00:11:29,321
+Michelle Lavin and her family
+had no cots to sleep on 
+
+220
+00:11:29,422 --> 00:11:31,357
+when they arrived 
+at the city's main shelter...
+
+221
+00:11:31,590 --> 00:11:34,293
+– [becky] It started out as rescuing
+people from flooded water
+
+222
+00:11:34,360 --> 00:11:36,762
+and then meeting people
+with immediate needs.
+
+223
+00:11:36,829 --> 00:11:40,766
+So like, housing, warm clothes,
+getting to somewhere safe...
+
+224
+00:11:40,833 --> 00:11:43,636
+So from there, basically it went from
+
+225
+00:11:43,702 --> 00:11:47,139
+that very immediate need to then
+mucking out houses,
+
+226
+00:11:47,206 --> 00:11:51,010
+to then trying to help people navigate
+through applying to FEMA.
+
+227
+00:11:51,077 --> 00:11:53,813
+The goal was to connect people
+to resources available.
+
+228
+00:11:53,879 --> 00:11:56,515
+And then when it turned out that 
+there was no resource available,
+
+229
+00:11:56,582 --> 00:11:58,350
+say there was no one to rebuild a house,
+
+230
+00:11:58,417 --> 00:12:00,419
+it was, okay, how can 
+we learn how to do this 
+
+231
+00:12:00,486 --> 00:12:01,754
+and rebuild houses ourselves?
+
+232
+00:12:02,254 --> 00:12:06,859
+Throughout that, a really big piece was 
+talking to each other to really understand
+
+233
+00:12:06,926 --> 00:12:10,329
+what everyone's experience
+was and what had
+
+234
+00:12:10,396 --> 00:12:13,499
+historically and ongoing and
+systemically happened
+
+235
+00:12:13,566 --> 00:12:19,739
+that made this hurricane as bad as it
+was and impact who it impacted.
+
+236
+00:12:19,805 --> 00:12:23,275
+And so through that, 
+political organizing naturally happened.
+
+237
+00:12:23,843 --> 00:12:26,178
+So that's where the NAC comes in.
+
+238
+00:12:26,879 --> 00:12:27,379
+– Yeah [chuckles].
+
+239
+00:12:29,915 --> 00:12:33,252
+We became the 
+Northeast Action Collective.
+
+240
+00:12:33,319 --> 00:12:36,155
+But at first, when we first started
+meeting, we did not have a name.
+
+241
+00:12:36,222 --> 00:12:37,623
+We was just meeting,
+
+242
+00:12:37,690 --> 00:12:40,593
+trying to figure out what the
+needs and stuff was.
+
+243
+00:12:40,659 --> 00:12:45,564
+So a lot of us got together 
+through the network of being
+
+244
+00:12:45,631 --> 00:12:48,734
+West Street clients,
+because I was originally a client.
+
+245
+00:12:49,902 --> 00:12:51,837
+Historically, we've been disinvested.
+
+246
+00:12:51,904 --> 00:12:54,240
+So we flooded and we were impacted most.
+
+247
+00:12:54,306 --> 00:12:56,976
+There was a desperate need 
+in our communities.
+
+248
+00:12:57,710 --> 00:13:01,680
+We are a diverse group, bilingual,
+and we are all inclusive.
+
+249
+00:13:02,715 --> 00:13:05,918
+Now West Street and 
+Northeast Action Collective like
+
+250
+00:13:05,985 --> 00:13:07,987
+really don't have clear boundaries,
+
+251
+00:13:08,053 --> 00:13:09,989
+which is I think confusing 
+from the outside,
+
+252
+00:13:10,055 --> 00:13:11,991
+but makes a lot of sense inside.
+
+253
+00:13:12,057 --> 00:13:15,694
+Like a lot of projects are very 
+joint projects between the two groups.
+
+254
+00:13:16,495 --> 00:13:17,797
+– Awwww!
+– [laughing]
+
+255
+00:13:21,634 --> 00:13:26,872
+– [Ben] Brenda, you gave zero to Ally. Do you
+want to say why you gave zero to Ally?
+
+256
+00:13:26,939 --> 00:13:29,675
+– Yeah, I gave five and five to the
+two Spanish speakers.
+
+257
+00:13:30,242 --> 00:13:32,578
+– Oh, because you were like really
+motivated by that. Yeah.
+
+258
+00:13:33,746 --> 00:13:35,247
+Doris, what do you feel is like the most
+
+259
+00:13:35,314 --> 00:13:37,483
+fair way to go from here,
+from three to one?
+
+260
+00:13:38,117 --> 00:13:40,085
+– [Doris] <i>Let's have a second round
+with the 10 points.</i>
+
+261
+00:13:40,586 --> 00:13:42,454
+– Okay, you want to use the same process
+
+262
+00:13:42,521 --> 00:13:44,824
+– where you get to distribute 10 points.
+– [Doris] <i>That's right.</i>
+
+263
+00:13:45,257 --> 00:13:46,559
+– What do you think?
+You don't think that's 
+
+264
+00:13:46,625 --> 00:13:47,593
+the best way to do it?
+
+265
+00:13:48,093 --> 00:13:50,996
+– I think we should try to like align
+when we have the conversation.
+
+266
+00:13:51,764 --> 00:13:55,501
+– Doris, did you hear Alice's concern
+about this mode of voting?
+
+267
+00:13:55,935 --> 00:13:56,969
+– [Doris] <i>Yes, I did.</i>
+
+268
+00:13:58,370 --> 00:13:59,972
+[laughing]
+
+269
+00:14:00,039 --> 00:14:02,174
+– [Ben] But <i>you're </i>not
+concerned by that?
+
+270
+00:14:03,609 --> 00:14:04,977
+– [Doris] <i>Nope</i>.
+– [laughs]
+
+271
+00:14:05,644 --> 00:14:09,648
+– You're not too concerned by the process
+is the feeling that I'm getting.
+
+272
+00:14:09,715 --> 00:14:12,751
+In fact, maybe you're even annoyed by it.
+
+273
+00:14:12,818 --> 00:14:15,221
+– [Barley] For us, the way we make 
+all of our major decisions at
+
+274
+00:14:15,287 --> 00:14:18,023
+West Street is we use a process
+of consensus minus one.
+
+275
+00:14:18,591 --> 00:14:20,993
+So what that means for us 
+is that if one person
+
+276
+00:14:21,060 --> 00:14:23,729
+disagrees with a decision that's
+being made, that's okay,
+
+277
+00:14:23,796 --> 00:14:25,998
+we can still move forward. 
+But if two people disagree
+
+278
+00:14:26,065 --> 00:14:29,201
+with the decision, the whole group
+must go back to the table
+
+279
+00:14:29,268 --> 00:14:33,439
+and try to talk and figure out what needs
+to happen to move forward.
+
+280
+00:14:33,505 --> 00:14:37,543
+It doesn't always work perfectly. 
+You know, there have been times where,
+
+281
+00:14:37,610 --> 00:14:40,379
+you know, I might have made a 
+rash decision to say like,
+
+282
+00:14:40,779 --> 00:14:44,049
+spend $10,000 to get someone's roof fixed
+because it needs to happen now.
+
+283
+00:14:45,017 --> 00:14:47,319
+But what happens 
+in that situation is that if
+
+284
+00:14:47,386 --> 00:14:49,788
+people feel uncomfortable about
+me making that choice,
+
+285
+00:14:49,855 --> 00:14:52,658
+we bring my actions back 
+to the table and have a
+
+286
+00:14:52,725 --> 00:14:54,927
+discussion about why it is
+I made my decisions,
+
+287
+00:14:54,994 --> 00:14:58,731
+but also how I can better 
+communicate to the rest of the group.
+
+288
+00:14:59,098 --> 00:15:02,234
+So I think that's one of the more 
+important parts of the consensus model  
+
+289
+00:15:02,301 --> 00:15:07,706
+that we use is that it's not just there 
+simply to make business decisions.
+
+290
+00:15:07,773 --> 00:15:11,677
+It's also there to help strengthen our 
+communication skills amongst each other.
+
+291
+00:15:12,011 --> 00:15:13,913
+– I think the most important thing
+
+292
+00:15:13,979 --> 00:15:17,549
+for real consensus doesn't 
+actually have to do with the
+
+293
+00:15:17,616 --> 00:15:22,955
+specific process at the time
+when the decision is happening.
+
+294
+00:15:23,022 --> 00:15:25,457
+But it has to do with like 
+everything that happens
+
+295
+00:15:25,524 --> 00:15:28,560
+before and around that actual
+decision-making point.
+
+296
+00:15:28,961 --> 00:15:34,566
+Like I've been in groups that on paper 
+say that they operate
+
+297
+00:15:34,633 --> 00:15:36,335
+based on consensus, 
+
+298
+00:15:36,402 --> 00:15:42,775
+but people don't feel safe
+to actually disagree.
+
+299
+00:15:42,841 --> 00:15:48,647
+Consensus is really all of the work that
+goes into building that trust and creating
+
+300
+00:15:48,714 --> 00:15:55,287
+the space where people feel like what
+they say will actually be valued
+
+301
+00:15:55,354 --> 00:15:58,257
+and also that they won't 
+be like punished within
+
+302
+00:15:58,324 --> 00:16:00,559
+that group for saying 
+something that's different.
+
+303
+00:16:03,996 --> 00:16:09,969
+– Recently, I feel like we've been 
+more comfortable with like
+
+304
+00:16:10,035 --> 00:16:14,707
+one or two people making bigger decisions 
+or carrying like more weight.
+
+305
+00:16:15,140 --> 00:16:19,511
+I think it's happened because 
+we've had like so much more work.
+
+306
+00:16:19,979 --> 00:16:22,681
+I think earlier we were like
+scared that that would
+
+307
+00:16:22,748 --> 00:16:26,418
+mean that we're like not sharing
+power how we wanted to.
+
+308
+00:16:26,485 --> 00:16:29,688
+But I think it's like actually 
+we trust each other enough now.
+
+309
+00:16:29,788 --> 00:16:33,258
+– Yeah. 
+– It's like how we can like stay healthy
+
+310
+00:16:33,325 --> 00:16:37,496
+and sane and happy and do a ton of stuff.
+
+311
+00:16:37,863 --> 00:16:42,868
+– Another thing that's really tough about 
+consensus and horizontality is like
+
+312
+00:16:42,968 --> 00:16:47,673
+the bigger your group is, 
+the harder forming a consensus is.
+
+313
+00:16:47,740 --> 00:16:51,009
+And like when we're doing 
+political organizing,
+
+314
+00:16:51,076 --> 00:16:53,479
+if you have more people,
+you could execute things
+
+315
+00:16:53,545 --> 00:16:54,847
+on a broader scale.
+
+316
+00:16:54,947 --> 00:16:57,883
+But the more people that you
+have and you're really
+
+317
+00:16:57,950 --> 00:17:00,652
+trying to include in that process,
+the slower things get.
+
+318
+00:17:00,786 --> 00:17:03,355
+And then it's like harder 
+to hold on to those people.
+
+319
+00:17:03,422 --> 00:17:06,258
+So I think it's like there are all these
+things that are in tension,
+
+320
+00:17:06,325 --> 00:17:09,695
+and as long as you can announce
+that there are tensions...
+
+321
+00:17:09,762 --> 00:17:11,730
+Like, do we want to have 
+a 100-person meeting?
+
+322
+00:17:11,797 --> 00:17:13,399
+Or do we want to have a 
+10-person meeting?
+
+323
+00:17:13,465 --> 00:17:15,034
+Because if we have a 
+100-person meeting,
+
+324
+00:17:15,100 --> 00:17:17,903
+maybe we should use like 
+75-percent majority
+
+325
+00:17:17,970 --> 00:17:20,906
+is as good of a consensus as 
+we can hope to get to in a 
+
+326
+00:17:20,973 --> 00:17:22,508
+2-hour-long meeting.
+
+327
+00:17:22,574 --> 00:17:25,577
+But if we have a 10-person meeting, 
+we can probably get to 
+
+328
+00:17:25,644 --> 00:17:27,312
+you know, consensus minus one.
+
+329
+00:17:27,980 --> 00:17:31,116
+As I do this work more, 
+I feel like there's no such thing 
+
+330
+00:17:31,183 --> 00:17:33,285
+there's no such thing 
+as a perfect process.
+
+331
+00:17:33,352 --> 00:17:36,355
+There's like the most appropriate 
+and effective process 
+
+332
+00:17:36,422 --> 00:17:37,689
+for a certain setting.
+
+333
+00:17:45,330 --> 00:17:45,898
+– Yes.
+
+334
+00:17:51,603 --> 00:17:54,339
+– Every group that I've 
+been in has been messy.
+
+335
+00:17:55,741 --> 00:17:59,678
+You know, to expect something
+that involves humans,
+
+336
+00:17:59,745 --> 00:18:02,014
+especially in a 
+consensus-based group,
+
+337
+00:18:02,081 --> 00:18:06,185
+to be like cut dry and clean is just, 
+that's a State mindset.
+
+338
+00:18:06,251 --> 00:18:09,288
+– Most of the work I do is with
+groups that work by consensus.
+
+339
+00:18:09,922 --> 00:18:13,158
+The one that immediately comes to mind
+is the Daytime Warming Center,
+
+340
+00:18:13,692 --> 00:18:16,061
+where the staff works 
+by consensus all the time.
+
+341
+00:18:16,562 --> 00:18:17,796
+For me, it's really natural.
+
+342
+00:18:17,863 --> 00:18:22,468
+It can be messy though, 
+especially as the group has grown larger
+
+343
+00:18:22,534 --> 00:18:25,771
+and it's harder to all physically be in
+the same space at the same time.
+
+344
+00:18:26,305 --> 00:18:28,006
+But it does feel really natural.
+
+345
+00:18:28,340 --> 00:18:30,843
+Also with Meta Peace Team,
+we used consensus.
+
+346
+00:18:30,909 --> 00:18:33,145
+And we used to joke 
+with Meta Peace Team that it
+
+347
+00:18:33,212 --> 00:18:35,747
+was because people's lives
+were on the line,
+
+348
+00:18:35,814 --> 00:18:38,116
+like we would be doing a
+demonstration and
+
+349
+00:18:38,183 --> 00:18:40,719
+we'd decide to go lay down
+in front of the tank.
+
+350
+00:18:40,786 --> 00:18:43,956
+And, you know, somebody had run 
+to the bathroom where we could say,
+
+351
+00:18:44,022 --> 00:18:45,657
+"Well, we voted. 
+You're laying down
+
+352
+00:18:45,724 --> 00:18:48,160
+in front of the [Israeli] tank 
+whether you like it or not, right?
+
+353
+00:18:48,227 --> 00:18:49,061
+Majority rules."  
+
+354
+00:18:49,127 --> 00:18:50,162
+Like, no, that doesn't work.
+
+355
+00:18:50,596 --> 00:18:53,665
+Everyone's voice matters. 
+Everyone's voice is important.
+
+356
+00:18:54,166 --> 00:18:57,469
+And so I think doing it in 
+those extreme situations
+
+357
+00:18:57,536 --> 00:19:00,105
+just made it really natural to
+do it in everyday life.
+
+358
+00:19:01,406 --> 00:19:04,076
+– It felt very unnatural because it is
+
+359
+00:19:04,143 --> 00:19:09,414
+so different from the norm 
+of what we're taught,
+
+360
+00:19:09,481 --> 00:19:13,919
+especially, I mean,
+mostly at school and at work.
+
+361
+00:19:13,986 --> 00:19:17,356
+And like, it's just completely different.
+
+362
+00:19:17,422 --> 00:19:20,025
+But it feels good, you know?
+
+363
+00:19:20,092 --> 00:19:21,660
+It's hard, but it feels good.
+
+364
+00:19:22,327 --> 00:19:24,096
+The more I work at it, the more
+
+365
+00:19:24,163 --> 00:19:26,465
+I guess comfortable I feel with it.
+
+366
+00:19:31,069 --> 00:19:32,938
+[latin hip hop music]
+
+367
+00:19:37,709 --> 00:19:39,378
+[helicopter]
+
+368
+00:19:41,947 --> 00:19:43,148
+[bike bell rings]
+
+369
+00:19:48,554 --> 00:19:51,290
+[sirens]
+
+370
+00:20:05,637 --> 00:20:10,375
+[cooking sounds]
+
+371
+00:20:25,958 --> 00:20:28,460
+– [Newscaster] <i>As the caravan has moved </i>
+<i>through countries including</i>
+
+372
+00:20:28,527 --> 00:20:32,197
+<i>Honduras and Guatemala, </i>
+<i>it's caused heated political debate.</i>
+
+373
+00:20:32,497 --> 00:20:35,334
+– Because the jobs are here... 
+– ...15,000 unverified...
+
+374
+00:20:35,400 --> 00:20:38,203
+– [Newcaster] <i>Most people joining </i>
+<i>the caravans are in fact trying</i>
+
+375
+00:20:38,270 --> 00:20:41,473
+<i>to flee worsening violence in
+southern Mexican cities.</i>
+
+376
+00:20:41,540 --> 00:20:44,376
+<i>– Many end up in migrant camps
+like this one.</i>
+
+377
+00:20:44,443 --> 00:20:46,979
+– Mexican police have set up
+a barricade to keep
+
+378
+00:20:47,045 --> 00:20:49,514
+them from illegally crossing
+into the United States.
+
+379
+00:22:06,658 --> 00:22:08,694
+[traffic]
+
+380
+00:22:10,028 --> 00:22:13,332
+– When the November 2018 
+migrant caravan arrived
+
+381
+00:22:13,398 --> 00:22:17,135
+in Tijuana, there was about
+5,000 to 6,000 people.
+
+382
+00:22:17,502 --> 00:22:19,438
+A lot of them were living on the streets.
+
+383
+00:22:19,504 --> 00:22:24,943
+A group of about 500 migrants was
+able to rent a warehouse.
+
+384
+00:22:25,010 --> 00:22:28,513
+They began setting up
+their own team to do kitchen
+
+385
+00:22:28,580 --> 00:22:32,017
+to do security, to do donations.
+
+386
+00:22:32,084 --> 00:22:35,954
+The migrants were able to resist
+being evicted by force
+
+387
+00:22:36,555 --> 00:22:40,258
+for those three or four months 
+using direct action tactics.
+
+388
+00:22:40,459 --> 00:22:43,695
+A lot of them had never used
+those tactics before.
+
+389
+00:22:43,762 --> 00:22:46,665
+They worked together 
+collaboratively, horizontally, 
+
+390
+00:22:46,732 --> 00:22:50,202
+in order to ensure that they could
+remain in that space.
+
+391
+00:22:50,268 --> 00:22:51,937
+Eventually they decided 
+that they wanted 
+
+392
+00:22:52,003 --> 00:22:55,107
+to leave because the repression
+had become so intense.
+
+393
+00:22:55,340 --> 00:23:00,045
+And from that point, there was a group of
+them that wanted to continue organizing,
+
+394
+00:23:00,112 --> 00:23:02,781
+and with the support of 
+a lot of other community
+
+395
+00:23:02,848 --> 00:23:07,252
+members and others 
+in solidarity from all over,
+
+396
+00:23:07,319 --> 00:23:10,355
+we were able to raise enough 
+resources to open this space.
+
+397
+00:23:10,422 --> 00:23:12,691
+And this is how 
+Contra Viento y Maria started.
+
+398
+00:23:25,270 --> 00:23:27,839
+[ethereal music]
+
+399
+00:24:52,424 --> 00:24:56,127
+[atmospheric music]
+
+400
+00:24:59,331 --> 00:25:03,301
+– [Devi] What we are doing today 
+is organizing a free meals program.
+
+401
+00:25:03,368 --> 00:25:06,972
+We also give out free clothing, shoes.
+
+402
+00:25:07,038 --> 00:25:10,342
+We give out Narcan in the nose-spray form.
+
+403
+00:25:10,408 --> 00:25:15,747
+We help with wraparound services and 
+with references to other groups.
+
+404
+00:25:48,380 --> 00:25:50,382
+– We'll have meetings. 
+We can call a meeting. 
+
+405
+00:25:50,448 --> 00:25:52,417
+Anyone can call a meeting 
+when they want.
+
+406
+00:25:52,484 --> 00:25:54,219
+Most of the time they're very informal.
+
+407
+00:25:55,020 --> 00:25:57,756
+People are living complex lives
+and we want to make sure
+
+408
+00:25:57,822 --> 00:26:00,225
+that people are able to participate
+as much as they want.
+
+409
+00:26:00,292 --> 00:26:03,628
+We share food or conversation. 
+Sometimes we can just be 
+
+410
+00:26:03,695 --> 00:26:06,364
+having a meal together,
+and that's when we talk about some things, 
+
+411
+00:26:06,431 --> 00:26:07,999
+and then we turn to a different topic.
+
+412
+00:26:08,066 --> 00:26:12,637
+If we can't all be in the same room, 
+we'll have a few people report back to 
+
+413
+00:26:12,704 --> 00:26:16,441
+those people what was said 
+and also to register their opinion.
+
+414
+00:26:16,508 --> 00:26:21,146
+Before we do the vote, or I guess
+the moment of decision-making,
+
+415
+00:26:21,379 --> 00:26:24,950
+we'll have time for folks
+to also raise objections,
+
+416
+00:26:25,016 --> 00:26:26,885
+raise any kind of critique they have.
+
+417
+00:26:26,985 --> 00:26:30,889
+Also raise positive aspects of this 
+decision or that decision.
+
+418
+00:26:31,456 --> 00:26:35,293
+If folks feel very strongly
+about the issue and 
+
+419
+00:26:35,360 --> 00:26:37,996
+we can't come to an agreement,
+then we'll meet again.
+
+420
+00:26:56,314 --> 00:26:59,117
+[hip hop music]
+
+421
+00:26:59,784 --> 00:27:02,887
+– [Narrator] Even when we're trying
+ to move from a mentality of abundance, 
+
+422
+00:27:02,954 --> 00:27:05,590
+organizing under capitalism means 
+we're going to have to navigate
+
+423
+00:27:05,657 --> 00:27:07,492
+scarcity in some form or another.
+
+424
+00:27:07,926 --> 00:27:10,128
+Supplies and space are hard to come by, 
+
+425
+00:27:10,595 --> 00:27:11,663
+labor can dwindle, 
+
+426
+00:27:12,063 --> 00:27:15,100
+and if we receive funding from 
+powerful people or institutions
+
+427
+00:27:15,166 --> 00:27:17,669
+we also have to be mindful 
+of what strings are attached.
+
+428
+00:27:18,937 --> 00:27:20,872
+So, what are some different approaches
+
+429
+00:27:20,939 --> 00:27:23,108
+to accessing and distributing resources
+
+430
+00:27:23,174 --> 00:27:26,211
+that build a sense of power 
+and agency in our communities? 
+
+431
+00:28:41,052 --> 00:28:46,057
+– [Devi] We get resources from a 
+diverse range of providers.
+
+432
+00:28:46,124 --> 00:28:49,961
+Members from the community will 
+give donations and a few <i>pesos</i>.
+
+433
+00:28:50,028 --> 00:28:56,267
+And then we have folks who have skills
+with crowd-sourced fundraising pages.
+
+434
+00:28:56,735 --> 00:29:02,107
+When we get donations left, 
+we try to sort them to ensure 
+
+435
+00:29:02,173 --> 00:29:03,708
+that there's no trash
+
+436
+00:29:03,775 --> 00:29:08,246
+and then anyone that's 
+in the space can give stuff out.
+
+437
+00:29:08,847 --> 00:29:12,050
+You can take stuff for 
+yourself without asking.
+
+438
+00:29:12,117 --> 00:29:14,652
+There's a basis of trust.
+
+439
+00:29:14,719 --> 00:29:18,890
+We try our best to do everything
+out as soon as it gets in.
+
+440
+00:29:18,957 --> 00:29:20,992
+We don't like to hoard anything.
+
+441
+00:29:22,227 --> 00:29:27,265
+Working in Tijuana, there's a scarcity of
+resources and supplies and support and
+
+442
+00:29:27,332 --> 00:29:29,234
+volunteers and everything
+you can imagine.
+
+443
+00:29:29,701 --> 00:29:33,304
+A lot of projects will turn on each
+other over those resources.
+
+444
+00:29:33,738 --> 00:29:38,943
+And it becomes a competition instead of 
+working collectively to everyone pitch in
+
+445
+00:29:39,010 --> 00:29:41,079
+what they can and exchange what they can.
+
+446
+00:29:41,146 --> 00:29:44,949
+I want to add that poverty 
+is created to do that.
+
+447
+00:29:45,016 --> 00:29:46,117
+That it's intentional.
+
+448
+00:29:46,584 --> 00:29:48,119
+Poverty creates crime.
+
+449
+00:29:48,186 --> 00:29:53,958
+Institutions will create competition for
+resources that are unnecessary.
+
+450
+00:29:54,025 --> 00:29:57,562
+And then those things trickle
+down into the mentality
+
+451
+00:29:57,629 --> 00:30:01,799
+of people organizing collectively
+in community spaces.
+
+452
+00:30:30,995 --> 00:30:35,600
+– We care more about each other 
+than we do about producing 
+
+453
+00:30:35,667 --> 00:30:41,206
+an X number of plates 
+or that we give out a certain number
+
+454
+00:30:41,272 --> 00:30:44,943
+of goods this week.
+
+455
+00:30:45,009 --> 00:30:48,379
+What matters most is 
+our relationships to each other, 
+
+456
+00:30:48,446 --> 00:30:51,216
+listening to each other, taking criticism,
+
+457
+00:30:51,282 --> 00:30:55,286
+to learn and to be free, I think,
+
+458
+00:30:55,353 --> 00:30:59,958
+free of a lot of constraints that
+are holding us down as human beings.
+
+459
+00:31:00,992 --> 00:31:05,597
+[traffic, birds]
+
+460
+00:31:07,565 --> 00:31:09,934
+– What we're gonna try to plan 
+is what are we gonna
+
+461
+00:31:10,001 --> 00:31:11,803
+try to do in our next 6 months?
+
+462
+00:31:12,437 --> 00:31:15,640
+But I think it makes a little bit of sense
+to share what we've done 
+
+463
+00:31:15,707 --> 00:31:17,008
+in the last 6 months
+
+464
+00:31:17,075 --> 00:31:19,811
+so that everyone can participate in
+the second part of the conversation.
+
+465
+00:31:20,478 --> 00:31:21,946
+Mr. Rivera, you wanna talk
+about the hub houses?
+
+466
+00:31:22,013 --> 00:31:23,214
+[laughs]
+
+467
+00:31:23,281 --> 00:31:25,950
+– Okay, this is Carolyn Rivera.
+
+468
+00:31:26,017 --> 00:31:29,754
+There will be a hub house at my address.
+
+469
+00:31:30,655 --> 00:31:37,862
+And at the hub house, the purpose is to
+help when there's a disaster.
+
+470
+00:31:37,929 --> 00:31:41,699
+It can be flood, freezing,
+or anything like that.
+
+471
+00:31:42,066 --> 00:31:47,438
+At the hub house, we have everything
+that a person would need in
+
+472
+00:31:47,505 --> 00:31:51,776
+a flood, including the little boats
+and a paddle,
+
+473
+00:31:51,843 --> 00:31:53,811
+alcohol... We have...  
+
+474
+00:31:53,878 --> 00:31:54,913
+– [laugh] Alcohol?
+
+475
+00:31:54,979 --> 00:31:56,147
+– Yeah, alcohol.
+
+476
+00:31:56,214 --> 00:31:58,850
+[laughs]
+
+477
+00:32:00,652 --> 00:32:03,154
+Well first aid kits, how about that?
+
+478
+00:32:04,789 --> 00:32:06,057
+– Aleve?
+
+479
+00:32:06,124 --> 00:32:09,127
+– [in Spanish] There's one bottle.
+
+480
+00:32:10,295 --> 00:32:11,562
+– Benadryl? 
+
+481
+00:32:11,629 --> 00:32:12,964
+– Also one bottle.
+
+482
+00:32:14,599 --> 00:32:15,867
+And then dish soap?
+
+483
+00:32:17,101 --> 00:32:18,536
+– There was some.
+
+484
+00:32:18,603 --> 00:32:20,271
+– There's a dish soap in a bucket...
+
+485
+00:32:29,047 --> 00:32:33,418
+– Each hub house is for the
+immediate people
+
+486
+00:32:33,518 --> 00:32:38,957
+in the community to come 
+and get their needs met.
+
+487
+00:32:39,023 --> 00:32:42,593
+Say, for instance, 
+we'll have a generator. 
+
+488
+00:32:42,660 --> 00:32:47,398
+We have flashlights, 
+the food that doesn't spoil,
+
+489
+00:32:47,799 --> 00:32:51,469
+even tools and electrical cord.
+
+490
+00:32:51,803 --> 00:32:56,074
+So basically whatever they need
+in that particular
+
+491
+00:32:56,741 --> 00:33:03,314
+area to make it until help comes
+or until things clears up,
+
+492
+00:33:03,381 --> 00:33:05,383
+that is what the hub house does.
+
+493
+00:33:05,783 --> 00:33:10,388
+And each hub house has a 
+captain and a co-captain.
+
+494
+00:33:11,055 --> 00:33:15,860
+But the captain and the co-captain
+both work like captains,
+
+495
+00:33:16,461 --> 00:33:20,331
+meaning, no one is 
+just really in charge. 
+
+496
+00:33:20,398 --> 00:33:24,535
+We work together and bounce 
+information off of each other.
+
+497
+00:33:25,036 --> 00:33:29,340
+– On blue sky days, we're essentially 
+trying to use that time
+
+498
+00:33:29,407 --> 00:33:32,510
+to prepare residents 
+in this area for the next storm
+
+499
+00:33:32,577 --> 00:33:33,511
+that are within our network.
+
+500
+00:33:33,578 --> 00:33:39,150
+So we're trying to increase our network,
+accumulate resources, as well as
+
+501
+00:33:39,217 --> 00:33:41,753
+creating these hub houses that 
+are not city affiliated
+
+502
+00:33:41,819 --> 00:33:46,924
+so that we can sort of be our 
+own recovery in that sense.
+
+503
+00:33:47,158 --> 00:33:52,964
+– It's empowering people to do what 
+we did initially in those early days
+
+504
+00:33:53,030 --> 00:33:55,533
+when West Street was just 
+a couple of us at a house.
+
+505
+00:33:55,600 --> 00:33:57,802
+So that, like I said, once again, 
+
+506
+00:33:57,869 --> 00:34:02,840
+when West Street isn't here, 
+those ideas, that collective action,
+
+507
+00:34:02,907 --> 00:34:06,477
+especially as it regards 
+dealing with natural disasters,
+
+508
+00:34:06,544 --> 00:34:08,279
+is ingrained in
+those people's minds.
+
+509
+00:34:08,513 --> 00:34:11,382
+That we can put these resources together
+and take care of each other.
+
+510
+00:34:11,649 --> 00:34:15,753
+Putting those resources out there in and
+of itself helps reinforce the idea that
+
+511
+00:34:15,787 --> 00:34:18,389
+community can help itself without there
+being any strings attached.
+
+512
+00:34:18,956 --> 00:34:23,127
+I'd love to see organizations like West Street
+move to a place where maybe all our
+
+513
+00:34:23,194 --> 00:34:27,098
+function is to raise money to put back
+into those autonomous communities.
+
+514
+00:34:28,066 --> 00:34:30,768
+Overhead and funding of 
+those autonomous communities
+
+515
+00:34:30,835 --> 00:34:32,870
+who will make the decisions
+for themselves,
+
+516
+00:34:32,937 --> 00:34:34,205
+and our only role is to present the
+
+517
+00:34:34,272 --> 00:34:36,874
+decisions they make back to
+any potential funders.
+
+518
+00:34:36,941 --> 00:34:40,578
+And we can have sort of a 
+citizen-led structure there
+
+519
+00:34:40,645 --> 00:34:42,914
+that has...
+
+520
+00:34:42,980 --> 00:34:46,651
+that circumvents any need
+for government work.
+
+521
+00:34:47,452 --> 00:34:53,458
+– As a group that is working in 
+disaster recovery and infrastructure,
+
+522
+00:34:53,524 --> 00:34:58,463
+which are both areas that need 
+such massive amounts
+
+523
+00:34:58,529 --> 00:35:02,633
+of capital and investment
+and money and labor
+
+524
+00:35:02,700 --> 00:35:08,439
+to actually address issues at that scale,
+how we feel is we want to use
+
+525
+00:35:08,506 --> 00:35:11,876
+every tool that is available 
+at our disposal
+
+526
+00:35:11,943 --> 00:35:13,644
+and we want to be able to siphon as much
+
+527
+00:35:13,678 --> 00:35:16,180
+money as we can from other
+sources, basically.
+
+528
+00:35:16,714 --> 00:35:22,520
+A lot of the communities that are 
+on the front lines of the climate crisis
+
+529
+00:35:22,587 --> 00:35:26,157
+and the infrastructure crisis and
+that are experiencing disasters
+
+530
+00:35:26,224 --> 00:35:30,561
+don't already have the resources 
+because of hundreds of years 
+
+531
+00:35:30,628 --> 00:35:34,565
+of government racism and 
+infrastructure disinvestment 
+
+532
+00:35:34,632 --> 00:35:36,100
+and redlining, right?
+
+533
+00:35:36,167 --> 00:35:38,236
+There's all these historical
+processes that have
+
+534
+00:35:38,302 --> 00:35:41,572
+systematically siphoned resources
+away from these communities.
+
+535
+00:35:41,973 --> 00:35:44,942
+And so I think we absolutely
+conceive of our work
+
+536
+00:35:45,009 --> 00:35:48,679
+as mutual aid and as 
+a form of collective care.
+
+537
+00:35:49,113 --> 00:35:53,417
+But there also is this reality that, 
+like, I think part of our fight is
+
+538
+00:35:53,484 --> 00:35:57,522
+getting some of those resources back 
+that have been taken away.
+
+539
+00:35:57,588 --> 00:36:03,628
+For us, that involves being a nonprofit, 
+accepting charitable money that
+
+540
+00:36:03,694 --> 00:36:10,434
+honestly is at the very end of the line is
+probably coming from oil and gas.
+
+541
+00:36:10,601 --> 00:36:14,338
+Like, all profit is 
+unethically generated, right?
+
+542
+00:36:14,405 --> 00:36:19,177
+And also from accepting government money,
+even though often the government is
+
+543
+00:36:19,243 --> 00:36:22,280
+our adversary in this work and 
+the people that we're trying to fight.
+
+544
+00:36:23,548 --> 00:36:28,286
+There is, like, a very real sort 
+of moral conundrum, but
+
+545
+00:36:29,220 --> 00:36:31,956
+basically just using every
+tool at our disposal.
+
+546
+00:36:40,164 --> 00:36:45,770
+– Selling out is not really meeting
+the needs more effectively.
+
+547
+00:36:45,836 --> 00:36:48,072
+It's more like putting 
+more band-aids on an
+
+548
+00:36:48,139 --> 00:36:51,409
+open wound rather than 
+actually treating it.
+
+549
+00:36:51,809 --> 00:36:55,746
+– Something that Shira Hassan 
+said recently that really
+
+550
+00:36:55,813 --> 00:37:00,384
+strikes me when I hear that question is 
+when we think about sustainability,
+
+551
+00:37:00,451 --> 00:37:03,721
+we often think about doing it meaning 
+like, "how do we scale up in
+
+552
+00:37:03,788 --> 00:37:05,156
+a way that is sustainable?"
+
+553
+00:37:05,756 --> 00:37:08,326
+And that maybe what we need 
+to do is reframe that to think
+
+554
+00:37:08,392 --> 00:37:11,929
+about sustainability as what
+<i>is</i> it that sustains us?
+
+555
+00:37:12,763 --> 00:37:16,667
+Maybe instead of a project growing 
+super big and trying to scale up 
+
+556
+00:37:16,734 --> 00:37:19,870
+and make it sustainable, 
+maybe it's sharing that knowledge
+
+557
+00:37:19,937 --> 00:37:23,107
+and resources so we can have 
+similar projects happening
+
+558
+00:37:23,174 --> 00:37:25,042
+side by side in the same community
+
+559
+00:37:25,109 --> 00:37:26,978
+or in the next community over.
+
+560
+00:37:30,081 --> 00:37:33,284
+– [Narrator] There's a lot of different ways 
+to organize a mutual aid project. 
+
+561
+00:37:33,918 --> 00:37:37,855
+Some groups choose to have 
+nonprofit status, websites, and t-shirts,
+
+562
+00:37:37,922 --> 00:37:39,790
+but most are a lot less formal. 
+
+563
+00:37:39,924 --> 00:37:43,294
+Some are large, and others 
+are made up of just a few neighbors. 
+
+564
+00:37:43,728 --> 00:37:45,663
+At the end of the day, 
+size and formality are 
+
+565
+00:37:45,730 --> 00:37:48,132
+strategic decisions 
+each project needs to make. 
+
+566
+00:37:48,566 --> 00:37:51,435
+So, what are some different things 
+groups might want to consider 
+
+567
+00:37:51,502 --> 00:37:52,903
+when choosing their structures?
+
+568
+00:37:53,904 --> 00:37:56,374
+– Yeah, okay. I think the impulse to
+
+569
+00:37:56,440 --> 00:38:02,113
+institutionalize or formalize 
+projects or collectives
+
+570
+00:38:02,179 --> 00:38:07,918
+comes from a similar place as 
+the impulse toward scale and permanence.
+
+571
+00:38:07,985 --> 00:38:09,687
+And I think it's about 
+both of those things.
+
+572
+00:38:09,754 --> 00:38:11,822
+It's a betrayal of our
+
+573
+00:38:11,889 --> 00:38:17,028
+collective power in some ways 
+to uncritically orient
+
+574
+00:38:17,094 --> 00:38:19,664
+toward formalization or
+institutionalization.
+
+575
+00:38:19,730 --> 00:38:21,932
+At the same time, I also think that those
+
+576
+00:38:22,800 --> 00:38:27,705
+can be really important 
+tactics and strategies.
+
+577
+00:38:27,772 --> 00:38:31,575
+One really important reason why it might
+make sense for housing cooperatives to
+
+578
+00:38:31,642 --> 00:38:35,813
+become a 501c3 is that they wouldn't
+have to pay property taxes,
+
+579
+00:38:35,880 --> 00:38:41,052
+which means that it's possible to keep 
+rent much lower, which is an investment
+
+580
+00:38:41,118 --> 00:38:44,855
+in affordable housing and in building
+an autonomous community,
+
+581
+00:38:44,922 --> 00:38:49,126
+so long as the nonprofit form
+is not just adopted uncritically,
+
+582
+00:38:49,193 --> 00:38:51,529
+but is wielded as a strategic tool.
+
+583
+00:38:52,329 --> 00:38:55,900
+– A big way we avoid co-optation is
+through the consensus model. 
+
+584
+00:38:55,966 --> 00:38:59,003
+Whenever there's a concern that 
+something isn't right 
+
+585
+00:38:59,070 --> 00:39:00,938
+or this isn't money we should be taking, 
+
+586
+00:39:01,205 --> 00:39:04,742
+there's always, just through the diversity
+of political thought in our group,
+
+587
+00:39:04,809 --> 00:39:07,878
+someone will always question
+what the motive is.
+
+588
+00:39:08,179 --> 00:39:14,151
+We reject organizations that refuse 
+to be fluid in regards to how they 
+
+589
+00:39:14,218 --> 00:39:17,822
+operate when protecting the 
+communities that we protect.
+
+590
+00:39:18,089 --> 00:39:21,258
+– When people talk about the 
+[impact of the] nonprofit industrial complex,
+
+591
+00:39:21,358 --> 00:39:24,929
+ I think they're talking 
+about a real thing, which is like
+
+592
+00:39:24,995 --> 00:39:27,598
+donors determining your entire agenda,
+
+593
+00:39:27,665 --> 00:39:30,735
+your organization being 
+incredibly risk averse,
+
+594
+00:39:30,801 --> 00:39:34,772
+your organization excluding the people
+who are impacted by your services
+
+595
+00:39:34,839 --> 00:39:37,942
+or organizing in the 
+decision-making process,
+
+596
+00:39:38,008 --> 00:39:41,212
+and an organization that is like
+
+597
+00:39:41,278 --> 00:39:45,716
+unnecessarily bounded 
+in its vision and mission.
+
+598
+00:39:45,783 --> 00:39:49,520
+And I think those are really real things
+that happen all the time.
+
+599
+00:39:49,587 --> 00:39:53,991
+But I think those are more cultural things 
+than they are a legal status thing.
+
+600
+00:39:54,492 --> 00:39:59,964
+The tax code in the U.S. restricts 
+the type of activity you can do
+
+601
+00:40:00,030 --> 00:40:03,200
+if you have a 501c3 charitable status,
+
+602
+00:40:03,768 --> 00:40:05,703
+but most organizations restrict
+
+603
+00:40:05,770 --> 00:40:09,774
+themselves far beyond what is 
+actually the legal restriction.
+
+604
+00:40:10,341 --> 00:40:13,944
+Everything we do at West Street is 
+501c3 compliant and we are 
+
+605
+00:40:14,011 --> 00:40:16,781
+an intensely political organization.
+
+606
+00:40:16,847 --> 00:40:20,151
+It's one of the nice things about not 
+believing in electoral politics 
+
+607
+00:40:20,217 --> 00:40:22,486
+ is what you mostly can't do with a 501c3
+
+608
+00:40:22,553 --> 00:40:25,923
+is participate intensely 
+in electoral politics.
+
+609
+00:40:26,023 --> 00:40:29,260
+You can't endorse AOC with a 501c3 status.
+
+610
+00:40:29,326 --> 00:40:30,861
+That's what you can't do. 
+
+611
+00:40:33,764 --> 00:40:38,436
+– Not having a nonprofit status, 
+here it's called AC, 
+
+612
+00:40:38,502 --> 00:40:41,305
+<i>asociación civil,</i> 
+civil association status, 
+
+613
+00:40:41,372 --> 00:40:48,112
+is a challenge and it's also a 
+punishment fiscally or monetarily.
+
+614
+00:40:48,179 --> 00:40:52,349
+And it jeopardizes our ability
+to get grants, even some
+
+615
+00:40:52,416 --> 00:40:55,519
+that are small for like $1,000,
+those kinds of things.
+
+616
+00:40:56,120 --> 00:41:01,225
+A lot of donors that are from the
+U.S. want a tax write-off
+
+617
+00:41:01,292 --> 00:41:05,062
+in order to be able to donate and
+we cannot give them that.
+
+618
+00:41:05,129 --> 00:41:07,565
+And so it discourages them from donating.
+
+619
+00:41:07,631 --> 00:41:10,401
+Those things are obstacles, but I also
+
+620
+00:41:10,467 --> 00:41:14,572
+see that it's very advantageous to 
+not have nonprofit status because 
+
+621
+00:41:14,638 --> 00:41:17,341
+we're not beholden to one donor 
+or two donors that 
+
+622
+00:41:17,408 --> 00:41:20,010
+tell us how to organize, 
+that tell us when to serve.
+
+623
+00:41:20,077 --> 00:41:27,218
+How we operate is exclusively decided by
+the volunteers and we make every effort
+
+624
+00:41:27,284 --> 00:41:30,221
+possible to do those 
+decisions horizontally,
+
+625
+00:41:30,287 --> 00:41:32,423
+to make them collectively.
+
+626
+00:41:32,590 --> 00:41:36,794
+I think not having 
+nonprofit status is important.
+
+627
+00:41:36,861 --> 00:41:39,763
+It represents a rejection of the
+
+628
+00:41:39,830 --> 00:41:44,902
+charity model, which creates hierarchies,
+whether intentional or not.
+
+629
+00:41:44,969 --> 00:41:47,905
+Contra Viento y María represents
+the finest
+
+630
+00:41:47,972 --> 00:41:50,841
+of migrant organizing 
+without NGO support.
+
+631
+00:41:51,809 --> 00:41:54,712
+So the space represents resistance, 
+
+632
+00:41:54,778 --> 00:41:55,779
+migrant resistance, 
+
+633
+00:41:55,846 --> 00:41:58,048
+especially Central American 
+migrant youth resistance.
+
+634
+00:42:00,184 --> 00:42:05,689
+– [chanting in Spanish] 
+<i>Migrants aren't criminals!</i>
+
+635
+00:42:05,756 --> 00:42:08,726
+– [Newscaster] Breaking now, Texas Governor 
+Greg Abbott announced a new plan 
+
+636
+00:42:08,792 --> 00:42:11,595
+today to bus migrants from the 
+Texas border 
+
+637
+00:42:11,662 --> 00:42:13,697
+all the way to Washington, D.C., 
+
+638
+00:42:13,764 --> 00:42:16,567
+specifically to the steps of the US Capitol.
+
+639
+00:42:16,634 --> 00:42:20,538
+– Texas will charter buses 
+to deliver undocumented migrants 
+
+640
+00:42:20,604 --> 00:42:22,373
+right to Washington, D.C. 
+
+641
+00:42:22,439 --> 00:42:25,476
+The Secret Service and 
+immigration volunteers say they were
+
+642
+00:42:25,543 --> 00:42:29,547
+caught off guard when the buses 
+dropped off the migrants behind me.
+
+643
+00:42:29,613 --> 00:42:32,983
+Many of these asylum seekers are 
+from Venezuela and Cuba.
+
+644
+00:42:33,250 --> 00:42:38,856
+– When Joe Biden and Kamala Harris 
+refused to even come to Texas 
+
+645
+00:42:38,923 --> 00:42:43,193
+and to see the border crisis 
+that they created,
+
+646
+00:42:43,260 --> 00:42:44,561
+I took the border to them.
+
+647
+00:42:44,962 --> 00:42:48,198
+– Texas Governor Abbott says he will 
+continue sending migrants
+
+648
+00:42:48,265 --> 00:42:52,269
+to sanctuary cities like D.C. 
+until, in his words, quote,
+
+649
+00:42:52,369 --> 00:42:54,305
+– ...we finally secure our border.
+
+650
+00:42:54,371 --> 00:42:57,408
+[cheering]
+
+651
+00:43:00,878 --> 00:43:03,948
+[suspenseful music]
+
+652
+00:43:07,851 --> 00:43:10,554
+– [Tay] People have been
+getting taken from the border,
+
+653
+00:43:10,621 --> 00:43:13,257
+put in cages, and then 
+just transferred up here 
+
+654
+00:43:13,324 --> 00:43:15,592
+with no idea on what's going on.
+
+655
+00:43:15,659 --> 00:43:20,164
+We've just been welcoming the 
+people from the border every day.
+
+656
+00:43:20,230 --> 00:43:25,135
+If they decide to stay, we've been 
+attempting to house people and
+
+657
+00:43:25,235 --> 00:43:27,905
+get them the right 
+legal representation and
+
+658
+00:43:27,972 --> 00:43:30,874
+make sure they don't 
+get swept under the rug.
+
+659
+00:43:34,612 --> 00:43:36,780
+– Many, many cities already
+collapsed and said,
+
+660
+00:43:36,847 --> 00:43:40,217
+"We're not housing no more 
+people from the border."
+
+661
+00:43:40,284 --> 00:43:44,688
+And I think New York took away the 
+right to shelter temporarily, 
+
+662
+00:43:44,755 --> 00:43:46,924
+which really sucks and affects 
+so many other people
+
+663
+00:43:46,991 --> 00:43:48,359
+other than migrants.
+
+664
+00:43:48,959 --> 00:43:52,296
+As always, with mutual aid, 
+you know, at some point you
+
+665
+00:43:52,396 --> 00:43:53,364
+start to consider
+
+666
+00:43:53,430 --> 00:43:56,734
+what is shifting, what is needed,
+because needs are always shifting.
+
+667
+00:43:56,800 --> 00:43:59,036
+And we have
+
+668
+00:43:59,103 --> 00:44:00,537
+hundreds of families     
+
+669
+00:44:00,671 --> 00:44:03,407
+and individuals staying – decided to stay 
+in the DMV (DC, Maryland, and Virginia) area. 
+
+670
+00:44:03,474 --> 00:44:10,180
+So what we are focused on right now
+is making sure that we can create
+
+671
+00:44:10,247 --> 00:44:14,485
+a community structure 
+around sustainability 
+
+672
+00:44:14,551 --> 00:44:18,288
+and around the needs that have 
+shifted rather than always being
+
+673
+00:44:18,355 --> 00:44:20,624
+in rapid response. 
+
+674
+00:44:20,691 --> 00:44:24,628
+– Our group, like, at one point was like
+500 people or something like that.
+
+675
+00:44:24,695 --> 00:44:26,964
+Like, we had so many people,
+because it was
+
+676
+00:44:27,031 --> 00:44:29,767
+mostly when the buses were
+coming nonstop.
+
+677
+00:44:29,833 --> 00:44:31,268
+I mean, the buses have picked up again.
+
+678
+00:44:31,802 --> 00:44:33,404
+We're not supporting the buses anymore
+
+679
+00:44:33,470 --> 00:44:36,473
+because the State took over that,
+
+680
+00:44:36,540 --> 00:44:40,077
+and so we are now focusing on 
+long-term support just because of like
+
+681
+00:44:40,144 --> 00:44:44,348
+our capacity and, like, how our work 
+has shifted when there was not 
+
+682
+00:44:44,415 --> 00:44:45,716
+many buses coming. 
+
+683
+00:44:45,783 --> 00:44:48,986
+So there was times that the group was 
+really large, but I think the people who
+
+684
+00:44:49,053 --> 00:44:52,623
+stuck around are people that 
+
+685
+00:44:52,690 --> 00:44:56,960
+have been very much involved 
+in those decision processes.
+
+686
+00:44:57,261 --> 00:45:00,064
+– And I personally feel like I'm
+a great example of that
+
+687
+00:45:00,130 --> 00:45:03,067
+because I had pretty much
+
+688
+00:45:03,133 --> 00:45:06,336
+zero experience with mutual aid, and
+
+689
+00:45:06,870 --> 00:45:09,406
+I was only probably like 
+two months in and, like, 
+
+690
+00:45:09,473 --> 00:45:11,108
+they were like, 
+"Do you want to be a part of, 
+
+691
+00:45:11,175 --> 00:45:12,843
+like, our core
+group of organizers?"
+
+692
+00:45:12,910 --> 00:45:16,280
+And I was honestly 
+very hesitant about, like, joining
+
+693
+00:45:16,346 --> 00:45:20,317
+because I was like, "I couldn't do
+that. Like, there's no way."
+
+694
+00:45:20,384 --> 00:45:24,955
+And eventually I did join 
+and I mean because of that
+
+695
+00:45:25,022 --> 00:45:29,026
+I've learned so much, 
+like what it really takes,
+
+696
+00:45:29,093 --> 00:45:32,696
+but also I feel like,
+
+697
+00:45:32,763 --> 00:45:35,332
+"Oh, well, yeah, anybody
+can do this.
+
+698
+00:45:35,399 --> 00:45:39,303
+There's no reason why we have 
+to have these, like, hierarchies.
+
+699
+00:45:39,369 --> 00:45:40,771
+You know, everyone is capable."
+
+700
+00:45:41,338 --> 00:45:44,575
+– A gentleman came through,
+a guy came through,
+
+701
+00:45:44,641 --> 00:45:47,544
+and he wanted to stay here.
+He's a good cook.
+
+702
+00:45:49,113 --> 00:45:51,181
+Ended up assisting with the
+cooking and has
+
+703
+00:45:51,248 --> 00:45:56,186
+now been feeding everybody
+since week one.
+
+704
+00:45:57,254 --> 00:46:02,493
+– I always say that mutual aid is, like,
+this puzzle piece, and everyone should
+
+705
+00:46:02,559 --> 00:46:05,996
+bring in that piece 
+that fits in together
+
+706
+00:46:06,063 --> 00:46:10,400
+so that we can create what it's
+supposed to look like, you know?
+
+707
+00:46:10,968 --> 00:46:14,104
+People are looking around
+and finding a space where they can
+
+708
+00:46:14,571 --> 00:46:16,773
+do a grocery distribution
+to the migrants, right?
+
+709
+00:46:17,141 --> 00:46:18,842
+That's when we come in, we're like, 
+
+710
+00:46:18,909 --> 00:46:21,545
+"We have actually the space 
+where you can do that."
+
+711
+00:46:21,612 --> 00:46:25,182
+How about we work together, like
+mutual aid, mutuality?
+
+712
+00:46:25,249 --> 00:46:28,485
+So you come and work in our space, 
+and maybe if you have leftover groceries
+
+713
+00:46:28,552 --> 00:46:30,888
+from this particular project, 
+you leave it with us,
+
+714
+00:46:30,954 --> 00:46:33,490
+and then we can give it to 
+our communities, right?
+
+715
+00:46:33,557 --> 00:46:38,695
+There are structures that already exist 
+that people can plug into,
+
+716
+00:46:38,762 --> 00:46:42,366
+but you might be bringing in 
+something that we don't have.
+
+717
+00:46:42,432 --> 00:46:44,001
+You might be bringing in something that
+
+718
+00:46:44,067 --> 00:46:47,037
+other people, other groups
+in the city need.
+
+719
+00:46:47,104 --> 00:46:52,176
+– It's a lot of just being really 
+consistent with people, and just like,
+
+720
+00:46:52,242 --> 00:46:58,215
+ I think folks really take to like, 
+that consistency, but also just
+
+721
+00:46:58,282 --> 00:47:03,754
+sharing successes and updates
+of what you're doing.
+
+722
+00:47:03,820 --> 00:47:05,923
+You know, if you're kind of 
+working in a silo and it's
+
+723
+00:47:05,989 --> 00:47:09,393
+very quiet, people don't really
+know what you're up to.
+
+724
+00:47:09,459 --> 00:47:11,395
+And I feel like I've seen that
+happen to us, where
+
+725
+00:47:11,461 --> 00:47:15,065
+sometimes when us core organizers
+have been so deep into stuff,
+
+726
+00:47:15,132 --> 00:47:19,002
+we realize, "Oh, we haven't really 
+given an update to our volunteers," 
+
+727
+00:47:19,069 --> 00:47:24,107
+and we haven't explicitly said, 
+"Hey, it's getting really busy, 
+
+728
+00:47:24,174 --> 00:47:27,444
+and this is what we need from people 
+in order to support this work."
+
+729
+00:47:28,045 --> 00:47:29,913
+ – And then the other thing 
+is that, you know,
+
+730
+00:47:29,980 --> 00:47:32,716
+when it comes to mutual aid, 
+we have to remember, like, 
+
+731
+00:47:32,783 --> 00:47:36,453
+again, people say 
+it's solidarity, not charity.
+
+732
+00:47:36,520 --> 00:47:39,489
+And I think that's really important 
+when it comes to the work and 
+
+733
+00:47:39,556 --> 00:47:42,226
+making it sustainable, because
+I think some people come
+
+734
+00:47:42,292 --> 00:47:44,628
+into it with the mindset 
+that you might just like,
+
+735
+00:47:44,695 --> 00:47:47,397
+give, give, and give, and then you
+
+736
+00:47:47,464 --> 00:47:50,500
+completely deplete yourself, 
+and that's not the point.
+
+737
+00:47:50,567 --> 00:47:55,005
+The point is to be able to help 
+to like uplift others and be able to 
+
+738
+00:47:55,072 --> 00:47:59,376
+help them create sustainability 
+for themselves, not just to
+
+739
+00:47:59,443 --> 00:48:01,245
+be able to just give, 
+because at one point 
+
+740
+00:48:01,311 --> 00:48:02,779
+you might not have anything to give, 
+
+741
+00:48:02,846 --> 00:48:04,481
+and then that person will 
+be left with nothing. 
+
+742
+00:48:04,548 --> 00:48:07,784
+But if you actually give them the 
+tools to sustain themselves, 
+
+743
+00:48:07,851 --> 00:48:09,286
+then those people can hopefully
+
+744
+00:48:09,353 --> 00:48:11,855
+build themselves up and 
+then build other people up.
+
+745
+00:48:14,625 --> 00:48:17,127
+[boom bap instrumental]
+
+746
+00:48:17,394 --> 00:48:19,129
+– [Narrator] There's a powerful phrase 
+that comes out of 
+
+747
+00:48:19,196 --> 00:48:20,931
+the disability justice movement:
+
+748
+00:48:21,698 --> 00:48:24,668
+Nothing about us without us is for us.
+
+749
+00:48:25,369 --> 00:48:27,004
+It's not enough to be "included." 
+
+750
+00:48:27,471 --> 00:48:30,607
+That framework still communicates 
+that there's a "normal" majority
+
+751
+00:48:30,674 --> 00:48:33,176
+like the young, white, able-bodied, 
+
+752
+00:48:33,243 --> 00:48:35,679
+English speakers, or people without kids,
+
+753
+00:48:35,913 --> 00:48:38,348
+who have the power to let everybody else in.
+
+754
+00:48:38,949 --> 00:48:42,386
+Instead, how can we make sure
+our groups are built with solidarity, 
+
+755
+00:48:42,786 --> 00:48:44,922
+structured in ways that uplift each other,
+
+756
+00:48:44,988 --> 00:48:47,491
+and play to each of our 
+unique needs and strengths?
+
+757
+00:48:49,026 --> 00:48:51,461
+– My name is Benjamin Broadway,
+
+758
+00:48:51,528 --> 00:48:53,330
+and I'm a part of the NAC.
+
+759
+00:48:54,197 --> 00:48:58,969
+211 has a call line where they have the
+
+760
+00:48:59,036 --> 00:49:02,873
+elderly, handicapped, and 
+disabled to register.
+
+761
+00:49:04,174 --> 00:49:07,811
+They would like to know 
+where we're located and
+
+762
+00:49:08,645 --> 00:49:14,151
+our email, our phone number,
+and contact points.
+
+763
+00:49:15,185 --> 00:49:19,122
+So I've done this since 2007, 
+
+764
+00:49:19,389 --> 00:49:23,226
+and through all the hurricanes, 
+through all the floods,
+
+765
+00:49:23,327 --> 00:49:26,463
+through all the heavy freezes, 
+no matter what,
+
+766
+00:49:26,530 --> 00:49:28,498
+I've never gotten a call from them.
+
+767
+00:49:29,800 --> 00:49:32,769
+During the freeze, 
+I didn't hear from the city.
+
+768
+00:49:34,371 --> 00:49:35,972
+But I heard from NAC.
+
+769
+00:49:37,040 --> 00:49:40,811
+When I couldn't use my electrical
+stove, they brought me food.
+
+770
+00:49:41,345 --> 00:49:45,248
+When my water froze up, 
+they brought me cases of water.
+
+771
+00:49:47,184 --> 00:49:48,552
+They helped me survive.
+
+772
+00:49:49,553 --> 00:49:51,989
+And still yet to this day, 
+
+773
+00:49:53,390 --> 00:49:55,158
+still haven't heard from the city.
+
+774
+00:49:56,793 --> 00:50:00,030
+Basically, we're like a big family.
+
+775
+00:50:00,964 --> 00:50:05,268
+When there's a need, 
+we get on the WhatsApp.
+
+776
+00:50:05,335 --> 00:50:09,473
+We have just a basic check-in system.
+
+777
+00:50:10,574 --> 00:50:14,678
+You know, like, "How's your day going?
+Is everything okay?"
+
+778
+00:50:14,745 --> 00:50:16,113
+"Yeah, everything is good."
+
+779
+00:50:16,813 --> 00:50:20,917
+And when there is a problem 
+that arises, we attend to it.
+
+780
+00:50:21,151 --> 00:50:22,886
+That's our system.
+
+781
+00:50:23,387 --> 00:50:25,589
+You know, we're there 
+for one another like that.
+
+782
+00:50:26,957 --> 00:50:28,759
+– When you get your group together,
+
+783
+00:50:28,825 --> 00:50:31,395
+it builds your confidence,
+
+784
+00:50:31,461 --> 00:50:34,664
+it builds power, it builds like,
+
+785
+00:50:34,731 --> 00:50:35,966
+"We can do this."
+
+786
+00:50:36,400 --> 00:50:42,506
+We are informed when we first join 
+that it is a group team effort.
+
+787
+00:50:42,572 --> 00:50:49,813
+No one's voices overrules the 
+group's vote or decisions to do anything.
+
+788
+00:50:49,880 --> 00:50:52,516
+So therefore people are relaxed
+
+789
+00:50:52,582 --> 00:50:55,952
+and encouraged and know they are
+
+790
+00:50:56,019 --> 00:50:59,056
+a part of improving the community,
+
+791
+00:50:59,122 --> 00:51:04,628
+a part of improving our 
+communication with each other.
+
+792
+00:51:05,662 --> 00:51:08,065
+– [Big Ben] When we first
+started, Ben was like,
+
+793
+00:51:08,131 --> 00:51:09,833
+"Hey, how can we help you?"
+
+794
+00:51:10,467 --> 00:51:13,036
+You know, throughout 
+the meetings, 'cuz he's like,
+
+795
+00:51:13,070 --> 00:51:16,273
+"Well, we see the graph,
+but you can't."
+
+796
+00:51:17,140 --> 00:51:19,743
+And then that's when 
+me and Billy were like, 
+
+797
+00:51:19,810 --> 00:51:24,648
+"Well, if you give like 
+an audio description of it to us
+
+798
+00:51:24,714 --> 00:51:26,817
+then we would have 
+a better understanding."
+
+799
+00:51:27,217 --> 00:51:33,623
+And that's the way we do for
+the blind members.
+
+800
+00:51:34,090 --> 00:51:37,360
+And for the low-vision members,
+we ask them, 
+
+801
+00:51:37,427 --> 00:51:43,400
+"Would you like for us to enlarge it more
+or make the font bigger?"
+
+802
+00:51:43,467 --> 00:51:46,136
+We don't want anyone to
+suffer in silence.
+
+803
+00:51:46,503 --> 00:51:50,273
+We want everyone to speak
+up and let us know
+
+804
+00:51:50,340 --> 00:51:55,212
+if you don't understand 
+or you can't see it,
+
+805
+00:51:55,846 --> 00:51:56,746
+or you just need help.
+
+806
+00:51:57,781 --> 00:52:02,919
+For the language part,
+I thought that was very awesome
+
+807
+00:52:03,587 --> 00:52:08,625
+when they included the 
+interpretation in the meetings.
+
+808
+00:52:09,259 --> 00:52:13,563
+I think that helped out a lot of our other
+members that are non-English speaking.
+
+809
+00:53:20,997 --> 00:53:27,070
+– [Ms. Rivera] As far as inviting people,
+we have major cleanup events
+
+810
+00:53:27,537 --> 00:53:31,675
+where we invite other people
+and get to know them.
+
+811
+00:53:31,741 --> 00:53:33,543
+We do it individually.
+
+812
+00:53:34,010 --> 00:53:37,614
+Say, for instance,
+I'll give personal invitations 
+
+813
+00:53:37,681 --> 00:53:39,950
+or send out personal invitations, 
+
+814
+00:53:40,016 --> 00:53:42,552
+or go around and talk to people.
+
+815
+00:53:42,619 --> 00:53:45,488
+So then, they talk to other people.
+
+816
+00:53:45,989 --> 00:53:49,025
+So that's how we get the word out.
+
+817
+00:54:05,775 --> 00:54:10,680
+– People that are organizing,
+they know what's in their community
+
+818
+00:54:10,747 --> 00:54:14,818
+that they need to key in on and address.
+
+819
+00:54:14,884 --> 00:54:16,286
+So people know
+
+820
+00:54:16,720 --> 00:54:21,758
+that Northeast Action Collective's 
+total energy 
+
+821
+00:54:21,825 --> 00:54:25,829
+is on improving the community.
+
+822
+00:54:25,895 --> 00:54:33,103
+And the problem is so large, it's going
+to take years and generations.
+
+823
+00:54:33,169 --> 00:54:36,573
+So mainly, we're laying a foundation.
+
+824
+00:54:36,640 --> 00:54:40,543
+So when you're getting together 
+to form a group, 
+
+825
+00:54:40,610 --> 00:54:44,147
+going in with that attitude that
+
+826
+00:54:44,214 --> 00:54:48,918
+this is the foundation and
+have specific goals.
+
+827
+00:54:48,985 --> 00:54:52,055
+Don't be alarmed if 
+when you start your meeting
+
+828
+00:54:52,122 --> 00:54:54,291
+it's only three or
+four people there.
+
+829
+00:54:54,858 --> 00:54:58,094
+Because as you get to know
+and you work and
+
+830
+00:54:58,161 --> 00:55:02,932
+meet needs and meet other people,
+it's going to grow.
+
+831
+00:55:03,900 --> 00:55:09,673
+– I look at it as, I may not be able to do
+much, but I can do some things.
+
+832
+00:55:10,774 --> 00:55:12,042
+What about those that can't?
+
+833
+00:55:13,743 --> 00:55:16,680
+What about those that are stuck?
+
+834
+00:55:18,315 --> 00:55:19,549
+They can't pick up the phone.
+
+835
+00:55:20,450 --> 00:55:22,252
+They can't walk out their front door.
+
+836
+00:55:23,386 --> 00:55:25,288
+They can't make them something to eat.
+
+837
+00:55:27,357 --> 00:55:28,458
+What about those people?
+
+838
+00:55:32,095 --> 00:55:35,465
+– [Narrator] There's no one right answer 
+or perfect formula. 
+
+839
+00:55:36,032 --> 00:55:39,769
+Every constellation of people 
+has unique needs and goals. 
+
+840
+00:55:40,470 --> 00:55:42,906
+The more we embrace experimentation in our work, 
+
+841
+00:55:43,506 --> 00:55:46,509
+the more resilient 
+our mutual aid ecosystem becomes.
+
+842
+00:55:47,610 --> 00:55:51,114
+This work requires us to exercise 
+our curiosity and tenacity, 
+
+843
+00:55:51,715 --> 00:55:54,884
+two of the most important ingredients 
+for revolutionary action. 
+
+844
+00:55:56,152 --> 00:55:59,823
+– I think how we define success matters.
+
+845
+00:56:00,390 --> 00:56:03,727
+So often we think because it ended
+it wasn't a success and
+
+846
+00:56:04,227 --> 00:56:08,331
+that... I feel sad about that 
+because so much good work 
+
+847
+00:56:08,398 --> 00:56:11,968
+happens in these like smaller spaces
+
+848
+00:56:12,035 --> 00:56:13,703
+that don't necessarily last forever 
+
+849
+00:56:13,770 --> 00:56:16,706
+because their life cycle has ended
+and that's okay.
+
+850
+00:56:17,107 --> 00:56:18,475
+– The operative logic
+
+851
+00:56:18,541 --> 00:56:20,176
+of the authoritarian left
+
+852
+00:56:20,243 --> 00:56:22,746
+comes from this idea that we
+
+853
+00:56:22,812 --> 00:56:25,482
+know exactly what has to 
+happen in order to win, 
+
+854
+00:56:25,548 --> 00:56:29,185
+that there's like step-by-step, 
+like paint-by-numbers revolution.
+
+855
+00:56:29,619 --> 00:56:37,227
+And I think that there's so much power in
+anti-authoritarian and horizontal projects
+
+856
+00:56:37,293 --> 00:56:40,096
+partly because 
+we <i>don't</i> yet know
+
+857
+00:56:41,765 --> 00:56:43,500
+like we're going to get to the
+world that we want.
+
+858
+00:56:43,967 --> 00:56:46,703
+– For people who are out there 
+doing the thing,
+
+859
+00:56:46,770 --> 00:56:49,139
+do the thing and then connect with
+
+860
+00:56:49,205 --> 00:56:51,374
+the people who did the thing with you
+
+861
+00:56:51,441 --> 00:56:52,375
+and reflect on it.
+
+862
+00:56:52,509 --> 00:56:55,111
+If something didn't work, thinking about
+how do we get this thing to work?
+
+863
+00:56:56,079 --> 00:56:57,814
+We organized the thing and 
+then people didn't show up
+
+864
+00:56:57,881 --> 00:56:58,815
+for the thing...
+
+865
+00:56:58,882 --> 00:56:59,649
+Well, why? 
+
+866
+00:56:59,949 --> 00:57:03,486
+– It's like, okay, you're not going to 
+like figure out how to 
+
+867
+00:57:04,154 --> 00:57:06,055
+do a perfect cleanup day 
+by thinking about it 
+
+868
+00:57:06,122 --> 00:57:06,890
+for 3 more months.
+
+869
+00:57:06,956 --> 00:57:08,525
+You're going to learn by doing one,
+
+870
+00:57:08,591 --> 00:57:10,760
+then reflecting on it, and 
+then doing another one.
+
+871
+00:57:11,294 --> 00:57:14,197
+– Like having them ideas, 
+being a little afraid of 'em,
+
+872
+00:57:14,264 --> 00:57:15,398
+but doing 'em anyway.
+
+873
+00:57:15,565 --> 00:57:17,066
+Well, what about this? 
+What about that?
+
+874
+00:57:17,133 --> 00:57:18,101
+We can't worry about that.
+
+875
+00:57:18,168 --> 00:57:20,136
+Let's do it and see how it turn out.
+
+876
+00:57:20,470 --> 00:57:23,440
+If we just play it safe,
+like we're fucked.
+
+877
+00:57:23,506 --> 00:57:25,675
+Like we are not going to win
+by playing it safe.
+
+878
+00:57:25,742 --> 00:57:28,511
+We have to be bold. We have to
+try things that might not work.
+
+879
+00:57:28,978 --> 00:57:34,050
+And we have to let other people lead, 
+even when we're like,
+
+880
+00:57:34,117 --> 00:57:36,820
+"I don't really fully understand why
+they want to do that thing,"
+
+881
+00:57:36,886 --> 00:57:38,188
+every once in a while.
+
+882
+00:57:38,755 --> 00:57:40,623
+And I think that's like 
+a challenge for all of us
+
+883
+00:57:40,690 --> 00:57:42,559
+is like, when do we trust the group 
+
+884
+00:57:42,625 --> 00:57:45,528
+and when do we really like be stubborn?
+
+885
+00:57:50,867 --> 00:57:53,837
+– We need compassionate, 
+disciplined facilitators.
+
+886
+00:57:54,404 --> 00:57:56,639
+And when I say disciplined I mean,
+
+887
+00:57:56,840 --> 00:57:59,008
+keep a conversation within 
+the set containers
+
+888
+00:57:59,375 --> 00:58:00,543
+and community agreements,
+
+889
+00:58:01,644 --> 00:58:03,980
+and keep a conversation focused.
+
+890
+00:58:04,481 --> 00:58:07,584
+And I think that this is something
+that maybe not everybody,
+
+891
+00:58:07,650 --> 00:58:10,420
+but most people should be 
+trained in within their community.
+
+892
+00:58:10,987 --> 00:58:14,891
+– More skills as far as like 
+creative collaboration,
+
+893
+00:58:14,958 --> 00:58:17,293
+Cause horizontal leadership
+to me looks like a lot
+
+894
+00:58:17,360 --> 00:58:19,796
+of working together like 
+on a group project kind of thing.
+
+895
+00:58:19,863 --> 00:58:21,731
+Flexing that muscle
+and building the skill
+
+896
+00:58:21,798 --> 00:58:24,234
+of actually working with people
+can be really hard.
+
+897
+00:58:24,968 --> 00:58:28,304
+– Like when I say like
+freedom for everyone,
+
+898
+00:58:28,371 --> 00:58:30,874
+I have to mean for everyone, 
+
+899
+00:58:30,940 --> 00:58:32,942
+including people who I think are jerks.
+
+900
+00:58:33,743 --> 00:58:37,814
+And so I think that skill 
+of like being able to be 
+
+901
+00:58:37,881 --> 00:58:41,885
+in community and want the best for
+people who I don't like.
+
+902
+00:58:42,886 --> 00:58:45,889
+When I say "housing for all,"
+I also mean
+
+903
+00:58:45,955 --> 00:58:48,658
+the homeless person I just passed
+who yelled at me.
+
+904
+00:58:48,858 --> 00:58:51,127
+I also mean him. 
+I have to mean him.
+
+905
+00:58:51,194 --> 00:58:52,962
+Otherwise, none of this means anything.
+
+906
+00:58:53,630 --> 00:58:57,433
+– That coercion and repression 
+sometimes hits people differently
+
+907
+00:58:58,735 --> 00:59:01,838
+and at different levels
+based on like where you are
+
+908
+00:59:01,905 --> 00:59:03,206
+in the ladder, you know?
+
+909
+00:59:03,740 --> 00:59:06,976
+And you're constantly being put down. 
+
+910
+00:59:07,377 --> 00:59:10,380
+Your sense of agency sometimes isn't as
+
+911
+00:59:10,446 --> 00:59:12,815
+developed as someone who 
+hasn't had that experience.
+
+912
+00:59:12,882 --> 00:59:17,220
+And so they're able to 
+more easily come into that. 
+
+913
+00:59:18,054 --> 00:59:20,189
+And so building that agency, 
+
+914
+00:59:20,256 --> 00:59:25,194
+learning how to fill that
+space with yourself.
+
+915
+00:59:25,261 --> 00:59:29,132
+– Again, if we want to actually build out 
+truly sustainable, autonomous communities,
+
+916
+00:59:29,198 --> 00:59:31,367
+everybody is going to have
+to learn how to do this shit.
+
+917
+00:59:31,434 --> 00:59:33,303
+We are not going to be able 
+to just sit down
+
+918
+00:59:33,369 --> 00:59:35,738
+in a big-ass room and figure shit out.
+
+919
+00:59:35,805 --> 00:59:37,373
+It does not happen like that.
+
+920
+00:59:37,440 --> 00:59:38,474
+Like, yeah...
+
+921
+00:59:39,342 --> 00:59:39,976
+Okay.
+
+922
+00:59:41,577 --> 00:59:42,879
+End scene [laughs].
+
+923
+00:59:45,348 --> 00:59:48,618
+– [Narrator] It's not an exaggeration 
+to say this work is life or death. 
+
+924
+00:59:49,452 --> 00:59:52,822
+Right now, people around the world 
+are fighting for their lives against
+
+925
+00:59:52,889 --> 00:59:53,990
+genocide,
+
+926
+00:59:54,057 --> 00:59:55,158
+discplacement,
+
+927
+00:59:55,258 --> 00:59:56,359
+and exploitation.
+
+928
+00:59:57,327 --> 01:00:00,363
+As the environment and economy 
+destabilize even more,
+
+929
+01:00:00,964 --> 01:00:03,900
+we'll need these autonomous communities 
+in order to survive.
+
+930
+01:00:04,767 --> 01:00:08,571
+And we can't wait around for saviors, 
+politicians, or a reformed State 
+
+931
+01:00:08,638 --> 01:00:09,539
+to save the day.
+
+932
+01:00:10,573 --> 01:00:12,709
+We need as many people as possible
+
+933
+01:00:12,976 --> 01:00:14,510
+to practice their agency,
+
+934
+01:00:15,111 --> 01:00:16,946
+organize with the people around them,
+
+935
+01:00:17,480 --> 01:00:19,415
+and fight for a world free from oppression
+
+936
+01:00:19,482 --> 01:00:22,285
+where our collective liberation is a reality.
+
+937
+01:00:23,319 --> 01:00:28,591
+– I think the main thing 
+for someone that's starting out
+
+938
+01:00:28,658 --> 01:00:30,059
+is to have patience.
+
+939
+01:00:31,027 --> 01:00:33,429
+Be willing to have patience.
+
+940
+01:00:33,496 --> 01:00:36,265
+Be willing to listen to people. 
+
+941
+01:00:36,799 --> 01:00:40,336
+Be willing to accept criticism.
+
+942
+01:00:42,405 --> 01:00:45,608
+And be willing to speak and share
+
+943
+01:00:45,675 --> 01:00:50,246
+your thoughts or how 
+you feel about certain things.
+
+944
+01:00:50,613 --> 01:00:53,516
+– Don't feel discouraged if 
+
+945
+01:00:54,684 --> 01:00:56,419
+it's taking a lot of time.
+
+946
+01:00:56,486 --> 01:00:58,655
+It is going to take a lot of time.
+
+947
+01:00:58,721 --> 01:01:05,094
+All of the work that you're putting
+into your own organization or group
+
+948
+01:01:05,161 --> 01:01:08,731
+that is specific to your situation and 
+to the people that are a part of it, 
+
+949
+01:01:08,798 --> 01:01:12,969
+that's all contributing to us all 
+building this together.
+
+950
+01:01:13,536 --> 01:01:16,506
+– I would definitely say get
+as much sleep as you can.
+
+951
+01:01:17,206 --> 01:01:20,543
+Stay hydrated. 
+Listen to your body.
+
+952
+01:01:21,044 --> 01:01:22,645
+Love yourself, okay?
+
+953
+01:01:23,413 --> 01:01:27,350
+And have a crew that loves 
+on you the same way. 
+
+954
+01:01:27,450 --> 01:01:29,519
+I guess that's my advice.
+
+955
+01:01:30,686 --> 01:01:31,521
+Yeah...
+
+956
+01:01:32,021 --> 01:01:34,290
+– Mutual aid is not about trying to like
+
+957
+01:01:35,591 --> 01:01:38,795
+clothe and feed the entire city, you know?
+
+958
+01:01:38,861 --> 01:01:41,531
+Mutual aid is about what 
+the community can do
+
+959
+01:01:41,597 --> 01:01:42,699
+with what they have
+
+960
+01:01:42,799 --> 01:01:45,234
+and also political empowerment 
+of each other.
+
+961
+01:01:45,368 --> 01:01:47,870
+It is okay just to sometimes 
+sit down and just to breathe
+
+962
+01:01:47,937 --> 01:01:53,009
+and have a meal together and 
+just discuss values and ideas and
+
+963
+01:01:53,109 --> 01:01:56,979
+what is abolition for you? What is, you
+know, how does it look like when we
+
+964
+01:01:57,046 --> 01:02:01,050
+envision a new world that is 
+different from this, you know?
+
+965
+01:02:01,584 --> 01:02:04,454
+And it's okay to admit that you 
+don't have all the answers 
+
+966
+01:02:04,520 --> 01:02:07,557
+and not try to like think that you 
+should need to have all the answers.
+
+967
+01:02:07,990 --> 01:02:10,326
+– There's a saying that 
+I really like that's like,
+
+968
+01:02:10,393 --> 01:02:15,198
+a man is as free as he wants to be 
+and as free as he's willing to be.
+
+969
+01:02:15,264 --> 01:02:20,069
+And I think all of us should be willing to
+be much more free than we currently are.
+
+970
+01:02:20,136 --> 01:02:26,142
+We need to do that for our own health, 
+but also for the health of those around us.
+
+971
+01:02:26,209 --> 01:02:30,613
+And for this world that we're trying to
+create in which every person,
+
+972
+01:02:31,180 --> 01:02:33,382
+every person's life matters and
+
+973
+01:02:33,983 --> 01:02:37,320
+giving people dignity is above all 
+the most important goal.
+
+974
+01:02:58,441 --> 01:03:00,343
+– [Narrator] Now is the time 
+to act bravely,
+
+975
+01:03:00,977 --> 01:03:02,545
+care for each other deeply, 
+
+976
+01:03:03,146 --> 01:03:05,748
+and build communal power
+that we can defend.
+
+977
+01:03:33,543 --> 01:03:34,577
+♪ One time ♪ 
+
+978
+01:03:34,644 --> 01:03:36,245
+♪ One time ♪ 
+
+979
+01:03:36,312 --> 01:03:38,948
+♪ One time, one time, one time ♪ 
+
+980
+01:03:39,015 --> 01:03:40,483
+♪ One time ♪ 
+
+981
+01:03:40,550 --> 01:03:42,852
+♪ One time, one time, one time ♪ 
+
+982
+01:03:42,919 --> 01:03:46,289
+♪ Said, Woke up in the morning 
+and I smelt the fresh pollution ♪
+
+983
+01:03:46,355 --> 01:03:48,658
+♪ Television never try to 
+show my execution ♪
+
+984
+01:03:48,724 --> 01:03:51,694
+♪ Said, who's this? 
+Just a kid from the neighborhood ♪
+
+985
+01:03:51,761 --> 01:03:54,697
+♪ I've been tryna start a 
+revolution for the greater good ♪
+
+986
+01:03:54,764 --> 01:03:57,366
+♪ It's the revolution coming 
+marching on your street ♪
+
+987
+01:03:57,433 --> 01:03:59,836
+♪ Always use your voice 
+for the ones who cannot speak ♪
+
+988
+01:03:59,902 --> 01:04:02,705
+♪ It's the ones who go to war
+From the belly of the beast ♪
+
+989
+01:04:02,772 --> 01:04:05,374
+♪ And I'm coming from the underground 
+you hear it in my speech ♪
+
+990
+01:04:05,441 --> 01:04:08,177
+♪  Leave us speechless
+from the second that I speak this ♪ 
+
+991
+01:04:08,244 --> 01:04:11,414
+♪ Please believe this 
+Give the youth the truth they really need this ♪ 
+
+992
+01:04:11,480 --> 01:04:13,883
+♪ Uniqueness 
+and they like to treat us like we three fifths ♪
+
+993
+01:04:13,950 --> 01:04:16,686
+♪ The kids are always feel this from the
+second that the beat hit ♪
+
+994
+01:04:16,752 --> 01:04:19,322
+♪ It's the good, it's the bad, it's
+the evil and the ugly ♪
+
+995
+01:04:19,388 --> 01:04:21,991
+♪ It's the crooks, it's the cash, 
+and the people with the money ♪
+
+996
+01:04:22,058 --> 01:04:24,860
+♪ Yeah, every day ain't sunny when
+your nose is getting runny ♪
+
+997
+01:04:24,927 --> 01:04:27,597
+♪ And the people start to laugh 
+but ain't a damn thing funny ♪
+
+998
+01:04:27,663 --> 01:04:30,600
+♪ Yeah, Biddi biddi bomb bomb
+Biddi biddi bang ♪
+
+999
+01:04:30,700 --> 01:04:33,102
+♪ This the type of music 
+that my people gon' sang ♪
+
+1000
+01:04:33,169 --> 01:04:36,205
+♪ Say, Biddi biddi bomb bomb
+Biddi biddi bang ♪
+
+1001
+01:04:36,272 --> 01:04:38,641
+♪ This the type of music 
+that my people gon' sang ♪
+
+1002
+01:04:38,708 --> 01:04:41,878
+♪ Say, Biddi biddi bomb bomb
+Biddi biddi bang ♪
+
+1003
+01:04:41,944 --> 01:04:44,213
+♪ This the type of music 
+that my people gon' sang ♪
+
+1004
+01:04:44,280 --> 01:04:47,316
+♪ Say, Biddi biddi bomb bomb
+Biddi biddi bang ♪
+
+1005
+01:04:47,383 --> 01:04:49,852
+♪ This the type of music 
+that my people gon' sang ♪
+
+1006
+01:04:49,919 --> 01:04:52,855
+♪ It's the nitty, the gritty
+The smog that's in the city ♪
+
+1007
+01:04:52,922 --> 01:04:55,591
+♪ And nothings been the same
+Since they killed Pac and Biggie ♪
+
+1008
+01:04:55,658 --> 01:04:58,361
+♪ A mic check
+A mic check one two ♪
+
+1009
+01:04:58,427 --> 01:05:01,364
+♪ They always try to cut you off 
+When you start to speak the truth ♪
+
+1010
+01:05:01,430 --> 01:05:04,300
+♪ So what's the truth
+And what's a lie ♪
+
+1011
+01:05:04,367 --> 01:05:06,969
+♪ Why the U.S. always funding genocide ♪
+
+1012
+01:05:07,036 --> 01:05:09,772
+♪ And what is war
+And what is peace ♪
+
+1013
+01:05:09,839 --> 01:05:12,208
+♪ And what's our business 
+Always in the Middle East ♪
+
+1014
+01:05:12,275 --> 01:05:13,943
+♪ They take stakes
+And make tanks ♪
+
+1015
+01:05:14,010 --> 01:05:15,645
+♪ And make banks to West Bank ♪
+
+1016
+01:05:15,711 --> 01:05:17,380
+♪ They bang bang and gang bang ♪
+
+1017
+01:05:17,446 --> 01:05:19,148
+♪ They slave trade
+And slang things ♪
+
+1018
+01:05:19,181 --> 01:05:20,816
+♪ Like AKs, grenades made ♪
+
+1019
+01:05:20,883 --> 01:05:23,486
+♪ To raise flames and 
+Make ways to end race ♪
+
+1020
+01:05:23,552 --> 01:05:24,453
+♪ Why ♪
+
+1021
+01:05:24,520 --> 01:05:26,255
+♪ It's for the money and the power... ♪♪
+
