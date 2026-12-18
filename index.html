@@ -398,8 +398,7 @@ footer{margin-top:70px;border-top:1px solid var(--line);background:var(--bg2)}
 /* the stage itself enters as the curtains part */
 body:not(.entered){overflow:hidden}
 .hero-anim{animation:none}
-body:not(.entered) .hero-anim{opacity:0}
-body:not(.entered) .hero-controls{opacity:0}
+body.entered .hero-controls{animation:heroIn .6s var(--ease) .3s both}
 .topbar{transition:transform .75s var(--ease) .15s,opacity .6s ease .15s,background-color .55s var(--ease)}
 body:not(.entered) .topbar{transform:translateY(-110%);opacity:0}
 .hero-controls{transition:opacity .6s ease .3s}
@@ -528,6 +527,13 @@ html[dir="ltr"] .drawer-link:hover{transform:translateX(3px)}
 .install-btn:hover{background:linear-gradient(145deg,rgba(232,38,47,.38),rgba(232,38,47,.14));border-color:var(--red)}
 .install-btn .dic{background:linear-gradient(145deg,var(--red2),#b30f1a);border-color:transparent;box-shadow:0 8px 20px rgba(232,38,47,.4)}
 .install-btn[hidden],.foot-install[hidden]{display:none!important}
+/* Download Android app (APK) */
+.download-btn{width:100%;text-align:start;margin-top:6px;
+  background:linear-gradient(145deg,rgba(255,176,58,.26),rgba(240,125,18,.08));border:1px solid rgba(255,176,58,.55)}
+.download-btn:hover{background:linear-gradient(145deg,rgba(255,176,58,.42),rgba(240,125,18,.16));border-color:#ffb03a}
+.download-btn .dic{background:linear-gradient(145deg,#ffb03a,#f07d12);border-color:transparent;box-shadow:0 8px 20px rgba(240,140,20,.4)}
+.foot-links .foot-download{color:var(--text);border-color:rgba(255,176,58,.55);background:linear-gradient(145deg,rgba(255,176,58,.24),rgba(240,125,18,.07))}
+.foot-links .foot-download:hover{color:#231300;background:linear-gradient(145deg,#ffb03a,#f07d12);border-color:#ffb03a}
 @media (display-mode:standalone){
   .install-btn,.foot-install{display:none!important}
 }
@@ -831,6 +837,7 @@ html[data-theme="light"] .admin-savebar .save-note.dirty{color:#b30f1a}
     <a class="drawer-link" href="#creator"><span class="dic">👑</span><span><span>منشئ الموقع</span><small>تعرف على صاحب الموقع وابعت له رسالة</small></span></a>
     <a class="drawer-link" href="#admin"><span class="dic">🔒</span><span><span>لوحة التحكم</span><small>إدارة الأفلام والرسائل والموقع</small></span></a>
     <button type="button" class="drawer-link install-btn" data-install-app><span class="dic" aria-hidden="true">📲</span><span><span data-i18n="installApp">ثبّت التطبيق</span><small data-i18n="installAppSub">نزّله على الشاشة الرئيسية وافتحه كتطبيق على طول</small></span></button>
+    <a class="drawer-link download-btn" href="/MANO-CINEMA.apk" download><span class="dic" aria-hidden="true">⬇️</span><span><span data-i18n="downloadApp">نزّل التطبيق</span><small data-i18n="downloadAppSub">تطبيق أندرويد يشتغل من أندرويد 6 للأحدث — نزّله وثبّته على طول</small></span></a>
   <div class="drawer-sec" data-i18n="dSettings">الإعدادات</div>
   <div class="drawer-row">
     <button id="drawerLang">🌐 English</button>
@@ -1051,6 +1058,7 @@ html[data-theme="light"] .admin-savebar .save-note.dirty{color:#b30f1a}
       <a href="#mylist" data-i18n="navList">قائمتي</a>
       <a href="#creator">منشئ الموقع</a>
       <button type="button" class="foot-install" data-install-app><span aria-hidden="true">📲</span> <span data-i18n="installApp">ثبّت التطبيق</span></button>
+      <a class="foot-download" href="/MANO-CINEMA.apk" download><span aria-hidden="true">⬇️</span> <span data-i18n="downloadApp">نزّل التطبيق</span></a>
       <a href="#admin">🔒 لوحة التحكم</a>
       <a href="#top" data-i18n="backTop">العودة للأعلى</a>
     </nav>
@@ -1651,6 +1659,7 @@ ar:{navHome:"الرئيسية",navTop:"الأقوى ١٠",navArabic:"عربي و
  dMood:"مزاج الليلة",dMoodSub:"قولّي مزاجك وأنا أختار لك",dLibSub:"ابحث وصفِّ ورتّب كل الأعمال",dListSub:"اللي حفظته لمشاهدته لاحقاً",
  dSettings:"الإعدادات",dTheme:"🌙 / ☀️ المظهر",
  installApp:"ثبّت التطبيق",installAppSub:"نزّله على الشاشة الرئيسية وافتحه كتطبيق على طول",
+ downloadApp:"نزّل التطبيق",downloadAppSub:"تطبيق أندرويد يشتغل من أندرويد 6 للأحدث — نزّله وثبّته على طول",
  installTitle:"ثبّت MANO CINEMA على تليفونك 📲",
  installStep1:"افتح قائمة المتصفح: دوس ⋮ في كروم/أندرويد، أو زر المشاركة في سفاري/آيفون.",
  installStep2:"من قائمة المتصفح اختار «إضافة إلى الشاشة الرئيسية» أو «تثبيت التطبيق».",
@@ -1691,6 +1700,7 @@ en:{navHome:"Home",navTop:"Top 10",navArabic:"Arabic & Egyptian",navLibrary:"Lib
  dMood:"Tonight's Mood",dMoodSub:"Tell me your mood, I pick for you",dLibSub:"Search, filter and sort everything",dListSub:"What you saved for later",
  dSettings:"Settings",dTheme:"🌙 / ☀️ Appearance",
  installApp:"Install the App",installAppSub:"Add it to your home screen and open it like an app",
+ downloadApp:"Download the App",downloadAppSub:"Android app for Android 6 and newer — download and install it",
  installTitle:"Install MANO CINEMA on your phone 📲",
  installStep1:"Open your browser menu: tap ⋮ in Chrome/Android, or the Share button in Safari/iPhone.",
  installStep2:"From the browser menu choose “Add to Home Screen” or “Install app”.",
@@ -2310,7 +2320,7 @@ $("navList").addEventListener("click", function(){
     if(done || intro.classList.contains("play")) return;
     intro.classList.add("play");
     /* curtains part at 1.95s: topbar drops, hero lines stagger in */
-    later(function(){ document.body.classList.add("entered"); }, 2000);
+    later(function(){ document.body.classList.add("entered"); }, 1950);
     later(function(){ finish(true); }, 2850);
   }
   function arm(){
