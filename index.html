@@ -534,6 +534,32 @@ html[dir="ltr"] .drawer-link:hover{transform:translateX(3px)}
 .download-btn .dic{background:linear-gradient(145deg,#ffb03a,#f07d12);border-color:transparent;box-shadow:0 8px 20px rgba(240,140,20,.4)}
 .foot-links .foot-download{color:var(--text);border-color:rgba(255,176,58,.55);background:linear-gradient(145deg,rgba(255,176,58,.24),rgba(240,125,18,.07))}
 .foot-links .foot-download:hover{color:#231300;background:linear-gradient(145deg,#ffb03a,#f07d12);border-color:#ffb03a}
+/* Share the app */
+.share-btn{width:100%;text-align:start;margin-top:6px;
+  background:linear-gradient(145deg,rgba(31,174,92,.26),rgba(31,174,92,.07));border:1px solid rgba(31,174,92,.55)}
+.share-btn:hover{background:linear-gradient(145deg,rgba(31,174,92,.42),rgba(31,174,92,.15));border-color:#1fae5c}
+.share-btn .dic{background:linear-gradient(145deg,#27c46a,#128c4b);border-color:transparent;box-shadow:0 8px 20px rgba(31,174,92,.4)}
+.foot-links .foot-share{color:var(--text);border-color:rgba(31,174,92,.55);background:linear-gradient(145deg,rgba(31,174,92,.24),rgba(31,174,92,.07))}
+.foot-links .foot-share:hover{color:#fff;background:linear-gradient(145deg,#27c46a,#128c4b);border-color:#1fae5c}
+.share-back{position:fixed;inset:0;z-index:130;background:rgba(4,4,9,.72);backdrop-filter:blur(8px);
+  display:none;place-items:center;padding:16px}
+.share-back.open{display:grid;animation:fadeIn .35s ease}
+.share-box{width:min(460px,100%);max-height:min(92svh,900px);overflow-y:auto;background:var(--surface);
+  border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow);padding:28px clamp(20px,5vw,34px) 26px}
+.share-back.open .share-box{animation:installIn .45s var(--ease)}
+.share-box h2{margin:0 0 6px;font-size:clamp(22px,5.5vw,28px);font-weight:900;line-height:1.4}
+.share-msg{color:var(--muted);font-weight:700;line-height:1.9;margin:0 0 16px}
+.share-link{width:100%;direction:ltr;text-align:center;padding:13px 14px;border-radius:13px;
+  background:var(--chip);border:1px solid var(--line);color:var(--text);font-weight:800;font-size:15px;margin-bottom:14px}
+.share-actions{display:flex;flex-direction:column;gap:10px}
+.share-wa{display:flex;align-items:center;justify-content:center;gap:9px;padding:14px;border-radius:14px;
+  background:linear-gradient(145deg,#27c46a,#128c4b);color:#fff;font-weight:900;font-size:16px;
+  box-shadow:0 10px 24px rgba(31,174,92,.35);transition:all .3s}
+.share-wa:hover{filter:brightness(1.08)}
+.share-copy{padding:13px;border-radius:14px;background:var(--chip);border:1px solid var(--line);
+  color:var(--text);font-weight:900;font-size:15px;transition:all .3s}
+.share-copy:hover{background:var(--red);border-color:var(--red);color:#fff}
+.share-ok{width:100%;justify-content:center;margin-top:14px}
 @media (display-mode:standalone){
   .install-btn,.foot-install{display:none!important}
 }
@@ -817,6 +843,7 @@ html[data-theme="light"] .admin-savebar .save-note.dirty{color:#b30f1a}
     <a class="drawer-link" href="#admin"><span class="dic">🔒</span><span><span>لوحة التحكم</span><small>إدارة الأفلام والرسائل والموقع</small></span></a>
     <button type="button" class="drawer-link install-btn" data-install-app><span class="dic" aria-hidden="true">📲</span><span><span data-i18n="installApp">ثبّت التطبيق</span><small data-i18n="installAppSub">نزّله على الشاشة الرئيسية وافتحه كتطبيق على طول</small></span></button>
     <a class="drawer-link download-btn" href="/MANO-CINEMA.apk" download><span class="dic" aria-hidden="true">⬇️</span><span><span data-i18n="downloadApp">نزّل التطبيق</span><small data-i18n="downloadAppSub">تطبيق أندرويد يشتغل من أندرويد 6 للأحدث — نزّله وثبّته على طول</small></span></a>
+    <button type="button" class="drawer-link share-btn" data-share-app><span class="dic" aria-hidden="true">📤</span><span><span data-i18n="shareApp">شارك التطبيق</span><small data-i18n="shareAppSub">ابعت MANO CINEMA لصحابك على واتساب أو أي مكان</small></span></button>
   <div class="drawer-sec" data-i18n="dSettings">الإعدادات</div>
   <div class="drawer-row">
     <button id="drawerLang">🌐 English</button>
@@ -1004,6 +1031,7 @@ html[data-theme="light"] .admin-savebar .save-note.dirty{color:#b30f1a}
       <a href="#creator">منشئ الموقع</a>
       <button type="button" class="foot-install" data-install-app><span aria-hidden="true">📲</span> <span data-i18n="installApp">ثبّت التطبيق</span></button>
       <a class="foot-download" href="/MANO-CINEMA.apk" download><span aria-hidden="true">⬇️</span> <span data-i18n="downloadApp">نزّل التطبيق</span></a>
+      <button type="button" class="foot-share" data-share-app><span aria-hidden="true">📤</span> <span data-i18n="shareApp">شارك التطبيق</span></button>
       <a href="#admin">🔒 لوحة التحكم</a>
       <a href="#top" data-i18n="backTop">العودة للأعلى</a>
     </nav>
@@ -1026,6 +1054,20 @@ html[data-theme="light"] .admin-savebar .save-note.dirty{color:#b30f1a}
       <li data-i18n="installStep3">دوس «إضافة» أو «تثبيت»، وهتلاقي أيقونة MANO CINEMA على شاشتك الرئيسية تفتح الموقع كتطبيق.</li>
     </ol>
     <button type="button" class="btn btn-play install-ok" id="installClose" data-i18n="installOk">تمام، فهمت</button>
+  </div>
+</div>
+
+<!-- Share app fallback (for browsers/apps without a native share sheet) -->
+<div class="share-back" id="shareBack" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="share-box">
+    <h2 id="shareTitle" data-i18n="shareTitle">شارك MANO CINEMA 📤</h2>
+    <p class="share-msg" id="shareMsg">اتنسخ الرابط ✓ الصقه في أي مكان، أو ابعته على واتساب على طول.</p>
+    <input class="share-link" id="shareLink" type="text" readonly value="https://manocinema.dpdns.org/" aria-label="MANO CINEMA">
+    <div class="share-actions">
+      <a class="share-wa" id="shareWhatsApp" href="https://wa.me/?text=" target="_blank" rel="noopener"><span aria-hidden="true">💬</span> <span data-i18n="shareWhatsApp">ابعت على واتساب</span></a>
+      <button type="button" class="share-copy" id="shareCopy" data-i18n="shareCopyBtn">انسخ الرابط تاني</button>
+    </div>
+    <button type="button" class="btn btn-play share-ok" id="shareClose" data-i18n="installOk">تمام، فهمت</button>
   </div>
 </div>
 
@@ -1353,6 +1395,8 @@ ar:{navHome:"الرئيسية",navTop:"الأقوى ١٠",navLibrary:"المكت
  dSettings:"الإعدادات",dTheme:"🌙 / ☀️ المظهر",
  installApp:"ثبّت التطبيق",installAppSub:"نزّله على الشاشة الرئيسية وافتحه كتطبيق على طول",
  downloadApp:"نزّل التطبيق",downloadAppSub:"تطبيق أندرويد يشتغل من أندرويد 6 للأحدث — نزّله وثبّته على طول",
+ shareApp:"شارك التطبيق",shareAppSub:"ابعت MANO CINEMA لصحابك على واتساب أو أي مكان",
+ shareTitle:"شارك MANO CINEMA 📤",shareWhatsApp:"ابعت على واتساب",shareCopyBtn:"انسخ الرابط تاني",
  installTitle:"ثبّت MANO CINEMA على تليفونك 📲",
  installStep1:"افتح قائمة المتصفح: دوس ⋮ في كروم/أندرويد، أو زر المشاركة في سفاري/آيفون.",
  installStep2:"من قائمة المتصفح اختار «إضافة إلى الشاشة الرئيسية» أو «تثبيت التطبيق».",
@@ -1394,6 +1438,8 @@ en:{navHome:"Home",navTop:"Top 10",navLibrary:"Library",navList:"My List",backTo
  dSettings:"Settings",dTheme:"🌙 / ☀️ Appearance",
  installApp:"Install the App",installAppSub:"Add it to your home screen and open it like an app",
  downloadApp:"Download the App",downloadAppSub:"Android app for Android 6 and newer — download and install it",
+ shareApp:"Share the App",shareAppSub:"Send MANO CINEMA to your friends on WhatsApp or anywhere",
+ shareTitle:"Share MANO CINEMA 📤",shareWhatsApp:"Send on WhatsApp",shareCopyBtn:"Copy the link again",
  installTitle:"Install MANO CINEMA on your phone 📲",
  installStep1:"Open your browser menu: tap ⋮ in Chrome/Android, or the Share button in Safari/iPhone.",
  installStep2:"From the browser menu choose “Add to Home Screen” or “Install app”.",
@@ -2749,6 +2795,108 @@ checkAdminHash();
       }catch(e){}
     });
   }
+})();
+</script>
+<script>
+/* ===== Share the app: native share sheet when available, copy + WhatsApp otherwise ===== */
+(function(){
+  var SHARE_URL = "https://manocinema.dpdns.org/";
+  var shareBtns = document.querySelectorAll("[data-share-app]");
+  var shareBack = document.getElementById("shareBack");
+  var shareMsg = document.getElementById("shareMsg");
+  var shareLink = document.getElementById("shareLink");
+  var shareWhatsApp = document.getElementById("shareWhatsApp");
+  var shareCopy = document.getElementById("shareCopy");
+  var shareClose = document.getElementById("shareClose");
+
+  function isEn(){ return document.documentElement.lang === "en"; }
+  function shareText(){
+    return isEn()
+      ? "🎬 Try MANO CINEMA — legally free films with no ads at all, playing instantly in one click:"
+      : "🎬 جرّب MANO CINEMA — أفلام مجانية قانونية وبدون أي إعلانات، بتشتغل على طول بدوسة واحدة:";
+  }
+  function closeDrawerIfOpen(){
+    var drawer = document.getElementById("drawer");
+    var drawerBack = document.getElementById("drawerBack");
+    if(drawer) drawer.classList.remove("open");
+    if(drawerBack) drawerBack.classList.remove("open");
+  }
+  function copyShareLink(){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(SHARE_URL).then(function(){ return true; }, function(){ return legacyCopy(); });
+    }
+    return Promise.resolve(legacyCopy());
+  }
+  function legacyCopy(){
+    try{
+      var ta = document.createElement("textarea");
+      ta.value = SHARE_URL;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      ta.setSelectionRange(0, SHARE_URL.length);
+      var ok = document.execCommand("copy");
+      document.body.removeChild(ta);
+      return !!ok;
+    }catch(e){ return false; }
+  }
+  function openShareFallback(){
+    shareWhatsApp.href = "https://wa.me/?text=" + encodeURIComponent(shareText() + "\n" + SHARE_URL);
+    shareLink.value = SHARE_URL;
+    copyShareLink().then(function(copied){
+      shareMsg.textContent = copied
+        ? (isEn() ? "Link copied ✓ Paste it anywhere, or send it on WhatsApp right away."
+                  : "اتنسخ الرابط ✓ الصقه في أي مكان، أو ابعته على واتساب على طول.")
+        : (isEn() ? "Copy this link and paste it anywhere, or send it on WhatsApp right away."
+                  : "انسخ الرابط ده والصقه في أي مكان، أو ابعته على واتساب على طول.");
+      if(copied && typeof toast === "function") toast(isEn() ? "Link copied ✓" : "اتنسخ الرابط ✓");
+    });
+    shareBack.classList.add("open");
+    if(shareClose) shareClose.focus();
+  }
+  function closeShareFallback(){ shareBack.classList.remove("open"); }
+
+  shareBtns.forEach(function(btn){
+    btn.addEventListener("click", function(){
+      closeDrawerIfOpen();
+      if(navigator.share){
+        var payload = { title: "MANO CINEMA", text: shareText(), url: SHARE_URL };
+        var canShare = true;
+        try{ if(navigator.canShare) canShare = navigator.canShare(payload); }catch(e){ canShare = false; }
+        if(canShare){
+          navigator.share(payload).catch(function(err){
+            /* User closed the share sheet: do nothing. Any other failure: copy + WhatsApp fallback. */
+            if(!err || err.name !== "AbortError") openShareFallback();
+          });
+          return;
+        }
+      }
+      openShareFallback();
+    });
+  });
+
+  if(shareCopy) shareCopy.addEventListener("click", function(){
+    copyShareLink().then(function(copied){
+      if(copied){
+        shareMsg.textContent = isEn() ? "Link copied ✓ Paste it anywhere, or send it on WhatsApp right away."
+                                       : "اتنسخ الرابط ✓ الصقه في أي مكان، أو ابعته على واتساب على طول.";
+        if(typeof toast === "function") toast(isEn() ? "Link copied ✓" : "اتنسخ الرابط ✓");
+      }else{
+        shareLink.focus();
+        shareLink.select();
+      }
+    });
+  });
+  if(shareLink) shareLink.addEventListener("click", function(){ shareLink.select(); });
+  if(shareClose) shareClose.addEventListener("click", closeShareFallback);
+  if(shareBack) shareBack.addEventListener("click", function(e){
+    if(e.target === shareBack) closeShareFallback();
+  });
+  document.addEventListener("keydown", function(e){
+    if(e.key === "Escape") closeShareFallback();
+  });
 })();
 </script>
 </body>
