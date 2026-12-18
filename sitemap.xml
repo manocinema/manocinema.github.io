@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://manocinema.dpdns.org/</loc></url>
   <url><loc>https://manocinema.dpdns.org/?film=abraham-lincoln-1930</loc></url>
+  <url><loc>https://manocinema.dpdns.org/?film=africa-screams-1949</loc></url>
   <url><loc>https://manocinema.dpdns.org/?film=agent-327</loc></url>
   <url><loc>https://manocinema.dpdns.org/?film=as-you-like-it-1936</loc></url>
   <url><loc>https://manocinema.dpdns.org/?film=battleship-potemkin</loc></url>
@@ -38,6 +39,8 @@
   <url><loc>https://manocinema.dpdns.org/?film=hypnagogia</loc></url>
   <url><loc>https://manocinema.dpdns.org/?film=impact-1949</loc></url>
   <url><loc>https://manocinema.dpdns.org/?film=iron-mask-1929</loc></url>
+  <url><loc>https://manocinema.dpdns.org/?film=jack-and-the-beanstalk-1952</loc></url>
+  <url><loc>https://manocinema.dpdns.org/?film=jalachhayam-2010</loc></url>
   <url><loc>https://manocinema.dpdns.org/?film=jungle-book-1942</loc></url>
   <url><loc>https://manocinema.dpdns.org/?film=kansas-city-confidential</loc></url>
   <url><loc>https://manocinema.dpdns.org/?film=kartini</loc></url>
@@ -45,8 +48,11 @@
   <url><loc>https://manocinema.dpdns.org/?film=limestone-surveyors-2024</loc></url>
   <url><loc>https://manocinema.dpdns.org/?film=little-black-submarines</loc></url>
   <url><loc>https://manocinema.dpdns.org/?film=little-princess</loc></url>
+  <url><loc>https://manocinema.dpdns.org/?film=little-shop-of-horrors-1960</loc></url>
   <url><loc>https://manocinema.dpdns.org/?film=lost-world-1925</loc></url>
   <url><loc>https://manocinema.dpdns.org/?film=meet-john-doe</loc></url>
+  <url><loc>https://manocinema.dpdns.org/?film=momotaro-no-umiwashi-1943</loc></url>
+  <url><loc>https://manocinema.dpdns.org/?film=momotaro-umi-no-shinpei-1945</loc></url>
   <url><loc>https://manocinema.dpdns.org/?film=moonbound-1</loc></url>
   <url><loc>https://manocinema.dpdns.org/?film=moonbound-2</loc></url>
   <url><loc>https://manocinema.dpdns.org/?film=mutual-aid-air-2026</loc></url>
@@ -66,8 +72,11 @@
   <url><loc>https://manocinema.dpdns.org/?film=princess-iron-fan-1941</loc></url>
   <url><loc>https://manocinema.dpdns.org/?film=quantum-resistance</loc></url>
   <url><loc>https://manocinema.dpdns.org/?film=righteous-men-2026</loc></url>
+  <url><loc>https://manocinema.dpdns.org/?film=road-to-bali-1952</loc></url>
   <url><loc>https://manocinema.dpdns.org/?film=royal-wedding</loc></url>
+  <url><loc>https://manocinema.dpdns.org/?film=salt-of-the-earth-1954</loc></url>
   <url><loc>https://manocinema.dpdns.org/?film=samam</loc></url>
+  <url><loc>https://manocinema.dpdns.org/?film=santa-claus-conquers-the-martians-1964</loc></url>
   <url><loc>https://manocinema.dpdns.org/?film=santa-fe-trail</loc></url>
   <url><loc>https://manocinema.dpdns.org/?film=secret-agent-1936</loc></url>
   <url><loc>https://manocinema.dpdns.org/?film=sherlock-jr</loc></url>
@@ -85,10 +94,17 @@
   <url><loc>https://manocinema.dpdns.org/?film=the-general</loc></url>
   <url><loc>https://manocinema.dpdns.org/?film=the-ghoul-1933</loc></url>
   <url><loc>https://manocinema.dpdns.org/?film=the-hitch-hiker</loc></url>
+  <url><loc>https://manocinema.dpdns.org/?film=the-inspector-general-1949</loc></url>
+  <url><loc>https://manocinema.dpdns.org/?film=the-rake-2024</loc></url>
   <url><loc>https://manocinema.dpdns.org/?film=the-sniper</loc></url>
   <url><loc>https://manocinema.dpdns.org/?film=the-stranger</loc></url>
+  <url><loc>https://manocinema.dpdns.org/?film=the-terror-1963</loc></url>
+  <url><loc>https://manocinema.dpdns.org/?film=things-to-come-1936</loc></url>
+  <url><loc>https://manocinema.dpdns.org/?film=till-the-clouds-roll-by-1946</loc></url>
+  <url><loc>https://manocinema.dpdns.org/?film=topper-returns-1941</loc></url>
   <url><loc>https://manocinema.dpdns.org/?film=transpassing</loc></url>
   <url><loc>https://manocinema.dpdns.org/?film=untitled-2025</loc></url>
   <url><loc>https://manocinema.dpdns.org/?film=viridian</loc></url>
   <url><loc>https://manocinema.dpdns.org/?film=wing-it</loc></url>
+  <url><loc>https://manocinema.dpdns.org/?film=woman-on-the-run-1950</loc></url>
 </urlset>
