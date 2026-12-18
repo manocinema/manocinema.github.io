@@ -656,12 +656,12 @@ html[dir="ltr"] body{font-family:"Cairo",system-ui,sans-serif}
 .creator-photo{width:132px;height:132px;border-radius:50%;object-fit:cover;object-position:62% 18%;flex:none;border:3px solid rgba(232,38,47,.65);
   box-shadow:0 16px 38px rgba(0,0,0,.4);background:var(--surface2)}
 .creator-cap{margin-top:10px;font-weight:900;font-size:14.5px;line-height:1.5}
-.creator-cap small{display:block;color:var(--muted);font-weight:800;letter-spacing:.14em;font-size:11px}
+.creator-cap small{display:block;color:var(--muted);font-weight:800;font-size:11.5px}
 .foot-creator{display:inline-flex;align-items:center;gap:12px;margin-top:16px;padding:8px 16px 8px 8px;border:1px solid var(--line);
   border-radius:99px;background:var(--surface);color:var(--text);text-decoration:none;font-weight:900;font-size:14px}
 html[dir="ltr"] .foot-creator{padding:8px 8px 8px 16px}
 .foot-creator img{width:46px;height:46px;border-radius:50%;object-fit:cover;object-position:62% 18%;border:2px solid rgba(232,38,47,.65)}
-.foot-creator small{display:block;color:var(--muted);font-weight:800;letter-spacing:.14em;font-size:10px}
+.foot-creator small{display:block;color:var(--muted);font-weight:800;font-size:10.5px}
 .creator-info{flex:1;min-width:220px}
 .creator-info h3{margin:2px 0 6px;font-size:clamp(24px,3.4vw,34px);font-weight:900;line-height:1.3}
 .creator-age{display:inline-flex;align-items:center;gap:6px;background:rgba(232,38,47,.14);color:var(--red2);
@@ -1060,11 +1060,11 @@ video::cue{background:rgba(0,0,0,.82);color:#fff;font-size:1.05em;line-height:1.
       <div class="creator-card">
         <div class="creator-main">
           <figure class="creator-figure">
-            <img class="creator-photo" id="creatorPhoto" alt="صورة منشئ الموقع" width="132" height="132">
-            <figcaption class="creator-cap">منشئ الموقع<small>MANO CINEMA</small></figcaption>
+            <img class="creator-photo" id="creatorPhoto" alt="صورة أحمد هشام — منشئ الموقع" width="132" height="132">
+            <figcaption class="creator-cap"><span id="creatorCapName">أحمد هشام</span><small>منشئ الموقع</small></figcaption>
           </figure>
           <div class="creator-info">
-            <h3 id="creatorName">MANO CINEMA</h3>
+            <h3 id="creatorName">أحمد هشام</h3>
             <span class="creator-age" id="creatorAge" hidden></span>
             <p class="creator-bio" id="creatorBio">أهلاً بيك في MANO CINEMA، منصتك لمشاهدة أفلام مجانية قانونية وبدون أي إعلانات، بتشتغل جوه الموقع على طول بدوسة واحدة.</p>
           </div>
@@ -1096,9 +1096,9 @@ video::cue{background:rgba(0,0,0,.82);color:#fff;font-size:1.05em;line-height:1.
         <span class="logo-text"><span class="name">MAN<b>O</b></span><span class="sub">CINEMA</span></span>
       </a>
       <p data-i18n="footSub">منصتك الاحترافية لمشاهدة أفلام مجانية قانونية وبدون أي إعلانات، بتشتغل جوه الموقع على طول بدوسة واحدة.</p>
-      <a class="foot-creator" href="#creator" aria-label="منشئ الموقع — MANO CINEMA">
-        <img id="footCreatorPhoto" alt="صورة منشئ الموقع" width="46" height="46">
-        <span>منشئ الموقع<small>MANO CINEMA</small></span>
+      <a class="foot-creator" href="#creator" aria-label="منشئ الموقع — أحمد هشام">
+        <img id="footCreatorPhoto" alt="صورة أحمد هشام — منشئ الموقع" width="46" height="46">
+        <span><span id="footCreatorName">أحمد هشام</span><small>منشئ الموقع</small></span>
       </a>
     </div>
     <nav class="foot-links" aria-label="روابط سريعة">
@@ -1252,7 +1252,7 @@ video::cue{background:rgba(0,0,0,.82);color:#fff;font-size:1.05em;line-height:1.
         <p class="sub">البيانات دي بتظهر للزوار في قسم «منشئ الموقع» تحت في الموقع.</p>
         <div class="admin-grid">
           <label class="f-field"><span>الاسم</span>
-            <input class="f-input" id="cfName" type="text" maxlength="80" placeholder="اسمك"></label>
+            <input class="f-input" id="cfName" type="text" maxlength="80" placeholder="أحمد هشام"></label>
           <label class="f-field"><span>العمر</span>
             <input class="f-input" id="cfAge" type="number" min="1" max="120" placeholder="مثال: 25" dir="ltr"></label>
           <label class="f-field full"><span>رابط الصورة</span>
@@ -2588,13 +2588,17 @@ function normalizeCreator(raw){
 }
 function renderCreator(raw){
   var c = normalizeCreator(raw);
-  if(c.name) $("creatorName").textContent = c.name;
+  var creatorName = c.name || "أحمد هشام";
+  $("creatorName").textContent = creatorName;
+  if($("creatorCapName")) $("creatorCapName").textContent = creatorName;
+  if($("footCreatorName")) $("footCreatorName").textContent = creatorName;
   var ageEl = $("creatorAge");
   if(c.age){ ageEl.textContent = "العمر: " + arNum(c.age) + " سنة"; ageEl.hidden = false; }
   else ageEl.hidden = true;
   if(c.bio) $("creatorBio").textContent = c.bio;
   $("creatorPhoto").src = c.photo || CREATOR_PHOTO;
-  $("creatorPhoto").alt = c.name ? ("صورة " + c.name) : "صورة منشئ الموقع";
+  $("creatorPhoto").alt = "صورة " + creatorName + " — منشئ الموقع";
+  if($("footCreatorPhoto")) $("footCreatorPhoto").alt = "صورة " + creatorName + " — منشئ الموقع";
 }
 $("creatorPhoto").src = CREATOR_PHOTO;
 $("footCreatorPhoto").src = CREATOR_PHOTO;
