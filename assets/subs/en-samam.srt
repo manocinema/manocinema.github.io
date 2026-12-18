@@ -1,0 +1,4691 @@
+1
+00:02:02,747 --> 00:02:04,332
+<font color="#ffffff">What?</font>
+
+2
+00:02:07,710 --> 00:02:09,712
+<font color="#ffffff">Hey! Where are you going?</font>
+
+3
+00:02:10,588 --> 00:02:12,173
+<font color="#ffffff">[SEED]
+Stay!</font>
+
+4
+00:02:12,173 --> 00:02:13,424
+<font color="#ffffff">[SEED]
+ </font>
+
+5
+00:02:13,424 --> 00:02:15,426
+<font color="#ffffff">[SEED]
+</font><font color="#fefb00">It's okay. Stop now!</font>
+
+6
+00:02:15,426 --> 00:02:16,636
+<font color="#ffffff">[SEED]
+ </font>
+
+7
+00:02:16,636 --> 00:02:17,595
+<font color="#ffffff">[SEED]
+Stop it!</font>
+
+8
+00:02:17,595 --> 00:02:19,180
+<font color="#ffffff">[SEED]
+</font><font color="#fefb00">Enough. Stop now. It's late.</font>
+
+9
+00:02:19,180 --> 00:02:19,430
+<font color="#ffffff">[SEED]
+ </font>
+
+10
+00:02:19,430 --> 00:02:20,723
+<font color="#ffffff">[SEED]
+Why so urgent?</font>
+
+11
+00:02:23,685 --> 00:02:27,313
+<font color="#ffffff">Are you gonna bear the brunt of
+BHOOMI (EARTH), for being late?</font>
+
+12
+00:02:27,772 --> 00:02:30,150
+<font color="#ffffff">Gotta go to market too.</font>
+
+13
+00:02:30,150 --> 00:02:32,402
+<font color="#fefb00">They close in half hour.</font>
+
+14
+00:02:33,820 --> 00:02:35,155
+<font color="#ffffff">Okay go.</font>
+
+15
+00:03:06,519 --> 00:03:08,521
+<font color="#ffffff">- AZHAGHU (BEAUTY)
+- Yes.</font>
+
+16
+00:03:08,521 --> 00:03:11,524
+<font color="#ffffff">Can you check on my laptop and get it too?</font>
+
+17
+00:03:12,025 --> 00:03:18,489
+<font color="#ffffff">You kidding? It's already 5.
+I'll be late ARASI (QUEEN)</font>
+
+18
+00:03:19,365 --> 00:03:20,575
+<font color="#ffffff">Bless You!</font>
+
+19
+00:03:20,575 --> 00:03:22,827
+<font color="#ffffff">I'll remember this grand gesture for ages.</font>
+
+20
+00:03:22,827 --> 00:03:24,829
+<font color="#ffffff">Chuck it! I'll figure something myself.</font>
+
+21
+00:07:41,711 --> 00:07:43,796
+<font color="#ffffff">EQUAL</font>
+
+22
+00:08:57,203 --> 00:08:59,330
+<i><font color="#ffffff">- Arasi dear! </i></font><font color="#ffffff">
+</font><font color="#00fcff">- Pa! What you upto? </font>
+
+23
+00:08:59,580 --> 00:09:02,500
+<i><font color="#ffffff">What else, just the usual, Watching TV.</i></font>
+
+24
+00:09:04,502 --> 00:09:09,507
+<font color="#00fcff">Okay. My concert is confirmed at 6 PM tomorrow.
+Do watch, don't forget.</font>
+
+25
+00:09:09,507 --> 00:09:14,011
+<i><font color="#ffffff">Why won't we? 
+Have you told your mom how to?</i></font>
+
+26
+00:09:14,011 --> 00:09:19,642
+<font color="#ffffff">No Pa! Mom didn't pick up.
+Don't you know to use internet yet?</font>
+
+27
+00:09:19,892 --> 00:09:25,356
+<i><font color="#ffffff">Of course I do. I solve all my friend's doubts.</i></font>
+
+28
+00:09:26,357 --> 00:09:30,736
+<font color="#ffffff">In what Pa? In YouTube, 
+Facebook, WhatsApp and cohorts?</font>
+
+29
+00:09:30,736 --> 00:09:33,948
+<font color="#ffffff">It's not on those. This is other link.
+I will share it with Mom!</font>
+
+30
+00:09:34,198 --> 00:09:39,829
+<i><font color="#ffffff">Hmm. I just called her too. Your </font><font color="#00fbff">mom
+</font><font color="#ffffff">has an important meeting in the office.</i></font>
+
+31
+00:09:39,829 --> 00:09:44,834
+<i><font color="#ffffff">Her new assistant informed. What's his name?
+Oh I forgot, his name!?</i></font>
+
+32
+00:09:45,376 --> 00:09:47,211
+<font color="#ffffff">Leave the name! Is that so important?</font>
+
+33
+00:09:47,211 --> 00:09:50,381
+<i><font color="#ffffff">Hey! What are you saying? Name is everything!</i></font>
+
+34
+00:09:50,381 --> 00:09:53,509
+<i><font color="#ffffff"> - That's your first identity!</i></font><font color="#ffffff">
+- … Don't start your lecture now!</font>
+
+35
+00:09:53,509 --> 00:09:56,762
+<font color="#ffffff">It's been 3 years since you quit, Professor.</font>
+
+36
+00:09:57,972 --> 00:10:01,475
+<i><font color="#ffffff">He took my call and hung it abruptly!</i></font>
+
+37
+00:10:01,475 --> 00:10:04,854
+<i><font color="#ffffff">- Nobody gives me a damn since I quit work</i></font><font color="#ffffff">
+- Pa.. Pa! Hold a sec, I am getting another call!</font>
+
+38
+00:10:04,854 --> 00:10:07,690
+<i><font color="#ffffff">Hey wait a minute, wait.</i></font>
+
+39
+00:10:08,983 --> 00:10:10,151
+<font color="#fefb00">Pick up!</font>
+
+40
+00:10:10,735 --> 00:10:12,737
+<font color="#00fcff">Hello, is the laptop fixed? </font>
+
+41
+00:10:13,154 --> 00:10:18,159
+<i><font color="#00fbff">Not really madam.
+The issue is more complex than I thought.</i></font>
+
+42
+00:10:18,159 --> 00:10:21,912
+<font color="#00fcff">What do you mean? It's so last minute.
+Were you waiting for me to call?</font>
+
+43
+00:10:21,912 --> 00:10:24,957
+<i><font color="#00fbff">Not that madam!
+We couldn't get the components.</i></font>
+
+44
+00:10:24,957 --> 00:10:29,128
+<i><font color="#00fbff">Regular suppliers have all closed down.
+We will fix it by morning, for sure!</i></font>
+
+45
+00:10:29,545 --> 00:10:33,382
+<font color="#00fcff">Morning? Will you pick the call then?
+Or will I hear more excuses?</font>
+
+46
+00:10:33,382 --> 00:10:35,968
+<i><font color="#00fbff">No excuse madam! We will fix it!</i></font>
+
+47
+00:10:38,554 --> 00:10:42,558
+<font color="#00fcff">It's so very important to me!
+I legit need the laptop tomorrow.</font>
+
+48
+00:10:42,558 --> 00:10:46,187
+<font color="#00fcff">- Please don't forget! Okay?
+<i></font><font color="#00fbff">- Okay Madam. Okay Madam.</i></font>
+
+49
+00:10:46,896 --> 00:10:48,898
+<font color="#00fcff">Thanks.</font>
+
+50
+00:10:53,152 --> 00:10:54,153
+<font color="#00fcff">Hello Pa.</font>
+
+51
+00:10:54,153 --> 00:10:55,279
+<i><font color="#ffffff">Yes dear, tell me.</i></font>
+
+52
+00:10:55,279 --> 00:10:57,615
+<font color="#00fcff">Ah you are still on the line, 
+thought you hung up.</font>
+
+53
+00:10:57,615 --> 00:10:59,617
+<i><font color="#ffffff">Why? Should I?</i></font>
+
+54
+00:10:59,617 --> 00:11:02,787
+<font color="#00fcff">No Pa. What were you saying? I forgot.</font>
+
+55
+00:11:02,787 --> 00:11:04,789
+<i><font color="#ffffff">Since I quit, nobody gives...</i></font>
+
+56
+00:11:04,789 --> 00:11:06,415
+<font color="#00fcff">Yeah, same story for everyone.</font>
+
+57
+00:11:06,415 --> 00:11:08,793
+<font color="#00fcff">Respect lasts until Money lasts!</font>
+
+58
+00:11:10,002 --> 00:11:12,004
+<i><font color="#ffffff">And, You don't seem to hold your tongue.</i></font>
+
+59
+00:11:12,004 --> 00:11:17,426
+<i><font color="#ffffff">Bickering Equals, Sequels and Society.
+Chuck it! Now you got the concert!</i></font>
+
+60
+00:11:18,344 --> 00:11:21,180
+<font color="#00fcff">Only I know, how hard I strived, 
+last 4 months.</font>
+
+61
+00:11:21,180 --> 00:11:25,518
+<i><font color="#ffffff">Maybe try using your mouth, just to sing?
+You'll get a lot of concerts.</i></font>
+
+62
+00:11:25,768 --> 00:11:30,022
+<font color="#ffffff">Comedy? Nothing
+has a single rationale!</font>
+
+63
+00:11:30,022 --> 00:11:32,525
+<font color="#ffffff">- Life isn't as simple!
+<i></font><font color="#ffffff">- Okay! Don't start your lecture now!</i></font>
+
+64
+00:11:32,525 --> 00:11:35,736
+<i><font color="#ffffff">You always talk like,
+you kill a million birds with a single stone </i></font>
+
+65
+00:11:37,738 --> 00:11:39,740
+<i><font color="#ffffff">Okay! Who called? </i></font>
+
+66
+00:11:39,740 --> 00:11:41,242
+<font color="#ffffff">From the Laptop store.</font>
+
+67
+00:11:41,534 --> 00:11:45,371
+<font color="#ffffff">First she said today.
+Now she is saying tomorrow!</font>
+
+68
+00:11:45,371 --> 00:11:48,082
+<font color="#ffffff">My bad time! The concert is live streaming!</font>
+
+69
+00:11:48,416 --> 00:11:50,251
+<i><font color="#ffffff">Do you want my laptop?</i></font>
+
+70
+00:11:50,251 --> 00:11:53,671
+<font color="#ffffff">Pa! Your webcam isn't worth a dime
+for nine years now!</font>
+
+71
+00:11:54,588 --> 00:11:58,592
+<i><font color="#ffffff">Yesterday, neighbour Auntie's second girl.
+Her name.. </i></font>
+
+72
+00:11:58,592 --> 00:12:01,554
+<i><font color="#fefb00">.. Name? Damn! Why am I forgetting
+all names today?</i></font>
+
+73
+00:12:01,554 --> 00:12:04,223
+<font color="#ffffff">Yeah! Name is the most important!
+That is the first identity.</font>
+
+74
+00:12:04,223 --> 00:12:07,184
+<font color="#ffffff">That is the prime validation.
+That is where self image germinates.</font>
+
+75
+00:12:07,184 --> 00:12:10,062
+<font color="#ffffff">Aren't you bored of this? Just go on please.</font>
+
+76
+00:12:10,146 --> 00:12:14,066
+<i><font color="#ffffff">Talk now! You'll only get it when you grow old!</i></font>
+
+77
+00:12:14,567 --> 00:12:18,279
+<font color="#ffffff">Grandparents seem healthy.
+You are the one complaining, before you're 60.</font>
+
+78
+00:12:18,279 --> 00:12:20,281
+<font color="#ffffff">This pain, that pain, knee pain.</font>
+
+79
+00:12:20,531 --> 00:12:23,909
+<i><font color="#ffffff">I blame myself, for raising you like this.</i></font>
+
+80
+00:12:25,202 --> 00:12:30,708
+<i><font color="#ffffff">She got a new job! Working from home!
+Monthly Rs.150,000 salary!</i></font>
+
+81
+00:12:30,708 --> 00:12:34,086
+<i><font color="#ffffff">What's that? Apple...
+they have sent her an Apple Laptop!</i></font>
+
+82
+00:12:34,211 --> 00:12:36,255
+<font color="#ffffff">It's just the norm now, everybody gets it..</font>
+
+83
+00:12:36,380 --> 00:12:38,382
+<i><font color="#ffffff">Her Dad was so proud!</i></font>
+
+84
+00:12:40,676 --> 00:12:44,180
+<font color="#ffffff">So, I am not your pride?
+Isn't that what you mean?</font>
+
+85
+00:12:44,638 --> 00:12:47,892
+<font color="#ffffff">You get to quit your job cause of all your,
+this and that pains.</font>
+
+86
+00:12:47,892 --> 00:12:51,228
+<font color="#ffffff">Is it wrong to quit my job,
+to prioritise my singing career?</font>
+
+87
+00:12:51,520 --> 00:12:53,522
+<font color="#ffffff">Are we both the same?</font>
+
+88
+00:12:57,985 --> 00:12:59,987
+<i><font color="#ffffff">Okay! Chuck it!</i></font>
+
+89
+00:12:59,987 --> 00:13:03,991
+<i><font color="#ffffff">Why are we talking about it now?
+You got your concert now!</i></font>
+
+90
+00:13:03,991 --> 00:13:07,453
+<i><font color="#ffffff">Now I am so very proud and happy!</i></font>
+
+91
+00:13:09,955 --> 00:13:12,958
+<font color="#ffffff">Alright! I will call later after mom's back.</font>
+
+92
+00:13:13,501 --> 00:13:15,503
+<font color="#ffffff">Gotta practice now!</font>
+
+93
+00:13:15,503 --> 00:13:17,505
+<i><font color="#ffffff">Okay. Talk to you later.</i></font>
+
+94
+00:13:56,335 --> 00:14:06,470
+<i><font color="#ffffff">♪ Was all this play priorly practiced? ♪</i></font>
+
+95
+00:14:12,560 --> 00:14:15,187
+<i><font color="#ffffff">♪ O King ♪</i></font>
+
+96
+00:14:18,607 --> 00:14:21,235
+<i><font color="#ffffff">♪ O King ♪</i></font>
+
+97
+00:14:24,822 --> 00:14:35,958
+<i><font color="#ffffff">♪ Was all this play priorly practiced? O King? ♪</i></font>
+
+98
+00:14:36,500 --> 00:14:43,632
+<i><font color="#ffffff">♪ Lotus eyed, Sapphire hued King ♪</i></font>
+
+99
+00:14:45,134 --> 00:14:49,388
+<i><font color="#ffffff">♪ Sol La Si La Sol.. Fa La Sol Mi Fa Re… Mi Fa Sol ♪</i></font>
+
+100
+00:14:50,472 --> 00:14:54,226
+<i><font color="#ffffff">♪ So.. La Si La So.. Fa.. La So Mi Fa Re… Mi Fa So ♪</i></font>
+
+101
+00:14:54,727 --> 00:14:57,980
+<i><font color="#ffffff">♪ Fa Si.. Sol Si.. Sol La Fa Sol.. Mi Fa Re.. Mi Fa Sol ♪</i></font>
+
+102
+00:16:31,031 --> 00:16:31,990
+<font color="#ffffff">Bhoomi.</font>
+
+103
+00:16:32,032 --> 00:16:33,450
+<font color="#fefb00">Hey Bhoomi get up </font>
+
+104
+00:16:33,742 --> 00:16:35,035
+<font color="#ffffff">Bhoomi what happened?</font>
+
+105
+00:17:00,769 --> 00:17:02,479
+<font color="#ffffff">Azhaghu, What happened?</font>
+
+106
+00:17:02,563 --> 00:17:04,356
+<font color="#ffffff">Azhaghu dear, what happened?</font>
+
+107
+00:17:04,440 --> 00:17:05,983
+<font color="#ffffff">Azhaghu ma, What happened?</font>
+
+108
+00:17:09,194 --> 00:17:10,070
+<font color="#ffffff">Get in.</font>
+
+109
+00:17:19,496 --> 00:17:21,498
+<font color="#ffffff">Azhaghu.</font>
+
+110
+00:17:22,291 --> 00:17:23,709
+<font color="#ffffff">Be quiet.</font>
+
+111
+00:17:25,377 --> 00:17:26,462
+<font color="#ffffff">I said quiet.</font>
+
+112
+00:17:26,503 --> 00:17:28,505
+<font color="#ffffff">Azhaghu. What happened?</font>
+
+113
+00:17:29,798 --> 00:17:33,093
+<font color="#ffffff">We played cricket, I left the ball, I fell down.</font>
+
+114
+00:17:33,093 --> 00:17:40,017
+<font color="#ffffff">I got hurt here. Hurt here...
+Up there is where Orangutan lives.</font>
+
+115
+00:17:45,272 --> 00:17:53,113
+<font color="#ffffff">Pa sorry Pa! Don't be angry. I love you Pa.</font>
+
+116
+00:17:55,115 --> 00:17:56,450
+<font color="#ffffff">Why are you sorry?</font>
+
+117
+00:17:56,617 --> 00:17:58,327
+<font color="#ffffff">I won't do this again.</font>
+
+118
+00:17:58,535 --> 00:17:59,536
+<font color="#ffffff">What won't you do?</font>
+
+119
+00:17:59,745 --> 00:18:03,040
+<font color="#ffffff">I won't play again like I played today.</font>
+
+120
+00:18:06,251 --> 00:18:08,253
+<font color="#ffffff">Will you play in the middle of the road?</font>
+
+121
+00:18:08,796 --> 00:18:14,259
+<font color="#ffffff">Oh, is mid-road the problem?
+Ok ok, I won't play in the mid-road.</font>
+
+122
+00:18:22,976 --> 00:18:25,187
+<font color="#ffffff">Ok ok sorryyyyy.</font>
+
+123
+00:18:27,064 --> 00:18:31,610
+<font color="#ffffff">I have asked sorry, no Pa? Pa talk to me.</font>
+
+124
+00:18:31,819 --> 00:18:35,197
+<font color="#ffffff">Have pity on me Pa
+- Okay.</font>
+
+125
+00:18:35,197 --> 00:18:36,406
+<font color="#ffffff">Please talk.</font>
+
+126
+00:18:36,615 --> 00:18:38,158
+<font color="#ffffff">How was the class?</font>
+
+127
+00:18:38,367 --> 00:18:39,785
+<font color="#ffffff">Super Pa!</font>
+
+128
+00:18:41,411 --> 00:18:42,704
+<font color="#ffffff">What did...</font>
+
+129
+00:18:42,830 --> 00:18:47,209
+<font color="#ffffff">Answer me, always with a chocolate in hand.</font>
+
+130
+00:18:47,209 --> 00:18:49,211
+<font color="#fefb00">Where do you even get these from?</font>
+
+131
+00:18:50,629 --> 00:18:58,220
+<font color="#ffffff">Pa wait, mom said she would buy me a treat,
+if I won the karate match today.</font>
+
+132
+00:18:58,637 --> 00:19:02,391
+<font color="#ffffff">Who, your mom? She hasn't bought you any.</font>
+
+133
+00:19:03,058 --> 00:19:05,227
+<font color="#ffffff">I have got fruits at the back, eat that.</font>
+
+134
+00:19:09,273 --> 00:19:15,487
+<font color="#ffffff">Fruits? What Pa, who gives fruits as treat?</font>
+
+135
+00:19:17,698 --> 00:19:19,157
+<font color="#ffffff">Chatterbox.</font>
+
+136
+00:19:28,125 --> 00:19:29,126
+<font color="#ffffff">Bhoomi.</font>
+
+137
+00:19:30,878 --> 00:19:32,880
+<font color="#ffffff">How did you even win?</font>
+
+138
+00:19:35,924 --> 00:19:37,217
+<font color="#ffffff">Just for fun.</font>
+
+139
+00:19:38,594 --> 00:19:42,556
+<font color="#ffffff">That match was easy, but that boy's leg was hurt.</font>
+
+140
+00:19:42,556 --> 00:19:44,558
+<font color="#ffffff">Now I see how.</font>
+
+141
+00:19:45,642 --> 00:19:48,312
+<font color="#ffffff">What do you mean that boy?
+Doesn't he have a name?</font>
+
+142
+00:19:48,562 --> 00:19:49,646
+<font color="#ffffff">Is it Nathan?</font>
+
+143
+00:19:49,855 --> 00:19:54,234
+<font color="#ffffff">Pa, don't you know that boy,
+he is the only boy in class.</font>
+
+144
+00:19:55,903 --> 00:19:59,907
+<font color="#ffffff">Give me that. Then what happened?</font>
+
+145
+00:19:59,907 --> 00:20:01,742
+<font color="#ffffff">Pa sorry Pa.</font>
+
+146
+00:20:01,742 --> 00:20:03,702
+<font color="#ffffff">Speak. Who am I talking to then?</font>
+
+147
+00:20:03,702 --> 00:20:07,122
+<font color="#ffffff">Gimme chocolate, then I'll tell.</font>
+
+148
+00:20:09,166 --> 00:20:11,418
+<font color="#ffffff">Bhoomi you are getting worse day by day.</font>
+
+149
+00:20:11,418 --> 00:20:15,839
+<font color="#ffffff">You and your mom are creating a ruckus.
+Both irritating.</font>
+
+150
+00:20:16,757 --> 00:20:20,385
+<font color="#ffffff">- Pa gimme chocolate, have pity on mom.
+- Yeah right.</font>
+
+151
+00:20:20,761 --> 00:20:24,389
+<font color="#fefb00">You have 4 cavities already.
+Don't you know that?</font>
+
+152
+00:20:24,431 --> 00:20:27,267
+<font color="#ffffff">You go to the dentist yourselves,
+don't come crying to me.</font>
+
+153
+00:20:27,517 --> 00:20:30,229
+<font color="#ffffff">Hey your mom has no sense. </font>
+
+154
+00:20:30,229 --> 00:20:33,065
+<font color="#fefb00">Didn't they put the syringe on you?
+Don't remember?</font>
+
+155
+00:20:33,065 --> 00:20:35,651
+<font color="#ffffff">Like mom, like daughter.</font>
+
+156
+00:20:37,277 --> 00:20:40,989
+<font color="#ffffff">Pa, don't scold Ma. The chocolate's ours.</font>
+
+157
+00:20:40,989 --> 00:20:44,284
+<font color="#ffffff">Yeah, of course. The chocolate sours.</font>
+
+158
+00:21:16,108 --> 00:21:19,695
+<font color="#ffffff">Hey, it's just 3 floors. Climb up.</font>
+
+159
+00:21:19,695 --> 00:21:25,826
+<font color="#ffffff">- Climb up the stairs?
+- Go! Run! Race!</font>
+
+160
+00:21:56,606 --> 00:21:59,776
+<font color="#ffffff">1, 2, 3, run and ring.</font>
+
+161
+00:22:03,822 --> 00:22:06,992
+<font color="#ffffff">1, 2, 3, run and ring.</font>
+
+162
+00:22:07,784 --> 00:22:10,912
+<font color="#ffffff">Bhoomi dear, did you reach the bell today?</font>
+
+163
+00:22:10,996 --> 00:22:14,624
+<font color="#ffffff">If I reached, then why didn't it ring?</font>
+
+164
+00:22:26,720 --> 00:22:32,142
+<font color="#ffffff">Bhoomi! As soon as.. What habit is this?</font>
+
+165
+00:22:32,142 --> 00:22:35,937
+<font color="#ffffff">Wasn't </font><font color="#00fcff">mom watching</font><font color="#ffffff"> something important?</font>
+
+166
+00:22:35,937 --> 00:22:38,815
+<font color="#ffffff">Go wash your hands and legs.</font>
+
+167
+00:22:39,191 --> 00:22:40,859
+<font color="#ffffff">Listen </font><font color="#00fcff">to him</font><font color="#ffffff">, Go.</font>
+
+168
+00:22:40,859 --> 00:22:42,361
+<font color="#ffffff">Go go go soon.</font>
+
+169
+00:22:42,527 --> 00:22:44,529
+<font color="#ffffff">Quick quick.</font>
+
+170
+00:22:44,821 --> 00:22:46,907
+<font color="#ffffff">First go change your clothes, dirtbag.</font>
+
+171
+00:22:48,533 --> 00:22:50,535
+<font color="#ffffff">Left, Right, Left.</font>
+
+172
+00:22:51,161 --> 00:22:53,163
+<font color="#ffffff">Left, Right, Left.</font>
+
+173
+00:23:05,926 --> 00:23:11,390
+<i><font color="#ffffff">♪ The saviour of the world ♪</i></font>
+
+174
+00:23:11,723 --> 00:23:16,728
+<i><font color="#ffffff">♪ Yashoda played with ♪</i></font>
+
+175
+00:23:17,062 --> 00:23:22,526
+<i><font color="#ffffff">♪ The saviour of the world ♪</i></font>
+
+176
+00:23:22,859 --> 00:23:27,447
+<i><font color="#ffffff">♪ Yashoda played with ♪</i></font>
+
+177
+00:23:27,697 --> 00:23:32,661
+<i><font color="#ffffff">♪ The saviour of the world ♪</i></font>
+
+178
+00:23:33,120 --> 00:23:37,791
+<i><font color="#ffffff">♪ Yashoda played with ♪</i></font>
+
+179
+00:23:38,542 --> 00:23:43,213
+<i><font color="#ffffff">♪ The saviour of the world ♪</i></font>
+
+180
+00:23:43,547 --> 00:23:48,385
+<i><font color="#ffffff">♪ Yashoda played with ♪</i></font>
+
+181
+00:23:49,344 --> 00:23:56,685
+<i><font color="#ffffff">♪ The saviour of the world ♪</i></font>
+
+182
+00:23:59,062 --> 00:24:02,399
+<i><font color="#ffffff">♪ The Song that reaches through wind ♪</i></font>
+
+183
+00:24:02,399 --> 00:24:04,109
+<font color="#ffffff">Mom give me the remote.</font>
+
+184
+00:24:04,109 --> 00:24:06,820
+<font color="#ffffff">Bhoomi, you know this right? Sing along.</font>
+
+185
+00:24:08,280 --> 00:24:10,282
+<font color="#ffffff">Ma give me.</font>
+
+186
+00:24:10,282 --> 00:24:12,284
+<font color="#ffffff">If you sing well, I got chocolate for you.</font>
+
+187
+00:24:12,284 --> 00:24:15,579
+<font color="#ffffff">I don't want chocolate. I want TV remote only.</font>
+
+188
+00:24:15,579 --> 00:24:18,290
+<font color="#ffffff">Is that so? Even if it's your favourite?</font>
+
+189
+00:24:20,292 --> 00:24:22,294
+<font color="#ffffff">Okay! I guess it's my lucky day.</font>
+
+190
+00:24:23,503 --> 00:24:27,215
+<font color="#ffffff">Yeah, I don't want any chocolate.
+I just want the TV remote.</font>
+
+191
+00:24:27,591 --> 00:24:28,133
+<font color="#ffffff">It's okay.</font>
+
+192
+00:24:29,259 --> 00:24:33,013
+<font color="#ffffff">I got you, your special... Federer chocolate.</font>
+
+193
+00:24:33,388 --> 00:24:35,390
+<font color="#ffffff">Federer Chocolate huh?</font>
+
+194
+00:24:36,016 --> 00:24:37,434
+<font color="#ffffff">If you don't want it. I'll give it to your dad.</font>
+
+195
+00:24:37,434 --> 00:24:41,146
+<font color="#ffffff">No! No! Wait. Just this one song.
+I need the TV remote next.</font>
+
+196
+00:24:41,313 --> 00:24:42,397
+<font color="#ffffff">Okay, first sing this.</font>
+
+197
+00:24:42,689 --> 00:24:46,985
+<font color="#ffffff">Arasi. Why are you doing this?
+Did you forget what dentist said?</font>
+
+198
+00:24:48,069 --> 00:24:49,154
+<font color="#ffffff">It's just been 2 weeks.</font>
+
+199
+00:24:51,364 --> 00:24:55,744
+<font color="#ffffff">Kid is just behaving silly.
+You keep encouraging her.</font>
+
+200
+00:24:56,578 --> 00:24:57,287
+<font color="#fefb00">What now?</font>
+
+201
+00:25:02,667 --> 00:25:03,877
+<font color="#ffffff">Sing.</font>
+
+202
+00:25:04,836 --> 00:25:09,508
+<i><font color="#ffffff">♪ Song that sails through wind ♪</i></font>
+
+203
+00:25:09,799 --> 00:25:14,804
+<i><font color="#ffffff">♪ Song that swells to make eyes dew ♪</i></font>
+
+204
+00:25:15,263 --> 00:25:21,019
+<i><font color="#ffffff">♪ Song that ripens even a stone ♪</i></font>
+
+205
+00:25:21,561 --> 00:25:27,400
+<i><font color="#ffffff">♪ Song that sails through wind ♪</i></font>
+
+206
+00:25:32,280 --> 00:25:38,453
+<font color="#ffffff">I want chocolate. I want the chocolate,
+I want it right now!</font>
+
+207
+00:25:42,123 --> 00:25:45,085
+<font color="#ffffff">I bought more, just for you.</font>
+
+208
+00:25:49,464 --> 00:25:52,634
+<font color="#ffffff">Pa! Give me, why are you doing like this?</font>
+
+209
+00:25:54,469 --> 00:25:58,807
+<font color="#ffffff">I got this kutcheri after a longtime?
+How do we not celebrate this?</font>
+
+210
+00:26:13,863 --> 00:26:17,117
+<font color="#ffffff">I've bought it for you as well.
+Come, let's eat together.</font>
+
+211
+00:27:02,078 --> 00:27:02,871
+<font color="#ffffff">Hey Look.</font>
+
+212
+00:27:03,538 --> 00:27:07,459
+<font color="#ffffff">Tomorrow, after your test,
+Ma's concert, Pa's interview...</font>
+
+213
+00:27:07,459 --> 00:27:11,004
+<font color="#ffffff">..all goes superbly well.
+We will celebrate it in Patiala House. Okay?</font>
+
+214
+00:27:23,642 --> 00:27:26,227
+<font color="#ffffff">This is your dad's 4th interview this month.</font>
+
+215
+00:27:26,353 --> 00:27:28,480
+<font color="#ffffff">Of course it will go really well!</font>
+
+216
+00:27:40,492 --> 00:27:44,371
+<font color="#ffffff">Arasi! Can we call Pa and Ma tomorrow?</font>
+
+217
+00:27:52,087 --> 00:27:54,089
+<font color="#ffffff">Arasi!</font>
+
+218
+00:28:00,679 --> 00:28:02,681
+<font color="#ffffff">Arasi!</font>
+
+219
+00:28:04,015 --> 00:28:06,893
+<font color="#fefb00">Hey.. Where is your Mom?</font>
+
+220
+00:28:08,478 --> 00:28:12,107
+<font color="#ffffff">- switch off the TV.
+- Pa Pa, hide and seek, you find her.</font>
+
+221
+00:28:12,107 --> 00:28:15,193
+<font color="#ffffff">- You won't tell. I'll switch the TV off. Time for dinner.
+-Pa Pa.</font>
+
+222
+00:28:15,193 --> 00:28:17,654
+<font color="#ffffff">Ma is just in the balcony.</font>
+
+223
+00:28:18,405 --> 00:28:20,407
+<font color="#ffffff">Azhaghu.</font>
+
+224
+00:28:20,407 --> 00:28:22,826
+<font color="#ffffff">TV time is over. Get up, go for dinner.</font>
+
+225
+00:28:22,826 --> 00:28:23,910
+<font color="#ffffff">I am not hungry.</font>
+
+226
+00:28:23,910 --> 00:28:26,871
+<font color="#ffffff">What do you mean, not hungry?
+You last ate breakfast.</font>
+
+227
+00:28:26,871 --> 00:28:28,373
+<font color="#ffffff">Didn't you go to Karate class too?</font>
+
+228
+00:28:28,373 --> 00:28:29,791
+<font color="#ffffff">I am not hungry!</font>
+
+229
+00:28:30,834 --> 00:28:32,836
+<font color="#ffffff">Did you eat something else in between?</font>
+
+230
+00:28:49,936 --> 00:28:51,938
+<font color="#ffffff">You sure can't make it tomorrow?</font>
+
+231
+00:28:52,564 --> 00:28:54,566
+<font color="#ffffff">What's the important meeting?</font>
+
+232
+00:28:55,900 --> 00:29:00,071
+<font color="#ffffff">Of course! I get it.
+When have you let down Mom?</font>
+
+233
+00:29:03,867 --> 00:29:08,997
+<font color="#ffffff">Okay Pa. Make sure to watch it tomorrow.
+I have shared all details with Ma.</font>
+
+234
+00:29:10,749 --> 00:29:11,708
+<font color="#ffffff">Had dinner?</font>
+
+235
+00:29:13,376 --> 00:29:17,380
+<font color="#ffffff">Yeah, we are about to. Dinner just got ready.</font>
+
+236
+00:29:20,467 --> 00:29:23,511
+<font color="#ffffff">Yeah, he is right here, you talk to him.</font>
+
+237
+00:29:29,058 --> 00:29:31,060
+<font color="#00fcff">Yeah Uncle.</font>
+
+238
+00:29:32,353 --> 00:29:33,521
+<font color="#00fcff">In about half hour.</font>
+
+239
+00:29:37,734 --> 00:29:39,736
+<font color="#00fcff">Okay uncle.</font>
+
+240
+00:29:44,782 --> 00:29:46,785
+<font color="#00fcff">I am not sure. Yeah she told me.</font>
+
+241
+00:29:47,994 --> 00:29:48,578
+<font color="#00fcff">Okay uncle.</font>
+
+242
+00:29:50,413 --> 00:29:50,997
+<font color="#00fcff">Okay uncle.</font>
+
+243
+00:30:02,926 --> 00:30:07,847
+<font color="#ffffff">Pa! The food is superb today, come soon.</font>
+
+244
+00:30:09,891 --> 00:30:12,185
+<font color="#00fcff">Yeah it's her uncle.</font>
+
+245
+00:30:13,102 --> 00:30:15,522
+<font color="#fefb00">Hey! Is it really that good?</font>
+
+246
+00:30:15,522 --> 00:30:17,524
+<font color="#ffffff">Double Super!</font>
+
+247
+00:30:17,816 --> 00:30:19,817
+<font color="#00fcff">Yeah we hand wash regularly, I guess that's safe.</font>
+
+248
+00:30:22,070 --> 00:30:23,488
+<font color="#00fcff">Oh in your neighborhood?</font>
+
+249
+00:30:24,072 --> 00:30:24,906
+<font color="#ffffff">Hey, come soon.</font>
+
+250
+00:30:25,031 --> 00:30:27,033
+<font color="#ffffff">It might get over before you join.</font>
+
+251
+00:30:28,618 --> 00:30:30,620
+<font color="#00fcff">Yeah they started dinner.</font>
+
+252
+00:30:30,954 --> 00:30:32,163
+<font color="#00fcff">They don't wait.</font>
+
+253
+00:30:33,164 --> 00:30:34,582
+<i><font color="#ffffff">♪ My Love ♪</i></font>
+
+254
+00:30:35,375 --> 00:30:36,793
+<i><font color="#ffffff">♪ My Soul ♪</i></font>
+
+255
+00:30:38,253 --> 00:30:39,671
+<i><font color="#ffffff">♪ My Life ♪</i></font>
+
+256
+00:30:39,963 --> 00:30:40,922
+<font color="#00fcff">Okay Uncle.</font>
+
+257
+00:30:42,215 --> 00:30:43,633
+<i><font color="#ffffff">♪ My Love ♪</i></font>
+
+258
+00:30:44,092 --> 00:30:46,177
+<i><font color="#ffffff">♪ My Soul ♪</i></font>
+
+259
+00:30:47,554 --> 00:30:49,889
+<i><font color="#ffffff">♪ My Life ♪</i></font>
+
+260
+00:30:50,723 --> 00:30:51,683
+<font color="#00fcff">Okay Uncle.</font>
+
+261
+00:30:52,559 --> 00:30:54,894
+<i><font color="#ffffff">♪ Life ♪</i></font>
+
+262
+00:30:57,981 --> 00:30:59,399
+<i><font color="#ffffff">♪ My Love ♪</i></font>
+
+263
+00:31:01,150 --> 00:31:03,236
+<i><font color="#ffffff">♪ My Soul ♪</i></font>
+
+264
+00:31:04,404 --> 00:31:06,155
+<i><font color="#ffffff">♪ My Life ♪</i></font>
+
+265
+00:31:08,074 --> 00:31:10,076
+<font color="#ffffff">How is everything?</font>
+
+266
+00:31:10,994 --> 00:31:16,207
+<font color="#ffffff">Rotis are superb ‘cause of my Midas touch.
+Check how soft they are.</font>
+
+267
+00:31:17,959 --> 00:31:19,961
+<font color="#ffffff">You know how many fans for this?</font>
+
+268
+00:31:22,297 --> 00:31:27,510
+<font color="#ffffff">Look at your mom, she just made the rotis,
+but boasts like she made a feast.</font>
+
+269
+00:31:27,510 --> 00:31:29,512
+<font color="#ffffff">- Food is fantastic.
+- Thanks Baby.</font>
+
+270
+00:31:30,013 --> 00:31:34,350
+<font color="#ffffff">But, who did the Rate Determining Step today?</font>
+
+271
+00:32:00,168 --> 00:32:01,544
+<font color="#ffffff">Here.</font>
+
+272
+00:32:03,588 --> 00:32:04,923
+<font color="#ffffff">Eat.</font>
+
+273
+00:32:42,001 --> 00:32:45,338
+<font color="#ffffff">Lift me for a sec, Pa!</font>
+
+274
+00:32:45,338 --> 00:32:51,427
+<font color="#ffffff">You are 6 years old, aren't you too old
+for this granny? Go get your stool.</font>
+
+275
+00:33:18,955 --> 00:33:23,626
+<font color="#ffffff">Ok enough. Got school tomorrow.
+You both go sleep. Go.</font>
+
+276
+00:33:26,838 --> 00:33:32,051
+<font color="#ffffff">I said enough. Bhoomi. Stop. Go.</font>
+
+277
+00:33:34,887 --> 00:33:37,765
+<font color="#ffffff">Come, come, let's go, let's go.</font>
+
+278
+00:33:44,731 --> 00:33:46,733
+<font color="#ffffff">Arasi check who is calling.</font>
+
+279
+00:33:46,733 --> 00:33:47,567
+<font color="#ffffff">Your Dad.</font>
+
+280
+00:33:48,776 --> 00:33:51,279
+<font color="#ffffff">Tell him I am doing dishes. I will call in 15 min.</font>
+
+281
+00:33:51,279 --> 00:33:52,739
+<font color="#ffffff">Grandpa, Grandpa THILLAI Grandpa.</font>
+
+282
+00:33:52,739 --> 00:33:55,283
+<font color="#ffffff">Thillai Grandpa, Grandpa Grandpa.</font>
+
+283
+00:33:58,745 --> 00:33:59,954
+<font color="#00fcff">Hello Grandpa.</font>
+
+284
+00:34:03,040 --> 00:34:05,042
+<font color="#00fcff">What aren't you visiting me?</font>
+
+285
+00:34:08,880 --> 00:34:10,089
+<font color="#00fcff">For Real?</font>
+
+286
+00:34:13,134 --> 00:34:15,136
+<font color="#00fcff">Rasagulla?</font>
+
+287
+00:34:17,346 --> 00:34:19,348
+<font color="#00fcff">Oh! Homemade?</font>
+
+288
+00:34:22,435 --> 00:34:25,730
+<font color="#00fcff">Dad hasn't made it even once.</font>
+
+289
+00:34:32,236 --> 00:34:33,279
+<font color="#00fcff">Really?</font>
+
+290
+00:34:36,699 --> 00:34:38,701
+<font color="#00fcff">Promise?</font>
+
+291
+00:34:40,661 --> 00:34:43,581
+<font color="#00fcff">Ok, what time tomorrow?</font>
+
+292
+00:34:47,668 --> 00:34:49,879
+<font color="#00fcff">Ok, I'll give it to Pa now.</font>
+
+293
+00:34:56,677 --> 00:34:59,806
+<font color="#ffffff">Can I call you back in 5 min?
+I am doing the dishes.</font>
+
+294
+00:35:05,186 --> 00:35:08,564
+<font color="#ffffff">No, it isn't late.
+This is the norm after lockdown.</font>
+
+295
+00:35:11,609 --> 00:35:17,114
+<font color="#ffffff">Will you be awake? I'll call you back. Ok Pa.</font>
+
+296
+00:35:30,837 --> 00:35:35,716
+<i><font color="#ffffff">♪ The best amongst all men ♪</i></font>
+
+297
+00:35:35,883 --> 00:35:41,013
+<i><font color="#ffffff">♪ The lord of all worlds ♪</i></font>
+
+298
+00:35:41,139 --> 00:35:47,061
+<i><font color="#ffffff">♪ The best among all men ♪</i></font>
+
+299
+00:35:47,228 --> 00:35:52,567
+<i><font color="#ffffff">♪ The lord of all worlds ♪</i></font>
+
+300
+00:35:52,817 --> 00:35:59,323
+<i><font color="#ffffff">♪ The god praised by this poet ♪</i></font>
+
+301
+00:35:59,407 --> 00:36:04,829
+<i><font color="#ffffff">♪ Yashoda played with ♪</i></font>
+
+302
+00:36:05,204 --> 00:36:11,711
+<i><font color="#ffffff">♪ The god praised by this poet ♪</i></font>
+
+303
+00:36:11,794 --> 00:36:17,216
+<i><font color="#ffffff">♪ Yashoda played with ♪</i></font>
+
+304
+00:36:17,300 --> 00:36:23,139
+<i><font color="#ffffff">♪ The saviour of the world ♪</i></font>
+
+305
+00:36:23,806 --> 00:36:30,146
+<i><font color="#ffffff">♪ Yashoda played with ♪</i></font>
+
+306
+00:36:30,813 --> 00:36:34,525
+<i><font color="#ffffff">♪ The saviour of the world ♪</i></font>
+
+307
+00:36:34,525 --> 00:36:41,324
+<font color="#ffffff">Ma, in today's karate class,
+the boy's leg was hurt, so…</font>
+
+308
+00:36:41,490 --> 00:36:45,745
+<font color="#ffffff">Karate master said it's not an equal fight and..</font>
+
+309
+00:36:45,745 --> 00:36:49,165
+<font color="#ffffff">Hey, don't start your tooth ache routine.</font>
+
+310
+00:36:49,206 --> 00:36:52,710
+<font color="#ffffff">Your dad will start dancing with fury.</font>
+
+311
+00:36:53,210 --> 00:36:56,547
+<font color="#ffffff">Ma, feels like my tooth hurts a bit.</font>
+
+312
+00:36:56,714 --> 00:37:01,219
+<font color="#ffffff">Don't say that, everything is fine. Sleep.
+You will be fine tomorrow.</font>
+
+313
+00:37:01,219 --> 00:37:04,055
+<font color="#ffffff">Pa wait, I will call you back. Just a moment Pa.</font>
+
+314
+00:37:04,764 --> 00:37:05,723
+<font color="#ffffff">What happened?</font>
+
+315
+00:37:05,806 --> 00:37:06,599
+<font color="#ffffff">Pa.</font>
+
+316
+00:37:07,683 --> 00:37:08,893
+<font color="#fefb00">What happened?</font>
+
+317
+00:37:08,893 --> 00:37:11,812
+<font color="#ffffff">Feels like my tooth hurts a bit.</font>
+
+318
+00:37:13,731 --> 00:37:16,776
+<font color="#ffffff">Open your mouth. Does it hurt a lot?</font>
+
+319
+00:37:17,235 --> 00:37:19,237
+<font color="#ffffff">No, she said she is hungry.</font>
+
+320
+00:37:20,571 --> 00:37:24,492
+<font color="#ffffff">- As you said, I didn't want to give
+- Come Bhoo, let's brush and...</font>
+
+321
+00:37:25,076 --> 00:37:28,371
+<font color="#ffffff">…take medicines. You'll be fine. Jump.</font>
+
+322
+00:37:36,963 --> 00:37:38,047
+<font color="#ffffff">Gargle.</font>
+
+323
+00:37:40,466 --> 00:37:41,300
+<font color="#ffffff">Enough.</font>
+
+324
+00:37:45,137 --> 00:37:45,805
+<font color="#ffffff">Ok?</font>
+
+325
+00:37:47,431 --> 00:37:49,433
+<font color="#ffffff">Good girl.</font>
+
+326
+00:37:52,937 --> 00:37:54,939
+<font color="#ffffff">Brush your cavity granny.</font>
+
+327
+00:37:55,564 --> 00:37:57,566
+<font color="#ffffff">Why are you leaving that?</font>
+
+328
+00:37:58,150 --> 00:37:58,943
+<font color="#ffffff">Upstroke.</font>
+
+329
+00:38:00,152 --> 00:38:01,153
+<font color="#ffffff">Downstroke.</font>
+
+330
+00:38:01,487 --> 00:38:02,363
+<font color="#ffffff">Sides.</font>
+
+331
+00:38:06,075 --> 00:38:07,159
+<font color="#ffffff">Inside.</font>
+
+332
+00:38:08,327 --> 00:38:09,870
+<font color="#ffffff">Enough. Enough.</font>
+
+333
+00:38:24,135 --> 00:38:25,678
+<font color="#ffffff">How is it? Still hurts?</font>
+
+334
+00:38:27,888 --> 00:38:29,056
+<font color="#ffffff">Are you okay?</font>
+
+335
+00:38:41,610 --> 00:38:43,612
+<font color="#ffffff">Is everything alright?</font>
+
+336
+00:38:46,032 --> 00:38:49,285
+<font color="#ffffff">If she was that hungry,
+can't you give her fruits?</font>
+
+337
+00:38:59,462 --> 00:39:05,801
+<font color="#ffffff">Hmm. You have kutcheri as well tomorrow.
+You sleep tight and rest.</font>
+
+338
+00:39:22,651 --> 00:39:27,531
+<i><font color="#ffffff">♪ The saviour of the world ♪</i></font>
+
+339
+00:39:27,948 --> 00:39:33,662
+<i><font color="#ffffff">♪ Thinking of Him as just her son ♪</i></font>
+
+340
+00:39:43,047 --> 00:39:47,676
+<i><font color="#ffffff">♪ The precious gem among the children ♪</i></font>
+
+341
+00:39:48,010 --> 00:39:52,181
+<i><font color="#ffffff">♪ Yashoda played with ♪</i></font>
+
+342
+00:40:42,231 --> 00:40:43,691
+<font color="#ffffff">Good Morning.</font>
+
+343
+00:40:43,691 --> 00:40:45,693
+<font color="#ffffff">Good Morning.</font>
+
+344
+00:40:46,318 --> 00:40:47,570
+<font color="#ffffff">Grandpa Grandma Jolly Jolly.</font>
+
+345
+00:40:47,570 --> 00:40:49,572
+<font color="#fefb00">Wear your dress and run.</font>
+
+346
+00:40:51,740 --> 00:40:54,994
+<font color="#ffffff">Grandpa, Grandma, Grandpa, Grandma.</font>
+
+347
+00:40:55,119 --> 00:40:57,121
+<font color="#fefb00">Wear your dress and run.</font>
+
+348
+00:40:57,538 --> 00:40:58,789
+<font color="#ffffff">Grandpa.</font>
+
+349
+00:40:58,998 --> 00:41:01,000
+<font color="#ffffff">Grandma.</font>
+
+350
+00:41:01,792 --> 00:41:03,878
+<font color="#ffffff">Pa, when will </font><font color="#00fcff">Grandpa Grandma come?</font>
+
+351
+00:41:04,336 --> 00:41:06,755
+<font color="#00fcff">They'll come </font><font color="#ffffff">soon.</font>
+
+352
+00:41:07,173 --> 00:41:12,720
+<font color="#ffffff">- Smrithi ma, drink the milk, please.
+- No!!!</font>
+
+353
+00:41:12,720 --> 00:41:18,058
+<font color="#ffffff">Bhoomi, It's late for school.
+Go place the uniform on the iron table. Go.</font>
+
+354
+00:41:18,058 --> 00:41:21,061
+<font color="#ffffff">Don't you have sense? Watering wild weeds.</font>
+
+355
+00:41:21,061 --> 00:41:25,983
+<font color="#ffffff">Look the walls are cracking,
+should I raise a complaint?</font>
+
+356
+00:41:42,124 --> 00:41:44,835
+<font color="#ffffff">Hey what? Go soon.</font>
+
+357
+00:41:45,002 --> 00:41:46,420
+<font color="#ffffff">Pa today is men's day.</font>
+
+358
+00:41:47,129 --> 00:41:49,882
+<font color="#ffffff">So? Have you made gifts for me?</font>
+
+359
+00:41:50,049 --> 00:41:54,053
+<font color="#ffffff">No, </font><font color="#00fcff">they asked </font><font color="#ffffff">us to dress up like famous boys.</font>
+
+360
+00:41:54,053 --> 00:41:57,681
+<font color="#ffffff">- Please ma, drink some more
+- Enough!!</font>
+
+361
+00:41:59,934 --> 00:42:04,480
+<font color="#ffffff">You are saying this now!
+Why didn't you wait till tomorrow evening?</font>
+
+362
+00:42:04,480 --> 00:42:08,275
+<font color="#ffffff">I am saying it before putting on the uniform, no?</font>
+
+363
+00:42:09,735 --> 00:42:11,737
+<font color="#fefb00">Now where do I go for costumes and dresses?</font>
+
+364
+00:42:12,196 --> 00:42:15,491
+<font color="#ffffff">That too during lockdown.
+Your school has no sense.</font>
+
+365
+00:42:15,616 --> 00:42:19,954
+<font color="#ffffff">Yeah Pa, same thing. Senseless school.</font>
+
+366
+00:42:19,995 --> 00:42:22,206
+<font color="#ffffff">No Bhoomi, don't talk like that.</font>
+
+367
+00:42:22,414 --> 00:42:26,335
+<font color="#ffffff">You said, I repeated, now you are scolding me?</font>
+
+368
+00:42:26,710 --> 00:42:27,836
+<font color="#ffffff">Chatterbox.</font>
+
+369
+00:42:32,716 --> 00:42:33,801
+<font color="#ffffff">Grandpa.</font>
+
+370
+00:42:33,926 --> 00:42:37,471
+<font color="#ffffff">- Have we reached?
+</font><font color="#00fcff">- Yeah ma'am, this is the location.</font>
+
+371
+00:42:38,764 --> 00:42:40,766
+<font color="#ffffff">Grandpa.</font>
+
+372
+00:42:49,316 --> 00:42:51,318
+<font color="#00fcff">You pay and join.</font>
+
+373
+00:42:51,735 --> 00:42:54,321
+<font color="#ffffff">Bhoomi dear, I am coming soon.</font>
+
+374
+00:42:54,321 --> 00:42:56,323
+<font color="#00fcff">Grandma will join</font><font color="#ffffff"> soon.</font>
+
+375
+00:42:59,118 --> 00:43:01,120
+<font color="#00fcff">Mohana Grandma.</font>
+
+376
+00:43:02,037 --> 00:43:04,039
+<font color="#ffffff">Bhoomi dear.</font>
+
+377
+00:43:11,672 --> 00:43:13,674
+<font color="#ffffff">Ma, wakeup Ma wakeup.</font>
+
+378
+00:43:13,674 --> 00:43:16,302
+<font color="#00fcff">Grandpa and Grandma are </font><font color="#ffffff">here. Wake Up!</font>
+
+379
+00:43:16,760 --> 00:43:18,345
+<font color="#ffffff">Come.</font>
+
+380
+00:43:21,307 --> 00:43:23,559
+<font color="#ffffff">Go, go, go go now.</font>
+
+381
+00:43:23,559 --> 00:43:25,102
+<font color="#ffffff">My mom's very bad girl.</font>
+
+382
+00:43:25,185 --> 00:43:27,187
+<font color="#ffffff">You are also a bad girl.</font>
+
+383
+00:44:16,487 --> 00:44:17,738
+<font color="#ffffff">What happened?</font>
+
+384
+00:44:17,738 --> 00:44:23,160
+<font color="#00fcff">Lift isn't working.
+We have to climb up the stairs.</font>
+
+385
+00:45:17,965 --> 00:45:21,510
+<font color="#00fcff">Grandma is coming, Grandpa is coming.</font>
+
+386
+00:45:22,803 --> 00:45:31,103
+<font color="#ffffff">- Hey Bhoomi baby dear, How </font><font color="#00fcff">are you?</font><font color="#ffffff">
+- Bhoomi baby.</font>
+
+387
+00:45:33,230 --> 00:45:39,528
+<font color="#ffffff">- Got ready to meet Grandpa?
+</font><font color="#00fcff">- Pa welcome, come. Ma welcome.</font>
+
+388
+00:45:48,162 --> 00:45:50,789
+<font color="#00fcff">Welcome Aunty, welcome uncle.</font>
+
+389
+00:45:51,039 --> 00:45:53,041
+<font color="#00fcff">Hi daughter-in-law, are you fine?</font>
+
+390
+00:45:55,586 --> 00:45:57,588
+<font color="#00fcff">Are you fine?</font>
+
+391
+00:46:12,311 --> 00:46:14,313
+<font color="#00fcff">Come wash your hands first.</font>
+
+392
+00:46:20,319 --> 00:46:22,696
+<font color="#ffffff">Arasi. Keep the bag in the kitchen.</font>
+
+393
+00:46:24,323 --> 00:46:26,617
+<font color="#ffffff">Bhoomi, it's late already, go change.</font>
+
+394
+00:46:27,409 --> 00:46:29,411
+<font color="#00fcff">Pa please, handwash.</font>
+
+395
+00:46:43,300 --> 00:46:48,013
+<font color="#ffffff">Pa can we bunk school today?
+</font><font color="#00fcff">Grandpa Grandma are</font><font color="#ffffff"> here.</font>
+
+396
+00:46:48,013 --> 00:46:50,849
+<font color="#ffffff">Bhoomi, don't be adamant.</font>
+
+397
+00:46:51,099 --> 00:46:53,393
+<font color="#ffffff">Come, change to uniform, come.</font>
+
+398
+00:46:53,393 --> 00:46:55,395
+<font color="#ffffff">There is no uniform today.</font>
+
+399
+00:47:06,657 --> 00:47:08,158
+<font color="#ffffff">Go ask your Grandpa.</font>
+
+400
+00:47:08,367 --> 00:47:12,329
+<font color="#ffffff">She needs some help, you take care now.</font>
+
+401
+00:47:17,251 --> 00:47:20,671
+<font color="#ffffff">Pa, Check this out.</font>
+
+402
+00:47:20,712 --> 00:47:22,339
+<font color="#ffffff">Keep it, I'll figure.</font>
+
+403
+00:47:45,946 --> 00:47:46,572
+<font color="#ffffff">Hey.</font>
+
+404
+00:47:47,698 --> 00:47:49,700
+<font color="#ffffff">Didn't you boil milk yet?</font>
+
+405
+00:47:50,200 --> 00:47:52,202
+<font color="#ffffff">Wait, a couple of minutes.</font>
+
+406
+00:47:52,452 --> 00:47:54,871
+<font color="#fefb00">Faster, I have to go to the laptop store.</font>
+
+407
+00:47:55,539 --> 00:47:59,209
+<font color="#ffffff">Okay. Wait. 2 minutes.</font>
+
+408
+00:48:17,603 --> 00:48:20,689
+<font color="#ffffff">Ma. Don't you laugh Ma!</font>
+
+409
+00:48:21,023 --> 00:48:22,316
+<font color="#00fcff">Is this not good?</font>
+
+410
+00:48:22,357 --> 00:48:25,902
+<font color="#00fcff">Oh, No uncle. Seeing her in a boy's costume...</font>
+
+411
+00:48:25,902 --> 00:48:27,905
+<font color="#00fcff">..I can't control my laughter.</font>
+
+412
+00:48:29,156 --> 00:48:31,158
+<font color="#ffffff">Recite it to Mom.</font>
+
+413
+00:48:32,242 --> 00:48:36,413
+<font color="#fefb00">Look. In a boy's costume, at once you feel shy.</font>
+
+414
+00:48:43,629 --> 00:48:47,382
+<font color="#00fcff">Wait wait. Have to put on facial hair.
+Just a minute.</font>
+
+415
+00:48:54,222 --> 00:48:55,474
+<font color="#ffffff">Look here.</font>
+
+416
+00:48:56,725 --> 00:49:01,647
+<font color="#ffffff">Only now you look like Thiruvalluvar.
+The beauty is in the facial hair!</font>
+
+417
+00:49:01,730 --> 00:49:06,693
+<font color="#ffffff">This is why I asked to bunk school.
+Nobody listened.</font>
+
+418
+00:49:07,694 --> 00:49:13,283
+<font color="#ffffff">How coy. Head all bowed down.
+First prize is definitely yours.</font>
+
+419
+00:49:13,533 --> 00:49:19,915
+<font color="#ffffff">Grandma, this isn't a competition.
+Just fancy dress day. That's it.</font>
+
+420
+00:49:19,915 --> 00:49:23,919
+<font color="#ffffff">Isn't this a competition?
+They had to spend money for the prize.</font>
+
+421
+00:49:23,919 --> 00:49:27,255
+<font color="#ffffff">That's why they backed out. Stupid school.</font>
+
+422
+00:49:27,297 --> 00:49:29,174
+<font color="#ffffff">Yeah stupid school.</font>
+
+423
+00:49:29,841 --> 00:49:30,967
+<font color="#ffffff">Don't talk like that.</font>
+
+424
+00:49:31,051 --> 00:49:35,514
+<font color="#ffffff">Stupid school, stupid school, senseless stupid school </font>
+
+425
+00:49:41,478 --> 00:49:43,480
+<font color="#ffffff">Arasi.</font>
+
+426
+00:49:47,859 --> 00:49:49,361
+<font color="#00fcff">Mrs.</font>
+
+427
+00:49:49,528 --> 00:49:51,530
+<font color="#ffffff">Milk is ready.</font>
+
+428
+00:50:04,292 --> 00:50:06,294
+<font color="#ffffff">Pass the strainer.</font>
+
+429
+00:50:06,545 --> 00:50:09,631
+<font color="#ffffff">Why are you laughing? Her costume?</font>
+
+430
+00:50:09,756 --> 00:50:11,758
+<font color="#ffffff">Come see for yourself.</font>
+
+431
+00:51:05,187 --> 00:51:06,730
+<font color="#00fcff">Thank you.</font>
+
+432
+00:51:15,113 --> 00:51:21,119
+<font color="#00fcff">Sorry. That day, after a very long time,
+had few drinks.</font>
+
+433
+00:51:23,371 --> 00:51:30,003
+<font color="#00fcff">I understand Aunty,
+'Respect doesn't come, free of cost'.</font>
+
+434
+00:51:30,504 --> 00:51:35,717
+<font color="#00fcff">It's okay. Don't worry.
+You weren't the only one to bad-mouth.</font>
+
+435
+00:51:39,221 --> 00:51:42,057
+<font color="#00fcff">But, Now I don't think so.</font>
+
+436
+00:51:42,224 --> 00:51:44,226
+<font color="#00fcff">But, Then?</font>
+
+437
+00:51:47,729 --> 00:51:50,232
+<font color="#00fcff">Will you be fine after this drinks?</font>
+
+438
+00:52:01,076 --> 00:52:03,078
+<font color="#00fcff">Did you make the coffee?</font>
+
+439
+00:52:03,411 --> 00:52:06,164
+<font color="#00fcff">Is coffee making that big a deal?</font>
+
+440
+00:52:09,417 --> 00:52:14,172
+<font color="#00fcff">Is the sugar right?
+I reduced it because of your diabetes.</font>
+
+441
+00:52:16,758 --> 00:52:20,512
+<font color="#00fcff">How blessed are we to have
+a daughter-in-law like her.</font>
+
+442
+00:53:03,263 --> 00:53:05,265
+<font color="#ffffff">Grandpa enough.</font>
+
+443
+00:53:06,057 --> 00:53:10,145
+<font color="#ffffff">What did you eat? What do you mean enough?
+Eat some more.</font>
+
+444
+00:53:10,145 --> 00:53:13,732
+<font color="#ffffff">No. Tummy is full. Enough.</font>
+
+445
+00:53:13,732 --> 00:53:17,068
+<font color="#00fcff">Uncle. Leave it to her. </font><font color="#ffffff">She doesn't listen.</font>
+
+446
+00:53:40,967 --> 00:53:45,931
+<font color="#00fcff">Give me the plate. Just wash your hands.
+Give me. Just wash your hands.</font>
+
+447
+00:53:51,186 --> 00:53:52,145
+<font color="#00fcff">Towel !?</font>
+
+448
+00:53:52,145 --> 00:53:54,147
+<font color="#00fcff">No worries uncle. I will figure.</font>
+
+449
+00:54:26,346 --> 00:54:28,348
+<i><font color="#ffffff">Good Morning students.</i></font>
+
+450
+00:54:28,640 --> 00:54:30,642
+<font color="#ffffff">Good Morning sir.</font>
+
+451
+00:54:31,351 --> 00:54:34,604
+<i><font color="#ffffff">Let's start the attendance. Roll number 1.</i></font>
+
+452
+00:54:34,604 --> 00:54:36,898
+<i><font color="#ffffff">Aarthi Lavanya present sir.</i></font>
+
+453
+00:54:36,898 --> 00:54:38,191
+<i><font color="#ffffff">Roll number 2.</i></font>
+
+454
+00:54:38,191 --> 00:54:40,527
+<i><font color="#ffffff">Azad Fatima present sir.</i></font>
+
+455
+00:54:40,610 --> 00:54:41,611
+<i><font color="#ffffff">Roll number 3.</i></font>
+
+456
+00:54:41,611 --> 00:54:44,698
+<i><font color="#ffffff">- Benjamin present sir.
+- What's your full name?</i></font>
+
+457
+00:54:45,198 --> 00:54:47,867
+<i><font color="#ffffff">Benjamin Rachel present sir.</i></font>
+
+458
+00:54:47,867 --> 00:54:49,369
+<i><font color="#ffffff">Roll number 4.</i></font>
+
+459
+00:54:49,369 --> 00:54:51,997
+<font color="#ffffff">Go open the door.</font>
+
+460
+00:54:51,997 --> 00:54:53,999
+<i><font color="#ffffff">Roll number 4.</i></font>
+
+461
+00:54:54,582 --> 00:54:56,584
+<font color="#ffffff">Bhoomi, present sir.</font>
+
+462
+00:54:57,210 --> 00:54:58,753
+<i><font color="#ffffff">full name?</i></font>
+
+463
+00:54:59,212 --> 00:55:01,423
+<font color="#ffffff">Bhoomi Arasi, present sir.</font>
+
+464
+00:55:01,423 --> 00:55:02,465
+<i><font color="#ffffff">Roll number 5.</i></font>
+
+465
+00:55:02,882 --> 00:55:05,427
+<i><font color="#ffffff">- Chandana Kalpana present sir.
+- Roll number 6.</i></font>
+
+466
+00:55:05,593 --> 00:55:08,430
+<i><font color="#ffffff">- Eva Sophie present sir.
+- Roll number 7.</i></font>
+
+467
+00:55:11,141 --> 00:55:17,814
+<font color="#ffffff">Azhaghu… Azhaghu!
+Check what's wrong with this, Please.</font>
+
+468
+00:55:19,149 --> 00:55:23,153
+<font color="#ffffff">I checked it already.
+Display is the only problem.</font>
+
+469
+00:55:23,236 --> 00:55:27,782
+<font color="#ffffff">Webcam is tested and working.
+Connect to the monitor and use it.</font>
+
+470
+00:55:27,949 --> 00:55:29,951
+<font color="#00fcff">Use it.</font>
+
+471
+00:55:32,370 --> 00:55:34,664
+<font color="#ffffff">What kinda computer engineer are you?</font>
+
+472
+00:55:34,789 --> 00:55:36,791
+<font color="#ffffff">Don't know to repair anything.</font>
+
+473
+00:55:39,044 --> 00:55:41,046
+<font color="#ffffff">Looks like...</font>
+
+474
+00:55:42,756 --> 00:55:47,302
+<font color="#ffffff">Fourth interview is also a goner.</font>
+
+475
+00:55:51,681 --> 00:55:57,687
+<font color="#ffffff">Because you sing,
+is anyone calling you to repair mics?</font>
+
+476
+00:55:58,104 --> 00:56:02,108
+<font color="#ffffff">Madame has concerts queuing up.
+Now she has come to retort about me.</font>
+
+477
+00:56:02,108 --> 00:56:05,111
+<font color="#ffffff">What did you say? What did you just say?</font>
+
+478
+00:56:05,111 --> 00:56:08,907
+<font color="#ffffff">You heard it. Understood it. Stop it.</font>
+
+479
+00:56:11,910 --> 00:56:14,412
+<font color="#ffffff">Class is starting, everyone quiet.</font>
+
+480
+00:56:14,746 --> 00:56:15,663
+<font color="#ffffff">Sorry.</font>
+
+481
+00:57:36,244 --> 00:57:38,329
+<font color="#ffffff">What is Thiruvalluvar's full name?</font>
+
+482
+00:57:39,664 --> 00:57:41,666
+<font color="#ffffff">Pa, say soon.</font>
+
+483
+00:57:43,668 --> 00:57:47,797
+<font color="#ffffff">My turn is coming. This </font><font color="#00fcff">'full name' sir
+will keep questioning</font><font color="#ffffff"> me.</font>
+
+484
+00:57:48,590 --> 00:57:50,592
+<font color="#ffffff">Thiruvalluvar's full name?</font>
+
+485
+00:57:52,427 --> 00:57:53,887
+<font color="#ffffff">Ma, thanks.</font>
+
+486
+00:57:57,390 --> 00:57:59,392
+<font color="#ffffff">Thiruvalluvar full name...!?</font>
+
+487
+00:57:59,392 --> 00:58:03,354
+<font color="#00fcff">Grandma, say it louder. This is in mute. </font>
+
+488
+00:58:03,354 --> 00:58:05,815
+<font color="#ffffff">Whole house was loud until now.</font>
+
+489
+00:58:07,233 --> 00:58:09,235
+<font color="#ffffff">Thiruvalluvar full name.</font>
+
+490
+00:58:10,153 --> 00:58:12,155
+<font color="#fefb00">Ptch, I don't know.</font>
+
+491
+00:58:13,740 --> 00:58:15,742
+<font color="#00fcff">It's okay. No worries, leave it.</font>
+
+492
+00:58:15,742 --> 00:58:19,454
+<font color="#00fcff">Pa, Grandpa. At least you tell me.</font>
+
+493
+00:58:20,205 --> 00:58:22,665
+<font color="#ffffff">Bhoo, Thiruvalluvar doesn't have a last name </font>
+
+494
+00:58:26,002 --> 00:58:27,587
+<font color="#ffffff">Ask Alex.</font>
+
+495
+00:58:28,213 --> 00:58:30,673
+<font color="#ffffff">Ok, I will. Now listen to the class.</font>
+
+496
+00:58:30,673 --> 00:58:33,384
+<font color="#ffffff">Alex, What is Thiruvalluvar full name?</font>
+
+497
+00:58:34,052 --> 00:58:36,971
+<font color="#ffffff">I am sorry. I am not sure
+I can answer that question.</font>
+
+498
+00:58:37,972 --> 00:58:39,682
+<font color="#ffffff">It's okay. Shut up Alex!</font>
+
+499
+00:58:39,849 --> 00:58:41,851
+<font color="#ffffff">Bhoo, I said, Listen.</font>
+
+500
+00:58:45,188 --> 00:58:48,399
+<font color="#fefb00">Hey. Are you wearing
+this shirt for the interview?</font>
+
+501
+00:58:50,026 --> 00:58:51,444
+<font color="#ffffff">Yeah. So?</font>
+
+502
+00:58:52,779 --> 00:58:54,113
+<font color="#ffffff">Why are you angry now?</font>
+
+503
+00:58:55,031 --> 00:58:57,033
+<font color="#ffffff">When have you ever listened to me?</font>
+
+504
+00:58:57,158 --> 00:59:00,161
+<font color="#ffffff">Pa. Don't you start now.</font>
+
+505
+00:59:00,662 --> 00:59:02,664
+<font color="#ffffff">Is this how you act with </font><font color="#00fcff">daughter-in-law</font><font color="#ffffff"> too?</font>
+
+506
+00:59:03,081 --> 00:59:05,083
+<font color="#ffffff">Who's advice do even listen to?</font>
+
+507
+00:59:05,583 --> 00:59:08,419
+<font color="#ffffff">Why do I need to listen and follow </font><font color="#00fcff">her?</font>
+
+508
+00:59:12,840 --> 00:59:17,095
+<font color="#ffffff">Blame it on </font><font color="#00fcff">your mom.
+She has </font><font color="#ffffff">pampered and spoilt you.</font>
+
+509
+00:59:19,556 --> 00:59:23,768
+<font color="#ffffff">Ma. How were you so progressive,
+even back then?</font>
+
+510
+00:59:23,768 --> 00:59:26,437
+<font color="#ffffff">Letting dad keep his maiden name.
+Grandma's name.</font>
+
+511
+00:59:26,437 --> 00:59:28,439
+<font color="#ffffff">But you have pampered and spoilt him.</font>
+
+512
+00:59:39,617 --> 00:59:43,663
+<font color="#00fcff">Grandma. Full name?</font>
+
+513
+00:59:44,872 --> 00:59:46,874
+<font color="#00fcff">Thiruvalluvar is his full name. That's it.</font>
+
+514
+00:59:49,627 --> 00:59:52,547
+<font color="#00fcff">Why? Didn't he have a mother?</font>
+
+515
+00:59:52,755 --> 00:59:53,965
+<font color="#00fcff">His Mom!?</font>
+
+516
+00:59:53,965 --> 00:59:58,052
+<font color="#ffffff">- We don't know Thiruvalluvar's mom, Bhoo..
+- Then </font><font color="#00fcff">his dad</font><font color="#ffffff">?</font>
+
+517
+00:59:59,053 --> 01:00:02,098
+<font color="#ffffff">They won't keep dad's name. Not even now...</font>
+
+518
+01:00:03,683 --> 01:00:06,060
+<font color="#ffffff">...Thiruvalluvar was 2000 years ago.</font>
+
+519
+01:00:08,187 --> 01:00:10,189
+<font color="#ffffff">How then?</font>
+
+520
+01:00:10,982 --> 01:00:17,155
+<font color="#ffffff">In my karate class,
+isn't Nathan Vinodhan named after his dad?</font>
+
+521
+01:00:17,405 --> 01:00:19,949
+<font color="#ffffff">He doesn't have his mom, right? That's why.</font>
+
+522
+01:00:19,949 --> 01:00:24,412
+<font color="#ffffff">Oh, do we name after dad,
+only when there's no mom?</font>
+
+523
+01:00:24,412 --> 01:00:26,331
+<font color="#ffffff">We don't know Thiruvalluvar's dad and mom.</font>
+
+524
+01:00:26,331 --> 01:00:27,665
+<font color="#ffffff">There's no full name.</font>
+
+525
+01:00:27,665 --> 01:00:29,250
+<font color="#ffffff">Your </font><font color="#00fcff">sir won't ask.</font>
+
+526
+01:00:29,250 --> 01:00:31,252
+<font color="#ffffff">Call me if </font><font color="#00fcff">he does.</font>
+
+527
+01:00:40,887 --> 01:00:42,263
+<font color="#ffffff">I am Thiruvalluvar </font>
+
+528
+01:00:42,263 --> 01:00:44,265
+<font color="#ffffff">I am a Tamil poet.</font>
+
+529
+01:00:44,265 --> 01:00:47,101
+<font color="#ffffff">Who lived 2000 years ago.</font>
+
+530
+01:00:47,977 --> 01:00:50,772
+<font color="#ffffff">My poetry is famous all over the world.</font>
+
+531
+01:00:51,230 --> 01:00:54,484
+<font color="#ffffff">Now I am going to sing songs written by me.</font>
+
+532
+01:00:54,776 --> 01:00:57,195
+<font color="#ffffff">Isn't she acting exactly like </font><font color="#00fcff">Daughter-in-law? </font>
+
+533
+01:00:57,570 --> 01:00:59,655
+<font color="#ffffff">After all, she is a tigress cub!</font>
+
+534
+01:00:59,989 --> 01:01:11,084
+<i><font color="#ffffff">♪ Who to his wife submits, his strange, unmanly mood
+Will daily bring him shame among the good ♪</i></font>
+
+535
+01:01:11,334 --> 01:01:23,012
+<i><font color="#ffffff">♪ No glory crowns e'en manly actions wrought
+By him who dreads his wife, nor gives the other world a thought ♪</i></font>
+
+536
+01:01:23,304 --> 01:01:35,817
+<i><font color="#ffffff">♪ Who quakes before his wife will ever tremble too,
+Good deeds to men of good deserts to do ♪</i></font>
+
+537
+01:03:06,866 --> 01:03:07,742
+<font color="#ffffff">Ma.</font>
+
+538
+01:03:08,451 --> 01:03:09,702
+<font color="#ffffff">Don't Shout.</font>
+
+539
+01:03:14,165 --> 01:03:14,540
+<font color="#ffffff">Azhaghu.</font>
+
+540
+01:03:16,167 --> 01:03:16,709
+<font color="#ffffff">Azhaghu.</font>
+
+541
+01:03:17,835 --> 01:03:18,711
+<font color="#00fcff">Welcome.</font>
+
+542
+01:03:20,671 --> 01:03:22,798
+<font color="#00fcff">I am making your favourite Biryani.</font>
+
+543
+01:03:22,798 --> 01:03:24,800
+<font color="#00fcff">Oh wow. You are amazing uncle.</font>
+
+544
+01:03:27,512 --> 01:03:28,846
+<font color="#00fcff">Need something?</font>
+
+545
+01:03:28,846 --> 01:03:29,972
+<font color="#00fcff">Sides?</font>
+
+546
+01:03:30,932 --> 01:03:32,558
+<font color="#00fcff">Eh! I am making Kuruma.</font>
+
+547
+01:03:32,558 --> 01:03:33,226
+<font color="#00fcff">Ok.</font>
+
+548
+01:03:36,896 --> 01:03:38,898
+<font color="#ffffff">Come to room, wanna talk.</font>
+
+549
+01:03:40,983 --> 01:03:41,859
+<font color="#ffffff">I am busy.</font>
+
+550
+01:03:42,151 --> 01:03:43,236
+<font color="#ffffff">Can't you see?</font>
+
+551
+01:03:48,783 --> 01:03:51,994
+<font color="#00fcff">No please. It's washed already.</font>
+
+552
+01:03:54,747 --> 01:03:59,085
+<font color="#ffffff">Please. Just 5 min.</font>
+
+553
+01:03:59,794 --> 01:04:02,880
+<font color="#ffffff">You go lad, I'll take care of this.</font>
+
+554
+01:04:27,405 --> 01:04:31,784
+<font color="#fefb00">Why won't you go? Too much arrogance.</font>
+
+555
+01:04:32,118 --> 01:04:39,500
+<font color="#ffffff">Can you be calm? Did you promised your
+forefathers that I will be at her beck and call?</font>
+
+556
+01:05:19,707 --> 01:05:20,708
+<i><font color="#fefb00">What?</i></font>
+
+557
+01:05:22,918 --> 01:05:24,086
+<i><font color="#ffffff">What?</i></font>
+
+558
+01:05:24,086 --> 01:05:27,506
+<i><font color="#ffffff">- Didn't you call?
+- Don't you know why?</i></font>
+
+559
+01:05:28,507 --> 01:05:30,176
+<i><font color="#ffffff">Don't you know why?</i></font>
+
+560
+01:05:30,509 --> 01:05:32,511
+<font color="#ffffff">Hush No sounds.</font>
+
+561
+01:05:32,511 --> 01:05:33,846
+<i><font color="#ffffff">Bhoomi.</i></font>
+
+562
+01:05:37,016 --> 01:05:39,018
+<i><font color="#ffffff">Bhoomi, where are you?</i></font>
+
+563
+01:05:41,437 --> 01:05:43,439
+<font color="#ffffff">Went for water sir, sorry sir!</font>
+
+564
+01:06:14,303 --> 01:06:18,182
+<font color="#ffffff">Both… not so good, please change.</font>
+
+565
+01:06:24,021 --> 01:06:25,356
+<font color="#ffffff">This?</font>
+
+566
+01:06:28,234 --> 01:06:34,865
+<font color="#ffffff">Are you going to concert, or to dance folk?
+Please. No.</font>
+
+567
+01:06:37,284 --> 01:06:38,911
+<font color="#ffffff">This?</font>
+
+568
+01:06:44,333 --> 01:06:45,626
+<font color="#ffffff">Arasi.</font>
+
+569
+01:06:46,168 --> 01:06:47,795
+<font color="#ffffff">You look fat in this.</font>
+
+570
+01:06:48,254 --> 01:06:49,130
+<font color="#fefb00">Buzz off.</font>
+
+571
+01:06:49,463 --> 01:06:50,297
+<font color="#ffffff">Nutcase </font>
+
+572
+01:06:55,094 --> 01:06:56,012
+<font color="#ffffff">Here, Look.</font>
+
+573
+01:06:58,681 --> 01:07:00,683
+<font color="#ffffff">Hey, This is okay.</font>
+
+574
+01:07:02,810 --> 01:07:03,978
+<font color="#ffffff">Yeah.</font>
+
+575
+01:07:05,146 --> 01:07:07,148
+<font color="#ffffff">Come sit here.</font>
+
+576
+01:07:09,525 --> 01:07:11,527
+<font color="#ffffff">Just okay? Is it?</font>
+
+577
+01:07:18,075 --> 01:07:23,205
+<font color="#ffffff">It is perfect for this setup.
+Trust me. Go with it.</font>
+
+578
+01:07:24,915 --> 01:07:26,917
+<font color="#ffffff">Hey. Where are you going Azhaghu?</font>
+
+579
+01:07:27,084 --> 01:07:30,171
+<font color="#ffffff">Hmm. Going to Himalayas to mediate,
+wanna join?</font>
+
+580
+01:07:30,629 --> 01:07:32,882
+<font color="#ffffff">Go, but setup the mic, and then go.</font>
+
+581
+01:07:33,424 --> 01:07:37,887
+<font color="#ffffff">Hey. What were you even setting up all this while?
+Without the mic?</font>
+
+582
+01:07:37,970 --> 01:07:40,848
+<font color="#ffffff">I don't know how to set it up without the display.</font>
+
+583
+01:07:41,682 --> 01:07:42,892
+<font color="#ffffff">Help me.</font>
+
+584
+01:07:51,901 --> 01:07:56,447
+<font color="#ffffff">All this nice person pretence,
+the Sorry, Drama, was all for this?</font>
+
+585
+01:07:59,492 --> 01:08:03,245
+<font color="#ffffff">Didn't you tell me,
+'There is a way, I will help'.</font>
+
+586
+01:08:03,913 --> 01:08:07,291
+<font color="#ffffff">Help me. Please…….</font>
+
+587
+01:08:08,793 --> 01:08:12,630
+<font color="#ffffff">Why? You realise my significance only now?</font>
+
+588
+01:08:12,630 --> 01:08:14,590
+<font color="#ffffff">When have I ignored your significance?</font>
+
+589
+01:08:38,239 --> 01:08:39,782
+<font color="#ffffff">Ta Da.</font>
+
+590
+01:08:40,115 --> 01:08:43,911
+<font color="#fefb00">How did you? This quick?
+That's why Azhaghu is awesome.</font>
+
+591
+01:08:44,078 --> 01:08:46,080
+<font color="#ffffff">Can we start logging in?</font>
+
+592
+01:08:47,706 --> 01:08:49,667
+<font color="#ffffff">Okay, everything is set.</font>
+
+593
+01:08:49,667 --> 01:08:52,545
+<font color="#ffffff">One minor thing, Laptop should be plugged in..</font>
+
+594
+01:08:52,545 --> 01:08:56,549
+<font color="#ffffff">..else display might not work, take care.</font>
+
+595
+01:08:59,802 --> 01:09:02,179
+<font color="#ffffff">Hey, Don't worry, Power won't go.</font>
+
+596
+01:09:02,847 --> 01:09:05,599
+<font color="#ffffff">Else, there is still power inverter.</font>
+
+597
+01:09:06,475 --> 01:09:08,477
+<font color="#ffffff">But this room isn't connected to it.</font>
+
+598
+01:09:10,604 --> 01:09:15,192
+<font color="#ffffff">Arasi, it's not a problem.
+Even if it fails, it's just the display.</font>
+
+599
+01:09:15,192 --> 01:09:18,779
+<font color="#ffffff">We'll setup everything before Kutcheri starts.
+It will all run smoothly. </font>
+
+600
+01:09:19,613 --> 01:09:21,615
+<font color="#ffffff">Alright?</font>
+
+601
+01:09:26,287 --> 01:09:29,123
+<font color="#ffffff">Hey, Look, Why are you so tensed?</font>
+
+602
+01:09:29,248 --> 01:09:31,667
+<font color="#ffffff">Everything will work out fine, chill.</font>
+
+603
+01:09:32,751 --> 01:09:35,296
+<font color="#ffffff">Azhaghu, I am going to sing after a longtime.</font>
+
+604
+01:09:35,296 --> 01:09:38,549
+<font color="#ffffff">That too, in an online platform, Live! </font>
+
+605
+01:09:38,549 --> 01:09:43,179
+<font color="#ffffff">I am very tensed that it should all work,
+Do you get it?</font>
+
+606
+01:09:44,096 --> 01:09:48,017
+<font color="#ffffff">Can we set a backup with
+Bhoomi's tab? I'll do.</font>
+
+607
+01:09:56,275 --> 01:10:00,613
+<font color="#ffffff">Look. Isn't everyone tuning in,
+Just to hear you sing?</font>
+
+608
+01:10:00,738 --> 01:10:02,573
+<font color="#ffffff">Why are getting tensed for that?</font>
+
+609
+01:10:03,741 --> 01:10:06,535
+<font color="#ffffff">Sing confidently, like always.</font>
+
+610
+01:10:11,790 --> 01:10:14,793
+<font color="#ffffff">What can we do to make you confident?</font>
+
+611
+01:10:14,793 --> 01:10:16,629
+<font color="#00fcff">Do Tell.</font>
+
+612
+01:10:19,298 --> 01:10:21,300
+<font color="#ffffff">Shall we..</font>
+
+613
+01:10:24,053 --> 01:10:26,847
+<font color="#ffffff">Set it up in your Laptop?</font>
+
+614
+01:10:26,931 --> 01:10:28,933
+<font color="#ffffff">Good comedy.</font>
+
+615
+01:10:31,101 --> 01:10:33,479
+<font color="#ffffff">Tell me you are joking.</font>
+
+616
+01:10:34,772 --> 01:10:37,566
+<font color="#ffffff">Arasi seriously, Tell me you are joking.</font>
+
+617
+01:10:37,733 --> 01:10:41,237
+<font color="#ffffff">Don't you remember I have my interview today?</font>
+
+618
+01:10:42,112 --> 01:10:46,575
+<font color="#fefb00">The camera is also better in your Laptop.
+Please...</font>
+
+619
+01:10:46,909 --> 01:10:48,911
+<font color="#ffffff">Look, if this Kutcheri goes well </font>
+
+620
+01:10:49,536 --> 01:10:51,538
+<font color="#ffffff">Enough. Stop it.</font>
+
+621
+01:11:32,955 --> 01:11:36,792
+<font color="#ffffff">Why don't you put all veggies
+in separate covers?</font>
+
+622
+01:11:36,792 --> 01:11:38,961
+<font color="#ffffff">They are all rotting together.</font>
+
+623
+01:11:38,961 --> 01:11:42,506
+<font color="#ffffff">I just threw half away.
+All are getting wasted.</font>
+
+624
+01:11:43,090 --> 01:11:49,179
+<font color="#ffffff">Okay, I'll arrange a meeting tomorrow
+and enrol them in Alcoholics Anonymous.</font>
+
+625
+01:11:49,555 --> 01:11:55,644
+<font color="#ffffff">Keep huffing and puffing for each syllable,
+who wouldn't get irked.</font>
+
+626
+01:12:18,375 --> 01:12:20,878
+<i><font color="#ffffff">♪ Fa So La Fa ♪</i></font>
+
+627
+01:12:21,045 --> 01:12:23,047
+<i><font color="#ffffff">♪ So Mi Fa Re ♪</i></font>
+
+628
+01:12:23,338 --> 01:12:25,174
+<i><font color="#ffffff">♪ Mi Re Do Re ♪</i></font>
+
+629
+01:12:25,549 --> 01:12:32,639
+<i><font color="#ffffff">♪</font><font color="#ffffff"> Within, beyond and everywhere, the music surges </font><font color="#ffffff">♪</i></font>
+
+630
+01:12:32,639 --> 01:12:34,975
+<i><font color="#ffffff">♪</font><font color="#ffffff"> One who plays the flute </font><font color="#ffffff">♪</i></font>
+
+631
+01:12:38,645 --> 01:12:39,897
+<font color="#00fcff">Yes Uncle.</font>
+
+632
+01:12:40,147 --> 01:12:42,149
+<font color="#00fcff">Will you sing this song today?</font>
+
+633
+01:12:42,358 --> 01:12:44,234
+<font color="#00fcff">It's my favourite.</font>
+
+634
+01:12:44,443 --> 01:12:45,986
+<font color="#00fcff">I had on the list.</font>
+
+635
+01:12:46,153 --> 01:12:48,155
+<font color="#00fcff">Don't know if I'll sing.</font>
+
+636
+01:12:50,657 --> 01:12:51,742
+<font color="#00fcff">Alright, I'll sing.</font>
+
+637
+01:12:52,201 --> 01:12:53,660
+<font color="#00fcff">For You.</font>
+
+638
+01:12:54,078 --> 01:12:55,371
+<font color="#00fcff">Really?</font>
+
+639
+01:12:55,829 --> 01:12:58,624
+<font color="#00fcff">You are asking so fondly. How do I say no.</font>
+
+640
+01:12:59,375 --> 01:13:01,210
+<font color="#00fcff">Lunch is ready, Please come.</font>
+
+641
+01:13:01,460 --> 01:13:04,046
+<font color="#00fcff">Got some work, you proceed, I'll join later.</font>
+
+642
+01:13:05,839 --> 01:13:10,260
+<font color="#00fcff">Biryani.. tastes good when it's hot.
+Made it just for you.</font>
+
+643
+01:13:11,261 --> 01:13:13,389
+<font color="#00fcff">All are at the table waiting to eat together.</font>
+
+644
+01:13:13,514 --> 01:13:15,974
+<font color="#00fcff">Please carry on. I'll join in few mins.</font>
+
+645
+01:13:16,850 --> 01:13:17,976
+<font color="#00fcff">Ok.</font>
+
+646
+01:13:42,209 --> 01:13:44,211
+<font color="#ffffff">Bhoomi don't come in between. It's all hot.</font>
+
+647
+01:13:45,629 --> 01:13:52,594
+<font color="#ffffff">- Pa Change my dress, this is very itchy
+</font><font color="#fefb00">- Get out of the way. It is all piping hot, it might spill.</font>
+
+648
+01:13:56,932 --> 01:13:58,559
+<font color="#ffffff">- Wait wait!
+- What happened?</font>
+
+649
+01:13:58,559 --> 01:14:00,561
+<font color="#ffffff">Wash the plates well. Look.</font>
+
+650
+01:14:00,561 --> 01:14:02,020
+<font color="#ffffff">Something is stuck.</font>
+
+651
+01:14:02,020 --> 01:14:04,022
+<font color="#ffffff">Pa, I'll take care of it.</font>
+
+652
+01:14:04,356 --> 01:14:06,108
+<font color="#ffffff">Switch off the TV and come.</font>
+
+653
+01:14:06,400 --> 01:14:09,027
+<font color="#ffffff">Pa, we have to change the dress.</font>
+
+654
+01:14:09,862 --> 01:14:11,405
+<font color="#ffffff">Don't you have a class later?</font>
+
+655
+01:14:11,405 --> 01:14:14,074
+<font color="#ffffff">Fullname Sir's class just got over.</font>
+
+656
+01:14:14,074 --> 01:14:16,910
+<font color="#ffffff">Back to uniform for the afternoon.</font>
+
+657
+01:14:20,122 --> 01:14:23,584
+<font color="#ffffff">Is it? Ok come. Let's change after lunch.</font>
+
+658
+01:14:23,584 --> 01:14:25,252
+<font color="#ffffff">What do you mean after lunch?</font>
+
+659
+01:14:25,252 --> 01:14:29,673
+<font color="#ffffff">- How do I eat with this moustache and beard?
+- Ok stop tangling yourself. Come come.</font>
+
+660
+01:14:29,673 --> 01:14:30,883
+<font color="#ffffff">Enough enough.</font>
+
+661
+01:14:31,466 --> 01:14:35,846
+<font color="#ffffff">- This moustache and beard are very itchy. Remove that first
+- Very what?</font>
+
+662
+01:14:35,846 --> 01:14:37,014
+<font color="#ffffff">Itchy.</font>
+
+663
+01:14:37,347 --> 01:14:38,765
+<font color="#ffffff">Can we remove it?</font>
+
+664
+01:14:39,475 --> 01:14:41,476
+<font color="#ffffff">Can we remove it Thiru sir?</font>
+
+665
+01:14:45,564 --> 01:14:48,859
+<font color="#ffffff">Pa! I totally forgot that line.</font>
+
+666
+01:14:49,026 --> 01:14:50,068
+<font color="#ffffff">Which line?</font>
+
+667
+01:14:50,068 --> 01:14:54,072
+<font color="#ffffff">Today is men's day. I sing this poem.</font>
+
+668
+01:14:54,990 --> 01:14:58,869
+<font color="#ffffff">Because of Mask... Mask align…</font>
+
+669
+01:14:59,578 --> 01:15:03,624
+<font color="#ffffff">Masculinism movement eh?
+Your sir would have understood.</font>
+
+670
+01:15:03,624 --> 01:15:05,626
+<font color="#ffffff">It's okay even otherwise.</font>
+
+671
+01:15:08,921 --> 01:15:10,088
+<font color="#00fcff"> I'll serve.</font>
+
+672
+01:15:10,088 --> 01:15:12,966
+<font color="#00fcff">- I'll serve myself
+- No No, I will serve.</font>
+
+673
+01:15:21,016 --> 01:15:21,558
+<font color="#00fcff">Enough.</font>
+
+674
+01:15:21,558 --> 01:15:23,936
+<font color="#00fcff">- Just a bit more, just a bit
+- Enough enough enough.</font>
+
+675
+01:15:29,775 --> 01:15:32,402
+<font color="#00fcff">Looks like you have cooked a feast.</font>
+
+676
+01:15:40,536 --> 01:15:43,080
+<font color="#00fcff">- What are you looking for?
+- Where is ghee?</font>
+
+677
+01:15:43,080 --> 01:15:44,623
+<font color="#ffffff">Gheee.</font>
+
+678
+01:15:45,916 --> 01:15:47,584
+<font color="#ffffff">I'll go get.</font>
+
+679
+01:15:47,584 --> 01:15:49,836
+<font color="#ffffff">Yeah he is forgetting everything lately.</font>
+
+680
+01:15:49,836 --> 01:15:51,421
+<font color="#ffffff">Pa, you sit I'll get it.</font>
+
+681
+01:15:51,421 --> 01:15:53,423
+<font color="#ffffff">Wait, everyone's eating.</font>
+
+682
+01:15:53,882 --> 01:15:57,970
+<font color="#ffffff">Pa! Nothing is lost, if you eat
+couple of bites without ghee. You sit!</font>
+
+683
+01:15:58,136 --> 01:16:00,138
+<font color="#ffffff">Plate yourself, Eat!</font>
+
+684
+01:16:00,931 --> 01:16:02,557
+<font color="#ffffff">Pa! Sit Down!</font>
+
+685
+01:16:06,061 --> 01:16:08,063
+<font color="#ffffff">He'll bring it now.</font>
+
+686
+01:16:08,480 --> 01:16:11,191
+<font color="#ffffff">Of course </font><font color="#00fcff">he keeps his</font><font color="#ffffff"> promise. Don't you worry.</font>
+
+687
+01:16:11,817 --> 01:16:13,819
+<font color="#ffffff">Like parent, like son.</font>
+
+688
+01:16:15,612 --> 01:16:17,948
+<font color="#00fcff">- What do you need next?
+</font><font color="#ffffff">- Yoghurt.</font>
+
+689
+01:16:21,451 --> 01:16:25,372
+<font color="#00fcff">- Aunty. Uncle is asking you, what next?</font><font color="#ffffff">
+- Curd.</font>
+
+690
+01:16:25,789 --> 01:16:29,751
+<font color="#00fcff">Curd? Already? Is the food not good?</font>
+
+691
+01:16:30,085 --> 01:16:32,087
+<font color="#ffffff">Mmmm, salt is a little less.</font>
+
+692
+01:16:39,928 --> 01:16:41,596
+<font color="#ffffff">Enough enough.</font>
+
+693
+01:16:41,596 --> 01:16:44,057
+<font color="#ffffff">Pa! You stay, I'll serve.</font>
+
+694
+01:16:44,057 --> 01:16:46,059
+<font color="#ffffff">Let everyone finish.</font>
+
+695
+01:16:46,059 --> 01:16:49,563
+<font color="#ffffff">- You insisted on eating together, didn't you? Eat
+- Grandpa Rasagulla.</font>
+
+696
+01:16:50,939 --> 01:16:52,941
+<font color="#fefb00">Hey, eat what's on your plate.</font>
+
+697
+01:16:55,319 --> 01:16:59,031
+<font color="#ffffff">Why are you shouting at her,
+when you are angry with me.</font>
+
+698
+01:16:59,031 --> 01:17:02,701
+<font color="#ffffff">Jeez, everything isn't always about you madam.</font>
+
+699
+01:17:03,327 --> 01:17:08,665
+<font color="#ffffff">You already forgot last night's tooth pain?
+</font><font color="#00fcff">You would remember if you medicated her.</font>
+
+700
+01:17:08,749 --> 01:17:10,876
+<font color="#00fcff">This is not fair. Everybody is cheating.</font>
+
+701
+01:17:11,084 --> 01:17:15,213
+<font color="#00fcff">Grandpa, you promised me Rasagulla,
+if I sang well </font>
+
+702
+01:17:15,881 --> 01:17:17,215
+<font color="#fefb00">Sorry my dear.</font>
+
+703
+01:17:17,215 --> 01:17:19,468
+<font color="#00fcff">Dad just told</font><font color="#ffffff"> me this morning,
+about your tooth ache </font>
+
+704
+01:17:19,593 --> 01:17:22,679
+<font color="#ffffff">You eat well now.
+I'll give you rasagulla in the evening.</font>
+
+705
+01:17:23,513 --> 01:17:26,725
+<font color="#ffffff">I don't want it later, I want it right now.</font>
+
+706
+01:17:27,684 --> 01:17:29,686
+<font color="#ffffff">I don't even want food now.</font>
+
+707
+01:17:30,270 --> 01:17:32,272
+<font color="#ffffff">Bhoomi don't be adamant.</font>
+
+708
+01:17:32,773 --> 01:17:33,482
+<font color="#ffffff">My baby, eat.</font>
+
+709
+01:17:33,482 --> 01:17:36,985
+<font color="#ffffff">- You didn't eat breakfast well either
+</font><font color="#00fcff">- Didn't she eat breakfast?</font>
+
+710
+01:17:37,944 --> 01:17:40,072
+<font color="#ffffff">She ate, she ate, two Idlis.</font>
+
+711
+01:17:41,740 --> 01:17:45,369
+<font color="#ffffff">Don't keep saying later, later.</font>
+
+712
+01:17:45,702 --> 01:17:48,330
+<font color="#ffffff">I want Rasagulla right now, I want it right now.</font>
+
+713
+01:17:50,415 --> 01:17:54,670
+<font color="#ffffff">Like Mom, like daughter.
+Everything they need, they need right now.</font>
+
+714
+01:17:55,712 --> 01:17:58,757
+<font color="#ffffff">Everything is still not about me, is it?</font>
+
+715
+01:18:00,801 --> 01:18:06,973
+<font color="#ffffff">They need everything,
+right where their asses are couched.</font>
+
+716
+01:18:07,307 --> 01:18:09,309
+<font color="#ffffff">I just asked for a laptop.</font>
+
+717
+01:18:09,309 --> 01:18:11,311
+<font color="#ffffff">Why are you raising heaven and hell for it?</font>
+
+718
+01:18:15,774 --> 01:18:19,194
+<font color="#00fcff">Please finish and go,
+don't leave food halfway.</font>
+
+719
+01:18:19,194 --> 01:18:21,196
+<font color="#ffffff">No uncle, I am done.</font>
+
+720
+01:18:27,244 --> 01:18:32,249
+<font color="#fefb00">- Why?
+</font><font color="#ffffff">- Pa, leave it, you eat.</font>
+
+721
+01:19:03,572 --> 01:19:09,911
+<font color="#fefb00">Hey. Is the food not good? Is it under salted?</font>
+
+722
+01:19:45,906 --> 01:19:47,908
+<font color="#ffffff">What are you doing?</font>
+
+723
+01:19:48,950 --> 01:19:50,952
+<font color="#ffffff">Are you asleep?</font>
+
+724
+01:19:51,745 --> 01:19:53,747
+<font color="#ffffff">Go sleep.</font>
+
+725
+01:20:04,633 --> 01:20:10,722
+<font color="#ffffff">Son, all this fight for a Laptop?</font>
+
+726
+01:20:12,849 --> 01:20:14,851
+<font color="#ffffff">Are you really my dad or hers?</font>
+
+727
+01:20:17,020 --> 01:20:21,817
+<font color="#ffffff">Behave courteously like a man,
+stop calling </font><font color="#00fcff">her disrespectfully.</font>
+
+728
+01:20:22,150 --> 01:20:24,152
+<font color="#ffffff">maybe you'll become better.</font>
+
+729
+01:20:26,029 --> 01:20:28,406
+<font color="#ffffff">I am just feeling the calm after the storm.</font>
+
+730
+01:20:30,033 --> 01:20:32,953
+<font color="#ffffff">Won't you let me be just for a moment?</font>
+
+731
+01:20:34,704 --> 01:20:36,706
+<font color="#00fcff">Go, look else where.</font>
+
+732
+01:20:37,040 --> 01:20:38,458
+<font color="#ffffff">To get a </font><font color="#00fcff">daughter-in-law like this.</font>
+
+733
+01:20:38,458 --> 01:20:40,460
+<font color="#ffffff">How </font><font color="#00fcff">is Grandpa?</font>
+
+734
+01:20:48,718 --> 01:20:52,556
+<font color="#ffffff">What about </font><font color="#00fcff">him</font><font color="#ffffff">? Of course </font><font color="#00fcff">he is </font><font color="#ffffff">fine.</font>
+
+735
+01:20:53,348 --> 01:20:55,684
+<font color="#00fcff">He</font><font color="#ffffff"> doesn't let me loose even for a minute.</font>
+
+736
+01:20:56,810 --> 01:21:00,272
+<font color="#ffffff">Yesterday, </font><font color="#00fcff">he created</font><font color="#ffffff"> a big scene that
+the food is salty.</font>
+
+737
+01:21:00,605 --> 01:21:02,399
+<font color="#ffffff">I said I'll be back today at 7.</font>
+
+738
+01:21:03,984 --> 01:21:07,320
+<font color="#ffffff">If we get late, we will know the consequence.</font>
+
+739
+01:21:08,947 --> 01:21:11,157
+<font color="#ffffff">It's been long since we left </font><font color="#00fcff">him</font><font color="#ffffff"> alone, right?</font>
+
+740
+01:21:11,283 --> 01:21:15,287
+<font color="#ffffff">Yeah we don't even come here.</font>
+
+741
+01:21:15,287 --> 01:21:17,747
+<font color="#ffffff">This is our first since lockdown.</font>
+
+742
+01:21:19,416 --> 01:21:22,836
+<font color="#ffffff">Even your </font><font color="#00fcff">mom is worried</font><font color="#ffffff"> from last night.</font>
+
+743
+01:21:24,379 --> 01:21:26,673
+<font color="#ffffff">Is that why </font><font color="#00fcff">she is staying</font><font color="#ffffff"> silent today?</font>
+
+744
+01:21:27,382 --> 01:21:32,137
+<font color="#ffffff">Yeah, that too. After the issue with
+</font><font color="#00fcff">daughter-in-law</font><font color="#ffffff">...</font>
+
+745
+01:21:32,596 --> 01:21:34,931
+<font color="#ffffff">...I also asked </font><font color="#00fcff">her</font><font color="#ffffff"> to hold her tongue a bit.</font>
+
+746
+01:21:37,976 --> 01:21:41,771
+<font color="#ffffff">So...What's wrong with </font><font color="#00fcff">daughter-in-law's </font><font color="#ffffff">laptop?</font>
+
+747
+01:21:42,856 --> 01:21:44,858
+<font color="#ffffff">Her...</font>
+
+748
+01:21:47,319 --> 01:21:49,321
+<font color="#00fcff">Her</font><font color="#ffffff"> laptop issues are all fixed Pa.</font>
+
+749
+01:21:49,946 --> 01:21:51,740
+<font color="#ffffff">Unnecessary fear is </font><font color="#00fcff">her</font><font color="#ffffff"> issue now.</font>
+
+750
+01:21:51,990 --> 01:21:53,992
+<font color="#ffffff">That's why </font><font color="#00fcff">she is asking</font><font color="#ffffff"> my laptop.</font>
+
+751
+01:21:54,743 --> 01:21:57,162
+<font color="#ffffff">If </font><font color="#00fcff">she asks</font><font color="#ffffff">, why don't you give it, dear?</font>
+
+752
+01:21:58,705 --> 01:22:00,707
+<font color="#ffffff">Pa, it isn't as easy as you say.</font>
+
+753
+01:22:06,379 --> 01:22:08,548
+<font color="#ffffff">Someone has to sacrifice, right?</font>
+
+754
+01:22:10,884 --> 01:22:13,553
+<font color="#00fcff">She</font><font color="#ffffff"> isn't even scolding,
+</font><font color="#00fcff">She</font><font color="#ffffff"> is only pleading.</font>
+
+755
+01:22:13,678 --> 01:22:15,680
+<font color="#ffffff">Pa, you don't get it.</font>
+
+756
+01:22:16,097 --> 01:22:20,268
+<font color="#ffffff">I have all the documents in that.
+My dev environments are all setup in that.</font>
+
+757
+01:22:22,103 --> 01:22:26,775
+<font color="#ffffff">Talk like I could understand.
+Can't you transfer all from this laptop to that?</font>
+
+758
+01:22:30,070 --> 01:22:32,030
+<font color="#ffffff">It is possible.</font>
+
+759
+01:22:32,030 --> 01:22:34,949
+<font color="#ffffff">But, it takes a while,
+I have to start from scratch </font>
+
+760
+01:22:34,949 --> 01:22:36,952
+<font color="#ffffff">Can't be sure if it would work.</font>
+
+761
+01:22:38,953 --> 01:22:40,956
+<font color="#ffffff">Isn't </font><font color="#00fcff">she</font><font color="#ffffff"> afraid of the same?</font>
+
+762
+01:22:41,247 --> 01:22:42,666
+<font color="#ffffff">Pa, it's not the same.</font>
+
+763
+01:22:43,208 --> 01:22:45,210
+<font color="#ffffff">Hers is all setup and tested.</font>
+
+764
+01:22:46,211 --> 01:22:48,213
+<font color="#ffffff">I don't even have time to setup now.</font>
+
+765
+01:22:48,338 --> 01:22:50,340
+<font color="#ffffff">Then how can I test it?</font>
+
+766
+01:22:50,924 --> 01:22:52,926
+<font color="#ffffff">If you started when </font><font color="#00fcff">she asked </font><font color="#ffffff">for.</font>
+
+767
+01:22:53,134 --> 01:22:55,387
+<font color="#ffffff">You would have had time, right?</font>
+
+768
+01:22:59,391 --> 01:23:04,437
+<font color="#ffffff">Okay. </font><font color="#00fcff">Daughter-in-law is coming.
+You two speak, </font><font color="#ffffff">I'll be back.</font>
+
+769
+01:23:18,076 --> 01:23:20,328
+<font color="#ffffff">Why are you pouring dirty water on the plant?</font>
+
+770
+01:23:20,328 --> 01:23:25,083
+<font color="#ffffff">Water is already scarce.
+What is good and bad in it?</font>
+
+771
+01:23:25,083 --> 01:23:27,210
+<font color="#ffffff">All water is good water.</font>
+
+772
+01:23:30,880 --> 01:23:32,215
+<font color="#ffffff">Dad?</font>
+
+773
+01:23:33,341 --> 01:23:38,471
+<font color="#ffffff">You don't even have a speck of concern
+for my interview, do you?</font>
+
+774
+01:23:50,900 --> 01:23:55,905
+<font color="#00fcff">Thanks ma. Lift is working now,
+why did you climb the stairs?</font>
+
+775
+01:23:55,905 --> 01:23:58,950
+<font color="#00fcff">Oh, is it, didn't notice.</font>
+
+776
+01:23:59,576 --> 01:24:00,994
+<font color="#00fcff">Is it all fine now?</font>
+
+777
+01:24:01,077 --> 01:24:04,038
+<font color="#00fcff">It's all fine. You both talk.</font>
+
+778
+01:25:19,531 --> 01:25:20,782
+<font color="#ffffff">Azhaghu.</font>
+
+779
+01:25:21,199 --> 01:25:21,866
+<font color="#ffffff">Hey Azhaghu.</font>
+
+780
+01:25:22,075 --> 01:25:22,867
+<font color="#ffffff">What Pa?</font>
+
+781
+01:25:23,743 --> 01:25:24,619
+<font color="#ffffff">Want coffee?</font>
+
+782
+01:25:27,288 --> 01:25:27,872
+<font color="#fefb00">Hey </font>
+
+783
+01:25:28,248 --> 01:25:29,165
+<font color="#fefb00">Say something.</font>
+
+784
+01:25:29,165 --> 01:25:29,916
+<font color="#ffffff">Don't want.</font>
+
+785
+01:25:31,835 --> 01:25:34,295
+<font color="#ffffff">Keep looking at the screen like this,
+without a break.</font>
+
+786
+01:25:34,295 --> 01:25:35,713
+<font color="#ffffff">You are going to ruin your eyes.</font>
+
+787
+01:25:36,131 --> 01:25:37,465
+<font color="#ffffff">Aren't you done yapping?</font>
+
+788
+01:25:38,383 --> 01:25:40,718
+<font color="#ffffff">Coffee right? Ok. Bring </font>
+
+789
+01:25:43,054 --> 01:25:44,389
+<font color="#ffffff">Grandpa.</font>
+
+790
+01:25:45,723 --> 01:25:46,599
+<font color="#ffffff">Rasagulla.</font>
+
+791
+01:25:47,141 --> 01:25:48,059
+<font color="#fefb00">Sure my dear.</font>
+
+792
+01:25:48,143 --> 01:25:49,644
+<font color="#ffffff">Hey, Stop it.</font>
+
+793
+01:25:50,395 --> 01:25:51,938
+<font color="#ffffff">Wanna go to doctor again?</font>
+
+794
+01:25:52,605 --> 01:25:58,444
+<font color="#ffffff">Don't keep yapping the same thing.
+I am fine now Pa. It's nothing.</font>
+
+795
+01:25:58,736 --> 01:26:00,738
+<font color="#ffffff">Grandpa, you bring.</font>
+
+796
+01:26:01,531 --> 01:26:02,824
+<font color="#ffffff">Wanna get beat up?</font>
+
+797
+01:26:02,824 --> 01:26:04,826
+<font color="#ffffff">Shut up, be quiet.</font>
+
+798
+01:26:08,037 --> 01:26:11,457
+<font color="#ffffff">Don't shout. Where do you learn all this?</font>
+
+799
+01:26:13,251 --> 01:26:15,420
+<font color="#ffffff">Shut up Bhoomi. You're irritating.</font>
+
+800
+01:26:15,587 --> 01:26:17,589
+<font color="#ffffff">Dear one, come here.</font>
+
+801
+01:26:17,589 --> 01:26:20,133
+<font color="#ffffff">Dear one, don't do that, come here.</font>
+
+802
+01:26:21,384 --> 01:26:23,845
+<font color="#ffffff">Dad's working, don't disturb.</font>
+
+803
+01:26:38,693 --> 01:26:42,530
+<font color="#ffffff">What did I say? Why are you weeping?</font>
+
+804
+01:26:49,621 --> 01:26:51,039
+<font color="#ffffff">Don't act.</font>
+
+805
+01:26:51,039 --> 01:26:54,459
+<font color="#ffffff">Grandparents are pampering you a lot.</font>
+
+806
+01:27:00,798 --> 01:27:02,216
+<font color="#ffffff">Pa.</font>
+
+807
+01:27:02,216 --> 01:27:04,219
+<font color="#ffffff">Why Pa?</font>
+
+808
+01:27:04,219 --> 01:27:05,929
+<font color="#ffffff">Didn't I say no?</font>
+
+809
+01:27:05,929 --> 01:27:08,890
+<font color="#ffffff">Hey, it's home made, it'll be fine.</font>
+
+810
+01:27:10,058 --> 01:27:12,060
+<font color="#ffffff">Maybe she is hungry.</font>
+
+811
+01:27:12,477 --> 01:27:14,479
+<font color="#ffffff">If she is hungry, give her food.</font>
+
+812
+01:27:22,111 --> 01:27:24,113
+<font color="#fefb00">it's alright teddy bear.</font>
+
+813
+01:27:24,864 --> 01:27:26,866
+<font color="#ffffff">I am not a bear.</font>
+
+814
+01:27:26,866 --> 01:27:27,492
+<font color="#ffffff">I...</font>
+
+815
+01:27:28,117 --> 01:27:29,410
+<font color="#ffffff">am a girl.</font>
+
+816
+01:27:29,410 --> 01:27:30,286
+<font color="#ffffff">I am a sow.</font>
+
+817
+01:27:32,580 --> 01:27:34,582
+<font color="#ffffff">Thillai Thillai come here.</font>
+
+818
+01:27:35,625 --> 01:27:38,503
+<font color="#ffffff">Look this is some medication for knee pain in TV.</font>
+
+819
+01:27:41,798 --> 01:27:43,675
+<font color="#ffffff">Thatha rasagulla is awesome.</font>
+
+820
+01:27:44,342 --> 01:27:45,468
+<font color="#ffffff">Is that so?</font>
+
+821
+01:27:45,468 --> 01:27:47,595
+<font color="#ffffff">Yeah, it's super tasty.</font>
+
+822
+01:27:48,513 --> 01:27:50,515
+<font color="#ffffff">Have diabetes, Blood pressure.</font>
+
+823
+01:27:50,515 --> 01:27:52,517
+<font color="#ffffff">Keep drinking coffee with sugar.</font>
+
+824
+01:27:52,517 --> 01:27:54,519
+<font color="#ffffff">Keep eating rasagulla.</font>
+
+825
+01:27:56,354 --> 01:27:58,606
+<font color="#00fcff">Grandma, put the cartoon on.</font>
+
+826
+01:27:58,940 --> 01:28:01,818
+<font color="#ffffff">Keep following random dimwits on TV.</font>
+
+827
+01:28:01,985 --> 01:28:02,777
+<font color="#ffffff">Good for you.</font>
+
+828
+01:28:02,860 --> 01:28:04,195
+<font color="#00fcff">Grandma, change it.</font>
+
+829
+01:28:07,240 --> 01:28:10,910
+<font color="#ffffff">Wait dear, they are saying something important.</font>
+
+830
+01:28:10,910 --> 01:28:14,247
+<font color="#ffffff">Here have one more rasagulla.</font>
+
+831
+01:28:18,876 --> 01:28:21,296
+<font color="#ffffff">Keep doing as you please.</font>
+
+832
+01:28:33,516 --> 01:28:34,809
+<font color="#ffffff">Is the sound audible?</font>
+
+833
+01:28:34,809 --> 01:28:36,019
+<font color="#ffffff">It's a bit low.</font>
+
+834
+01:28:36,019 --> 01:28:37,562
+<font color="#ffffff">- It's audible right?
+- Yeah.</font>
+
+835
+01:28:37,562 --> 01:28:39,564
+<font color="#ffffff">It will create feedback if louder.</font>
+
+836
+01:28:42,191 --> 01:28:43,443
+<font color="#ffffff">Ma!</font>
+
+837
+01:28:43,443 --> 01:28:47,822
+<font color="#fefb00">Don't shout, come here dear,
+Yeah it's mom, don't </font><font color="#feffff">disturb her.</font>
+
+838
+01:28:47,822 --> 01:28:53,328
+<font color="#00fcff">- AV is okay. Your countdown starts in ten</font><font color="#ffffff">
+- Mom is on TV, go call Dad.</font>
+
+839
+01:28:53,328 --> 01:28:55,329
+<font color="#ffffff">In ten?</font>
+
+840
+01:28:57,123 --> 01:29:03,254
+<font color="#ffffff">Pa, see it's Ma, shall we see?</font>
+
+841
+01:29:06,215 --> 01:29:13,181
+<font color="#00fcff">Welcome. Love and thanks to all
+lovely viewers for tuning in.</font>
+
+842
+01:29:13,598 --> 01:29:20,104
+<font color="#00fcff">I am sure, like me, the lockdown
+has taught you a lot of lessons.</font>
+
+843
+01:29:20,313 --> 01:29:24,484
+<font color="#00fcff">About life, about needs,
+about necessities, about priorities.</font>
+
+844
+01:29:25,318 --> 01:29:29,822
+<font color="#00fcff">By that understanding,
+Today I am going to start </font>
+
+845
+01:29:29,822 --> 01:29:34,410
+<font color="#00fcff">this first song by dedicating it,
+to a very special person in my life.</font>
+
+846
+01:29:35,328 --> 01:29:38,748
+<font color="#00fcff">For making my life interesting.</font>
+
+847
+01:29:38,748 --> 01:29:41,292
+<font color="#00fcff">For making me understand happiness in life.</font>
+
+848
+01:29:41,292 --> 01:29:44,378
+<font color="#00fcff">For giving a purpose in my life.</font>
+
+849
+01:29:44,378 --> 01:29:46,964
+<font color="#00fcff">For making me a new human.</font>
+
+850
+01:29:46,964 --> 01:29:49,801
+<font color="#00fcff">My life, my joy, my virtue.</font>
+
+851
+01:29:50,676 --> 01:29:56,599
+<font color="#00fcff">My Heir. My dear daughter Bhoomi,
+this one's for her.</font>
+
+852
+01:30:02,063 --> 01:30:22,250
+<i><font color="#ffffff">♪ The Song that reaches through wind ♪</i></font>
+
+853
+01:30:22,792 --> 01:30:28,172
+<i><font color="#ffffff">♪ through wind ♪</i></font>
+
+854
+01:30:30,049 --> 01:30:34,887
+<i><font color="#ffffff">♪ The Song that reaches through wind ♪</i></font>
+
+855
+01:30:34,887 --> 01:30:40,768
+<font color="#ffffff">♪ The song that reaches through wind ♪</font>
+
+856
+01:30:41,185 --> 01:30:44,897
+<i><font color="#ffffff">♪ The song swells makes eyes dew ♪</i></font>
+
+857
+01:30:45,189 --> 01:30:49,902
+<i><font color="#ffffff">♪ The song that ripens even a stone ♪</i></font>
+
+858
+01:30:50,319 --> 01:30:55,241
+<i><font color="#ffffff">♪ The song that reaches through wind ♪</i></font>
+
+859
+01:30:55,575 --> 01:31:00,121
+<i><font color="#ffffff">♪ The song that sprouts a dead wood ♪</i></font>
+
+860
+01:31:00,413 --> 01:31:04,959
+<i><font color="#ffffff">♪ The song that ebbs in sonic multitude ♪</i></font>
+
+861
+01:31:05,501 --> 01:31:15,136
+<font color="#ffffff">♪ The sweet dreamy song that tranquillises
+the listening wild beasts ♪</font>
+
+862
+01:31:15,511 --> 01:31:18,139
+<font color="#ffffff">In the heart.</font>
+
+863
+01:31:18,431 --> 01:31:28,149
+<i><font color="#ffffff">♪ The song that wakes the joyous fire
+in the heart to reminisce ♪</i></font>
+
+864
+01:31:28,441 --> 01:31:32,987
+<i><font color="#ffffff">♪ The song that reaches through wind ♪</i></font>
+
+865
+01:31:33,488 --> 01:31:43,289
+<i><font color="#ffffff">♪ The pond bee and the orchard cuckoo are inthralled ♪</i></font>
+
+866
+01:31:43,623 --> 01:31:53,507
+<i><font color="#ffffff">♪ The stars in the skyscape stop twinkling in reluctance ♪</i></font>
+
+867
+01:31:53,925 --> 01:32:03,559
+<i><font color="#ffffff">♪ Oh! What do I tell of the song,
+the surreal boy is pouring through his flute ♪</i></font>
+
+868
+01:32:04,018 --> 01:32:08,606
+<i><font color="#ffffff">♪ The song that reaches through wind ♪</i></font>
+
+869
+01:32:08,981 --> 01:32:13,486
+<i><font color="#ffffff">♪ The song that reaches through wind ♪</i></font>
+
+870
+01:32:14,153 --> 01:32:23,746
+<i><font color="#ffffff">♪ In the moon flowered night,
+breeze wanders through the river ♪</i></font>
+
+871
+01:32:24,163 --> 01:32:33,256
+<i><font color="#ffffff">♪ A blue hued boy stood singing through a flute ♪</i></font>
+
+872
+01:32:33,965 --> 01:32:36,551
+<i><font color="#ffffff">♪ Forever ♪</i></font>
+
+873
+01:32:36,842 --> 01:32:46,519
+<i><font color="#ffffff">♪ Forever, would my soul melt pondering about his love? ♪</i></font>
+
+874
+01:32:46,519 --> 01:32:52,608
+<font color="#ffffff">♪ The song that reaches through wind ♪</font>
+
+875
+01:32:53,401 --> 01:33:01,534
+<i><font color="#ffffff">♪ through wind ♪</i></font>
+
+876
+01:33:23,306 --> 01:33:24,890
+<font color="#ffffff">Hi! I'm Azhaghu.</font>
+
+877
+01:33:25,349 --> 01:33:27,685
+<font color="#ffffff">I've been working in the IT industry
+for the past ten years now.</font>
+
+878
+01:33:28,352 --> 01:33:30,187
+<font color="#ffffff">I've been named the Employee of the Month
+a few times.</font>
+
+879
+01:33:30,187 --> 01:33:32,189
+<font color="#ffffff">In the various companies that I have worked with.</font>
+
+880
+01:33:34,233 --> 01:33:36,652
+<font color="#ffffff">My.. I am a full stack developer
+with my strengths in...</font>
+
+881
+01:33:36,944 --> 01:33:39,405
+<font color="#ffffff">UX/UI designing, functional programming and...</font>
+
+882
+01:33:40,364 --> 01:33:44,535
+<font color="#ffffff">In the last 6 months I've been working on
+freelance projects...</font>
+
+883
+01:33:44,535 --> 01:33:48,164
+<font color="#ffffff">I also have certification which helps in
+designing intuitive user interfaces...</font>
+
+884
+01:33:48,164 --> 01:33:51,417
+<font color="#ffffff">.. and improving the user experience.</font>
+
+885
+01:33:54,920 --> 01:34:00,676
+<i><font color="#ffffff">To finish, this is song that stirs my soul.</i></font>
+
+886
+01:34:00,676 --> 01:34:04,305
+<i><font color="#ffffff">To my husband and family.</i></font>
+
+887
+01:34:05,056 --> 01:34:11,187
+<font color="#ffffff">Bhoomi, what's wrong with you, why are you unruly?</font>
+
+888
+01:34:11,187 --> 01:34:12,772
+<font color="#ffffff">Where is my tablet?</font>
+
+889
+01:34:13,105 --> 01:34:16,734
+<font color="#ffffff">Mom has a concert, didn't you see?
+Take it after it's done, don't disturb now.</font>
+
+890
+01:34:16,734 --> 01:34:19,111
+<font color="#ffffff">Why did you take my Tab? I need it.</font>
+
+891
+01:34:19,111 --> 01:34:23,115
+<font color="#ffffff">Didn't I ask you? You kept nodding your head,
+with rasagulla in your mouth.</font>
+
+892
+01:34:24,158 --> 01:34:25,701
+<font color="#ffffff">Be quiet.</font>
+
+893
+01:34:25,701 --> 01:34:27,703
+<font color="#ffffff">Bhoomi.</font>
+
+894
+01:34:28,120 --> 01:34:29,288
+<font color="#fefb00">What now?</font>
+
+895
+01:34:29,288 --> 01:34:32,083
+<font color="#00fcff">Grandpa is not letting me change channel.</font>
+
+896
+01:34:32,416 --> 01:34:33,751
+<font color="#ffffff">What is your problem? </font>
+
+897
+01:34:33,751 --> 01:34:37,213
+<font color="#ffffff">You keep coming up with newer issues. Sit down!</font>
+
+898
+01:34:37,213 --> 01:34:40,216
+<font color="#ffffff">The way she screamed, I got a little scared myself.</font>
+
+899
+01:34:40,216 --> 01:34:42,218
+<font color="#ffffff">Come here, this rage at this age.</font>
+
+900
+01:34:42,510 --> 01:34:44,512
+<font color="#ffffff">Girls will be girls.</font>
+
+901
+01:34:46,305 --> 01:34:47,723
+<font color="#ffffff">Sit.</font>
+
+902
+01:34:47,723 --> 01:34:50,393
+<font color="#ffffff">I'll beat you if you scream.</font>
+
+903
+01:34:52,937 --> 01:34:53,771
+<font color="#ffffff">Shut up!!</font>
+
+904
+01:34:54,063 --> 01:34:57,108
+<font color="#ffffff">Hey maybe she is hungry.</font>
+
+905
+01:35:00,152 --> 01:35:02,154
+<font color="#fefb00">Hey, why are you beating?</font>
+
+906
+01:35:05,574 --> 01:35:08,452
+<font color="#fefb00">Why are you beating her?
+Where did you learn this from?</font>
+
+907
+01:35:10,121 --> 01:35:12,456
+<font color="#ffffff">We did it unknowingly, back then.</font>
+
+908
+01:35:13,290 --> 01:35:15,292
+<font color="#00fcff">You are all educated, aren't you?</font>
+
+909
+01:35:15,292 --> 01:35:17,294
+<font color="#ffffff">Ma, it's my bad!</font>
+
+910
+01:35:19,630 --> 01:35:21,048
+<font color="#ffffff">Hey Look.</font>
+
+911
+01:35:22,174 --> 01:35:24,593
+<font color="#ffffff">I beat you because you were adamant, weren't you?</font>
+
+912
+01:35:25,302 --> 01:35:27,304
+<font color="#fefb00">Sorry!</font>
+
+913
+01:35:28,722 --> 01:35:29,765
+<font color="#ffffff">Go.</font>
+
+914
+01:35:30,307 --> 01:35:32,309
+<font color="#ffffff">Grandma.</font>
+
+915
+01:35:33,477 --> 01:35:35,479
+<font color="#ffffff">Grandpa.</font>
+
+916
+01:35:36,856 --> 01:35:40,818
+<font color="#00fcff">Look after her for a bit,
+I'll be back after the interview.</font>
+
+917
+01:35:43,821 --> 01:35:47,700
+<font color="#ffffff">What's with the work, when the kid's crying.</font>
+
+918
+01:35:47,700 --> 01:35:53,330
+<font color="#ffffff">Men of today, why do they work,
+where are even they trying to reach?</font>
+
+919
+01:35:54,874 --> 01:35:58,002
+<font color="#00fcff">Okay, you increase the volume.</font>
+
+920
+01:36:01,213 --> 01:36:02,923
+<font color="#ffffff">Enough?</font>
+
+921
+01:36:25,905 --> 01:36:30,201
+<font color="#ffffff">This is enough. Change the channel.</font>
+
+922
+01:36:30,201 --> 01:36:34,872
+<font color="#ffffff">Wait dear, last song. Two minutes.</font>
+
+923
+01:36:34,872 --> 01:36:38,709
+<font color="#ffffff">Change!!</font>
+
+924
+01:36:38,709 --> 01:36:41,796
+<font color="#ffffff">Which channel number?</font>
+
+925
+01:36:41,796 --> 01:36:46,592
+<font color="#ffffff">Okay! Are you hungry? Want something?</font>
+
+926
+01:37:01,982 --> 01:37:04,485
+<font color="#ffffff">Hey, Roger chocolate it seems, where is it?</font>
+
+927
+01:37:04,485 --> 01:37:05,986
+<font color="#ffffff">She doesn't wan...</font>
+
+928
+01:37:05,986 --> 01:37:08,656
+<font color="#ffffff">Grandpa it is Federer Roger chocolate </font>
+
+929
+01:37:12,535 --> 01:37:15,579
+<font color="#ffffff">No, she doesn't want anything else.</font>
+
+930
+01:37:19,708 --> 01:37:24,380
+<font color="#ffffff">Why Ma, wasn't it good today?
+Didn't I sing well?</font>
+
+931
+01:37:24,880 --> 01:37:27,091
+<i><font color="#ffffff">You did sing alright.</i></font>
+
+932
+01:37:27,091 --> 01:37:30,261
+<i><font color="#ffffff">But you could've avoided the closing song.</i></font>
+
+933
+01:37:30,261 --> 01:37:32,513
+<font color="#ffffff">Why Ma, was it that bad?</font>
+
+934
+01:37:32,888 --> 01:37:35,182
+<i><font color="#ffffff">The reviews you got for your last concert.</i></font>
+
+935
+01:37:35,182 --> 01:37:37,685
+<i><font color="#ffffff">You proved them right by repeating it.</i></font>
+
+936
+01:37:37,685 --> 01:37:39,728
+<i><font color="#ffffff">Who sings an intro song at the end?</i></font>
+
+937
+01:37:41,188 --> 01:37:44,608
+<font color="#ffffff">Ma, I thought of not singing.
+But this Azhaghu...</font>
+
+938
+01:37:44,608 --> 01:37:47,778
+<font color="#ffffff">Said Godard.. start, middle and something.</font>
+
+939
+01:37:47,778 --> 01:37:49,655
+<font color="#ffffff">Felt it was right.</font>
+
+940
+01:37:49,905 --> 01:37:51,907
+<i><font color="#ffffff">What does he know? </i></font>
+
+941
+01:37:52,449 --> 01:37:54,076
+<i><font color="#ffffff">Don't blame it on him.</i></font>
+
+942
+01:37:54,368 --> 01:37:56,871
+<i><font color="#ffffff">It wasn't even in your setlist message yesterday.</i></font>
+
+943
+01:37:57,079 --> 01:37:58,956
+<i><font color="#ffffff">You are singing after so long.</i></font>
+
+944
+01:37:58,998 --> 01:38:00,666
+<i><font color="#ffffff">I thought you would not take such risks.</i></font>
+
+945
+01:38:00,749 --> 01:38:01,417
+<font color="#ffffff">No Ma!</font>
+
+946
+01:38:01,792 --> 01:38:03,794
+<font color="#ffffff">I did practice it well.</font>
+
+947
+01:38:03,836 --> 01:38:05,838
+<i><font color="#ffffff">Okay, Let it be!</i></font>
+
+948
+01:38:07,381 --> 01:38:09,383
+<i><font color="#ffffff">Let's see what he writes this time.</i></font>
+
+949
+01:38:10,551 --> 01:38:12,553
+<i><font color="#ffffff">Don't stop your efforts.</i></font>
+
+950
+01:38:15,598 --> 01:38:16,974
+<font color="#00fcff">Hello, Can you hear me?</font>
+
+951
+01:38:17,057 --> 01:38:18,058
+<i><font color="#fefb00">Okay now.</i></font>
+
+952
+01:38:18,434 --> 01:38:20,436
+<i><font color="#ffffff">Let's see what concert you land next.</i></font>
+
+953
+01:38:20,978 --> 01:38:22,021
+<font color="#ffffff">Okay Ma, Goodnight.</font>
+
+954
+01:38:25,816 --> 01:38:27,818
+<font color="#00fcff">Now I hear, now I do.</font>
+
+955
+01:38:31,905 --> 01:38:33,908
+<font color="#00fcff">I am coming uncle.</font>
+
+956
+01:38:34,199 --> 01:38:36,201
+<font color="#00fcff">Kutcheri is over </font>
+
+957
+01:38:36,952 --> 01:38:38,954
+<font color="#00fcff">Daughter-in-law has come.</font>
+
+958
+01:38:40,164 --> 01:38:41,874
+<font color="#00fcff">We didn't forget uncle.</font>
+
+959
+01:38:42,124 --> 01:38:44,126
+<font color="#00fcff">We are leaving now.</font>
+
+960
+01:38:46,712 --> 01:38:49,465
+<font color="#00fcff">Will be there in half hour.</font>
+
+961
+01:38:51,550 --> 01:38:53,552
+<font color="#00fcff">There will be traffic, right?</font>
+
+962
+01:38:56,180 --> 01:38:58,182
+<font color="#00fcff">Yeah ok ok okay.</font>
+
+963
+01:39:00,184 --> 01:39:03,228
+<font color="#ffffff">Thillai, it's here, cab is here.</font>
+
+964
+01:39:06,440 --> 01:39:08,442
+<font color="#00fcff">I'll take the bag.</font>
+
+965
+01:39:17,660 --> 01:39:25,000
+<font color="#00fcff">You sang so well. I got goosebumps.
+Thanks much Ma.</font>
+
+966
+01:39:25,000 --> 01:39:28,337
+<font color="#00fcff">Father-in-law is alone. It's already very late.</font>
+
+967
+01:39:28,337 --> 01:39:33,717
+<font color="#00fcff">I have to go make dinner.
+He scolded now already. That's why.</font>
+
+968
+01:39:34,218 --> 01:39:38,180
+<font color="#00fcff">We'll take leave. You sang very well.</font>
+
+969
+01:39:38,180 --> 01:39:43,185
+<font color="#00fcff">Tell Azhaghu.
+No, I will call him after his interview.</font>
+
+970
+01:39:44,687 --> 01:39:46,689
+<font color="#00fcff">Goodbye.</font>
+
+971
+01:39:48,983 --> 01:39:52,069
+<font color="#ffffff">Bhoomi baby.</font>
+
+972
+01:39:53,320 --> 01:39:56,281
+<font color="#ffffff">What dear? Okay, we are leaving.</font>
+
+973
+01:39:56,281 --> 01:39:59,326
+<font color="#ffffff">Behave nicely, listen to Mom. Okay?</font>
+
+974
+01:39:59,326 --> 01:40:01,036
+<font color="#ffffff">Good girl!</font>
+
+975
+01:40:01,245 --> 01:40:04,164
+<font color="#ffffff">Grandpa, why don't you stay.</font>
+
+976
+01:40:04,164 --> 01:40:05,416
+<font color="#ffffff">Stay with me.</font>
+
+977
+01:40:06,041 --> 01:40:09,878
+<font color="#ffffff">No dear, we have left
+Great-Grandpa alone, didn't we?</font>
+
+978
+01:40:09,878 --> 01:40:11,880
+<font color="#ffffff">He can't stay alone, can he?</font>
+
+979
+01:40:12,381 --> 01:40:13,590
+<font color="#ffffff">Be nice.</font>
+
+980
+01:40:14,800 --> 01:40:21,223
+<font color="#ffffff">Grandma. Leave in a couple of days.
+Why are you leaving now?</font>
+
+981
+01:40:22,015 --> 01:40:26,562
+<font color="#ffffff">Bring him here as well.
+We'll all be here.</font>
+
+982
+01:40:26,562 --> 01:40:29,440
+<font color="#ffffff">I'll bring him another time.
+Stay nice with mom.</font>
+
+983
+01:40:31,358 --> 01:40:32,443
+<font color="#ffffff">Bhoomi.</font>
+
+984
+01:40:35,612 --> 01:40:37,740
+<font color="#ffffff">Bhoomi! If you shout again...</font>
+
+985
+01:40:37,740 --> 01:40:39,742
+<font color="#ffffff">...hind the functional programming language.</font>
+
+986
+01:40:41,910 --> 01:40:43,037
+<font color="#ffffff">Pardon.</font>
+
+987
+01:40:43,037 --> 01:40:45,038
+<font color="#ffffff">Can you please repeat the question?</font>
+
+988
+01:40:45,456 --> 01:40:47,666
+<font color="#ffffff">.....I'll lock you up in the room again.</font>
+
+989
+01:40:48,792 --> 01:40:50,335
+<font color="#ffffff">You go ahead.</font>
+
+990
+01:40:50,669 --> 01:40:53,839
+<font color="#ffffff">It is late for cab already. I'll manage her.</font>
+
+991
+01:40:53,839 --> 01:40:56,300
+<font color="#ffffff">I am sorry, some issues with
+the network connection here.</font>
+
+992
+01:40:56,300 --> 01:40:58,302
+<font color="#ffffff">Your.. your voice wasn't audible.</font>
+
+993
+01:40:59,094 --> 01:41:01,096
+<font color="#ffffff">Is it audible now, can you hear me?</font>
+
+994
+01:41:01,096 --> 01:41:03,098
+<font color="#ffffff">Yeah! Yeah, now I can.</font>
+
+995
+01:41:03,724 --> 01:41:07,102
+<font color="#ffffff">You spoke about your strength in
+Functional language, right?</font>
+
+996
+01:41:07,227 --> 01:41:08,020
+<font color="#ffffff">Yes.</font>
+
+997
+01:41:09,146 --> 01:41:14,318
+<font color="#ffffff">What is the philosophy? philosophy
+behind functional programming language?</font>
+
+998
+01:41:17,029 --> 01:41:18,447
+<font color="#ffffff">Philosophy?</font>
+
+999
+01:41:20,115 --> 01:41:23,869
+<font color="#ffffff">Yeah, philosophy.
+I guess you finally heard it right.</font>
+
+1000
+01:41:24,411 --> 01:41:26,413
+<font color="#ffffff">Yeah, just gimme a minute.</font>
+
+1001
+01:41:26,914 --> 01:41:30,042
+<font color="#ffffff">Sure, why don't you take 15 and
+then we can call it a day?</font>
+
+1002
+01:41:30,959 --> 01:41:32,753
+<font color="#ffffff">Come inside first.</font>
+
+1003
+01:41:33,545 --> 01:41:36,590
+<font color="#00fcff">Stay with me, don't leave.</font>
+
+1004
+01:41:36,590 --> 01:41:38,050
+<font color="#ffffff">She is crying so badly.</font>
+
+1005
+01:41:38,050 --> 01:41:40,052
+<font color="#00fcff">You start, I'll manage.</font>
+
+1006
+01:41:41,637 --> 01:41:46,016
+<font color="#00fcff">Stay, stay, stay with... Be with me always. Don't go.</font>
+
+1007
+01:41:52,064 --> 01:41:54,066
+<font color="#ffffff">There are two types of
+programming languages right?</font>
+
+1008
+01:41:54,191 --> 01:41:56,360
+<font color="#ffffff">One is imperative,
+and the other is declarative.</font>
+
+1009
+01:41:57,069 --> 01:41:59,071
+<font color="#ffffff">In imperative programming
+we write the commands.</font>
+
+1010
+01:41:59,071 --> 01:42:01,073
+<font color="#ffffff">That control the flow and the state.</font>
+
+1011
+01:42:01,198 --> 01:42:04,076
+<font color="#ffffff">Step by step, defining on how
+exactly to solve the problem.</font>
+
+1012
+01:42:04,368 --> 01:42:06,829
+<font color="#ffffff">But, in functional programming
+we use pure functions.</font>
+
+1013
+01:42:06,829 --> 01:42:10,582
+<font color="#ffffff">Without any side effects.
+Deeply rooted in mathematical equations.</font>
+
+1014
+01:42:11,458 --> 01:42:16,088
+<font color="#ffffff">It leans more to the declarative kind of programming.
+Where we set out to achieve the end goal.</font>
+
+1015
+01:42:16,088 --> 01:42:20,342
+<font color="#ffffff">By defining what we want.
+And not necessarily commanding step by step of.</font>
+
+1016
+01:42:20,342 --> 01:42:25,556
+<font color="#ffffff">How exactly to get it done.
+We do it without commanding the flow or state.</font>
+
+1017
+01:42:28,600 --> 01:42:31,812
+<font color="#ffffff">In other words,
+we care more about what to solve.</font>
+
+1018
+01:42:31,812 --> 01:42:35,065
+<font color="#ffffff">Rather than getting hung up on
+how exactly to solve.</font>
+
+1019
+01:43:16,899 --> 01:43:17,649
+<font color="#ffffff">Bhoomi.</font>
+
+1020
+01:43:17,649 --> 01:43:19,651
+<font color="#ffffff">You found out!</font>
+
+1021
+01:43:19,943 --> 01:43:22,029
+<font color="#fefb00">How did you come out of the room?</font>
+
+1022
+01:43:22,362 --> 01:43:24,615
+<font color="#ffffff">That is all abracadabra magic, I won't say.</font>
+
+1023
+01:43:24,615 --> 01:43:26,783
+<font color="#ffffff">Hey, where did you take this from?</font>
+
+1024
+01:43:27,409 --> 01:43:29,411
+<font color="#ffffff">That's wha..</font>
+
+1025
+01:43:29,870 --> 01:43:30,579
+<font color="#ffffff">Take it.</font>
+
+1026
+01:43:33,957 --> 01:43:36,501
+<font color="#ffffff">Okay tell me how much you ate?</font>
+
+1027
+01:43:36,501 --> 01:43:38,754
+<font color="#ffffff">Tell me the truth.</font>
+
+1028
+01:43:39,421 --> 01:43:40,839
+<font color="#ffffff">You won't say.</font>
+
+1029
+01:43:48,347 --> 01:43:50,766
+<font color="#ffffff">Okay, why did you scream like that?</font>
+
+1030
+01:43:50,766 --> 01:43:54,436
+<font color="#ffffff">When? When Ma? When?</font>
+
+1031
+01:43:54,895 --> 01:43:55,729
+<font color="#ffffff">What's this?</font>
+
+1032
+01:43:55,729 --> 01:43:57,314
+<font color="#ffffff">What? This?</font>
+
+1033
+01:43:57,314 --> 01:43:59,316
+<font color="#fefb00">Where did you get hit?</font>
+
+1034
+01:43:59,650 --> 01:44:01,652
+<font color="#00fcff">Pa</font><font color="#ffffff"> only hit me.</font>
+
+1035
+01:44:02,235 --> 01:44:03,737
+<font color="#ffffff">Hey, tell the truth.</font>
+
+1036
+01:44:03,737 --> 01:44:05,739
+<font color="#ffffff">Really, </font><font color="#00fcff">dad hit</font><font color="#ffffff"> me, Ma.</font>
+
+1037
+01:44:07,324 --> 01:44:09,326
+<font color="#ffffff">What did you do?</font>
+
+1038
+01:44:09,326 --> 01:44:13,330
+<font color="#ffffff">Oh me? I cried I was hungry.</font>
+
+1039
+01:44:13,330 --> 01:44:16,291
+<font color="#ffffff">Pa didn't give me anything,
+and said don't cry.</font>
+
+1040
+01:44:16,291 --> 01:44:21,964
+<font color="#ffffff">I said, "you don't give me anything,
+I will at least go and ask Grandpa".</font>
+
+1041
+01:44:21,964 --> 01:44:25,634
+<font color="#ffffff">he didn't even let me.
+And he hit me Ma.</font>
+
+1042
+01:44:28,387 --> 01:44:31,390
+<font color="#fefb00">Is it hurting much?</font>
+
+1043
+01:44:31,390 --> 01:44:35,644
+<font color="#ffffff">It hurt a lot Ma. That's why I screamed.</font>
+
+1044
+01:44:38,146 --> 01:44:40,524
+<font color="#ffffff">Okay. Did you eat something?</font>
+
+1045
+01:44:40,524 --> 01:44:45,028
+<font color="#ffffff">No Ma, I didn't eat anything.
+I am hungry.... now.</font>
+
+1046
+01:44:47,656 --> 01:44:51,368
+<font color="#ffffff">Your dad will come.
+He'll come and cook something.</font>
+
+1047
+01:44:55,205 --> 01:44:57,874
+<font color="#ffffff">Please. Please.</font>
+
+1048
+01:44:58,041 --> 01:45:00,419
+<font color="#ffffff">Bhoomi it's already late.</font>
+
+1049
+01:45:03,714 --> 01:45:06,967
+<font color="#ffffff">Okay, look, do you want fruits?</font>
+
+1050
+01:45:07,759 --> 01:45:08,885
+<font color="#ffffff">No.</font>
+
+1051
+01:45:10,595 --> 01:45:11,763
+<font color="#ffffff">Dosa?</font>
+
+1052
+01:45:11,763 --> 01:45:13,223
+<font color="#ffffff">Don't want.</font>
+
+1053
+01:45:13,682 --> 01:45:16,852
+<font color="#ffffff">- What else do you want?
+- Always Idlis and Dosas. </font>
+
+1054
+01:45:17,060 --> 01:45:18,895
+<font color="#ffffff">What else do you want?</font>
+
+1055
+01:45:19,813 --> 01:45:23,525
+<font color="#ffffff">I don't want anything. Change the channel.</font>
+
+1056
+01:45:23,525 --> 01:45:25,527
+<font color="#ffffff">Thought so.</font>
+
+1057
+01:46:27,881 --> 01:46:30,634
+<font color="#ffffff">Hey no looking at Google or Stackoverflow.</font>
+
+1058
+01:46:31,551 --> 01:46:34,888
+<font color="#ffffff">I have completed the code.
+There is something wrong with the environment here.</font>
+
+1059
+01:46:34,888 --> 01:46:37,015
+<font color="#ffffff">Getting a package error. Just a second.</font>
+
+1060
+01:46:37,265 --> 01:46:39,101
+<font color="#ffffff">Of course, of course.</font>
+
+1061
+01:46:41,269 --> 01:46:45,065
+<font color="#ffffff">I can share the screen if you want.
+You can have a look over the code.</font>
+
+1062
+01:46:45,524 --> 01:46:49,694
+<font color="#ffffff">Just copy the code. Run the test.
+In the test environment. Will you?</font>
+
+1063
+01:46:50,070 --> 01:46:52,072
+<font color="#ffffff">Yeah, I will.</font>
+
+1064
+01:46:54,574 --> 01:46:56,076
+<font color="#ffffff">This is my wife's laptop.</font>
+
+1065
+01:46:56,076 --> 01:46:58,620
+<font color="#ffffff">I just setup all my environment here.</font>
+
+1066
+01:46:59,496 --> 01:47:00,622
+<font color="#ffffff">So.</font>
+
+1067
+01:47:01,748 --> 01:47:05,710
+<font color="#ffffff">A software engineer without his own computer,
+during a pandemic.</font>
+
+1068
+01:47:05,710 --> 01:47:10,423
+<font color="#ffffff">Hmm.. Sounds like a lot of freelance work
+that you have been doing recently.</font>
+
+1069
+01:47:33,321 --> 01:47:37,367
+<font color="#ffffff">Well you got the result in the 2nd attempt.
+This is fine, let's see.</font>
+
+1070
+01:47:37,367 --> 01:47:39,786
+<font color="#ffffff">Keep checking your mail for further updates.</font>
+
+1071
+01:47:41,955 --> 01:47:43,123
+<font color="#ffffff">Okay.</font>
+
+1072
+01:47:44,207 --> 01:47:47,586
+<font color="#ffffff">Alright. I guess that's it for today.</font>
+
+1073
+01:47:47,586 --> 01:47:51,381
+<font color="#ffffff">Good job with the code. Do let me know
+if you have any questions for me.</font>
+
+1074
+01:47:53,133 --> 01:47:57,304
+<font color="#ffffff">Ah, yeah! I checked your website for
+paternity leave information </font>
+
+1075
+01:47:57,304 --> 01:47:59,723
+<font color="#ffffff">But I couldn't find any.
+Can you please brief on that?</font>
+
+1076
+01:48:02,267 --> 01:48:05,562
+<font color="#ffffff">If you are through to the next round.
+We'll have the HR talk to you.</font>
+
+1077
+01:48:05,562 --> 01:48:07,564
+<font color="#ffffff">You can ask these question to them.</font>
+
+1078
+01:48:08,481 --> 01:48:10,984
+<font color="#ffffff">May I know the timeframe for the next round.</font>
+
+1079
+01:48:11,234 --> 01:48:15,113
+<font color="#ffffff">Yeah, don't worry about it.
+We will mail you in advance.</font>
+
+1080
+01:48:15,113 --> 01:48:18,658
+<font color="#ffffff">If say, you get selected.
+Good luck for your career.</font>
+
+1081
+01:48:20,160 --> 01:48:22,162
+<font color="#ffffff">Thank you.</font>
+
+1082
+01:49:05,163 --> 01:49:07,165
+<font color="#ffffff">Did Ma and Pa leave?</font>
+
+1083
+01:49:08,083 --> 01:49:12,504
+<font color="#00fcff">Welcome Sir! Good going,
+you and your family together.</font>
+
+1084
+01:49:13,255 --> 01:49:15,715
+<font color="#ffffff">What do you mean 'your' family?
+What happened now?</font>
+
+1085
+01:49:15,715 --> 01:49:17,717
+<font color="#ffffff">What else needs to happen?</font>
+
+1086
+01:49:18,927 --> 01:49:20,303
+<font color="#ffffff">Did </font><font color="#00fcff">Ma say</font><font color="#ffffff"> something?</font>
+
+1087
+01:49:20,303 --> 01:49:22,722
+<font color="#ffffff">Oh.. you all planned that as well?</font>
+
+1088
+01:49:23,807 --> 01:49:27,560
+<font color="#ffffff">Sure scream, but at least tell me why.
+I can't make the head or tail of this.</font>
+
+1089
+01:49:27,560 --> 01:49:28,937
+<font color="#ffffff">Who is screaming?</font>
+
+1090
+01:49:29,312 --> 01:49:33,692
+<font color="#ffffff">You hit her till she is scarred.
+Even my talk feels like screaming to you.</font>
+
+1091
+01:49:35,110 --> 01:49:38,488
+<font color="#ffffff">It wasn't on purpose.
+She was screaming nonstop.</font>
+
+1092
+01:49:38,488 --> 01:49:40,490
+<font color="#ffffff">I didn't want you disturbed,
+that why I was harsh.</font>
+
+1093
+01:49:40,490 --> 01:49:42,617
+<font color="#ffffff">Who will do this wantedly,
+what are you talking?</font>
+
+1094
+01:49:43,660 --> 01:49:49,624
+<font color="#ffffff">So.. Then..</font><font color="#00fcff">Your big heart thought of
+doing this, just for my good ?</font>
+
+1095
+01:49:55,380 --> 01:49:59,926
+<font color="#ffffff">Yesterday, you spoke mouthful.
+Now you gave the whole chocolate box.</font>
+
+1096
+01:49:59,926 --> 01:50:01,011
+<font color="#ffffff">Whole box?</font>
+
+1097
+01:50:02,887 --> 01:50:04,014
+<font color="#ffffff">Must be my dad.</font>
+
+1098
+01:50:04,264 --> 01:50:08,810
+<font color="#ffffff">Of course, </font><font color="#00fcff">your daddy </font><font color="#ffffff">right?
+Oldie will do this and worse.</font>
+
+1099
+01:50:10,353 --> 01:50:12,439
+<font color="#ffffff">Hey, be respectful. Hold your tongue.</font>
+
+1100
+01:50:12,605 --> 01:50:17,652
+<font color="#fefb00">Then what? </font><font color="#ffffff">If hungry, he doesn't do anything.
+If not hungry, keeps piling food.</font>
+
+1101
+01:50:18,278 --> 01:50:21,031
+<font color="#ffffff">Keeps saying, sing this and that in kutcheri.</font>
+
+1102
+01:50:21,990 --> 01:50:23,825
+<font color="#ffffff">I guess you all are doing it on purpose.</font>
+
+1103
+01:50:23,992 --> 01:50:24,743
+<font color="#ffffff">Arasi.</font>
+
+1104
+01:50:25,160 --> 01:50:27,329
+<font color="#ffffff">If it's that bad,
+then why didn't </font><font color="#00fcff">your parents come?</font>
+
+1105
+01:50:27,829 --> 01:50:31,291
+<font color="#feffff">They came and helped, Now that's bad?
+Yours didn't care, and how's that good?</font>
+
+1106
+01:50:31,416 --> 01:50:33,668
+<font color="#fefb00">Yeah, talk! Why won't you!?</font>
+
+1107
+01:50:33,918 --> 01:50:36,630
+<font color="#ffffff">Aren't you ashamed one bit? Talking whatever..</font>
