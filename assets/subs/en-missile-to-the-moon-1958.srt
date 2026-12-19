@@ -1,0 +1,5381 @@
+1
+00:02:18,000 --> 00:02:19,186
+Cramer to Control.
+
+2
+00:02:20,910 --> 00:02:22,717
+Cramer to Control.
+Come in Control.
+
+3
+00:02:22,836 --> 00:02:26,023
+Search Control to 2-10.
+We read you Cramer. Come in.
+
+4
+00:02:26,187 --> 00:02:28,269
+I'm about a mile
+east of Harold's cut-off.
+
+5
+00:02:28,294 --> 00:02:29,414
+No sign of 'em yet.
+
+6
+00:02:29,439 --> 00:02:30,768
+Any word from Donaldson?
+
+7
+00:02:30,877 --> 00:02:32,374
+Donaldson reports negative,
+
+8
+00:02:32,488 --> 00:02:33,990
+but is setting up blockade at the
+
+9
+00:02:34,015 --> 00:02:36,577
+intersection of US-89 and Route 12.
+
+10
+00:02:36,896 --> 00:02:40,512
+- Do you have orders for his unit?
+- Have his unit continue blockade.
+
+11
+00:02:40,897 --> 00:02:43,835
+I'll meet him at
+approximately 21 hundred.
+
+12
+00:02:44,054 --> 00:02:46,108
+I'm gonna check the Dayton
+lay-out in the meantime.
+
+13
+00:02:46,133 --> 00:02:48,179
+I'll report back to you then. 3-10.
+
+14
+00:02:52,480 --> 00:02:55,511
+There's no question that your
+designs and theories are far
+
+15
+00:02:55,536 --> 00:02:59,118
+advanced of anything that our
+research department has come up with.
+
+16
+00:02:59,461 --> 00:03:01,182
+Your use of solar energy as an
+
+17
+00:03:01,207 --> 00:03:03,821
+inexhaustible power
+supply is an excellent theory.
+
+18
+00:03:03,849 --> 00:03:05,902
+But, it has to be proved!
+
+19
+00:03:05,996 --> 00:03:07,896
+As do all your innovations.
+
+20
+00:03:09,093 --> 00:03:11,380
+Everything I design
+and build, works!
+
+21
+00:03:11,485 --> 00:03:13,213
+Outside stands a missile,
+
+22
+00:03:13,407 --> 00:03:15,710
+capable of safely
+transporting a man into space.
+
+23
+00:03:15,735 --> 00:03:18,103
+And I've proved it, I've proved it
+time and time again!
+
+24
+00:03:18,128 --> 00:03:19,574
+That's quite true, colonel.
+
+25
+00:03:19,700 --> 00:03:23,326
+In a series of static tests, we've
+simulated several trips to space.
+
+26
+00:03:23,621 --> 00:03:26,616
+The graphs from these
+telemetering devices will confirm that.
+
+27
+00:03:27,163 --> 00:03:30,824
+In a project of this magnitude,
+static tests prove nothing.
+
+28
+00:03:30,872 --> 00:03:33,785
+Gentlemen, you must understand
+that missile experimentation
+
+29
+00:03:33,810 --> 00:03:35,390
+is government business.
+
+30
+00:03:35,700 --> 00:03:37,897
+- Strictly government!
+- Bah.
+
+31
+00:03:38,674 --> 00:03:40,180
+I don't see why.
+
+32
+00:03:40,314 --> 00:03:41,980
+Just as in the
+case of medical research,
+
+33
+00:03:42,005 --> 00:03:44,220
+it can be a private project as well.
+
+34
+00:03:45,138 --> 00:03:47,798
+We've been through all
+this before, many times.
+
+35
+00:03:48,276 --> 00:03:50,077
+I'm only carrying out orders.
+
+36
+00:03:50,223 --> 00:03:52,960
+Tomorrow morning, a team of
+government experts will take over.
+
+37
+00:03:53,366 --> 00:03:56,309
+You'll see that all your
+information is turned over to them.
+
+38
+00:04:04,454 --> 00:04:05,681
+Hi, Sheriff.
+
+39
+00:04:06,121 --> 00:04:07,614
+Sorry to bother you, Mr. Dayton.
+
+40
+00:04:07,701 --> 00:04:11,314
+- Quite alright, come on in.
+- Well, this isn't exactly a social call.
+
+41
+00:04:11,464 --> 00:04:13,539
+A couple of prisoners
+escaped from the county farm,
+
+42
+00:04:13,564 --> 00:04:14,983
+I'd like to search your property.
+
+43
+00:04:15,008 --> 00:04:17,915
+Why, you don't have to waste time
+asking permission, go right ahead.
+
+44
+00:04:17,946 --> 00:04:19,884
+Well, I've already given
+the grounds a once over,
+
+45
+00:04:19,909 --> 00:04:22,506
+I was wondering about the
+area within the electric fence.
+
+46
+00:04:22,871 --> 00:04:24,271
+Around the rocket ship?
+
+47
+00:04:24,398 --> 00:04:27,202
+Not much chance of their getting
+past the fence without our knowledge.
+
+48
+00:04:27,454 --> 00:04:30,196
+I don't know, Mr. Dayton. These are
+a couple of pretty smart boys.
+
+49
+00:04:30,221 --> 00:04:32,449
+Didn't expect 'em to get
+past the prison fence, either.
+
+50
+00:04:32,474 --> 00:04:33,975
+I see your point.
+
+51
+00:04:34,121 --> 00:04:35,990
+Dirk, could you cut the
+electric power in there
+
+52
+00:04:36,015 --> 00:04:37,475
+so the sheriff could look around?
+
+53
+00:04:37,502 --> 00:04:38,502
+Of course.
+
+54
+00:04:38,600 --> 00:04:40,571
+I'm sorry I broke up
+your meeting, Mr. Dayton.
+
+55
+00:04:40,596 --> 00:04:42,453
+No bother at all, I hope
+you catch your men.
+
+56
+00:04:42,478 --> 00:04:43,489
+So do I.
+
+57
+00:04:47,884 --> 00:04:49,844
+Everything seems to happen at once.
+
+58
+00:04:50,204 --> 00:04:54,057
+Sorry you object so strenuously,
+but you understand my position.
+
+59
+00:04:55,075 --> 00:04:57,495
+I've really been
+expressing Dirk's feelings.
+
+60
+00:04:57,848 --> 00:05:00,881
+He's been working so hard
+and long, in complete secrecy,
+
+61
+00:05:00,906 --> 00:05:03,828
+that... he resents
+any outside intrusion.
+
+62
+00:05:08,731 --> 00:05:10,906
+You'll have to admit,
+that's quite an accomplishment.
+
+63
+00:05:11,131 --> 00:05:12,811
+Absolutely fantastic.
+
+64
+00:05:14,090 --> 00:05:16,226
+How did you
+happen to meet Dirk Green?
+
+65
+00:05:17,075 --> 00:05:18,406
+He wrote me a letter.
+
+66
+00:05:19,611 --> 00:05:22,232
+Said he knew of my
+research work in missile design.
+
+67
+00:05:22,257 --> 00:05:24,457
+Claimed this location
+was perfect for a project he
+
+68
+00:05:24,482 --> 00:05:26,610
+wanted to develop, and asked
+if I'd work with him.
+
+69
+00:05:26,907 --> 00:05:29,702
+When I learned what he had
+in mind, I jumped at the chance.
+
+70
+00:05:30,305 --> 00:05:33,733
+Now that he's completed it,
+what does he intend to do with it?
+
+71
+00:05:35,129 --> 00:05:36,754
+Fly it to the moon.
+
+72
+00:05:37,099 --> 00:05:39,254
+Oh, come off it.
+
+73
+00:05:39,279 --> 00:05:41,953
+- You're not serious.
+- Oh, it's an obsession with Dirk.
+
+74
+00:05:42,020 --> 00:05:43,240
+If you hadn't intervened,
+
+75
+00:05:43,265 --> 00:05:45,080
+I know he would have
+attempted the trip.
+
+76
+00:05:45,337 --> 00:05:46,917
+And the funny thing is,
+
+77
+00:05:47,357 --> 00:05:49,023
+I'm sure he would have made it.
+
+78
+00:05:52,147 --> 00:05:54,725
+Is this a private party,
+or is anyone invited?
+
+79
+00:05:56,358 --> 00:05:57,639
+Hello, Darling.
+
+80
+00:05:58,946 --> 00:06:00,348
+Oh, if I'm interrupting...
+
+81
+00:06:00,397 --> 00:06:01,400
+Not at all.
+
+82
+00:06:01,693 --> 00:06:04,516
+Colonel Wickers, this is
+my fiancee, June Saxton.
+
+83
+00:06:04,882 --> 00:06:06,414
+- How do you do?
+- How do you do.
+
+84
+00:06:06,680 --> 00:06:09,573
+I'm afraid I'm more of a
+grass widow than a fiancee.
+
+85
+00:06:09,598 --> 00:06:11,675
+It's almost next to
+impossible to get
+
+86
+00:06:11,700 --> 00:06:13,161
+Steve to break away from his work.
+
+87
+00:06:13,186 --> 00:06:15,709
+I'm surprised he
+found any time for work.
+
+88
+00:06:16,290 --> 00:06:17,503
+Colonel Wickers represents
+
+89
+00:06:17,528 --> 00:06:20,010
+the government's space
+experimentation program.
+
+90
+00:06:20,128 --> 00:06:22,651
+Beginning tomorrow, Dirk and I
+will be working under him.
+
+91
+00:06:22,749 --> 00:06:24,404
+That sounds wonderful.
+
+92
+00:06:24,471 --> 00:06:26,432
+Now that he has someone to help him,
+
+93
+00:06:26,457 --> 00:06:29,443
+I may stand a better chance
+of corralling a husband.
+
+94
+00:06:29,595 --> 00:06:31,712
+Well, I'm glad
+someone's on my side.
+
+95
+00:06:32,264 --> 00:06:34,684
+By the way, the sheriff's
+car is outside.
+
+96
+00:06:34,748 --> 00:06:36,744
+Oh, Dirk's out at the
+launching pad with him.
+
+97
+00:06:36,769 --> 00:06:38,922
+They're looking for a
+couple of escaped prisoners.
+
+98
+00:06:40,108 --> 00:06:42,357
+Don't touch the fence
+'til I turn off the current.
+
+99
+00:06:48,363 --> 00:06:49,451
+Alright?
+
+100
+00:06:50,682 --> 00:06:51,904
+Currents off...
+
+101
+00:06:53,357 --> 00:06:54,770
+Push open the gate.
+
+102
+00:07:10,898 --> 00:07:12,299
+This was a great idea.
+
+103
+00:07:12,324 --> 00:07:13,864
+Like hiding out in a gas chamber.
+
+104
+00:07:13,889 --> 00:07:15,385
+This place gives me the creeps.
+
+105
+00:07:15,528 --> 00:07:16,788
+You're always beefing.
+
+106
+00:07:17,012 --> 00:07:18,285
+I had to listen to you.
+
+107
+00:07:18,310 --> 00:07:19,231
+Wise guy!
+
+108
+00:07:19,256 --> 00:07:20,892
+Great place to hide, he says!
+
+109
+00:07:21,116 --> 00:07:22,669
+I read about it in the papers.
+
+110
+00:07:22,736 --> 00:07:25,483
+This is a private project.
+No army guarding the place.
+
+111
+00:07:26,154 --> 00:07:27,914
+We can hide here
+'til the heats off.
+
+112
+00:07:28,033 --> 00:07:30,736
+Are you kidding?
+You can, not me!
+
+113
+00:07:30,761 --> 00:07:32,243
+I'm taking my chances
+out in the open.
+
+114
+00:07:32,268 --> 00:07:33,977
+This place is worse than a cell.
+
+115
+00:07:34,656 --> 00:07:36,350
+Come on, you're leading the way!
+
+116
+00:07:41,315 --> 00:07:43,926
+Well, before you go, you better
+take a look out there.
+
+117
+00:07:48,187 --> 00:07:50,412
+Get back! That guy's
+looking right up here.
+
+118
+00:07:51,380 --> 00:07:53,465
+He hasn't taken his
+eyes of the ship once.
+
+119
+00:07:54,254 --> 00:07:55,815
+I get the feeling he can see us.
+
+120
+00:07:55,840 --> 00:07:58,463
+Boy, you sure got us
+into some fix.
+
+121
+00:08:04,695 --> 00:08:06,203
+If that guy can see us,
+
+122
+00:08:06,227 --> 00:08:08,601
+what's he having the sheriff
+look out of over there for?
+
+123
+00:08:09,176 --> 00:08:10,692
+That's bugging me, too.
+
+124
+00:08:11,667 --> 00:08:12,998
+Who is that other guy?
+
+125
+00:08:13,107 --> 00:08:14,117
+Beats me.
+
+126
+00:08:14,436 --> 00:08:16,018
+Hey, maybe it's Dirk Green.
+
+127
+00:08:16,352 --> 00:08:18,361
+- Who?
+- The paper said he built this thing.
+
+128
+00:08:18,534 --> 00:08:21,388
+The paper! What do they know?
+They said I stole 3 cars.
+
+129
+00:08:21,537 --> 00:08:23,462
+- So?
+- So, it was 5 cars.
+
+130
+00:08:23,487 --> 00:08:24,537
+What do they know?
+
+131
+00:08:24,823 --> 00:08:25,531
+Hey!
+
+132
+00:08:25,583 --> 00:08:26,963
+They're coming this way.
+
+133
+00:08:30,258 --> 00:08:31,672
+Hey, up the ladder.
+
+134
+00:08:52,632 --> 00:08:54,345
+Well, there's no sign of 'em.
+
+135
+00:08:54,938 --> 00:08:56,874
+I think we'd better
+take a look in the ship.
+
+136
+00:08:56,899 --> 00:08:59,059
+Oh, no-no,
+they wouldn't be up there.
+
+137
+00:08:59,121 --> 00:09:00,476
+They could be anywhere.
+
+138
+00:09:00,829 --> 00:09:02,990
+One of the prisoners is a
+pretty shrewd kid.
+
+139
+00:09:03,040 --> 00:09:04,768
+The other one's smart, too smart.
+
+140
+00:09:05,136 --> 00:09:07,016
+He's the brains, Gary Fennell.
+
+141
+00:09:07,933 --> 00:09:11,113
+- I think we better take a look around.
+- Just as you say sheriff, but
+
+142
+00:09:11,233 --> 00:09:12,288
+why not let me do it?
+
+143
+00:09:12,313 --> 00:09:13,872
+After all, there's a lot of delicate
+
+144
+00:09:13,897 --> 00:09:15,538
+equipment up in that ship and I'd...
+
+145
+00:09:15,706 --> 00:09:18,188
+I'd rather not have
+strangers roaming about in it.
+
+146
+00:09:18,790 --> 00:09:20,663
+Fair enough, I'll wait down here.
+
+147
+00:09:20,755 --> 00:09:21,883
+Right.
+
+148
+00:09:28,279 --> 00:09:30,312
+It's so hot in here. No air.
+
+149
+00:09:30,337 --> 00:09:31,985
+Probably suffocate to death.
+
+150
+00:09:32,451 --> 00:09:33,992
+Hey, you wanna try the ladder?
+
+151
+00:09:34,581 --> 00:09:36,122
+Oh, no! Not me!
+
+152
+00:09:45,335 --> 00:09:47,289
+Oh, I'm telling you,
+if I had a gun, I'd...
+
+153
+00:09:47,743 --> 00:09:50,491
+Yeah, I can see you'd be
+a big man with a gun.
+
+154
+00:10:05,211 --> 00:10:06,706
+Everything okay?!
+
+155
+00:10:07,414 --> 00:10:09,358
+Everything's alright...
+
+156
+00:10:12,161 --> 00:10:13,592
+There's no one here!
+
+157
+00:10:22,492 --> 00:10:23,705
+What's the bet?
+
+158
+00:10:24,467 --> 00:10:25,664
+I don't get it.
+
+159
+00:10:25,775 --> 00:10:27,032
+Should we trust him?
+
+160
+00:10:27,692 --> 00:10:28,965
+We got a choice?
+
+161
+00:10:29,605 --> 00:10:32,764
+Certainly we got a choice.
+I don't trust nobody.
+
+162
+00:10:33,186 --> 00:10:34,623
+Come on, let's get outta here.
+
+163
+00:10:42,292 --> 00:10:43,454
+It's locked.
+
+164
+00:10:43,945 --> 00:10:45,024
+He locked it!
+
+165
+00:10:45,284 --> 00:10:46,585
+That dirty...
+
+166
+00:10:48,232 --> 00:10:49,276
+I don't get it.
+
+167
+00:10:49,680 --> 00:10:51,022
+I don't get it!
+
+168
+00:11:01,627 --> 00:11:03,100
+Oh, you're finally back.
+
+169
+00:11:03,227 --> 00:11:05,261
+- Any sign of the prisoners?
+- Hello, June.
+
+170
+00:11:05,374 --> 00:11:07,734
+No, no. The sheriff
+didn't see anybody yet.
+
+171
+00:11:08,149 --> 00:11:10,076
+- Has Wickers left?
+- Yes, he has.
+
+172
+00:11:10,149 --> 00:11:11,291
+Join us in a drink?
+
+173
+00:11:11,316 --> 00:11:13,696
+I won't let you refuse.
+We're celebrating.
+
+174
+00:11:13,769 --> 00:11:17,209
+Now that Colonel Wickers and
+his staff are coming in to help you,
+
+175
+00:11:17,404 --> 00:11:19,999
+Steve has promised to
+take time off for our wedding.
+
+176
+00:11:20,053 --> 00:11:21,805
+Nobody's gonna take over my work.
+
+177
+00:11:21,857 --> 00:11:24,208
+I designed and built
+that ship to fly into space,
+
+178
+00:11:24,233 --> 00:11:25,936
+and I'm going to see that it does.
+
+179
+00:11:26,098 --> 00:11:28,019
+Now, Dirk, let's be reasonable.
+
+180
+00:11:28,195 --> 00:11:30,208
+Think of all the information
+we can contribute
+
+181
+00:11:30,233 --> 00:11:32,161
+toward the future
+development of space travel.
+
+182
+00:11:32,194 --> 00:11:33,275
+Oh, yes...
+
+183
+00:11:34,115 --> 00:11:35,775
+Yes, you're right.
+
+184
+00:11:38,650 --> 00:11:40,715
+I can teach them a lot about space.
+
+185
+00:11:43,806 --> 00:11:46,415
+I'll give them something
+they'll never forget.
+
+186
+00:11:54,707 --> 00:11:56,790
+I'm sorry if I said the wrong thing.
+
+187
+00:11:57,423 --> 00:11:58,867
+Oh, you can't blame him.
+
+188
+00:11:59,100 --> 00:12:00,932
+He spent a lot of time on that ship.
+
+189
+00:12:01,295 --> 00:12:02,899
+He's bitterly disappointed,
+
+190
+00:12:02,924 --> 00:12:04,832
+but he'll have a new
+outlook by morning,
+
+191
+00:12:05,150 --> 00:12:06,943
+Everything'll turn out alright.
+
+192
+00:12:07,383 --> 00:12:09,050
+Here's to our happiness.
+
+193
+00:12:13,471 --> 00:12:15,624
+Nothing up there
+but a jillion wires.
+
+194
+00:12:17,514 --> 00:12:19,294
+Well, looks like we're stuck here.
+
+195
+00:12:19,727 --> 00:12:22,264
+And you're the jerk that
+arranged this freak hideaway.
+
+196
+00:12:22,297 --> 00:12:23,758
+Look who's talking.
+
+197
+00:12:23,783 --> 00:12:26,536
+I never should've let you talk me
+into making that break with you.
+
+198
+00:12:26,859 --> 00:12:28,439
+I had 6 months to go.
+
+199
+00:12:28,686 --> 00:12:31,125
+Six lousy months
+and I'd have been through!
+
+200
+00:12:31,929 --> 00:12:33,439
+Are you crazy?
+
+201
+00:12:34,494 --> 00:12:35,534
+Yeah.
+
+202
+00:12:36,687 --> 00:12:39,900
+I was crazy to try that stick up that
+got me in trouble in the first place.
+
+203
+00:12:40,475 --> 00:12:42,841
+One hair-brained thing,
+look what it did to my life.
+
+204
+00:12:43,209 --> 00:12:44,383
+Hey, look, Lon.
+
+205
+00:12:44,543 --> 00:12:46,583
+Don't you chicken out on me, now.
+
+206
+00:12:47,776 --> 00:12:49,483
+Look, I got a lot of connections!
+
+207
+00:12:50,464 --> 00:12:52,371
+I'm gonna show you the ropes, okay?
+
+208
+00:13:06,818 --> 00:13:09,237
+Oh, relax! It's food.
+Aren't you hungry?
+
+209
+00:13:10,155 --> 00:13:11,221
+Yes. We're...
+
+210
+00:13:11,974 --> 00:13:14,014
+- Do you know who we are?
+- What do you think?
+
+211
+00:13:14,079 --> 00:13:15,321
+Here! Eat!
+
+212
+00:13:16,803 --> 00:13:17,869
+Here!
+
+213
+00:13:24,520 --> 00:13:26,031
+Hey! Look. Come here.
+
+214
+00:13:27,165 --> 00:13:29,151
+Look at this.
+A whole chicken,
+
+215
+00:13:29,176 --> 00:13:31,318
+fruit, cake... go on.
+
+216
+00:13:42,948 --> 00:13:44,768
+Hey, what's the big idea, huh?!
+
+217
+00:13:49,998 --> 00:13:51,225
+Food okay?
+
+218
+00:13:51,276 --> 00:13:52,305
+Yeah.
+
+219
+00:13:53,250 --> 00:13:54,951
+I have a proposition to make.
+
+220
+00:13:56,551 --> 00:13:58,191
+I knew there'd be a catch.
+
+221
+00:13:58,271 --> 00:14:01,644
+- Well, go on, what is it?
+- I wanna take this ship, up, tonight.
+
+222
+00:14:01,699 --> 00:14:03,352
+Up?
+Up where?
+
+223
+00:14:04,225 --> 00:14:05,248
+To the moon.
+
+224
+00:14:05,395 --> 00:14:07,543
+Now look, George,
+if you want to speak to me,
+
+225
+00:14:07,568 --> 00:14:09,668
+you better shake the loose
+parts out of your head.
+
+226
+00:14:09,810 --> 00:14:12,219
+Yeah, man. Look, we're trying 
+to get away,
+
+227
+00:14:12,351 --> 00:14:13,627
+but not that far.
+
+228
+00:14:13,780 --> 00:14:15,000
+Now get this straight.
+
+229
+00:14:15,066 --> 00:14:16,966
+I'm taking this
+ship to the moon tonight.
+
+230
+00:14:17,073 --> 00:14:18,353
+I can make it alone,
+
+231
+00:14:18,525 --> 00:14:20,613
+but it'd be a lot easier
+with your help.
+
+232
+00:14:21,146 --> 00:14:22,639
+Now the trip itself will be
+
+233
+00:14:22,803 --> 00:14:24,323
+reasonably comfortable,
+
+234
+00:14:24,689 --> 00:14:26,826
+providing the unexpected
+doesn't occur.
+
+235
+00:14:27,284 --> 00:14:29,664
+There's plenty of especially
+prepared rations aboard, and
+
+236
+00:14:30,257 --> 00:14:31,770
+Well?
+Well, boys?
+
+237
+00:14:33,399 --> 00:14:35,568
+This guy's
+nuttier than a fruit cake.
+
+238
+00:14:35,988 --> 00:14:38,001
+Hey, what do you say we jump him?
+
+239
+00:14:39,242 --> 00:14:41,619
+- I think he really means it.
+- Every word of it.
+
+240
+00:14:41,711 --> 00:14:43,460
+What's more, we can make it!
+
+241
+00:14:43,485 --> 00:14:46,280
+Now look, knock it off.
+Don't give me that stuff.
+
+242
+00:14:47,327 --> 00:14:50,567
+- I'm getting of here right now.
+- You'll here me out!
+
+243
+00:14:52,450 --> 00:14:54,353
+Now, I said I had
+a proposition to make!
+
+244
+00:14:54,499 --> 00:14:56,277
+Now, you boys join
+up with me peacefully,
+
+245
+00:14:56,301 --> 00:14:58,035
+and give me 
+your absolute cooperation,
+
+246
+00:14:58,596 --> 00:14:59,805
+Then there'll be no trouble.
+
+247
+00:14:59,885 --> 00:15:01,332
+But, you refuse!
+
+248
+00:15:02,527 --> 00:15:04,321
+Well, I'll just have to use this.
+
+249
+00:15:04,636 --> 00:15:06,076
+Some choice, mister.
+
+250
+00:15:06,176 --> 00:15:07,683
+You drive a hard bargain!
+
+251
+00:15:08,137 --> 00:15:10,541
+Now, the operating procedure
+is quite simple.
+
+252
+00:15:11,871 --> 00:15:13,644
+Our destination is pre-set.
+
+253
+00:15:13,831 --> 00:15:15,326
+The guidance system 
+will keep us on
+
+254
+00:15:15,351 --> 00:15:16,825
+course throughout the entire trip.
+
+255
+00:15:17,058 --> 00:15:19,010
+And I can easily
+show you boys what to do,
+
+256
+00:15:19,377 --> 00:15:20,877
+if you'll listen carefully.
+
+257
+00:15:21,939 --> 00:15:23,637
+He seems so sure of himself.
+
+258
+00:15:25,132 --> 00:15:26,429
+What do you think, Gary?
+
+259
+00:15:27,154 --> 00:15:30,685
+What a crazy idea.
+Take a trip to the moon!
+
+260
+00:15:31,866 --> 00:15:33,650
+Hey, wait a minute,
+
+261
+00:15:34,090 --> 00:15:35,444
+are we coming back?
+
+262
+00:15:35,563 --> 00:15:36,880
+If we reach the moon,
+
+263
+00:15:37,041 --> 00:15:38,834
+coming back is a simple matter.
+
+264
+00:15:39,649 --> 00:15:40,702
+Well, wait a...
+
+265
+00:15:40,995 --> 00:15:42,388
+If we go to the moon,
+
+266
+00:15:42,413 --> 00:15:43,662
+and we come back,
+
+267
+00:15:44,356 --> 00:15:46,190
+that means we're heroes,
+doesn't it?!
+
+268
+00:15:46,680 --> 00:15:47,712
+What do you think?
+
+269
+00:15:47,737 --> 00:15:49,133
+Yeah, I'm way ahead of you.
+
+270
+00:15:50,354 --> 00:15:52,510
+Okay, mister. You got a deal.
+
+271
+00:15:52,657 --> 00:15:54,211
+Alright then, let's get going.
+
+272
+00:15:54,236 --> 00:15:56,144
+First thing I want you
+fellas to do, is change
+
+273
+00:15:56,169 --> 00:15:58,313
+into clothes you'll find
+in that locker over there.
+
+274
+00:16:04,142 --> 00:16:05,920
+I think I'll be running along.
+
+275
+00:16:05,945 --> 00:16:08,121
+Let me lock up the panel,
+and I'll drive you home.
+
+276
+00:16:20,893 --> 00:16:22,840
+- That's peculiar.
+- What is it?
+
+277
+00:16:23,199 --> 00:16:24,726
+I don't know.
+Something's wrong.
+
+278
+00:16:24,883 --> 00:16:26,725
+The signals from
+the missile are flashing.
+
+279
+00:16:27,379 --> 00:16:29,139
+Somebody's monkeying around out there.
+
+280
+00:16:37,477 --> 00:16:38,517
+I better go take a look.
+
+281
+00:16:38,542 --> 00:16:40,351
+I'll go with you,
+don't leave me alone here
+
+282
+00:16:40,375 --> 00:16:42,184
+with those two convicts
+still running loose.
+
+283
+00:16:42,263 --> 00:16:43,388
+Sure, come on.
+
+284
+00:16:44,735 --> 00:16:46,175
+Seatbelts fastened?
+
+285
+00:16:46,468 --> 00:16:47,915
+- Yeah.
+- Check.
+
+286
+00:16:49,863 --> 00:16:52,663
+- Hey, do we need oxygen masks?
+- No, this control room is sealed.
+
+287
+00:16:52,688 --> 00:16:54,610
+Contains its own oxygen source.
+
+288
+00:16:55,078 --> 00:16:57,311
+Sure, like in pressurized planes.
+
+289
+00:16:57,336 --> 00:16:59,905
+No, we're sealed.
+We're not under pressure.
+
+290
+00:17:00,013 --> 00:17:02,181
+The same air is continually
+washed and cooled.
+
+291
+00:17:02,511 --> 00:17:04,735
+- All set?
+- I guess so.
+
+292
+00:17:04,911 --> 00:17:06,757
+My stomach feels
+a little jittery, though.
+
+293
+00:17:07,090 --> 00:17:09,617
+Alright, turn around and lock
+your chairs the way I showed you.
+
+294
+00:17:12,721 --> 00:17:15,781
+And, Gary, that little switch
+there in the middle of the panel,
+
+295
+00:17:15,807 --> 00:17:17,263
+marked gyro. Flip it up.
+
+296
+00:17:17,288 --> 00:17:18,317
+What's that for?
+
+297
+00:17:18,344 --> 00:17:20,138
+Don't ask questions.
+Just do as you're told.
+
+298
+00:17:20,177 --> 00:17:21,211
+- Lon.
+- Yeah?
+
+299
+00:17:21,277 --> 00:17:23,250
+Flip up all the controls marked astro.
+
+300
+00:17:23,619 --> 00:17:24,658
+There are three of 'em.
+
+301
+00:17:24,906 --> 00:17:26,219
+At the right there.
+
+302
+00:17:28,843 --> 00:17:30,805
+- Astro switches on.
+- Alright.
+
+303
+00:17:41,206 --> 00:17:42,512
+Somebody's in the ship.
+
+304
+00:17:49,794 --> 00:17:50,865
+Here we go.
+
+305
+00:18:01,316 --> 00:18:02,462
+Who's up there?
+
+306
+00:18:03,172 --> 00:18:04,736
+I don't know what's going on.
+
+307
+00:18:05,922 --> 00:18:08,282
+But I think somebody's trying
+to take off in this rocket.
+
+308
+00:18:08,827 --> 00:18:10,133
+We've gotta get out!
+
+309
+00:18:12,795 --> 00:18:13,953
+They've sealed the ship.
+
+310
+00:18:14,293 --> 00:18:15,923
+Well, isn't there
+anyway you can open it?
+
+311
+00:18:15,948 --> 00:18:16,960
+No!
+
+312
+00:18:17,126 --> 00:18:19,474
+Quickly, there's no
+oxygen in this compartment.
+
+313
+00:18:19,891 --> 00:18:22,190
+Hurry, here are couple
+of spare face masks.
+
+314
+00:18:25,038 --> 00:18:26,608
+Alright, now listen carefully.
+
+315
+00:18:27,143 --> 00:18:28,644
+I'm gonna begin the countdown.
+
+316
+00:18:28,987 --> 00:18:29,991
+Gary,
+
+317
+00:18:30,016 --> 00:18:31,711
+at 7, when I say 7,
+
+318
+00:18:31,864 --> 00:18:34,463
+flip on all those switches
+in the lower row. Got it?
+
+319
+00:18:35,253 --> 00:18:37,436
+- I think so.
+- I want you to be sure!
+
+320
+00:18:37,822 --> 00:18:39,775
+Yeah, yeah.
+At the count of 7,
+
+321
+00:18:40,095 --> 00:18:41,968
+put all the switches
+on in the bottom row.
+
+322
+00:18:41,993 --> 00:18:42,762
+Alright.
+
+323
+00:18:42,835 --> 00:18:44,141
+Lon, you follow me!
+
+324
+00:18:44,361 --> 00:18:46,094
+In front of you are ten levers.
+
+325
+00:18:46,503 --> 00:18:47,730
+Each are numbered.
+
+326
+00:18:48,029 --> 00:18:49,396
+Yeah, 1 to 10, okay.
+
+327
+00:18:49,550 --> 00:18:51,590
+As I count them down now,
+you pull a lever.
+
+328
+00:18:52,230 --> 00:18:54,504
+And confirm the number
+by repeating it loud, got it?
+
+329
+00:18:55,611 --> 00:18:57,618
+Pull each one as you
+make the countdown, check.
+
+330
+00:18:57,643 --> 00:18:59,770
+Okay, here we go.
+
+331
+00:19:01,877 --> 00:19:03,395
+- 10!
+- 10!
+
+332
+00:19:03,999 --> 00:19:05,143
+- 9!
+- 9!
+
+333
+00:19:05,752 --> 00:19:06,766
+- 8!
+- 8!
+
+334
+00:19:07,337 --> 00:19:08,967
+- 7!
+- 7!
+
+335
+00:19:09,717 --> 00:19:10,990
+- 6!
+- 6!
+
+336
+00:19:11,470 --> 00:19:14,107
+When I give you the word,
+put on your mask and brace yourself.
+
+337
+00:19:14,917 --> 00:19:16,470
+Will we be killed?
+
+338
+00:19:16,552 --> 00:19:18,231
+We've got our chances.
+
+339
+00:19:18,791 --> 00:19:20,924
+Quickly, there go the igniters.
+
+340
+00:19:21,302 --> 00:19:22,601
+- 2!
+- 2!
+
+341
+00:19:22,987 --> 00:19:24,389
+- 1!
+- 1!
+
+342
+00:19:24,795 --> 00:19:25,816
+Zero!
+
+343
+00:19:59,714 --> 00:20:01,094
+You fellas alright?
+
+344
+00:20:02,954 --> 00:20:05,494
+Oh! My aching back!
+
+345
+00:20:06,501 --> 00:20:08,627
+Feels like it's been
+nailed down forever.
+
+346
+00:20:09,531 --> 00:20:11,567
+I'm almost afraid to try to move.
+
+347
+00:20:12,677 --> 00:20:14,358
+It was a lot rougher than I expected.
+
+348
+00:20:15,461 --> 00:20:17,541
+But apparently
+everything's alright, though.
+
+349
+00:20:19,702 --> 00:20:21,217
+Counter-balance indicator!
+
+350
+00:20:21,339 --> 00:20:22,486
+Are we okay?
+
+351
+00:20:23,109 --> 00:20:25,102
+Something's out of place
+in the lower chamber.
+
+352
+00:20:25,292 --> 00:20:27,547
+The control system is
+stabilizing to correct it.
+
+353
+00:20:39,444 --> 00:20:40,916
+Hey, there's somebody down here!
+
+354
+00:20:41,696 --> 00:20:42,777
+They're dead!
+
+355
+00:20:55,049 --> 00:20:56,109
+Dirk...
+
+356
+00:20:57,464 --> 00:20:58,540
+What happened?
+
+357
+00:21:01,464 --> 00:21:02,644
+What's that sound?
+
+358
+00:21:04,028 --> 00:21:05,139
+Where are we?
+
+359
+00:21:07,555 --> 00:21:09,687
+- Good lord, we're moving!
+- Now, take it easy.
+
+360
+00:21:09,712 --> 00:21:12,227
+Everything's alright.
+You've been out a long time.
+
+361
+00:21:12,749 --> 00:21:14,658
+You crazy fool.
+What have you done?
+
+362
+00:21:14,751 --> 00:21:16,631
+We're thousands
+of miles into space!
+
+363
+00:21:16,763 --> 00:21:18,565
+Everything is working
+as we designed it.
+
+364
+00:21:18,785 --> 00:21:20,793
+We're on course and
+everything is under control.
+
+365
+00:21:23,839 --> 00:21:25,387
+June! Where's June?
+June's alright.
+
+366
+00:21:25,412 --> 00:21:26,425
+June's right here.
+
+367
+00:21:30,028 --> 00:21:32,426
+- Are you alright, Darling?
+- I'm fine.
+
+368
+00:21:36,694 --> 00:21:37,784
+Who are they?
+
+369
+00:21:38,290 --> 00:21:39,651
+The two escaped convicts.
+
+370
+00:21:40,170 --> 00:21:41,817
+I needed a crew!
+
+371
+00:21:44,445 --> 00:21:46,005
+I still can't believe it.
+
+372
+00:21:46,525 --> 00:21:48,038
+Lie back and rest, Darling.
+
+373
+00:21:48,063 --> 00:21:50,865
+Everything Dirk has said is true.
+It's going to be alright.
+
+374
+00:21:55,144 --> 00:21:56,926
+This has turned into quite a party.
+
+375
+00:21:57,420 --> 00:21:58,448
+Um-hm.
+
+376
+00:21:58,473 --> 00:22:00,414
+I think I'm gonna like this.
+
+377
+00:22:00,968 --> 00:22:03,519
+Except, I don't approve
+of the company she keeps.
+
+378
+00:22:15,270 --> 00:22:17,134
+224 over 10.
+
+379
+00:22:18,992 --> 00:22:21,766
+- Minus 25.
+- Minus 25.
+
+380
+00:22:22,866 --> 00:22:24,046
+Well, I guess that does it.
+
+381
+00:22:24,071 --> 00:22:26,006
+We can calibrate the
+left bank tomorrow.
+
+382
+00:22:26,684 --> 00:22:27,771
+How does it look?
+
+383
+00:22:27,857 --> 00:22:30,317
+Matches the static
+telemetering charts perfectly.
+
+384
+00:22:30,342 --> 00:22:31,365
+Good.
+
+385
+00:22:31,445 --> 00:22:33,494
+Well, I think I'll lie down
+for a little while.
+
+386
+00:22:33,603 --> 00:22:35,085
+Why don't you do the same, Steve?
+
+387
+00:22:35,198 --> 00:22:36,704
+I will in a while,
+
+388
+00:22:37,044 --> 00:22:39,611
+but I think I'll check the
+neutral calculators top side.
+
+389
+00:22:40,190 --> 00:22:41,599
+Gary, you want to give me a hand?
+
+390
+00:22:41,684 --> 00:22:43,345
+I'm just along for the ride.
+
+391
+00:22:43,693 --> 00:22:44,716
+Gary?
+
+392
+00:22:45,270 --> 00:22:46,283
+I'll help.
+
+393
+00:22:46,580 --> 00:22:49,160
+While you're up there,
+check to see our indicators, will you?
+
+394
+00:22:49,306 --> 00:22:51,180
+We may be passing
+a field of meteorites soon
+
+395
+00:22:51,181 --> 00:22:52,838
+and we'll link the warning panels.
+
+396
+00:22:53,074 --> 00:22:54,166
+We'll do it.
+
+397
+00:22:55,963 --> 00:22:57,458
+Meteorite fields?
+
+398
+00:22:57,811 --> 00:22:59,858
+Yes, they're our most serious hazard.
+
+399
+00:23:00,445 --> 00:23:02,172
+If we should
+intercept a floating field,
+
+400
+00:23:02,197 --> 00:23:04,632
+there's always the chance
+that they may penetrate our hull.
+
+401
+00:23:05,065 --> 00:23:07,963
+However, this indicator will warn
+us of the approach of such a field.
+
+402
+00:23:09,904 --> 00:23:12,437
+If you like, why don't you watch
+the screen 'til Steve finishes?
+
+403
+00:23:12,603 --> 00:23:13,760
+Thanks, I'd like to.
+
+404
+00:23:21,073 --> 00:23:23,529
+Gary, would you please go
+down to the lower compartment...
+
+405
+00:23:23,554 --> 00:23:24,575
+Look, dad.
+
+406
+00:23:24,600 --> 00:23:26,907
+I've been watching
+that panel for hours.
+
+407
+00:23:28,007 --> 00:23:29,540
+Can't you see I'm resting.
+
+408
+00:23:29,721 --> 00:23:31,022
+I'm no messenger boy.
+
+409
+00:23:31,047 --> 00:23:32,741
+If you want something, you get it.
+
+410
+00:24:03,205 --> 00:24:05,563
+Everything seems
+to be working properly.
+
+411
+00:24:06,471 --> 00:24:07,974
+Just relax now.
+
+412
+00:24:10,819 --> 00:24:13,401
+No, no, no, don't be that way.
+We haven't got all day.
+
+413
+00:24:13,497 --> 00:24:15,261
+- Please, don't.
+- Oh, I've watched you
+
+414
+00:24:15,286 --> 00:24:17,800
+with that Steve guy,
+you don't fool me. Come on.
+
+415
+00:24:18,128 --> 00:24:19,952
+Let's you and I
+have a little fun, huh?
+
+416
+00:24:24,006 --> 00:24:25,759
+That's quite enough!
+
+417
+00:24:25,784 --> 00:24:28,273
+- Get away from me, if Steve could see...
+- Why don't call him?
+
+418
+00:24:28,298 --> 00:24:29,540
+He's right up there.
+
+419
+00:24:29,612 --> 00:24:30,800
+But you won't,
+
+420
+00:24:30,900 --> 00:24:32,587
+because you like it.
+
+421
+00:24:34,163 --> 00:24:35,894
+Gary! Stop it!
+
+422
+00:24:38,717 --> 00:24:40,054
+You keep away from her.
+
+423
+00:24:40,270 --> 00:24:42,863
+Oh, we're just having a
+friendly little conversation.
+
+424
+00:24:42,937 --> 00:24:45,203
+- What's wrong with that?
+- You've been asking for it.
+
+425
+00:24:45,279 --> 00:24:47,343
+What's the beef? You got
+a little interest here too?
+
+426
+00:24:47,368 --> 00:24:49,852
+- You rotten little punk!
+- No, Dirk, please, no trouble!
+
+427
+00:24:49,877 --> 00:24:51,663
+This is no trouble,
+this is a pleasure!
+
+428
+00:24:55,939 --> 00:24:57,536
+Stop it you two, please!
+
+429
+00:25:11,433 --> 00:25:12,435
+What's that?!
+
+430
+00:25:15,334 --> 00:25:16,429
+Meteorites!
+
+431
+00:25:26,406 --> 00:25:27,575
+What's wrong?!
+
+432
+00:25:35,136 --> 00:25:36,801
+We're in the middle
+of a meteorite field!
+
+433
+00:25:36,826 --> 00:25:38,802
+- How long will this keep up?
+- It's hard to say!
+
+434
+00:25:43,462 --> 00:25:45,230
+Isn't there something you can do?
+
+435
+00:25:45,418 --> 00:25:46,827
+Hey, that battery broke loose.
+
+436
+00:25:47,692 --> 00:25:49,534
+- I'll get it!
+- Stay where you are!
+
+437
+00:26:01,703 --> 00:26:03,005
+Can't we help him?!
+
+438
+00:26:03,117 --> 00:26:04,463
+The warning light has stopped!
+
+439
+00:26:05,303 --> 00:26:07,061
+I think we're clear. Let's go.
+
+440
+00:26:08,011 --> 00:26:09,237
+Gary, grab it!
+
+441
+00:26:10,949 --> 00:26:11,959
+Grab it!
+
+442
+00:26:18,117 --> 00:26:19,180
+Dirk!
+
+443
+00:26:20,617 --> 00:26:21,725
+Listen to me...
+
+444
+00:26:22,080 --> 00:26:24,457
+There isn't much time.
+Listen to me, closely.
+
+445
+00:26:25,172 --> 00:26:28,803
+The controls are preset so the
+ship will land in a specified area.
+
+446
+00:26:29,697 --> 00:26:32,219
+An area designated by me.
+Now, don't change it.
+
+447
+00:26:32,746 --> 00:26:34,827
+Don't change it.
+You must land there.
+
+448
+00:26:35,355 --> 00:26:36,738
+Lie still. Don't talk.
+
+449
+00:26:37,037 --> 00:26:38,275
+We'll take care of you.
+
+450
+00:26:40,613 --> 00:26:41,693
+Take this,
+
+451
+00:26:42,326 --> 00:26:43,585
+and don't lose it. You'll...
+
+452
+00:26:43,610 --> 00:26:45,346
+You'll need it
+where you're going.
+
+453
+00:26:45,852 --> 00:26:46,936
+What for?
+
+454
+00:26:47,710 --> 00:26:49,790
+Why, Dirk, why will I need this?
+
+455
+00:26:50,365 --> 00:26:51,956
+It's all up to you, Steve.
+
+456
+00:26:53,146 --> 00:26:54,633
+It's all up to you now.
+
+457
+00:27:01,303 --> 00:27:02,569
+Lido...
+
+458
+00:27:03,870 --> 00:27:05,144
+My Lido.
+
+459
+00:27:06,396 --> 00:27:07,656
+Forgive me.
+
+460
+00:27:09,035 --> 00:27:10,502
+- Forgive...
+- Dirk!
+
+461
+00:27:12,423 --> 00:27:13,443
+Dirk.
+
+462
+00:27:15,603 --> 00:27:16,730
+He's dead.
+
+463
+00:27:27,613 --> 00:27:29,372
+That jewelry's still
+bugging you, huh?
+
+464
+00:27:31,621 --> 00:27:33,110
+That, and some other things.
+
+465
+00:27:34,847 --> 00:27:36,586
+Dirk, for instance, had allowed for
+
+466
+00:27:36,611 --> 00:27:38,633
+every obstacle we'd
+run into in space.
+
+467
+00:27:39,147 --> 00:27:40,833
+He was right, every time.
+
+468
+00:27:41,873 --> 00:27:44,975
+That-that babe that he was talking
+about, what was her name...?
+
+469
+00:27:45,483 --> 00:27:47,435
+Lida... Lieda?
+
+470
+00:27:48,058 --> 00:27:49,155
+Lido.
+
+471
+00:27:49,546 --> 00:27:50,886
+That's another thing...
+
+472
+00:27:52,152 --> 00:27:54,254
+And finally, why was he
+insistent about
+
+473
+00:27:54,279 --> 00:27:56,647
+landing at a particular
+place on the moon.
+
+474
+00:27:56,780 --> 00:27:57,899
+Yeah, the moon is the moon.
+
+475
+00:27:57,924 --> 00:27:59,911
+One place is as good
+as the other to me.
+
+476
+00:28:00,818 --> 00:28:03,118
+Like he expected
+something to be there.
+
+477
+00:28:06,090 --> 00:28:07,510
+That, ah...
+
+478
+00:28:07,683 --> 00:28:10,623
+That sparkler in that medallion,
+what do you think that's worth, huh?
+
+479
+00:28:10,764 --> 00:28:12,230
+A couple of grand, huh?
+
+480
+00:28:12,255 --> 00:28:13,464
+Three?
+Four?
+
+481
+00:28:13,881 --> 00:28:15,470
+Don't get any ideas.
+
+482
+00:28:15,885 --> 00:28:18,579
+There's nothing you can do with
+diamonds on the moon.
+
+483
+00:28:19,440 --> 00:28:21,913
+What we need now, is some
+good old fashioned luck.
+
+484
+00:28:23,178 --> 00:28:24,405
+Hey, June.
+
+485
+00:28:25,164 --> 00:28:26,697
+Steve, come here, quickly!
+
+486
+00:28:28,676 --> 00:28:30,116
+Something's happening.
+
+487
+00:28:30,315 --> 00:28:32,696
+Turn on the forward scanner,
+I think this is it.
+
+488
+00:28:45,507 --> 00:28:47,174
+It's a dream come true.
+
+489
+00:28:47,834 --> 00:28:49,907
+Oh, I'm so happy,
+I don't know what to say.
+
+490
+00:28:51,892 --> 00:28:54,372
+If everything goes well, we'll
+be seeing a lot of the moon.
+
+491
+00:28:54,397 --> 00:28:55,805
+Right now, there's work to be done.
+
+492
+00:28:55,830 --> 00:28:57,572
+Break out the space suits, Lon.
+
+493
+00:28:57,645 --> 00:28:59,559
+Gary, you know where
+the helmets are stored.
+
+494
+00:29:01,525 --> 00:29:04,388
+The automatic reverse thrust
+mechanism should take over now.
+
+495
+00:29:05,382 --> 00:29:07,631
+We won't be able feel the
+sensation of slowing down,
+
+496
+00:29:07,656 --> 00:29:09,645
+we'll just have to cross
+our fingers and wait.
+
+497
+00:29:13,017 --> 00:29:14,017
+That's it!
+
+498
+00:29:14,041 --> 00:29:15,914
+Make it snappy fellas,
+we're coming in!
+
+499
+00:29:20,892 --> 00:29:21,918
+Brake 1!
+
+500
+00:29:28,868 --> 00:29:29,914
+Brake 2!
+
+501
+00:29:35,257 --> 00:29:36,273
+Brake 3!
+
+502
+00:29:46,103 --> 00:29:47,129
+Power off!
+
+503
+00:29:51,584 --> 00:29:53,306
+You look like you just saw a ghost.
+
+504
+00:29:55,208 --> 00:29:56,791
+If I look like you I do.
+
+505
+00:29:59,558 --> 00:30:01,676
+This is the end of the line,
+everybody out!
+
+506
+00:30:07,734 --> 00:30:09,429
+My head feels like it's in jail.
+
+507
+00:30:09,595 --> 00:30:11,236
+Hey, how do you
+breathe in here, anyway?
+
+508
+00:30:11,440 --> 00:30:14,129
+It'll feel stuffy for a while,
+but you'll get used to it.
+
+509
+00:30:14,153 --> 00:30:16,787
+Check your oxygen regulator
+until it feels comfortable.
+
+510
+00:30:17,612 --> 00:30:19,953
+These gravitational shoes
+work like a charm.
+
+511
+00:30:20,038 --> 00:30:21,845
+Hope these outfits are in style.
+
+512
+00:30:23,004 --> 00:30:24,304
+Getting acclimated?
+
+513
+00:30:24,571 --> 00:30:26,745
+Feels better than
+when I first put it on.
+
+514
+00:30:27,339 --> 00:30:29,540
+If we're all set,
+let's take a look around.
+
+515
+00:30:29,721 --> 00:30:31,076
+Hey, what's the hardware for?
+
+516
+00:30:31,182 --> 00:30:32,182
+The what?
+
+517
+00:30:32,206 --> 00:30:33,923
+The hardware, the gats, the guns.
+
+518
+00:30:34,029 --> 00:30:35,548
+You expect to run across a rabbit?
+
+519
+00:30:35,705 --> 00:30:37,028
+Just precautionary.
+
+520
+00:30:37,847 --> 00:30:39,260
+I'll lead, you follow.
+
+521
+00:30:39,693 --> 00:30:41,500
+Keep together in single file.
+
+522
+00:32:02,613 --> 00:32:04,110
+How long do we keep this up?
+
+523
+00:32:04,721 --> 00:32:06,690
+If we don't get back soon,
+the sun will be up.
+
+524
+00:32:06,945 --> 00:32:07,978
+I hope not,
+
+525
+00:32:08,583 --> 00:32:10,843
+the heat from it
+would roast us alive.
+
+526
+00:32:14,315 --> 00:32:15,468
+Hey, hey. Listen...
+
+527
+00:32:16,642 --> 00:32:18,081
+There's someone following us.
+
+528
+00:32:18,699 --> 00:32:19,827
+No chance of that.
+
+529
+00:32:19,852 --> 00:32:22,566
+Your hearing is more sensitive
+through your receiving set.
+
+530
+00:32:22,687 --> 00:32:24,359
+Just some loose rocks, sliding.
+
+531
+00:32:46,765 --> 00:32:47,798
+Look out!
+
+532
+00:32:55,327 --> 00:32:56,741
+Hey, over there!
+
+533
+00:33:00,973 --> 00:33:01,973
+Look!
+
+534
+00:33:02,032 --> 00:33:03,731
+Another one up there!
+
+535
+00:33:03,904 --> 00:33:06,446
+They're trying to surround us!
+Out this way!
+
+536
+00:33:07,539 --> 00:33:08,545
+Lon!
+
+537
+00:33:12,802 --> 00:33:13,992
+Hey, look!
+
+538
+00:33:22,625 --> 00:33:23,866
+Oh, Steve!
+
+539
+00:33:24,110 --> 00:33:25,820
+We've got to stop him!
+
+540
+00:33:41,356 --> 00:33:43,014
+Guns won't stop him, we're trapped.
+
+541
+00:33:43,162 --> 00:33:44,959
+There's a cave.
+Let's head for it!
+
+542
+00:34:11,257 --> 00:34:13,656
+For some reason, they don't
+seem to wanna come in here.
+
+543
+00:34:14,336 --> 00:34:16,003
+Yeah, well that's okay by me.
+
+544
+00:34:17,040 --> 00:34:19,213
+Can we rest a little while, please?
+
+545
+00:34:19,783 --> 00:34:21,400
+Let's move out back a way.
+
+546
+00:34:21,553 --> 00:34:24,306
+I want to put a lot of space
+between those creatures and us.
+
+547
+00:34:48,108 --> 00:34:51,187
+That cramped cabin on the ship
+would look awfully good to me now.
+
+548
+00:34:51,663 --> 00:34:53,741
+Boy, they'll never
+believe us back home.
+
+549
+00:34:57,641 --> 00:34:58,801
+Hey, watch it!
+
+550
+00:34:59,299 --> 00:35:00,823
+I almost broke my neck
+on this stick.
+
+551
+00:35:00,848 --> 00:35:02,197
+There might be more around here.
+
+552
+00:35:03,240 --> 00:35:05,559
+- Let's see that.
+- What is it?
+
+553
+00:35:06,372 --> 00:35:07,865
+I can't believe it.
+
+554
+00:35:08,572 --> 00:35:10,845
+- What is it?
+- It's an old torch.
+
+555
+00:35:11,225 --> 00:35:12,672
+Yeah, a burnt out torch.
+
+556
+00:35:13,016 --> 00:35:15,356
+Does that mean
+someone's living in here?
+
+557
+00:35:15,476 --> 00:35:18,389
+Those things on the outside,
+this is probably where they live.
+
+558
+00:35:19,763 --> 00:35:20,829
+Oh, great!
+
+559
+00:35:21,302 --> 00:35:23,269
+Some higher form of life.
+
+560
+00:35:24,965 --> 00:35:25,979
+Steve...
+
+561
+00:35:26,551 --> 00:35:28,398
+There's a light behind that rock.
+
+562
+00:35:46,247 --> 00:35:48,634
+Of course, why didn't
+I think of this before?
+
+563
+00:35:52,483 --> 00:35:54,293
+Fire can't burn without oxygen.
+
+564
+00:35:54,847 --> 00:35:57,173
+Believe it or not,
+there's oxygen in this cave.
+
+565
+00:35:57,440 --> 00:35:59,673
+Go ahead and take
+your masks off, it's okay.
+
+566
+00:36:07,762 --> 00:36:10,235
+Nothing like good old
+stale musty air.
+
+567
+00:36:11,720 --> 00:36:14,693
+Anything'd smell better after
+breathing out of a bottle all day.
+
+568
+00:36:14,834 --> 00:36:16,818
+First thing to do is
+get out of these suits.
+
+569
+00:36:42,184 --> 00:36:43,338
+You found something?
+
+570
+00:36:43,363 --> 00:36:44,485
+No, nothing.
+
+571
+00:36:45,471 --> 00:36:46,491
+It's nothing.
+
+572
+00:36:47,457 --> 00:36:49,156
+You're a liar, Dayton!
+
+573
+00:36:50,144 --> 00:36:51,618
+Hey, take it easy Gary, come on.
+
+574
+00:36:51,646 --> 00:36:53,246
+What do you mean,
+he's holding out on us!
+
+575
+00:36:53,270 --> 00:36:55,390
+He's found something he
+doesn't want us to know about!
+
+576
+00:36:55,508 --> 00:36:56,631
+He's right.
+
+577
+00:36:56,827 --> 00:36:58,399
+There's nothing to be alarmed about.
+
+578
+00:36:59,001 --> 00:37:00,827
+There's some tracks
+that were made recently.
+
+579
+00:37:01,155 --> 00:37:02,609
+You see, what'd I tell ya?
+
+580
+00:37:02,634 --> 00:37:04,735
+It only confirms what
+we already know.
+
+581
+00:37:04,868 --> 00:37:07,441
+That some higher form
+of life exists in this cave.
+
+582
+00:37:07,737 --> 00:37:10,284
+Yeah, well, I'm not
+staying around this place.
+
+583
+00:37:10,530 --> 00:37:13,010
+Pretty soon we'll all be killed.
+I'm going back to the ship!
+
+584
+00:37:13,073 --> 00:37:14,310
+Now, who's going with me?
+
+585
+00:37:14,441 --> 00:37:15,881
+There's no sense in panicking.
+
+586
+00:37:15,906 --> 00:37:17,644
+We've got weapons,
+and plenty of ammunition.
+
+587
+00:37:17,774 --> 00:37:20,199
+A lot of good it did against
+those things out there!
+
+588
+00:37:20,486 --> 00:37:22,466
+Oh, no... I'm leaving.
+
+589
+00:37:22,819 --> 00:37:24,566
+There's something else
+in this tunnel.
+
+590
+00:37:24,737 --> 00:37:25,932
+I can feel it!
+
+591
+00:37:27,047 --> 00:37:28,962
+I can feel their eyes watching us.
+
+592
+00:37:29,715 --> 00:37:30,883
+I'm leaving!
+
+593
+00:37:30,908 --> 00:37:31,978
+Hey, Gary!
+
+594
+00:37:32,003 --> 00:37:34,500
+Come back here,
+you're going the wrong way!
+
+595
+00:37:35,021 --> 00:37:36,074
+I better get him, Steve.
+
+596
+00:37:36,099 --> 00:37:37,103
+No!
+
+597
+00:37:37,271 --> 00:37:39,676
+We've got to stick together.
+It's the only chance we've got.
+
+598
+00:37:42,693 --> 00:37:44,423
+Gary's footsteps, they've stopped.
+
+599
+00:37:46,070 --> 00:37:47,368
+Gary, come back!
+
+600
+00:37:47,868 --> 00:37:49,162
+Wha-what?
+
+601
+00:37:49,281 --> 00:37:50,434
+What are you doing?
+
+602
+00:37:50,608 --> 00:37:52,590
+Who are you...? No! No!
+
+603
+00:37:52,615 --> 00:37:53,693
+No! Git...
+
+604
+00:37:53,718 --> 00:37:54,925
+Keep away from me!
+
+605
+00:37:56,667 --> 00:37:58,510
+They've got him.
+Steve, they've got him!
+
+606
+00:37:59,189 --> 00:38:00,851
+What's that I smell?
+
+607
+00:38:04,118 --> 00:38:05,395
+Some kind of gas.
+
+608
+00:38:08,015 --> 00:38:09,235
+I can't breathe, Steve.
+
+609
+00:38:11,993 --> 00:38:13,320
+I can't breathe.
+
+610
+00:38:21,780 --> 00:38:23,206
+Hey, June. How do you feel?
+
+611
+00:38:23,921 --> 00:38:27,095
+Oh, no, this can't be
+where I think it is.
+
+612
+00:38:28,154 --> 00:38:29,720
+No such luck.
+
+613
+00:38:30,093 --> 00:38:31,407
+We're still alive.
+
+614
+00:38:35,303 --> 00:38:37,169
+All I can remember is
+somebody walked
+
+615
+00:38:37,194 --> 00:38:39,517
+up in front of me smoking
+a cigar, and boom!
+
+616
+00:38:40,458 --> 00:38:42,084
+Sure knocked me for a loop.
+
+617
+00:38:44,844 --> 00:38:46,172
+I wonder where we are.
+
+618
+00:38:47,908 --> 00:38:48,994
+Uh-oh.
+
+619
+00:38:49,501 --> 00:38:51,568
+Hey, Dayton, we got company.
+
+620
+00:38:57,539 --> 00:38:59,613
+I bid you welcome to Orlanda.
+
+621
+00:39:08,854 --> 00:39:10,214
+I am Lido,
+
+622
+00:39:10,641 --> 00:39:12,754
+high ruler of our humble domain.
+
+623
+00:39:13,059 --> 00:39:15,767
+I am told you are intruders
+from an unknown origin.
+
+624
+00:39:16,677 --> 00:39:18,516
+I look forward to
+hearing of your journey,
+
+625
+00:39:19,899 --> 00:39:21,606
+but there will be time for that.
+
+626
+00:39:21,766 --> 00:39:23,259
+Now you must rest,
+
+627
+00:39:23,645 --> 00:39:25,552
+and partake of our hospitality.
+
+628
+00:40:05,961 --> 00:40:07,447
+Don't worry, it's not poisoned.
+
+629
+00:40:07,920 --> 00:40:09,588
+If they wanted us to die,
+they could have
+
+630
+00:40:09,613 --> 00:40:11,354
+finished us off
+back in the tunnel.
+
+631
+00:40:15,531 --> 00:40:17,011
+Why, it's delicious!
+
+632
+00:40:17,772 --> 00:40:20,926
+I am pleased to see that you
+find our offerings satisfying.
+
+633
+00:40:21,114 --> 00:40:23,546
+It may interest you to know
+that the food in front of you,
+
+634
+00:40:23,571 --> 00:40:25,857
+was produced long
+before I was born.
+
+635
+00:40:30,138 --> 00:40:31,678
+Good, something to drink.
+
+636
+00:40:39,912 --> 00:40:41,085
+What's the deal?
+
+637
+00:40:41,869 --> 00:40:43,896
+I don't know,
+maybe she doesn't like my face?
+
+638
+00:40:44,003 --> 00:40:46,324
+That's not it, these girls
+may be a little strange,
+
+639
+00:40:46,349 --> 00:40:47,891
+but I don't think they're crazy.
+
+640
+00:40:49,421 --> 00:40:50,480
+The medallion.
+
+641
+00:40:51,074 --> 00:40:52,261
+Get it for me.
+
+642
+00:41:02,915 --> 00:41:03,970
+No!
+
+643
+00:41:05,156 --> 00:41:06,450
+I will do it.
+
+644
+00:41:15,578 --> 00:41:16,591
+Yes!
+
+645
+00:41:17,078 --> 00:41:18,158
+It is Dirk!
+
+646
+00:41:18,705 --> 00:41:20,044
+He has returned.
+
+647
+00:41:20,331 --> 00:41:21,365
+Dirk.
+
+648
+00:41:21,798 --> 00:41:22,984
+My Dirk.
+
+649
+00:41:23,743 --> 00:41:25,243
+Your time will come, Alpha.
+
+650
+00:41:25,834 --> 00:41:28,281
+For now, you will see that the
+others are made comfortable.
+
+651
+00:41:29,035 --> 00:41:30,061
+Dirk.
+
+652
+00:41:30,514 --> 00:41:32,001
+You will follow me.
+
+653
+00:41:38,056 --> 00:41:39,163
+Steve.
+
+654
+00:41:39,847 --> 00:41:41,882
+You'll be alright, Honey.
+I'll be back in a minute.
+
+655
+00:41:42,012 --> 00:41:44,692
+I'm not worried about myself,
+I'm worried about you.
+
+656
+00:41:45,565 --> 00:41:47,102
+Will you come with me, please?
+
+657
+00:42:02,228 --> 00:42:04,228
+We had long ago
+given you up for lost.
+
+658
+00:42:04,964 --> 00:42:06,828
+It is good that you
+have returned to us.
+
+659
+00:42:08,255 --> 00:42:09,776
+You must tell about the Earth.
+
+660
+00:42:10,402 --> 00:42:12,600
+It's climate,
+atmospheric conditions.
+
+661
+00:42:13,488 --> 00:42:14,869
+Everything you've learned.
+
+662
+00:42:16,456 --> 00:42:18,483
+Well, that's a pretty big order.
+
+663
+00:42:18,508 --> 00:42:20,003
+I'll need a little time.
+
+664
+00:42:21,666 --> 00:42:23,847
+You ask for the one
+thing I can not give you.
+
+665
+00:42:25,685 --> 00:42:26,758
+You see, Dirk,
+
+666
+00:42:27,445 --> 00:42:29,484
+much has happened since you left us.
+
+667
+00:42:30,516 --> 00:42:32,898
+The ship that took you
+to Earth never returned.
+
+668
+00:42:34,570 --> 00:42:36,689
+Nor did the scientists
+who were aboard it.
+
+669
+00:42:37,686 --> 00:42:40,649
+As a result, those few of
+us left, are in grave peril.
+
+670
+00:42:41,549 --> 00:42:43,411
+Our oxygen is fast disappearing.
+
+671
+00:42:43,845 --> 00:42:45,651
+Our food supply is dwindling.
+
+672
+00:42:45,709 --> 00:42:47,748
+Soon, this satellite will be barren.
+
+673
+00:42:48,336 --> 00:42:49,749
+Devoid of life.
+
+674
+00:42:50,035 --> 00:42:51,255
+Are there others like you,
+
+675
+00:42:51,322 --> 00:42:52,376
+like us,
+
+676
+00:42:52,401 --> 00:42:53,442
+who live here?
+
+677
+00:42:54,049 --> 00:42:56,981
+You've seemed to have forgotten
+much during your stay on Earth, Dirk.
+
+678
+00:42:58,624 --> 00:43:00,960
+You have not even
+commented on my blindness.
+
+679
+00:43:03,838 --> 00:43:05,713
+I was very sorry to see it.
+
+680
+00:43:07,272 --> 00:43:08,711
+You need not be.
+
+681
+00:43:10,300 --> 00:43:12,361
+The affliction of my eyes
+has been accompanied
+
+682
+00:43:12,386 --> 00:43:14,218
+by a heightening
+of my other senses.
+
+683
+00:43:16,192 --> 00:43:17,218
+You remember of course,
+
+684
+00:43:17,243 --> 00:43:19,481
+by what right I acquired
+my power to rule here.
+
+685
+00:43:20,717 --> 00:43:21,865
+Of course.
+
+686
+00:43:24,609 --> 00:43:25,996
+Come closer to me, Dirk.
+
+687
+00:43:26,756 --> 00:43:28,377
+I wish to see how
+much you've changed
+
+688
+00:43:28,402 --> 00:43:29,729
+while you were away from us.
+
+689
+00:43:40,710 --> 00:43:41,990
+You are different.
+
+690
+00:43:43,592 --> 00:43:45,483
+Perhaps the change is for the better.
+
+691
+00:43:46,677 --> 00:43:48,150
+Alpha was pleased.
+
+692
+00:43:48,491 --> 00:43:49,511
+Alpha?
+
+693
+00:43:51,237 --> 00:43:54,397
+I suppose it is only natural
+that you did not recognize her.
+
+694
+00:43:55,102 --> 00:43:57,282
+She was a very little
+girl when you left us.
+
+695
+00:43:59,482 --> 00:44:00,502
+However,
+
+696
+00:44:00,781 --> 00:44:02,550
+your betrothal still stands.
+
+697
+00:44:03,329 --> 00:44:05,719
+Your marriage ceremony will
+take place as soon as you've
+
+698
+00:44:05,744 --> 00:44:08,196
+made known to me the
+scientific details of your trip.
+
+699
+00:44:12,272 --> 00:44:13,453
+Shall we begin?
+
+700
+00:44:14,338 --> 00:44:15,385
+Yes.
+
+701
+00:44:17,831 --> 00:44:19,395
+And I used to think
+those scientists who
+
+702
+00:44:19,420 --> 00:44:21,048
+wanted to reach the
+moon were kooky.
+
+703
+00:44:21,557 --> 00:44:24,650
+Man, this is it.
+This is fantastic!
+
+704
+00:44:25,638 --> 00:44:27,993
+I can't believe it,
+it seems like a dream.
+
+705
+00:44:28,018 --> 00:44:29,438
+Well, honey,
+if there wasn't better
+
+706
+00:44:29,463 --> 00:44:31,852
+material around,
+I'd volunteer to pinch you.
+
+707
+00:44:35,228 --> 00:44:37,955
+Hello there, sweety,
+how are you?
+
+708
+00:44:38,461 --> 00:44:42,422
+Say, what do you say you
+and I get some Earthlight, huh?
+
+709
+00:44:43,660 --> 00:44:45,418
+You speak so strangely.
+
+710
+00:44:45,513 --> 00:44:46,654
+Oh, I do, huh?
+
+711
+00:44:46,679 --> 00:44:49,242
+Well, I may speak strangely,
+but I'll make myself understood.
+
+712
+00:44:49,978 --> 00:44:52,291
+Come on, let's get away
+from the crowd, huh?
+
+713
+00:44:52,624 --> 00:44:53,711
+Come on.
+
+714
+00:44:59,080 --> 00:45:01,213
+He's as subtle as a sledgehammer.
+
+715
+00:45:03,959 --> 00:45:06,251
+Oh, Gary's alright, I guess.
+
+716
+00:45:06,673 --> 00:45:08,399
+A little hardheaded, but...
+
+717
+00:45:08,773 --> 00:45:10,206
+he doesn't mean any harm.
+
+718
+00:45:10,231 --> 00:45:12,689
+Deliver me from people
+who don't mean any harm.
+
+719
+00:45:12,714 --> 00:45:14,428
+They're the one's who cause it all.
+
+720
+00:45:20,626 --> 00:45:22,866
+Just like being on top of
+the Empire State Building.
+
+721
+00:45:23,509 --> 00:45:25,376
+I do not understand.
+
+722
+00:45:25,429 --> 00:45:26,596
+That's alright.
+
+723
+00:45:27,343 --> 00:45:28,389
+Come here.
+
+724
+00:45:29,842 --> 00:45:31,808
+Come here,
+I'm not going to bite ya!
+
+725
+00:45:35,371 --> 00:45:36,537
+That's better.
+
+726
+00:45:37,078 --> 00:45:38,104
+Now...
+
+727
+00:45:38,238 --> 00:45:39,511
+What is this set-up, huh?
+
+728
+00:45:40,948 --> 00:45:42,034
+Again, you puzzle me!
+
+729
+00:45:42,059 --> 00:45:43,347
+What gives, what gives?
+
+730
+00:45:43,381 --> 00:45:44,907
+Where are all the men around here?
+
+731
+00:45:44,932 --> 00:45:46,527
+Don't you even have a boyfriend?
+
+732
+00:45:46,603 --> 00:45:48,682
+You are the first man
+I've ever seen.
+
+733
+00:45:49,116 --> 00:45:50,950
+But I'm told we
+used to have many.
+
+734
+00:45:51,055 --> 00:45:53,269
+Well, honey, we've got
+to catch up for lost time.
+
+735
+00:45:55,625 --> 00:45:56,791
+Hey...
+
+736
+00:45:57,231 --> 00:45:58,424
+Are these real?
+
+737
+00:46:00,105 --> 00:46:01,874
+Again, you puzzle me.
+
+738
+00:46:02,336 --> 00:46:03,769
+These diamonds...
+
+739
+00:46:03,908 --> 00:46:05,362
+These rocks, are they real?
+
+740
+00:46:05,387 --> 00:46:06,410
+These?
+
+741
+00:46:06,435 --> 00:46:08,282
+They are worn only for adornment
+
+742
+00:46:08,730 --> 00:46:09,866
+Do you like them?
+
+743
+00:46:10,272 --> 00:46:11,506
+I sure do.
+
+744
+00:46:12,496 --> 00:46:13,550
+They are real.
+
+745
+00:46:13,862 --> 00:46:15,855
+- Who gave you these?
+- No one.
+
+746
+00:46:15,909 --> 00:46:17,522
+I found them myself.
+
+747
+00:46:18,006 --> 00:46:19,175
+You found them?
+
+748
+00:46:19,575 --> 00:46:22,020
+Yes, they are of no special value.
+
+749
+00:46:22,115 --> 00:46:24,468
+Honey, show me where you found these.
+
+750
+00:46:24,591 --> 00:46:27,452
+There are thousands like these
+in the lower end of the caves.
+
+751
+00:46:27,477 --> 00:46:30,170
+- Well, take me there, fast!
+- But what of the others?
+
+752
+00:46:30,195 --> 00:46:32,216
+Hey, don't worry about the others.
+
+753
+00:46:32,241 --> 00:46:34,436
+We'll surprise them,
+I'll tell 'em about it later.
+
+754
+00:46:34,711 --> 00:46:36,033
+If that is your wish.
+
+755
+00:46:45,543 --> 00:46:46,702
+No, thank you.
+
+756
+00:46:51,633 --> 00:46:53,430
+I wonder what's keeping Steve.
+
+757
+00:46:54,602 --> 00:46:56,268
+Oh, I can't imagine.
+
+758
+00:46:56,641 --> 00:46:58,481
+They probably have
+a lot to talk about.
+
+759
+00:46:58,643 --> 00:47:00,565
+Oh, he'd better be talking.
+
+760
+00:47:01,894 --> 00:47:03,907
+Oh, that reminds me,
+I ought to find Gary.
+
+761
+00:47:04,759 --> 00:47:06,807
+He's got a bad
+habit of getting lost.
+
+762
+00:47:07,905 --> 00:47:09,566
+Especially with pretty girls.
+
+763
+00:47:10,408 --> 00:47:12,827
+Hey, hurry back, they're
+giving me a complex.
+
+764
+00:47:17,003 --> 00:47:19,624
+Ew, if I'd known there was going
+to be this kind of competition,
+
+765
+00:47:19,649 --> 00:47:21,757
+I would have undressed
+for the occasion.
+
+766
+00:47:33,397 --> 00:47:34,838
+From what you tell me, Dirk,
+
+767
+00:47:35,231 --> 00:47:37,251
+the planet earth would
+not satisfy our needs.
+
+768
+00:47:38,415 --> 00:47:40,741
+Fortunately, I have
+another destination in mind.
+
+769
+00:47:43,538 --> 00:47:46,264
+Tell the earth people they are not
+to consider themselves prisoners.
+
+770
+00:47:47,225 --> 00:47:48,978
+They may move
+about as they wish,
+
+771
+00:47:49,430 --> 00:47:51,173
+provided they do not try to escape.
+
+772
+00:47:52,708 --> 00:47:54,215
+You will rejoin them now.
+
+773
+00:47:54,946 --> 00:47:55,968
+Yes.
+
+774
+00:47:56,615 --> 00:47:57,735
+Thank you, Lido.
+
+775
+00:47:58,015 --> 00:47:59,128
+I'll tell them.
+
+776
+00:48:12,680 --> 00:48:14,281
+What did she say?
+What's going to happen?
+
+777
+00:48:14,306 --> 00:48:15,313
+Shh.
+
+778
+00:48:15,433 --> 00:48:16,553
+Over here.
+
+779
+00:48:20,254 --> 00:48:21,894
+The Lido is blind.
+
+780
+00:48:21,947 --> 00:48:23,527
+She thinks I'm Dirk Green.
+
+781
+00:48:23,552 --> 00:48:24,648
+Dirk?
+
+782
+00:48:25,128 --> 00:48:28,295
+So that's the reason he
+wanted to be sure we'd land here.
+
+783
+00:48:29,493 --> 00:48:31,539
+What about the others?
+Surely they know you're not.
+
+784
+00:48:31,883 --> 00:48:34,239
+They were all very young
+when Dirk was sent to earth.
+
+785
+00:48:34,264 --> 00:48:35,866
+That ship never returned.
+
+786
+00:48:37,051 --> 00:48:39,661
+What's going to happen if
+they find out you're not Dirk?
+
+787
+00:48:40,373 --> 00:48:43,102
+Well, the oxygen here
+is disappearing rapidly.
+
+788
+00:48:43,256 --> 00:48:46,320
+They exterminate everybody who
+doesn't perform a useful function.
+
+789
+00:48:46,404 --> 00:48:47,432
+That means us.
+
+790
+00:48:47,879 --> 00:48:48,894
+Steve,
+
+791
+00:48:49,975 --> 00:48:51,301
+what can we do?
+
+792
+00:48:52,623 --> 00:48:54,136
+We're not in immediate danger.
+
+793
+00:48:54,161 --> 00:48:55,463
+They want our rocket ship.
+
+794
+00:48:55,543 --> 00:48:57,423
+It's their only hope of salvation.
+
+795
+00:48:58,312 --> 00:49:01,479
+She told an amazing story
+of how their civilization
+
+796
+00:49:01,504 --> 00:49:04,177
+has dwindled to its
+present state of survivors.
+
+797
+00:49:04,929 --> 00:49:08,056
+It seems their troubles
+began about 20 years ago.
+
+798
+00:49:18,138 --> 00:49:19,204
+Hello.
+
+799
+00:49:20,065 --> 00:49:21,511
+I saw you in the hall.
+
+800
+00:49:22,471 --> 00:49:23,998
+Perhaps I can help you?
+
+801
+00:49:25,523 --> 00:49:27,851
+No, I was just
+looking for my friend.
+
+802
+00:49:28,319 --> 00:49:29,738
+It isn't important.
+He'll be back.
+
+803
+00:49:32,987 --> 00:49:34,362
+Don't-don't leave.
+
+804
+00:49:37,061 --> 00:49:38,569
+I'd like to talk to you.
+
+805
+00:49:40,007 --> 00:49:41,034
+Yes?
+
+806
+00:49:42,280 --> 00:49:44,219
+I... I was, ah...
+
+807
+00:49:45,006 --> 00:49:46,613
+I was just noticing it, ah...
+
+808
+00:49:46,638 --> 00:49:49,387
+seems lighter out there now,
+it was dark when we landed.
+
+809
+00:49:50,004 --> 00:49:51,408
+Well, the sun is approaching.
+
+810
+00:49:52,281 --> 00:49:55,133
+Oh, do you have days and nights,
+like- like we do on Earth?
+
+811
+00:49:57,355 --> 00:49:59,282
+I mean, how often
+does the sun shine?
+
+812
+00:49:59,387 --> 00:50:00,563
+Not too often.
+
+813
+00:50:00,990 --> 00:50:03,257
+It comes around every 17 nemlos.
+
+814
+00:50:04,150 --> 00:50:05,905
+We fear the sunlight, because...
+
+815
+00:50:05,939 --> 00:50:08,802
+our surface has no atmosphere
+and the heat is intense.
+
+816
+00:50:09,635 --> 00:50:11,748
+Only the rock-creatures
+can survive it.
+
+817
+00:50:11,999 --> 00:50:13,950
+We had a run with them 
+when we landed.
+
+818
+00:50:14,717 --> 00:50:17,004
+It's a good thing they
+didn't follow us into the cave.
+
+819
+00:50:17,067 --> 00:50:18,144
+We'd have been goners.
+
+820
+00:50:18,169 --> 00:50:19,992
+Ah, there's oxygen in caves.
+
+821
+00:50:20,442 --> 00:50:22,380
+The rock creatures
+thrive on the sun, but
+
+822
+00:50:22,554 --> 00:50:25,274
+the slightest exposure
+to oxygen is fatal to them.
+
+823
+00:50:25,759 --> 00:50:27,748
+Do you not have rock
+creatures on Earth?
+
+824
+00:50:28,480 --> 00:50:30,882
+Oh, no-no, we don't.
+
+825
+00:50:33,151 --> 00:50:35,204
+You know, if I...
+if I was out with a
+
+826
+00:50:35,584 --> 00:50:37,131
+pretty girl, on Earth, I...
+
+827
+00:50:38,690 --> 00:50:40,690
+probably wouldn't be
+talking about 'em either.
+
+828
+00:50:41,770 --> 00:50:43,212
+You would not be talking?
+
+829
+00:50:45,452 --> 00:50:46,812
+No, I don't...
+
+830
+00:50:53,803 --> 00:50:55,131
+That was nice.
+
+831
+00:51:03,592 --> 00:51:06,093
+Consequently, this is the
+last pocket of atmosphere.
+
+832
+00:51:06,143 --> 00:51:07,659
+When this goes, that's the end.
+
+833
+00:51:08,328 --> 00:51:09,780
+Is there any way we can help?
+
+834
+00:51:09,891 --> 00:51:11,127
+Not a chance.
+
+835
+00:51:12,187 --> 00:51:13,327
+By the way,
+
+836
+00:51:14,147 --> 00:51:15,442
+there's one more thing.
+
+837
+00:51:15,467 --> 00:51:17,374
+That girl... Alpha.
+
+838
+00:51:18,434 --> 00:51:20,314
+She's suppose to be my bride.
+
+839
+00:51:21,135 --> 00:51:22,564
+Your bride?!
+
+840
+00:51:22,639 --> 00:51:23,836
+Dirk's bride.
+
+841
+00:51:23,861 --> 00:51:26,678
+It was arranged a long time
+ago, before Dirk left for earth.
+
+842
+00:51:27,043 --> 00:51:28,555
+Now, look here, Romeo,
+
+843
+00:51:28,580 --> 00:51:31,169
+if you think for one
+instant that you and that...
+
+844
+00:51:31,563 --> 00:51:33,202
+Actually, it will be alright.
+
+845
+00:51:33,236 --> 00:51:35,363
+I'll simply explain
+the circumstances.
+
+846
+00:51:35,465 --> 00:51:36,516
+Dirk.
+
+847
+00:51:38,902 --> 00:51:40,527
+You'd better start explaining.
+
+848
+00:51:41,902 --> 00:51:42,906
+Come, Dirk.
+
+849
+00:51:48,723 --> 00:51:49,832
+It is time.
+
+850
+00:51:49,972 --> 00:51:51,039
+Time?
+
+851
+00:51:51,064 --> 00:51:52,977
+For our marriage ceremony.
+
+852
+00:51:53,212 --> 00:51:54,352
+The Lido is ready.
+
+853
+00:51:55,587 --> 00:51:57,501
+We shouldn't rush
+into this too fast.
+
+854
+00:51:57,526 --> 00:51:59,815
+We oughta discuss it, talk about it.
+
+855
+00:52:01,859 --> 00:52:04,384
+I've waited a long time, Dirk.
+
+856
+00:52:09,180 --> 00:52:11,705
+- Just a minute!
+- What's the meaning of this?!
+
+857
+00:52:11,728 --> 00:52:13,011
+Well, I'll tell you the
+meaning of this,
+
+858
+00:52:13,036 --> 00:52:15,395
+that happens to be my fella
+you've got your arms around.
+
+859
+00:52:15,420 --> 00:52:18,164
+And his name isn't Dirk
+Green, it's Steve Dayton.
+
+860
+00:52:18,526 --> 00:52:21,566
+So, you just better be careful
+before I forget I'm a lady.
+
+861
+00:52:29,304 --> 00:52:30,464
+Ow!
+
+862
+00:52:37,526 --> 00:52:39,125
+She will die!
+
+863
+00:52:42,053 --> 00:52:43,286
+Well, I guess that did it.
+
+864
+00:52:43,831 --> 00:52:46,337
+Steve, I'm sorry,
+but I just saw red.
+
+865
+00:52:46,404 --> 00:52:47,419
+It's alright, Honey.
+
+866
+00:52:47,444 --> 00:52:49,559
+They'll all know about the
+masquerade in a minute anyway.
+
+867
+00:52:49,584 --> 00:52:50,753
+We'll have to get a move on.
+
+868
+00:52:50,858 --> 00:52:52,451
+I don't get it,
+what's it all about?
+
+869
+00:52:52,518 --> 00:52:54,734
+We're going to have round
+Gary up, and get out of here.
+
+870
+00:52:54,812 --> 00:52:55,837
+Leave?
+
+871
+00:52:56,937 --> 00:52:58,377
+I was just beginning to like it.
+
+872
+00:52:58,491 --> 00:52:59,584
+Where is Gary?
+
+873
+00:52:59,653 --> 00:53:01,268
+Oh, Zema saw him
+headed for the caves.
+
+874
+00:53:01,293 --> 00:53:02,996
+I think they're this way, come on.
+
+875
+00:53:03,021 --> 00:53:04,337
+They're imposters!
+
+876
+00:53:05,030 --> 00:53:08,277
+The name of the man who calls himself
+Dirk is really Dayton!
+
+877
+00:53:08,823 --> 00:53:10,404
+He must have stolen the medallion.
+
+878
+00:53:10,810 --> 00:53:11,856
+Fool.
+
+879
+00:53:12,096 --> 00:53:13,963
+Do you think your
+Lido did not know this?
+
+880
+00:53:14,029 --> 00:53:16,109
+That she could be so easily deceived?
+
+881
+00:53:16,733 --> 00:53:18,675
+I wished to keep my
+knowledge secret from the
+
+882
+00:53:18,700 --> 00:53:20,873
+Earth people until I had
+learned more about them.
+
+883
+00:53:21,530 --> 00:53:23,250
+Their hopes, their fears,
+
+884
+00:53:23,650 --> 00:53:25,256
+their reasons for coming here.
+
+885
+00:53:25,518 --> 00:53:28,358
+- But now, because of your blundering...
+- They must all die!
+
+886
+00:53:28,908 --> 00:53:30,242
+All except Dayton.
+
+887
+00:53:31,089 --> 00:53:33,235
+I will accept him as my husband.
+
+888
+00:53:33,640 --> 00:53:35,365
+What you ask is impossible!
+
+889
+00:53:36,514 --> 00:53:38,172
+We need the others
+to help in piloting
+
+890
+00:53:38,196 --> 00:53:39,853
+the strange craft in
+which they arrived.
+
+891
+00:53:40,001 --> 00:53:41,214
+I say they die!
+
+892
+00:53:41,878 --> 00:53:43,673
+The one called Dayton
+can give us all the
+
+893
+00:53:43,698 --> 00:53:45,791
+information we need
+for running the ship!
+
+894
+00:53:47,527 --> 00:53:49,209
+You overstep your bounds, Alpha.
+
+895
+00:53:49,983 --> 00:53:51,273
+I am the Lido.
+
+896
+00:53:51,889 --> 00:53:53,836
+You will obey my orders.
+
+897
+00:53:54,662 --> 00:53:56,040
+You grow old.
+
+898
+00:53:56,874 --> 00:53:58,454
+Old and weak.
+
+899
+00:53:59,087 --> 00:54:01,160
+You have outlived your usefulness.
+
+900
+00:54:02,885 --> 00:54:04,961
+Orlanda must have a new leader.
+
+901
+00:54:06,172 --> 00:54:07,404
+Even the medallion,
+
+902
+00:54:07,429 --> 00:54:09,251
+which is a symbol of your leadership,
+
+903
+00:54:09,605 --> 00:54:11,685
+is too heavy for you to hold.
+
+904
+00:54:12,501 --> 00:54:14,260
+Your hand grows weary.
+
+905
+00:54:16,008 --> 00:54:18,954
+My will is stronger
+than yours, Lido.
+
+906
+00:54:19,437 --> 00:54:21,276
+I, Alpha,
+
+907
+00:54:21,955 --> 00:54:24,623
+tell you to drop the medallion.
+
+908
+00:54:33,750 --> 00:54:36,577
+You have exercised your
+right to challenge for the throne.
+
+909
+00:54:37,113 --> 00:54:38,325
+And you have lost.
+
+910
+00:54:39,354 --> 00:54:41,121
+But someday you will win.
+
+911
+00:54:42,186 --> 00:54:43,326
+Now, however,
+
+912
+00:54:43,731 --> 00:54:45,513
+my orders must be obeyed.
+
+913
+00:54:47,969 --> 00:54:49,435
+Yes, my Lido.
+
+914
+00:54:55,050 --> 00:54:56,787
+Real diamonds.
+
+915
+00:54:57,723 --> 00:54:59,557
+A fortune right before me.
+
+916
+00:55:00,506 --> 00:55:02,276
+Your ways are strange.
+
+917
+00:55:02,662 --> 00:55:04,432
+My ways are rich, baby.
+
+918
+00:55:06,460 --> 00:55:08,120
+You gotta help find the way back.
+
+919
+00:55:08,189 --> 00:55:10,207
+I gotta get something
+to put all this stuff in.
+
+920
+00:55:10,285 --> 00:55:11,543
+Oh, one more thing.
+
+921
+00:55:12,130 --> 00:55:14,097
+Don't tell the others
+about this, you understand?
+
+922
+00:55:14,170 --> 00:55:16,366
+I understand, but I do
+no not think the secrecy...
+
+923
+00:55:16,391 --> 00:55:17,475
+Don't think, honey.
+
+924
+00:55:17,509 --> 00:55:18,709
+Just be beautiful.
+
+925
+00:55:23,733 --> 00:55:24,973
+Where is the Lido?
+
+926
+00:55:25,086 --> 00:55:26,588
+The prisoners are in the passages.
+
+927
+00:55:26,613 --> 00:55:27,899
+They seek to escape.
+
+928
+00:55:27,987 --> 00:55:29,626
+There is no time to tell the Lido.
+
+929
+00:55:30,239 --> 00:55:32,517
+We must act now to prevent
+them from reaching their ship.
+
+930
+00:55:33,086 --> 00:55:35,028
+- Shall we prepare the gas?
+- No.
+
+931
+00:55:35,740 --> 00:55:37,825
+They have violated our Lido's trust.
+
+932
+00:55:38,964 --> 00:55:41,410
+This time they must be
+taught a stronger lesson!
+
+933
+00:55:42,513 --> 00:55:43,932
+The dark creatures?
+
+934
+00:55:44,499 --> 00:55:46,639
+- But it is decreed that only the Lido...
+- Silence!
+
+935
+00:55:47,626 --> 00:55:49,321
+There's no time to waste!
+
+936
+00:56:22,647 --> 00:56:23,853
+Hey, Steve.
+
+937
+00:56:24,683 --> 00:56:26,077
+I don't like it.
+
+938
+00:56:26,436 --> 00:56:29,176
+I've seen enough of these people
+to respect their intelligence.
+
+939
+00:56:29,935 --> 00:56:32,728
+They're not gonna sit by and
+just let us walk out of here.
+
+940
+00:56:33,292 --> 00:56:34,364
+You might be right,
+
+941
+00:56:34,389 --> 00:56:35,904
+but we've got no choice,
+
+942
+00:56:36,091 --> 00:56:37,885
+we gotta take that chance.
+
+943
+00:56:52,160 --> 00:56:53,446
+This looks like the turnoff!
+
+944
+00:56:53,480 --> 00:56:54,573
+Yeah, that's the rock.
+
+945
+00:56:55,216 --> 00:56:57,012
+Now, all we have to
+do is find Gary and...
+
+946
+00:56:57,037 --> 00:56:58,082
+Hey!
+
+947
+00:56:58,575 --> 00:57:00,615
+They're gone,
+the space suits are gone.
+
+948
+00:57:00,774 --> 00:57:02,363
+I knew it was too easy.
+
+949
+00:57:04,886 --> 00:57:07,181
+Steve, there's something
+about this place.
+
+950
+00:57:07,868 --> 00:57:10,421
+Yeah, I know what you mean.
+Let's get out of here!
+
+951
+00:57:15,308 --> 00:57:16,954
+There's something moving in there.
+
+952
+00:57:18,247 --> 00:57:20,028
+That's Dayton and the others.
+
+953
+00:57:20,227 --> 00:57:22,212
+No-no. You mustn't go in there.
+
+954
+00:57:22,260 --> 00:57:23,907
+They're trying to
+get away without me.
+
+955
+00:57:23,932 --> 00:57:25,655
+They're gonna leave me here!
+
+956
+00:57:32,329 --> 00:57:34,442
+Alright! What's the big idea, huh?
+
+957
+00:57:34,487 --> 00:57:37,447
+- Trying to cut out on me, huh?
+- Take it easy, we just gonna look for you.
+
+958
+00:57:37,471 --> 00:57:39,106
+Oh, sure, I bet!
+
+959
+00:57:41,600 --> 00:57:42,799
+Please listen to me.
+
+960
+00:57:42,906 --> 00:57:45,066
+You must leave this
+section of the tunnel at once!
+
+961
+00:57:45,270 --> 00:57:46,332
+Hurry!
+
+962
+00:57:52,672 --> 00:57:53,854
+It's too late...
+
+963
+00:57:55,093 --> 00:57:56,160
+They know!
+
+964
+00:57:56,508 --> 00:57:57,941
+Hey! Lambda!
+
+965
+00:58:23,773 --> 00:58:25,229
+You have defied the Lido.
+
+966
+00:58:25,542 --> 00:58:26,775
+You will die.
+
+967
+00:58:31,629 --> 00:58:34,748
+You were fortunate to
+have alluded the dark ones.
+
+968
+00:58:38,274 --> 00:58:39,880
+I hope you have learned
+
+969
+00:58:40,387 --> 00:58:41,467
+that escape
+
+970
+00:58:41,847 --> 00:58:43,114
+is hopeless.
+
+971
+00:58:43,784 --> 00:58:45,559
+I admit it was a foolish move.
+
+972
+00:58:46,063 --> 00:58:48,709
+Now, if you please, I'd like to
+have an audience with the Lido.
+
+973
+00:58:49,193 --> 00:58:51,080
+You continually avoid me...
+
+974
+00:58:53,580 --> 00:58:55,825
+Do you not find me attractive?
+
+975
+00:58:59,212 --> 00:59:01,281
+I have admiration for
+you and for the others.
+
+976
+00:59:01,439 --> 00:59:03,803
+- But you must understand...
+- The Earth woman...
+
+977
+00:59:06,076 --> 00:59:07,817
+You will soon forget her.
+
+978
+00:59:09,159 --> 00:59:10,379
+It's no use, Alpha.
+
+979
+00:59:10,492 --> 00:59:12,279
+You can't bend me to your will.
+
+980
+00:59:13,003 --> 00:59:14,314
+Perhaps you've forgotten that,
+
+981
+00:59:14,421 --> 00:59:15,967
+without our spaceship,
+
+982
+00:59:16,101 --> 00:59:18,734
+you and others can
+not leave this dying city.
+
+983
+00:59:19,137 --> 00:59:20,983
+You're less wise than I thought.
+
+984
+00:59:22,026 --> 00:59:23,211
+I find you...
+
+985
+00:59:24,524 --> 00:59:25,617
+amusing.
+
+986
+00:59:25,973 --> 00:59:27,175
+We shall get off.
+
+987
+00:59:28,135 --> 00:59:30,115
+But we will not go to Earth.
+
+988
+00:59:32,616 --> 00:59:34,509
+We will go to another planet.
+
+989
+00:59:35,144 --> 00:59:37,072
+Where I will be the Lido!
+
+990
+00:59:38,266 --> 00:59:40,192
+And you will be my husband.
+
+991
+00:59:41,505 --> 00:59:43,712
+I could never consent
+to a thing like that.
+
+992
+00:59:44,126 --> 00:59:45,790
+But you will consent!
+
+993
+00:59:46,984 --> 00:59:48,424
+You see, Dayton,
+
+994
+00:59:48,984 --> 00:59:51,443
+my will is stronger than yours.
+
+995
+00:59:52,335 --> 00:59:55,078
+You have no choice
+but to do my bidding.
+
+996
+00:59:55,813 --> 00:59:56,859
+No!
+
+997
+00:59:57,382 --> 00:59:58,989
+Do not avoid me.
+
+998
+00:59:59,729 --> 01:00:02,483
+My thoughts will
+become your thoughts.
+
+999
+01:00:03,428 --> 01:00:06,834
+You will feel only hatred and
+distrust toward your friends.
+
+1000
+01:00:07,835 --> 01:00:10,162
+Your allegiance will be to me.
+
+1001
+01:00:10,764 --> 01:00:12,034
+And me alone.
+
+1002
+01:00:12,649 --> 01:00:13,735
+No.
+
+1003
+01:00:14,235 --> 01:00:15,268
+Stop saying that.
+
+1004
+01:00:15,516 --> 01:00:17,025
+You're making me dizzy.
+
+1005
+01:00:17,210 --> 01:00:19,459
+My will is stronger than yours.
+
+1006
+01:00:19,940 --> 01:00:21,763
+You must obey me.
+
+1007
+01:00:22,442 --> 01:00:23,924
+You will
+
+1008
+01:00:25,005 --> 01:00:26,118
+obey.
+
+1009
+01:00:26,895 --> 01:00:28,219
+I will obey.
+
+1010
+01:00:29,726 --> 01:00:30,932
+The Earth people.
+
+1011
+01:00:31,033 --> 01:00:32,053
+The girl.
+
+1012
+01:00:32,313 --> 01:00:33,639
+They're your enemies.
+
+1013
+01:00:34,173 --> 01:00:35,632
+They must die.
+
+1014
+01:00:35,917 --> 01:00:37,268
+Do you understand?
+
+1015
+01:00:38,122 --> 01:00:39,341
+I understand.
+
+1016
+01:00:39,738 --> 01:00:40,757
+Alpha!
+
+1017
+01:00:42,184 --> 01:00:44,031
+I wish to speak to you alone.
+
+1018
+01:00:45,777 --> 01:00:47,532
+Yes, my Lido.
+
+1019
+01:01:01,539 --> 01:01:02,899
+Again, you defy me, Alpha.
+
+1020
+01:01:03,959 --> 01:01:05,279
+You know the law here.
+
+1021
+01:01:05,667 --> 01:01:07,815
+The will of the Lido
+must be obeyed.
+
+1022
+01:01:08,489 --> 01:01:09,535
+I, uh,
+
+1023
+01:01:11,295 --> 01:01:13,942
+I beg your indulgence, my Lido.
+
+1024
+01:01:15,030 --> 01:01:16,402
+I was, uh,
+
+1025
+01:01:17,242 --> 01:01:19,069
+merely trying to
+
+1026
+01:01:19,169 --> 01:01:22,876
+obtain certain information
+from the man called Dayton.
+
+1027
+01:01:23,964 --> 01:01:28,724
+Information which would
+help us in our plans.
+
+1028
+01:01:29,323 --> 01:01:31,750
+You add lying to
+your other crimes?
+
+1029
+01:01:32,336 --> 01:01:34,209
+You desire Dayton for yourself.
+
+1030
+01:01:36,049 --> 01:01:37,476
+That is not to be.
+
+1031
+01:01:38,256 --> 01:01:40,169
+I, the Lido, decree it.
+
+1032
+01:01:49,821 --> 01:01:52,449
+What do you decree
+now, my Lido?!
+
+1033
+01:02:00,930 --> 01:02:02,717
+The Ledo has, ah...
+
+1034
+01:02:03,056 --> 01:02:06,290
+has met with an unfortunate accident.
+
+1035
+01:02:07,418 --> 01:02:10,325
+But, ah, before her death,
+
+1036
+01:02:11,731 --> 01:02:13,203
+she appointed me
+
+1037
+01:02:13,824 --> 01:02:15,223
+as the new Lido.
+
+1038
+01:02:15,970 --> 01:02:18,300
+The Lido is dead,
+but it is no accident.
+
+1039
+01:02:18,441 --> 01:02:20,034
+Do you defy my will?!
+
+1040
+01:02:21,452 --> 01:02:25,557
+Do you wish to challenge
+my right to be the new Lido?
+
+1041
+01:02:25,982 --> 01:02:27,687
+What is your wish, my Lido?
+
+1042
+01:02:27,885 --> 01:02:29,120
+Remove the body.
+
+1043
+01:02:30,036 --> 01:02:33,771
+And announce my ascension
+to the throne to the others.
+
+1044
+01:02:34,520 --> 01:02:35,653
+Yes, my Lido.
+
+1045
+01:02:35,888 --> 01:02:37,668
+And, ah... oh, yes,
+
+1046
+01:02:38,806 --> 01:02:41,261
+tell the others to
+prepare for a wedding.
+
+1047
+01:02:42,481 --> 01:02:44,848
+A wedding that will follow an event
+
+1048
+01:02:44,920 --> 01:02:47,680
+in the extermination chamber.
+
+1049
+01:02:49,526 --> 01:02:51,899
+There isn't much time,
+listen carefully.
+
+1050
+01:02:52,279 --> 01:02:54,271
+You and your friends
+are in grave danger.
+
+1051
+01:02:54,504 --> 01:02:57,617
+Even now, the extermination
+chamber is being made ready for you.
+
+1052
+01:02:58,574 --> 01:03:00,667
+Well, that's sweet of
+you to worry about us, but
+
+1053
+01:03:00,700 --> 01:03:02,927
+but Dayton's in there now,
+talking to the Lido.
+
+1054
+01:03:03,223 --> 01:03:04,610
+The Lido is dead.
+
+1055
+01:03:04,696 --> 01:03:06,083
+Alpha is the new Lido.
+
+1056
+01:03:06,791 --> 01:03:08,584
+If you wish the live you must...
+
+1057
+01:03:09,617 --> 01:03:10,926
+Go on, go on.
+
+1058
+01:03:11,928 --> 01:03:13,016
+It's too late.
+
+1059
+01:03:13,593 --> 01:03:15,502
+They're coming for you.
+Trust me.
+
+1060
+01:03:17,998 --> 01:03:19,498
+The prisoners are ready.
+
+1061
+01:03:34,086 --> 01:03:36,480
+You're just in time
+for the ceremonies.
+
+1062
+01:03:37,473 --> 01:03:39,060
+Unfortunately,
+
+1063
+01:03:39,186 --> 01:03:41,395
+the Earth girl will
+miss them completely.
+
+1064
+01:03:41,818 --> 01:03:43,492
+She has been sentenced to die.
+
+1065
+01:03:44,039 --> 01:03:45,160
+But first,
+
+1066
+01:03:45,185 --> 01:03:47,552
+your Earth man has something to say.
+
+1067
+01:03:50,164 --> 01:03:53,444
+To whom do you give
+your heart and your mind?
+
+1068
+01:03:54,203 --> 01:03:55,445
+You, my Lido.
+
+1069
+01:03:55,739 --> 01:03:56,766
+Steve!
+
+1070
+01:03:57,265 --> 01:03:59,100
+Steve, don't let her do this!
+
+1071
+01:03:59,326 --> 01:04:00,899
+Can't you hear me?!
+
+1072
+01:04:01,900 --> 01:04:02,976
+Stop!
+
+1073
+01:04:06,139 --> 01:04:07,462
+I can't move...
+
+1074
+01:04:08,720 --> 01:04:09,926
+What are you doing?
+
+1075
+01:04:10,028 --> 01:04:13,424
+You can not move,
+because I do not wish you to move.
+
+1076
+01:04:14,869 --> 01:04:17,619
+My will is supreme.
+It must be obeyed!
+
+1077
+01:04:19,604 --> 01:04:20,791
+Now, my Dayton,
+
+1078
+01:04:20,831 --> 01:04:22,831
+you give the order.
+
+1079
+01:04:22,892 --> 01:04:23,910
+No!
+
+1080
+01:04:24,123 --> 01:04:25,723
+Steve... No!
+
+1081
+01:04:25,957 --> 01:04:27,296
+I love you!
+
+1082
+01:04:27,360 --> 01:04:29,190
+Tell me you love me!
+
+1083
+01:04:30,801 --> 01:04:33,655
+Take the woman to the
+extermination chamber.
+
+1084
+01:04:43,107 --> 01:04:45,482
+Let the ceremonies begin.
+
+1085
+01:05:16,441 --> 01:05:17,528
+Let go!
+
+1086
+01:05:18,108 --> 01:05:19,194
+No!
+
+1087
+01:05:20,995 --> 01:05:22,063
+Don't!
+
+1088
+01:05:24,340 --> 01:05:25,432
+No!
+
+1089
+01:05:25,705 --> 01:05:26,952
+Please stop!
+
+1090
+01:06:02,013 --> 01:06:03,120
+Listen,
+
+1091
+01:06:03,480 --> 01:06:05,560
+at the end of this corridor is a door.
+
+1092
+01:06:06,380 --> 01:06:07,766
+This key will open it.
+
+1093
+01:06:08,120 --> 01:06:09,569
+Inside you will find the strange
+
+1094
+01:06:09,593 --> 01:06:11,362
+clothes you wore
+when you arrived here.
+
+1095
+01:06:12,194 --> 01:06:13,787
+Come on, you're coming with us.
+
+1096
+01:06:13,812 --> 01:06:15,788
+No, I'll stay
+and help your friend.
+
+1097
+01:06:16,168 --> 01:06:17,256
+But how?
+
+1098
+01:06:17,281 --> 01:06:20,327
+Shh, you must hurry
+before the dance is over.
+
+1099
+01:06:25,066 --> 01:06:26,140
+Take these.
+
+1100
+01:06:26,437 --> 01:06:28,752
+You will need them for protection
+against the rock people.
+
+1101
+01:06:29,487 --> 01:06:31,802
+You will find the girl at
+the bottom of the stairs.
+
+1102
+01:06:31,827 --> 01:06:33,080
+Now, go quickly.
+
+1103
+01:06:35,063 --> 01:06:36,876
+I'll join you later, I promise.
+
+1104
+01:06:37,392 --> 01:06:39,559
+Now, please go,
+before it's too late.
+
+1105
+01:06:40,991 --> 01:06:42,211
+I'll be waiting for you.
+
+1106
+01:06:48,494 --> 01:06:49,687
+Goodbye, Lon.
+
+1107
+01:06:50,866 --> 01:06:52,455
+I'll always be with you.
+
+1108
+01:06:58,934 --> 01:07:00,638
+This must be it, come on.
+
+1109
+01:07:52,321 --> 01:07:53,955
+Everything's okay now, June.
+
+1110
+01:07:54,261 --> 01:07:55,528
+Where's Steve?
+
+1111
+01:07:55,864 --> 01:07:57,464
+Zema promised she'd help him.
+
+1112
+01:07:57,524 --> 01:07:58,951
+We'll wait for them here.
+
+1113
+01:07:59,117 --> 01:08:00,291
+Look, I gotta go.
+
+1114
+01:08:00,818 --> 01:08:02,958
+I'll meet you back at the
+entrance of the caves.
+
+1115
+01:08:02,983 --> 01:08:04,215
+Where you going?
+
+1116
+01:08:04,377 --> 01:08:06,319
+To pick up a ticket
+to a swimming pool,
+
+1117
+01:08:06,344 --> 01:08:09,590
+five block long cars,
+and a house with 50 rooms!
+
+1118
+01:08:18,188 --> 01:08:19,689
+Stop the dancing!
+
+1119
+01:08:22,129 --> 01:08:24,218
+Where are the two Earth men?
+
+1120
+01:08:26,245 --> 01:08:28,818
+Whoever's responsible
+will die for this.
+
+1121
+01:08:29,645 --> 01:08:31,962
+All of you!
+Search the area!
+
+1122
+01:08:37,896 --> 01:08:40,051
+Why are you not
+searching for the Earth men?
+
+1123
+01:08:41,060 --> 01:08:42,971
+You dare defy me?
+
+1124
+01:08:44,945 --> 01:08:47,471
+Do you wish to
+die with the others?
+
+1125
+01:08:48,485 --> 01:08:50,157
+I command you to leave!
+
+1126
+01:08:50,758 --> 01:08:53,338
+At this moment the Earth
+men are releasing the girl.
+
+1127
+01:08:53,978 --> 01:08:55,498
+Now you will release him!
+
+1128
+01:09:00,931 --> 01:09:01,951
+You,
+
+1129
+01:09:02,099 --> 01:09:04,139
+you can not defy me, Zema.
+
+1130
+01:09:06,204 --> 01:09:07,638
+You're-you're too weak.
+
+1131
+01:09:08,718 --> 01:09:10,884
+Even if you succeeded momentarily,
+
+1132
+01:09:11,685 --> 01:09:13,711
+it would drain you
+of all your strength.
+
+1133
+01:09:16,305 --> 01:09:17,338
+Look,
+
+1134
+01:09:17,371 --> 01:09:19,020
+even now you grow weak.
+
+1135
+01:09:27,326 --> 01:09:28,419
+And...
+
+1136
+01:09:29,086 --> 01:09:30,147
+and, un...
+
+1137
+01:09:30,172 --> 01:09:31,179
+uncertain.
+
+1138
+01:09:32,457 --> 01:09:33,590
+No...
+
+1139
+01:09:33,795 --> 01:09:35,454
+It is you who are powerless.
+
+1140
+01:09:35,829 --> 01:09:37,769
+You can not move nor speak.
+
+1141
+01:09:39,055 --> 01:09:40,528
+Dayton, you are free.
+
+1142
+01:09:45,257 --> 01:09:46,510
+Curse you!
+
+1143
+01:09:52,683 --> 01:09:53,989
+Where am I?
+
+1144
+01:09:56,219 --> 01:09:57,896
+What am I doing in these clothes?
+
+1145
+01:09:58,064 --> 01:09:59,786
+You are free of her spell.
+
+1146
+01:10:00,213 --> 01:10:01,952
+The others are
+waiting in the tunnel.
+
+1147
+01:10:02,073 --> 01:10:03,099
+Run!
+
+1148
+01:10:15,420 --> 01:10:17,303
+You can not leave, Zema.
+
+1149
+01:10:21,015 --> 01:10:23,169
+Your strength is gone...
+
+1150
+01:10:23,709 --> 01:10:24,769
+Forever!
+
+1151
+01:10:29,888 --> 01:10:31,988
+- Oh, Steve!
+- Thank heavens, you're alright!
+
+1152
+01:10:32,524 --> 01:10:34,700
+We gotta keep moving.
+We gotta find our suits!
+
+1153
+01:10:34,917 --> 01:10:36,710
+Oh, yeah, we got
+'em back in the tunnel.
+
+1154
+01:10:36,735 --> 01:10:37,947
+Good! Where's Gary?
+
+1155
+01:10:38,045 --> 01:10:39,340
+He said he'd meet us later.
+
+1156
+01:10:40,896 --> 01:10:43,177
+Now, my slave,
+
+1157
+01:10:43,665 --> 01:10:46,431
+you will release
+the gas in the caves.
+
+1158
+01:10:47,501 --> 01:10:49,460
+And it I will be your hand
+
+1159
+01:10:49,541 --> 01:10:51,487
+that destroys the Earth people!
+
+1160
+01:10:54,271 --> 01:10:55,851
+I command you!
+
+1161
+01:10:56,138 --> 01:10:57,457
+Release the gas!
+
+1162
+01:10:59,043 --> 01:11:00,057
+Now...
+
+1163
+01:11:00,377 --> 01:11:01,757
+Pull the lever!
+
+1164
+01:11:06,554 --> 01:11:08,217
+I said pull the lever!
+
+1165
+01:11:21,197 --> 01:11:22,299
+Don't, Zema.
+
+1166
+01:11:23,454 --> 01:11:25,577
+All of our atmosphere
+will be released.
+
+1167
+01:11:26,090 --> 01:11:27,614
+You'll kill us all!
+
+1168
+01:11:28,618 --> 01:11:29,873
+It's no use.
+
+1169
+01:11:32,460 --> 01:11:33,880
+This is the only way.
+
+1170
+01:11:44,214 --> 01:11:45,353
+What was that?
+
+1171
+01:11:49,237 --> 01:11:50,365
+Lon.
+
+1172
+01:11:52,136 --> 01:11:54,225
+Now I can join you, forever.
+
+1173
+01:11:59,754 --> 01:12:00,788
+Zema.
+
+1174
+01:12:01,536 --> 01:12:03,594
+Something's happened to her,
+I know it!
+
+1175
+01:12:03,930 --> 01:12:05,077
+I gotta go back!
+
+1176
+01:12:05,102 --> 01:12:06,252
+No, wait a minute, Lon!
+
+1177
+01:12:06,298 --> 01:12:08,644
+Put your mask on, quickly,
+the oxygen is escaping.
+
+1178
+01:12:08,720 --> 01:12:09,952
+What about Gary?
+
+1179
+01:12:11,989 --> 01:12:13,555
+He'll have to find his own way.
+
+1180
+01:12:23,010 --> 01:12:24,110
+Help!
+
+1181
+01:12:28,550 --> 01:12:30,325
+Someone hear me!
+
+1182
+01:12:31,743 --> 01:12:33,977
+Your Lido commands you!
+
+1183
+01:12:38,614 --> 01:12:41,387
+Dirk, wherever you are...
+
+1184
+01:12:43,051 --> 01:12:45,275
+You shall not live!
+
+1185
+01:12:53,395 --> 01:12:55,123
+The heat is unbearable.
+
+1186
+01:12:55,575 --> 01:12:57,280
+Our only chance
+is to make our way
+
+1187
+01:12:57,304 --> 01:12:59,289
+in the shadowed area,
+near the cliffs.
+
+1188
+01:12:59,662 --> 01:13:01,722
+The heat of the sun
+would roast us alive.
+
+1189
+01:13:02,213 --> 01:13:03,320
+Dayton...
+
+1190
+01:13:04,642 --> 01:13:07,289
+I command you... to return!
+
+1191
+01:13:08,084 --> 01:13:09,721
+Return at once!
+
+1192
+01:13:10,814 --> 01:13:12,400
+Steve, what's the matter?!
+
+1193
+01:13:12,894 --> 01:13:14,157
+I've got to go back.
+
+1194
+01:13:14,232 --> 01:13:15,753
+He's under the spell of that woman.
+
+1195
+01:13:15,778 --> 01:13:17,267
+We've got to get him away.
+
+1196
+01:13:17,724 --> 01:13:19,408
+Lon, help me!
+
+1197
+01:14:01,779 --> 01:14:03,605
+- Look out!
+- The rock men!
+
+1198
+01:14:27,979 --> 01:14:29,012
+Dayton.
+
+1199
+01:14:29,179 --> 01:14:31,652
+You... must obey me!
+
+1200
+01:14:32,158 --> 01:14:34,089
+You will obey!
+
+1201
+01:14:34,371 --> 01:14:35,637
+My Lido!
+
+1202
+01:14:38,404 --> 01:14:39,547
+You'll be killed!
+
+1203
+01:14:39,572 --> 01:14:41,333
+We've got to stop him somehow!
+
+1204
+01:14:52,738 --> 01:14:56,528
+I command you, Dayton!
+
+1205
+01:14:57,172 --> 01:14:58,212
+To...
+
+1206
+01:15:06,486 --> 01:15:08,964
+- Everything's alright now.
+- That's what you think!
+
+1207
+01:15:08,989 --> 01:15:11,433
+They're after us, come on,
+we gotta get outta here!
+
+1208
+01:15:27,099 --> 01:15:28,712
+Hey, wait for me!
+
+1209
+01:15:30,145 --> 01:15:32,259
+It's Gary, they're after him.
+
+1210
+01:15:32,284 --> 01:15:34,137
+Look out, the rock men!
+
+1211
+01:15:34,177 --> 01:15:36,817
+They're in front of you!
+Put down those bags!
+
+1212
+01:15:37,196 --> 01:15:39,509
+Make a run for it,
+but keep in the shade!
+
+1213
+01:15:39,556 --> 01:15:40,763
+Not on your life!
+
+1214
+01:15:40,853 --> 01:15:43,709
+These diamonds are mine!
+Nobody's gonna get 'em!
+
+1215
+01:15:44,054 --> 01:15:46,920
+Gary, drop those bags!
+You'll never make it!
+
+1216
+01:15:49,099 --> 01:15:51,091
+Gary, stay out of the sun!
+
+1217
+01:15:59,342 --> 01:16:02,689
+Ahh!
+
+1218
+01:16:09,161 --> 01:16:10,538
+Let's get to the ship.
+
+1219
+01:16:23,062 --> 01:16:24,641
+Generators seem to be working.
+
+1220
+01:16:24,666 --> 01:16:26,268
+Get ready to start the countdown.
+
+1221
+01:16:26,582 --> 01:16:27,848
+Do you think we'll make it?
+
+1222
+01:16:28,631 --> 01:16:30,491
+Well, I'd say we've
+got a good chance.
+
+1223
+01:16:30,851 --> 01:16:31,886
+Steve,
+
+1224
+01:16:31,911 --> 01:16:33,925
+before we start,
+there's just one thing.
+
+1225
+01:16:34,228 --> 01:16:35,428
+Yes, June?
+
+1226
+01:16:35,628 --> 01:16:36,761
+Do you...
+
+1227
+01:16:38,561 --> 01:16:41,748
+Do you think I'm prettier than
+that girl, the one called Alpha?
+
+1228
+01:16:42,678 --> 01:16:44,496
+Honey, there's only one thing I ever
+
+1229
+01:16:44,521 --> 01:16:46,311
+expect to see that's
+prettier than you,
+
+1230
+01:16:46,358 --> 01:16:49,085
+and that's old Mother Earth,
+looming up in the view-plate.
+
