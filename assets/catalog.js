@@ -2669,3 +2669,34 @@ ovEn:"A successful architect loses his wife in a car accident and blames himself
 ov:"بيلين بتكتشف خيانة خطيبها قبل الفرح بأيام وبتغرق في ديون تجهيزات الجواز، فبيدخل حياتها عازف طبول مرح بيساعدها تقوم على رجليها من تاني. هاندا دوغانديمير وشوكرو أوزيلديز في كوميديا رومانسية تركية. مترجم عربي، والتشغيل عبر قناة Avşar Film الرسمية على يوتيوب.",
 ovEn:"Pelin discovers her fiancé's betrayal days before the wedding and drowns in wedding-preparation debts, then a cheerful drummer enters her life and helps her get back on her feet. Hande Doğandemir and Şükrü Özyıldız in a Turkish romantic comedy. Arabic subtitles, via the official Avşar Film YouTube channel."});
 DATA.forEach(function(m){ byId[m.id]=m; m.country = COUNTRY_BY_ID[m.id] || "أمريكا"; });
+
+/* إضافة مراجعة: فيلم تركي مترجم عربي من قناة Avşar Film الرسمية */
+DATA.push({id:"ruzgar-2018",ar:"رياح",en:"Rüzgar (Wind)",year:2018,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"HD",genres:["كوميديا","رومانسي","عائلي"],trend:30,
+ov:"إيجي، مديرة ناجحة في شركة حفاضات أطفال، عايشة قصة حب سعيدة مع ألبر بس الجواز واقف بسبب خوفها من فكرة الخلفة والشغل اللي واكل وقتها. فجأة بيدخل حياتهم ريحان، طفل عنده عشر سنين من عصابة نشالين صغيرين، وبيقلب حياتهم وبيعلّمهم معنى العيلة الحقيقي. بطولة بلشيم بيلجين وخليل سيزاي وأتا بيرك موتلو، إخراج سركان أكار. مترجم عربي، والتشغيل عبر قناة Avşar Film الرسمية على يوتيوب، وقد تظهر إعلانات يوتيوب.",
+ovEn:"Ece, a successful manager at a baby-diaper company, is happily in love with Alper, but marriage is stalled by her fear of having a child and a job that eats her time. Then Rüzgar, a ten-year-old boy from a young pickpocket gang, enters their lives and teaches them what family really means. Starring Belçim Bilgin, Halil Sezai and Ata Berk Mutlu, directed by Serkan Acar. Arabic subtitles, via the official Avşar Film YouTube channel; YouTube ads may appear."});
+COUNTRY_BY_ID["ruzgar-2018"]="تركيا";
+POSTER_CHUNK["ruzgar-2018"]=156;
+WATCH["ruzgar-2018"]={p:"YouTube — Avşar Film",url:"https://www.youtube.com/watch?v=2KZEnKDuGCw",kind:"youtube",yt:"2KZEnKDuGCw",channel:"Avşar Film"};
+DATA.forEach(function(m){ byId[m.id]=m; m.country = COUNTRY_BY_ID[m.id] || "أمريكا"; });
+
+/* إضافات مراجعة: أفلام مشهورة مترجمة عربي من قنوات رسمية */
+DATA.push(
+{id:"color-of-paradise-1999",ar:"لون الله",en:"The Color of Paradise (Rang-e Khoda)",year:1999,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٠ دقيقة",lenEn:"1h 30m",q:"HD",genres:["دراما","عائلي"],trend:28,
+ov:"محمد، طفل كفيف عنده تمن سنين، بيرجع من مدرسته الداخلية في طهران لقريته في إجازة الصيف، وبيشوف الدنيا بقلبه وإيديه. أبوه الأرمل هاشم شايفه عبء بيهدد جوازه الجديد وبيحاول يبعده عنه، في دراما إنسانية مؤثرة من أشهر أفلام السينما الإيرانية. بطولة محسن رمضاني وحسين محجوب، إخراج مجيد مجيدي. مترجم عربي، والتشغيل عبر قناة إشراق ISHRAQ Production على يوتيوب، وقد تظهر إعلانات يوتيوب.",
+ovEn:"Mohammad, a blind eight-year-old, returns from his Tehran boarding school to his village for the summer, seeing the world through his heart and hands. His widowed father Hashem sees him as a burden threatening his new marriage and tries to push him away, in one of Iranian cinema's most beloved human dramas. Starring Mohsen Ramezani and Hossein Mahjoub, directed by Majid Majidi. Arabic subtitles, via ISHRAQ Production on YouTube; YouTube ads may appear."},
+{id:"god-is-close-2006",ar:"الله قريب",en:"God Is Close (Khoda Nazdik Ast)",year:2006,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٢ دقيقة",lenEn:"1h 22m",q:"HD",genres:["دراما","رومانسي"],trend:29,
+ov:"رضا، شاب طيب بسيط بيشتغل في نقل الركاب بموتوسيكله في قريته، بيقع في حب ليلى، المعلمة الجديدة في مدرسة القرية، وحبه الصادق بيقلب حياته ويدخله في أزمة روحية ما ينقذه منها غير معجزة. بطولة بابك حميديان وإلناز شاكردوست، إخراج علي وزيريان. مترجم عربي، والتشغيل عبر قناة إشراق ISHRAQ Production على يوتيوب، وقد تظهر إعلانات يوتيوب.",
+ovEn:"Reza, a kind simple young man who carries passengers on his motorbike in his village, falls in love with Leila, the village school's new teacher. His pure love turns his life upside down and pushes him into a spiritual crisis only a miracle can save him from. Starring Babak Hamidian and Elnaz Shakerdoost, directed by Ali Vazirian. Arabic subtitles, via ISHRAQ Production on YouTube; YouTube ads may appear."},
+{id:"bhoot-returns-2012",ar:"عودة بهوت",en:"Bhoot Returns",year:2012,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٨ دقيقة",lenEn:"1h 28m",q:"HD",genres:["رعب","إثارة"],trend:31,
+ov:"تارون ونامراتا بينقلوا مع أولادهم لفيلا فخمة إيجارها رخيص بشكل مريب، وبنتهم الصغيرة نيمي بتلاقي عروسة وبتبدأ تتكلم عن صديقتها الخفية «شابو» اللي محدش شايفها غيرها. الأهل فاكرينها خيال أطفال، لحد ما الكاميرات تصور اللي بيحصل بجد. بطولة مانيشا كويرالا وجي دي تشاكرافارتي، إخراج رام غوبال فارما. مترجم عربي، والتشغيل عبر قناة Eros Universe Bollywood Arabic الرسمية على يوتيوب، وقد تظهر إعلانات يوتيوب.",
+ovEn:"Tarun and Namrata move with their children into a luxurious bungalow offered at a suspiciously low rent. Their little daughter Nimmi finds a doll and starts talking about her invisible friend Shabbu, whom only she can see. The parents blame childish imagination, until cameras record what is really happening. Starring Manisha Koirala and J. D. Chakravarthy, directed by Ram Gopal Varma. Arabic subtitles, via the official Eros Universe Bollywood Arabic YouTube channel; YouTube ads may appear."});
+COUNTRY_BY_ID["color-of-paradise-1999"]="إيران";
+COUNTRY_BY_ID["god-is-close-2006"]="إيران";
+COUNTRY_BY_ID["bhoot-returns-2012"]="الهند";
+POSTER_CHUNK["color-of-paradise-1999"]=156;
+POSTER_CHUNK["god-is-close-2006"]=156;
+POSTER_CHUNK["bhoot-returns-2012"]=156;
+WATCH["color-of-paradise-1999"]={p:"YouTube — إشراق ISHRAQ Production",url:"https://www.youtube.com/watch?v=LirgGbCdmRY",kind:"youtube",yt:"LirgGbCdmRY",channel:"إشراق - ISHRAQ Production"};
+WATCH["god-is-close-2006"]={p:"YouTube — إشراق ISHRAQ Production",url:"https://www.youtube.com/watch?v=59dUMVR-3I0",kind:"youtube",yt:"59dUMVR-3I0",channel:"إشراق - ISHRAQ Production"};
+WATCH["bhoot-returns-2012"]={p:"YouTube — Eros Universe Bollywood Arabic",url:"https://www.youtube.com/watch?v=xOjAspLfcNQ",kind:"youtube",yt:"xOjAspLfcNQ",channel:"Eros Universe Bollywood Arabic"};
+DATA.forEach(function(m){ byId[m.id]=m; m.country = COUNTRY_BY_ID[m.id] || "أمريكا"; });
