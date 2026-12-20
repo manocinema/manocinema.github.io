@@ -2,9 +2,8 @@
    الصفحة والكتالوج: نت الأول بمهلة قصيرة ثم الكاش (تحديث تلقائي مع كل نشر،
    ومن غير ما النت الضعيف يعلّق الفتح). الصور والبوسترات والترجمة: كاش الأول
    وتحديث في الخلفية. غيّر رقم النسخة مع كل نشر كبير. */
-const VERSION = "mano-cinema-v3-2026-12-20";
-const CORE = ["/", "/index.html", "/assets/catalog.js", "/assets/overviews.js", "/manifest.json",
-  "/assets/intro-data.js", "/icon-192.png"];
+const VERSION = "mano-cinema-v4-20261220-4";
+const CORE = ["/", "/index.html", "/assets/catalog-first.js", "/assets/app.css", "/manifest.json", "/assets/intro-data-m.js"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(
@@ -56,7 +55,7 @@ self.addEventListener("fetch", (e) => {
   }
   if (req.mode === "navigate" || url.pathname === "/" || url.pathname.endsWith("/index.html")) {
     e.respondWith(networkFirst(req, "/index.html"));
-  } else if (url.pathname.endsWith("/assets/catalog.js") || url.pathname.endsWith("/assets/overviews.js") || url.pathname.endsWith("/manifest.json")) {
+  } else if (url.pathname.endsWith("/assets/catalog.js") || url.pathname.endsWith("/assets/catalog-first.js") || url.pathname.endsWith("/assets/catalog-rest.js") || url.pathname.endsWith("/assets/overviews.js") || url.pathname.endsWith("/assets/app.css") || url.pathname.endsWith("/assets/v.txt") || url.pathname.endsWith("/manifest.json")) {
     e.respondWith(networkFirst(req));
   } else if (url.pathname.endsWith(".apk")) {
     return;

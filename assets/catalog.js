@@ -1,4 +1,4 @@
-POSTER_CHUNK = {"banat-el-shams-2015":155,"ala-gothety-2013":152,"innahom-yasreqoun-1994":152,"el-halfout-1984":152,"meen-feena-el-haramy-1987":152,"gharib-fi-bayti-1982":152,"el-shaqqa-men-haqq-1985":152,"mister-karate-1993":152,"ahlam-hind-1988":152,"tere-naam-2003":34,"rockstar-2011":142,"chakravyuh-2012":152,"desi-boyz-2011":152,"go-goa-gone-2013":152,"banjo-2016":152,"housefull-2010":147,"drona-2008":142,"table-no-21-2013":152,"dishkiyaoon-2014":152,"lateef-2015":152,"phobia-2016":153,"mukkabaaz-2017":153,"sunday-2008":148,"chalo-dilli-2011":149,"paathshaala-2010":142,"highway-2014":153,"golmaal-returns-2008":140,"blue-2009":140,"khata-meetha-2010":153,"cok-ask-2024":153,"lohusa-2024":153,"oregon-2023":153,"arif-v-216-2018":153,"ali-baba-2015":153,"mucize-2015":153,"mucize-2-2019":153,"ay-lav-yu-2010":153,"ask-bu-mu-2018":153,"bizi-hatirla-2018":153,"bizans-oyunlari-2016":154,"kim-daha-mutlu-2022":154,"kizim-icin-2013":154,"assault-operation":154,"sniper-youk":154,"crime-list":154,"lethal-sword":154,"flying-arrow":154,"white-tiger-2012":150,"stalker-1979":154,"solaris-1972":154,"gentlemen-of-fortune-1971":154,"the-star-2002":154,"sahra-iran":154,"apple-and-salma":154,"eighth-sky":154,"harga-2020":154,"yom-lel-setat-2016":42,"warda-2014":43,"halahal-2020":41,"sniff-2017":42,"coffee-bloom-2015":43,"jamun-2021":41,"anwar-ka-ajab-kissa-2020":41,"r-rajkumar-2013":44,"koyelaanchal-2014":43,"main-aur-mr-riight-2014":43,"ankhon-dekhi-2014":43,"aarakshan-2011":44,"mutluluk-zamani-2017":42,"pek-yakinda-2014":44,"gorumce-2016":42,"karakomik-2-arada-2019":41,"karakomik-kacamak-2019":41,"su-ve-ates-2013":44,"ikinci-sans-2016":42,"cocuklar-sana-emanet-2018":41,"her-sey-asktan-2016":42,"sahib-el-maqam-2020":135,"saba-el-baramba-2019":135,"khayal-maata-2019":135,"bani-adam-2018":135,"raghda-motawahisha-2018":135,"el-khalia-2017":135,"bank-el-haz-2017":136,"el-kenz-2017":136,"gawab-eateqal-2017":136,"horoub-edterary-2017":136,"kheir-we-baraka-2017":136,"abu-shanab-2016":136,"shadd-agzaa-2015":137,"el-harb-el-alamia-el-talta-2014":137,"passion-joan-of-arc-1928":52,"the-goddess-1934":60,"i-was-born-but-1932":56,"the-last-laugh-1924":64,"the-devil-bat-1940":72,"the-vampire-bat-1933":90,"made-for-each-other-1939":86,"eternally-yours-1939":68,"black-dragons-1942":48,"the-death-kiss-1932":76,"charade-1963":45,"detour":45,"house-haunted-hill":45,"his-girl-friday":45,"tears-of-steel":45,"the-circus-1928":45,"samam":46,"europa-concept":46,"our-future":46,"planetary-defenders-2026":46,"moonbound-2":46,"viridian":46,"mutual-aid-fire-2026":47,"righteous-men-2026":47,"mutual-aid-earth-2026":47,"mutual-aid-water-2026":47,"mutual-aid-air-2026":47,"kde-documentary-2026":47,"hope-heartland":49,"hypnagogia":49,"moonbound-1":49,"kartini":49,"cosmic-dawn-2025":49,"untitled-2025":49,"comet-3i-atlas-2025":50,"little-black-submarines":50,"transpassing":50,"out-of-egypt":50,"the-rake-2024":50,"home-washoe":50,"color-of-space-ep2":51,"hacking-at-leaves":51,"quantum-resistance":51,"beyond-the-veil":51,"hereafter":51,"the-sniper":51,"limestone-surveyors-2024":53,"pendatang-2023":53,"color-of-space-ep1":53,"play-by-ear":53,"color-of-space-2022":53,"because-of-him-2021":53,"apollo-13-home-safe-2020":54,"internets-own-boy-2014":54,"jalachhayam-2010":54,"star-wreck-2005":54,"santa-claus-conquers-the-martians-1964":54,"last-man-on-earth-1964":54,"the-terror-1963":55,"carnival-of-souls":55,"creature-haunted-sea":55,"little-shop-of-horrors-1960":55,"bucket-of-blood-1959":55,"killer-shrews-1959":55,"teenagers-from-outer-space-1959":57,"the-bat-1959":57,"mother-india-1957":57,"mr-mrs-55-1955":57,"munimji-1955":57,"mirza-ghalib-1954":57,"salt-of-the-earth-1954":58,"fast-and-furious-1954":58,"suddenly-1954":58,"the-hitch-hiker":58,"the-bigamist-1953":58,"do-bigha-zameen-1953":58,"road-to-bali-1952":59,"jack-and-the-beanstalk-1952":59,"anhonee-1952":59,"kansas-city-confidential":59,"iraq-1951":59,"fathers-little-dividend-1951":59,"utopia-1951":61,"royal-wedding":61,"only-the-valiant":61,"albela-1951":61,"woman-on-the-run-1950":61,"cyrano-de-bergerac-1950":61,"quicksand-1950":62,"andaz-1949":62,"the-inspector-general-1949":62,"africa-screams-1949":62,"impact-1949":62,"doa-1949":62,"he-walked-by-night-1948":63,"angel-and-the-badman-1947":63,"the-red-house-1947":63,"dishonored-lady-1947":63,"my-favorite-brunette":63,"martha-ivers-1946":63,"abilene-town-1946":65,"till-the-clouds-roll-by-1946":65,"the-stranger":65,"dressed-to-kill-1946":65,"the-chase-1946":65,"the-southerner-1945":65,"fog-island-1945":66,"strange-illusion-1945":66,"captain-kidd-1945":66,"kismet-1943":66,"sherlock-secret-weapon":66,"jungle-book-1942":66,"pot-o-gold-1941":67,"topper-returns-1941":67,"sikandar-1941":67,"penny-serenade":67,"meet-john-doe":67,"second-chorus-1940":67,"santa-fe-trail":69,"jamaica-inn-1939":69,"little-princess":69,"flying-deuces":69,"alexander-nevsky-1938":69,"lady-vanishes-1938":69,"alibaba-1937":70,"crossroads-1937":70,"song-at-midnight-1937":70,"young-and-innocent-1937":70,"star-is-born-1937":70,"nothing-sacred":70,"my-man-godfrey":71,"sabotage-1936":71,"devdas-1936":71,"achhut-kanya-1936":71,"amar-jyoti-1936":71,"things-to-come-1936":71,"as-you-like-it-1936":73,"secret-agent-1936":73,"waltzes-from-vienna-1934":73,"scarlet-pimpernel-1934":73,"heart-of-turkey-1934":73,"star-packer-1934":73,"haji-agha-1933":74,"dancing-girl-of-izu-1933":74,"the-ghoul-1933":74,"white-zombie-1932":74,"most-dangerous-game-1932":74,"all-quiet-western-front-1930":74,"city-girl-1930":75,"animal-crackers-1930":75,"abraham-lincoln-1930":75,"laurel-hardy-murder-case":75,"the-divorcee-1930":75,"blackmail-1929":75,"man-with-movie-camera-1929":77,"iron-mask-1929":77,"days-of-youth-1929":77,"the-cocoanuts-1929":77,"the-cameraman-1928":77,"steamboat-bill-jr-1928":77,"speedy-1928":78,"the-crowd-1928":78,"the-wind-1928":78,"sunrise-1927":78,"berlin-symphony-1927":78,"the-kid-brother-1927":78,"the-lodger-1927":79,"college-1927":79,"the-general":79,"flying-ace-1926":79,"mother-1926":79,"faust-1926":79,"seven-chances-1925":80,"gold-rush-1925":80,"phantom-opera-1925":80,"battleship-potemkin":80,"lost-world-1925":80,"the-freshman-1925":80,"go-west-1925":81,"the-big-parade-1925":81,"ben-hur-1925":81,"sherlock-jr":81,"thief-of-bagdad-1924":81,"peter-pan-1924":81,"navigator-1924":82,"girl-shy-1924":82,"barsoum-1923":82,"our-hospitality-1923":82,"safety-last-1923":82,"the-pilgrim-1923":82,"nosferatu":83,"robin-hood-1922":83,"the-kid-1921":83,"mark-of-zorro-1920":83,"dr-jekyll-mr-hyde-1920":83,"caligari":83,"raja-harishchandra-1913":84,"singularity":84,"wing-it":84,"pepper-carrot-ep4-2022":84,"pepper-carrot-ep3-2022":84,"charge":84,"sprite-fright":85,"coffee-run":85,"sol-levante-2020":85,"morevna-episode-3":85,"spring":85,"agent-327":85,"pepper-carrot-potion-contest-2017":87,"morevna-episode-4":87,"caminandes-3":87,"glass-half":87,"cosmos-laundromat":87,"caminandes-2":87,"caminandes-1":88,"sintel":88,"big-buck-bunny":88,"elephants-dream":88,"little-tadpoles-1960":88,"momotaro-umi-no-shinpei-1945":88,"momotaro-no-umiwashi-1943":89,"kumo-to-tulip-1943":89,"princess-iron-fan-1941":89,"benkei-ushiwaka-1939":89,"gullivers-travels":89,"norakuro-1934":89,"metropolis-1927":52,"wings-1927":52,"the-39-steps-1935":72,"topper-1937":90,"street-angel-1928":60,"the-last-command-1928":56,"woman-in-the-moon-1929":56,"murder-1930":64,"the-front-page-1931":64,"farewell-to-arms-1932":72,"show-people-1928":60,"street-angel-1937":90,"robot-monster-1953":86,"plan-9-1959":86,"rich-and-strange-1931":91,"the-skin-game-1931":91,"man-who-knew-too-much-1934":91,"amazing-adventure-1936":91,"thirteenth-guest-1932":91,"monster-walks-1932":91,"the-lucky-texan-1934":92,"randy-rides-alone-1934":92,"murder-by-television-1935":92,"mr-wong-detective-1938":92,"face-at-the-window-1939":92,"phantom-of-chinatown-1940":92,"king-of-the-zombies-1941":93,"the-mad-monster-1942":93,"the-black-raven-1943":93,"dead-men-walk-1943":93,"woman-in-green-1945":93,"terror-by-night-1946":93,"scared-to-death-1947":94,"phantom-from-space-1953":94,"killers-from-space-1954":94,"the-screaming-skull-1958":94,"giant-gila-monster-1959":94,"life-with-father-1947":95,"at-war-with-the-army-1950":95,"the-last-time-i-saw-paris-1954":95,"one-eyed-jacks-1961":95,"cause-for-alarm-1951":95,"dick-tracy-meets-gruesome-1947":95,"the-man-who-cheated-himself-1950":96,"of-human-bondage-1934":96,"doomed-to-die-1940":96,"the-corpse-vanishes-1942":96,"invisible-ghost-1941":96,"bowery-at-midnight-1942":96,"unknown-world-1951":97,"great-st-louis-bank-robbery-1959":98,"spies-1928":98,"aelita-1924":98,"the-golem-1920":98,"tormented-1960":98,"attack-of-the-giant-leeches-1959":98,"amazing-transparent-man-1960":99,"brain-from-planet-arous-1957":99,"mystery-of-mr-wong-1939":99,"dick-tracy-vs-cueball-1946":99,"spooks-run-wild-1941":99,"kid-dynamite-1943":99,"city-of-the-dead-1960":100,"angel-on-my-shoulder-1946":100,"behave-yourself-1951":100,"phantom-ship-1936":100,"in-which-we-serve-1942":100,"transatlantic-tunnel-1935":100,"nancy-drew-reporter-1939":101,"jackie-robinson-story-1950":101,"first-spaceship-on-venus-1960":101,"assignment-outer-space-1960":101,"oliver-twist-1933":101,"boys-of-the-city-1940":101,"my-dear-secretary-1948":102,"horror-express-1972":103,"eegah-1962":103,"phantom-planet-1961":103,"wasp-woman-1959":103,"jail-bait-1954":103,"please-murder-me-1956":103,"inner-sanctum-1948":104,"dick-tracy-detective-1945":104,"scarlet-clue-1945":104,"tarzans-revenge-1938":104,"mr-robinson-crusoe-1932":104,"evil-brain-outer-space-1964":104,"the-sadist-1963":105,"mr-wong-chinatown-1939":106,"fatal-hour-1940":106,"monster-maker-1944":106,"lady-confesses-1945":106,"voodoo-man-1944":106,"dick-tracy-dilemma-1947":106,"that-gang-of-mine-1940":107,"flying-wild-1941":107,"bowery-blitzkrieg-1941":107,"smart-alecks-1942":107,"million-dollar-kid-1944":107,"pride-of-bowery-1940":108,"west-of-divide-1934":108,"texas-terror-1935":108,"kennel-murder-case-1933":108,"mysterious-mr-wong-1934":108,"shadow-strikes-1937":108,"international-crime-1938":109,"lets-get-tough-1942":109,"neath-brooklyn-bridge-1942":109,"mr-wise-guy-1942":109,"clancy-street-boys-1943":109,"ape-man-1943":109,"rocketship-x-m-1950":110,"tarzan-green-goddess-1938":111,"private-snuffy-smith-1942":111,"girl-o-my-dreams-1934":111,"the-gorilla-1939":111,"rogues-tavern-1936":111,"bluebeard-1944":111,"incredible-petrified-world-1957":112,"indestructible-man-1956":112,"hi-de-ho-1947":112,"ghost-walks-1934":112,"eye-creatures-1965":112,"gammera-invincible-1966":112,"planet-outlaws-1953":113,"amazing-mr-x-1948":114,"green-glove-1952":114,"hercules-against-moon-men-1964":114,"yongary-1967":114,"zontar-thing-from-venus-1966":114,"snow-creature-1954":114,"bloodlust-1961":115,"five-minutes-to-live-1961":115,"lady-in-death-house-1944":115,"parole-inc-1948":115,"convicts-code-1939":115,"two-dollar-bettor-1951":115,"destroy-all-planets-1968":116,"milky-way-1936":117,"hercules-unchained-1959":117,"attack-of-the-monsters-1969":117,"memphis-belle-1944":117,"king-solomons-mines-1937":117,"rock-rock-rock-1956":117,"bride-of-the-gorilla-1951":118,"sign-of-four-1932":118,"little-lord-fauntleroy-1936":118,"two-weeks-to-live-1943":118,"we-dive-at-dawn-1943":118,"kansas-pacific-1953":118,"brain-that-wouldnt-die-1962":119,"ten-commandments-1923":120,"black-pirate-1926":120,"grandmas-boy-1922":120,"night-counting-years-1969":120,"scrooge-1935":120,"study-in-scarlet-1933":120,"little-men-1940":121,"our-town-1940":121,"great-commandment-1939":121,"hercules-babylon-1964":121,"attack-from-space-1964":121,"the-hoodlum-1951":121,"my-pal-trigger-1946":122,"the-second-woman-1950":123,"the-ghost-train-1941":123,"dick-tracy-1945":123,"night-tide-1961":123,"revenge-of-the-zombies-1943":123,"beast-from-haunted-cave-1959":123,"cat-women-of-the-moon-1953":124,"missile-to-the-moon-1958":124,"valley-of-the-zombies-1946":124,"a-shriek-in-the-night-1933":124,"this-is-the-army-1943":124,"house-of-secrets-1936":124,"war-comes-to-america-1945":125,"babes-in-toyland-1934":126,"blue-steel-1934":126,"too-late-for-tears-1949":126,"the-bat-whispers-1930":126,"q-planes-1939":126,"the-spy-in-black-1939":126,"went-the-day-well-1942":127,"the-count-of-monte-cristo-1934":127,"the-man-in-the-iron-mask-1939":127,"ghosts-on-the-loose-1943":127,"the-trail-beyond-1934":127,"juggernaut-1936":127,"miss-london-ltd-1943":129,"non-stop-new-york-1937":129,"murder-baskervilles-1937":129,"cosmos-war-planets-1977":129,"wizard-of-oz-1925":129,"under-california-stars-1948":129,"private-buckaroo-1942":130,"the-quiet-one-1948":130,"cheers-miss-bishop-1941":130,"the-brain-eaters-1958":130,"nanook-of-the-north-1922":130,"destiny-1921":130,"paris-qui-dort-1925":131,"condemned-to-live-1935":128,"its-a-wonderful-life-1946":132,"bicycle-thieves-1948":132,"gospel-matthew-1964":132,"m-1931":132,"vampyr-1932":132,"phantom-carriage-1921":132,"master-of-house-1925":133,"hunchback-notre-dame-1923":133,"three-musketeers-1921":133,"hot-water-1924":133,"tokyo-chorus-1931":133,"yahya-el-hob-1938":133,"anbar-1948":134,"casablanca-2019":138,"tattah-2013":138,"teta-raheeba-2012":138,"el-anesa-mami-2012":138,"x-large-2011":138,"asal-aswad-2010":138,"omar-w-salma-2-2009":139,"karkar-2007":139,"andaleeb-el-dokki-2007":139,"keda-reda-2007":139,"golmaal-again-2017":139,"khiladi-786-2012":139,"khatta-meetha-2010":140,"jab-we-met-2007":140,"welcome-2007":140,"dhamaal-2007":140,"mohamed-hussein-2019":141,"oqdet-el-khawaga-2018":141,"men-30-sana-2016":141,"hayaty-mbahdala-2015":141,"tom-we-jimmy-2013":141,"housefull-3-2016":141,"dishoom-2016":142,"housefull-2-2012":142,"de-dana-dan-2009":142,"zarf-tarek-2006":143,"ya-ana-ya-khalty-2005":143,"zaki-shan-2005":143,"saye-bahr-2004":143,"mujhse-shaadi-karogi-2004":143,"elly-baly-balk-2003":143,"ewa-weshak-2003":144,"kallim-mama-2003":144,"mafia-2002":144,"el-limby-2002":144,"devdas-2002":144,"hum-kisise-kum-nahin-2002":144,"aboud-ala-el-hodoud-1999":145,"tesbah-ala-kheir-2017":146,"gulizar-2018":149,"heyy-babyy-2007":147,"hamaty-bethebny-2014":146,"men-dahr-ragel-2015":147,"phir-hera-pheri-2006":148,"anjaana-anjaani-2010":147,"maraty-w-zawgaty-2014":146,"el-thaman-2016":146,"teri-meri-kahaani-2012":147,"road-to-berlin-2015":150,"jaan-e-mann-2006":149,"khakee-2004":148,"sayed-el-atefy-2005":146,"had-samea-haga-2009":146,"ezbet-adam-2009":147,"deewane-huye-pagal-2005":149,"ask-yolu-2006":149,"vaada-raha-2009":149,"hizli-adimlar-2004":150,"abla-tamtam-2018":150,"ahwak-2015":150,"taht-el-tarabeza-2016":150,"ocean-14-2016":151,"qosty-biyoujaany-2018":151,"el-ferqa-16-egram-2022":33,"welcome-back-2015":33,"shamitabh-2015":33,"raanjhanaa-2013":33,"golmaal-fun-unlimited-2006":33,"partner-2007":34,"khaly-men-el-kolesterol-2005":34,"gawaz-beqarar-gomhory-2001":34,"el-hob-el-awal-2000":34,"deewana-1992":35,"american-daughter-1995":35,"america-shika-bika-1993":35,"ya-azizi-kolna-losous-1989":35,"karakon-fel-sharea-1986":35,"el-touq-wel-eswera-1986":36,"mamnoua-fi-madrasat-el-banat-1986":36,"el-halafout-1985":36,"talateen-yom-fel-segn-1966":36,"ki-and-ka-2016":37,"tevar-2015":37,"u-me-aur-hum-2008":37,"gandhi-my-father-2007":37,"khalig-neama-2007":37,"bhagam-bhag-2006":37,"knight-named-death-2004":38,"aankhen-2002":38,"soldier-1998":38,"pyar-kiya-toh-darna-kya-1998":38,"raja-hindustani-1996":38,"hello-brother-1999":38,"131-ashghal-1993":39,"shams-el-zanaty-1991":39,"mosagal-khatar-1991":39,"arees-fil-yanasib-1989":39,"come-and-see-1985":39,"amar-akbar-anthony-1977":39,"deewaar-1975":40,"mirror-1975":40,"sabah-el-kheir-ya-zawgaty-1969":40,"sayedat-el-qasr-1958":40,"cranes-are-flying-1957":40,"abu-halmous-1947":40,"ruzgar-2018":158,"color-of-paradise-1999":158,"god-is-close-2006":158,"bhoot-returns-2012":158,"evim-sensin-2012":158,"sadece-sen-2014":158,"gunesi-gordum-2009":159,"beyaz-melek-2007":159,"bes-minare-2010":159,"hijack-2008":159,"hum-tumhare-hain-sanam-2002":159,"filhaal-2001":159,"ekkees-tareekh-2018":160,"fida-2004":160,"har-dil-jo-pyar-karega-2000":160,"fury-12-hours-2024":160,"snake-2022":161,"mountain-king-2021":161,"the-fighter-china-2022":162,"walking-to-school-2022":162,"oversize-love-2020":162,"i-want-to-go-to-your-world-2022":162,"scent-of-josephs-shirt-1995":162,"aboud-2008":162,"farewell-my-friend-2003":162,"moscow-does-not-believe-in-tears-1980":163,"railway-station-for-two-1982":163,"love-and-doves-1984":163,"ali-klay-2026":163,"ras-el-afaa-2026":163,"el-ghawy-2025":163,"fahd-el-batal-2025":163,"hakim-basha-2025":163,"w-teqabel-habib-2025":164,"haqq-arab-2024":164,"baet-el-refaei-2024":164,"jaafar-el-omda-2023":164,"taht-el-wesaya-2023":164,"el-saffara-2023":164,"1000-hamdellah-2023":164,"el-ekhteyar-3-2022":164,"gizeeret-ghomam-2022":164,"el-kabir-awy-6-2022":164,"el-nemr-2021":164,"nasl-el-aghrab-2021":165,"el-ekhteyar-2-2021":165,"el-qahera-kabul-2021":165,"el-prince-2020":165,"el-ekhteyar-2020":165,"nesr-el-saeed-2018":165,"siccin-9-2026":165,"siccin-7-2024":165,"ask-tesadufleri-sever-2011":165,"sniper-vengeance-2022":166,"huge-shark-2021":166,"grave-robbers-dragon-2022":166,"grey-wolf-2023":166,"raging-fire-youku-2023":167,"fat-buddies-2018":167,"over-again-2019":167,"science-sensibility-2017":167,"tango-charlie-2005":167,"dil-ka-rishta-2003":167,"jab-pyaar-kisise-1998":168,"judwaa-1997":168,"nanhe-jaisalmer-2007":168,"on-the-road-to-berlin-2015":168,"viy-1967":168,"white-sun-desert-1970":168};
+POSTER_CHUNK = {};
 var DATA = [];
 DATA.push(
 {id:"his-girl-friday",ar:"فتاته ليوم الجمعة",en:"His Girl Friday",year:1940,rating:7.8,type:"movie",free:true,len:"ساعة و٣٢ دقيقة",lenEn:"1h 32m",q:"HD",genres:["كوميديا","رومانسي"],trend:62
@@ -22,742 +22,742 @@ DATA.push(
 );
 var byId = {};
 DATA.push(
-{id:"wing-it",ar:"طِر بها!",en:"Wing It!",year:2023,rating:null,type:"movie",free:true,short:true,len:"٤ دقائق",lenEn:"4 min",q:"HD",genres:["أنيميشن", "كوميديا"],trend:140,featured:true},
-{id:"charge",ar:"الشحنة",en:"Charge",year:2022,rating:null,type:"movie",free:true,short:true,len:"٤ دقائق",lenEn:"4 min",q:"HD",genres:["أنيميشن", "خيال علمي"],trend:142,featured:true},
-{id:"sprite-fright",ar:"رعب الجنيات",en:"Sprite Fright",year:2021,rating:null,type:"movie",free:true,short:true,len:"١١ دقيقة",lenEn:"11 min",q:"HD",genres:["أنيميشن", "رعب", "كوميديا"],trend:145,featured:true},
-{id:"coffee-run",ar:"جري القهوة",en:"Coffee Run",year:2020,rating:null,type:"movie",free:true,short:true,len:"٣ دقائق",lenEn:"3 min",q:"HD",genres:["أنيميشن", "رومانسي"],trend:147,featured:true},
-{id:"spring",ar:"الربيع",en:"Spring",year:2019,rating:null,type:"movie",free:true,short:true,len:"٨ دقائق",lenEn:"8 min",q:"HD",genres:["أنيميشن", "فانتازيا"],trend:148,featured:true},
-{id:"agent-327",ar:"العميل ٣٢٧: عملية الحلاق",en:"Agent 327: Operation Barbershop",year:2017,rating:null,type:"movie",free:true,short:true,len:"٤ دقائق",lenEn:"4 min",q:"HD",genres:["أنيميشن", "أكشن", "كوميديا"],trend:151},
-{id:"caminandes-3",ar:"كامينانديس ٣: الأصدقاء",en:"Caminandes 3: Llamigos",year:2016,rating:null,type:"movie",free:true,short:true,len:"٣ دقائق",lenEn:"3 min",q:"HD",genres:["أنيميشن", "كوميديا", "عائلي"],trend:152},
-{id:"glass-half",ar:"نصف الكوب",en:"Glass Half",year:2015,rating:null,type:"movie",free:true,short:true,len:"٣ دقائق",lenEn:"3 min",q:"HD",genres:["أنيميشن", "كوميديا"],trend:153},
-{id:"cosmos-laundromat",ar:"مغسلة الكون",en:"Cosmos Laundromat",year:2015,rating:null,type:"movie",free:true,short:true,len:"١٢ دقيقة",lenEn:"12 min",q:"HD",genres:["أنيميشن", "خيال علمي", "دراما"],trend:154},
-{id:"caminandes-2",ar:"كامينانديس ٢: اللاما الكبيرة",en:"Caminandes 2: Gran Dillama",year:2013,rating:null,type:"movie",free:true,short:true,len:"٢ دقيقة",lenEn:"2 min",q:"HD",genres:["أنيميشن", "كوميديا", "عائلي"],trend:155},
-{id:"tears-of-steel",ar:"دموع من الصلب",en:"Tears of Steel",year:2012,rating:null,type:"movie",free:true,short:true,len:"١٢ دقيقة",lenEn:"12 min",q:"HD",genres:["خيال علمي", "أكشن"],trend:158},
-{id:"sintel",ar:"سينتل",en:"Sintel",year:2010,rating:null,type:"movie",free:true,short:true,len:"١٥ دقيقة",lenEn:"15 min",q:"HD",genres:["أنيميشن", "فانتازيا", "مغامرات"],trend:160},
-{id:"big-buck-bunny",ar:"الأرنب العملاق باك",en:"Big Buck Bunny",year:2008,rating:null,type:"movie",free:true,short:true,len:"١٠ دقائق",lenEn:"10 min",q:"HD",genres:["أنيميشن", "كوميديا", "عائلي"],trend:161},
-{id:"elephants-dream",ar:"حلم الفيلة",en:"Elephants Dream",year:2006,rating:null,type:"movie",free:true,short:true,len:"١١ دقيقة",lenEn:"11 min",q:"HD",genres:["أنيميشن", "خيال علمي"],trend:162},
+{id:"wing-it",ar:"طِر بها!",en:"Wing It!",year:2023,type:"movie",free:true,short:true,len:"٤ دقائق",lenEn:"4 min",q:"HD",genres:["أنيميشن", "كوميديا"],trend:140,featured:true},
+{id:"charge",ar:"الشحنة",en:"Charge",year:2022,type:"movie",free:true,short:true,len:"٤ دقائق",lenEn:"4 min",q:"HD",genres:["أنيميشن", "خيال علمي"],trend:142,featured:true},
+{id:"sprite-fright",ar:"رعب الجنيات",en:"Sprite Fright",year:2021,type:"movie",free:true,short:true,len:"١١ دقيقة",lenEn:"11 min",q:"HD",genres:["أنيميشن", "رعب", "كوميديا"],trend:145,featured:true},
+{id:"coffee-run",ar:"جري القهوة",en:"Coffee Run",year:2020,type:"movie",free:true,short:true,len:"٣ دقائق",lenEn:"3 min",q:"HD",genres:["أنيميشن", "رومانسي"],trend:147,featured:true},
+{id:"spring",ar:"الربيع",en:"Spring",year:2019,type:"movie",free:true,short:true,len:"٨ دقائق",lenEn:"8 min",q:"HD",genres:["أنيميشن", "فانتازيا"],trend:148,featured:true},
+{id:"agent-327",ar:"العميل ٣٢٧: عملية الحلاق",en:"Agent 327: Operation Barbershop",year:2017,type:"movie",free:true,short:true,len:"٤ دقائق",lenEn:"4 min",q:"HD",genres:["أنيميشن", "أكشن", "كوميديا"],trend:151},
+{id:"caminandes-3",ar:"كامينانديس ٣: الأصدقاء",en:"Caminandes 3: Llamigos",year:2016,type:"movie",free:true,short:true,len:"٣ دقائق",lenEn:"3 min",q:"HD",genres:["أنيميشن", "كوميديا", "عائلي"],trend:152},
+{id:"glass-half",ar:"نصف الكوب",en:"Glass Half",year:2015,type:"movie",free:true,short:true,len:"٣ دقائق",lenEn:"3 min",q:"HD",genres:["أنيميشن", "كوميديا"],trend:153},
+{id:"cosmos-laundromat",ar:"مغسلة الكون",en:"Cosmos Laundromat",year:2015,type:"movie",free:true,short:true,len:"١٢ دقيقة",lenEn:"12 min",q:"HD",genres:["أنيميشن", "خيال علمي", "دراما"],trend:154},
+{id:"caminandes-2",ar:"كامينانديس ٢: اللاما الكبيرة",en:"Caminandes 2: Gran Dillama",year:2013,type:"movie",free:true,short:true,len:"٢ دقيقة",lenEn:"2 min",q:"HD",genres:["أنيميشن", "كوميديا", "عائلي"],trend:155},
+{id:"tears-of-steel",ar:"دموع من الصلب",en:"Tears of Steel",year:2012,type:"movie",free:true,short:true,len:"١٢ دقيقة",lenEn:"12 min",q:"HD",genres:["خيال علمي", "أكشن"],trend:158},
+{id:"sintel",ar:"سينتل",en:"Sintel",year:2010,type:"movie",free:true,short:true,len:"١٥ دقيقة",lenEn:"15 min",q:"HD",genres:["أنيميشن", "فانتازيا", "مغامرات"],trend:160},
+{id:"big-buck-bunny",ar:"الأرنب العملاق باك",en:"Big Buck Bunny",year:2008,type:"movie",free:true,short:true,len:"١٠ دقائق",lenEn:"10 min",q:"HD",genres:["أنيميشن", "كوميديا", "عائلي"],trend:161},
+{id:"elephants-dream",ar:"حلم الفيلة",en:"Elephants Dream",year:2006,type:"movie",free:true,short:true,len:"١١ دقيقة",lenEn:"11 min",q:"HD",genres:["أنيميشن", "خيال علمي"],trend:162},
 );
 DATA.push(
-{id:"caminandes-1",ar:"كامينانديس ١: دراما اللاما",en:"Caminandes 1: Llama Drama",year:2013,rating:null,type:"movie",free:true,short:true,len:"دقيقة ونصف",lenEn:"2 min",q:"HD",genres:["أنيميشن","وثائقي","كوميديا","عائلي"],trend:301},
-{id:"fast-and-furious-1954",ar:"السرعة والغضب (الأصلي ١٩٥٤)",en:"The Fast and the Furious (1954)",year:1954,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٣ دقيقة",lenEn:"1h 13m",q:"HD",genres:["أكشن","جريمة","إثارة"],trend:305},
-{id:"suddenly-1954",ar:"فجأة",en:"Suddenly",year:1954,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٦ دقيقة",lenEn:"1h 16m",q:"HD",genres:["إثارة","جريمة","دراما"],trend:306},
-{id:"kansas-city-confidential",ar:"سرّي كانساس سيتي",en:"Kansas City Confidential",year:1952,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٩ دقيقة",lenEn:"1h 39m",q:"HD",genres:["جريمة","إثارة"],trend:307},
-{id:"royal-wedding",ar:"الزفاف الملكي",en:"Royal Wedding",year:1951,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٢ دقيقة",lenEn:"1h 32m",q:"HD",genres:["كوميديا","رومانسي","عائلي"],trend:309},
-{id:"only-the-valiant",ar:"الشجعان فقط",en:"Only the Valiant",year:1951,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٥ دقيقة",lenEn:"1h 45m",q:"HD",genres:["أكشن","دراما","مغامرات"],trend:310},
-{id:"impact-1949",ar:"الصدمة",en:"Impact",year:1949,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٠ دقيقة",lenEn:"1h 50m",q:"HD",genres:["جريمة","دراما","إثارة"],trend:311},
-{id:"doa-1949",ar:"ميت عند الوصول",en:"D.O.A.",year:1949,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٣ دقيقة",lenEn:"1h 23m",q:"HD",genres:["جريمة","إثارة"],trend:312},
-{id:"my-favorite-brunette",ar:"سمرائي المفضلة",en:"My Favorite Brunette",year:1947,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٧ دقيقة",lenEn:"1h 27m",q:"HD",genres:["كوميديا","جريمة"],trend:313},
-{id:"the-stranger",ar:"الغريب",en:"The Stranger",year:1946,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣١ دقيقة",lenEn:"1h 31m",q:"HD",genres:["إثارة","دراما","جريمة"],trend:314},
-{id:"dressed-to-kill-1946",ar:"مرتدياً للقتل",en:"Dressed to Kill",year:1946,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٢ دقيقة",lenEn:"1h 12m",q:"HD",genres:["جريمة","إثارة"],trend:315},
-{id:"sherlock-secret-weapon",ar:"شيرلوك هولمز والسلاح السري",en:"Sherlock Holmes and the Secret Weapon",year:1943,rating:null,type:"movie",free:true,short:false,len:"ساعة و٨ دقائق",lenEn:"1h 8m",q:"HD",genres:["جريمة","إثارة","مغامرات"],trend:317},
-{id:"jungle-book-1942",ar:"كتاب الأدغال (١٩٤٢)",en:"Jungle Book (1942)",year:1942,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٥ دقيقة",lenEn:"1h 45m",q:"HD",genres:["مغامرات","عائلي","دراما"],trend:318},
-{id:"penny-serenade",ar:"أغنية البنس",en:"Penny Serenade",year:1941,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٩ دقيقة",lenEn:"1h 59m",q:"HD",genres:["دراما","رومانسي"],trend:319},
-{id:"meet-john-doe",ar:"قابل جون دو",en:"Meet John Doe",year:1941,rating:null,type:"movie",free:true,short:false,len:"ساعتان ودقيقتان",lenEn:"2h 2m",q:"HD",genres:["دراما","كوميديا"],trend:320},
-{id:"santa-fe-trail",ar:"درب سانتا في",en:"Santa Fe Trail",year:1940,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٠ دقيقة",lenEn:"1h 50m",q:"HD",genres:["أكشن","مغامرات","دراما"],trend:321},
-{id:"little-princess",ar:"الأميرة الصغيرة",en:"The Little Princess",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"HD",genres:["دراما","عائلي"],trend:322},
-{id:"gullivers-travels",ar:"رحلات غاليفر",en:"Gulliver's Travels",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٣ دقيقة",lenEn:"1h 13m",q:"HD",genres:["أنيميشن","مغامرات","عائلي"],trend:323},
-{id:"flying-deuces",ar:"الطائران المجنونان",en:"The Flying Deuces",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و٨ دقائق",lenEn:"1h 8m",q:"HD",genres:["كوميديا","مغامرات"],trend:324},
-{id:"star-is-born-1937",ar:"وُلد نجم",en:"A Star Is Born",year:1937,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥١ دقيقة",lenEn:"1h 51m",q:"HD",genres:["دراما","رومانسي"],trend:325},
-{id:"nothing-sacred",ar:"لا شيء مقدس",en:"Nothing Sacred",year:1937,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"HD",genres:["كوميديا","رومانسي"],trend:326},
-{id:"as-you-like-it-1936",ar:"كما تشاء",en:"As You Like It",year:1936,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٦ دقيقة",lenEn:"1h 36m",q:"HD",genres:["كوميديا","رومانسي","دراما"],trend:327},
-{id:"secret-agent-1936",ar:"العميل السري",en:"Secret Agent",year:1936,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٦ دقيقة",lenEn:"1h 26m",q:"HD",genres:["إثارة","جريمة"],trend:328},
-{id:"the-ghoul-1933",ar:"الغول",en:"The Ghoul",year:1933,rating:null,type:"movie",free:true,short:false,len:"ساعة و٩ دقائق",lenEn:"1h 9m",q:"HD",genres:["رعب","إثارة"],trend:329},
-{id:"abraham-lincoln-1930",ar:"أبراهام لينكولن",en:"Abraham Lincoln",year:1930,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"HD",genres:["دراما"],trend:330},
-{id:"iron-mask-1929",ar:"القناع الحديدي",en:"The Iron Mask",year:1929,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٢ دقيقة",lenEn:"1h 12m",q:"HD",genres:["مغامرات","أكشن","دراما"],trend:331},
-{id:"phantom-opera-1925",ar:"شبح الأوبرا (١٩٢٥)",en:"The Phantom of the Opera (1925)",year:1925,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٦ دقيقة",lenEn:"1h 46m",q:"HD",genres:["رعب","دراما","رومانسي"],trend:332},
-{id:"battleship-potemkin",ar:"المدرعة بوتمكين",en:"Battleship Potemkin",year:1925,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٣ دقيقة",lenEn:"1h 13m",q:"HD",genres:["دراما","أكشن"],trend:333},
-{id:"lost-world-1925",ar:"العالم المفقود",en:"The Lost World",year:1925,rating:null,type:"movie",free:true,short:false,len:"ساعة و٨ دقائق",lenEn:"1h 8m",q:"HD",genres:["مغامرات","خيال علمي","فانتازيا"],trend:334},
-{id:"caligari",ar:"مقصورة الدكتور كاليغاري",en:"The Cabinet of Dr. Caligari",year:1920,rating:null,type:"movie",free:true,short:false,len:"٥١ دقيقة",lenEn:"51m",q:"HD",genres:["رعب","إثارة"],trend:335}
+{id:"caminandes-1",ar:"كامينانديس ١: دراما اللاما",en:"Caminandes 1: Llama Drama",year:2013,type:"movie",free:true,short:true,len:"دقيقة ونصف",lenEn:"2 min",q:"HD",genres:["أنيميشن","وثائقي","كوميديا","عائلي"],trend:301},
+{id:"fast-and-furious-1954",ar:"السرعة والغضب (الأصلي ١٩٥٤)",en:"The Fast and the Furious (1954)",year:1954,type:"movie",free:true,len:"ساعة و١٣ دقيقة",lenEn:"1h 13m",q:"HD",genres:["أكشن","جريمة","إثارة"],trend:305},
+{id:"suddenly-1954",ar:"فجأة",en:"Suddenly",year:1954,type:"movie",free:true,len:"ساعة و١٦ دقيقة",lenEn:"1h 16m",q:"HD",genres:["إثارة","جريمة","دراما"],trend:306},
+{id:"kansas-city-confidential",ar:"سرّي كانساس سيتي",en:"Kansas City Confidential",year:1952,type:"movie",free:true,len:"ساعة و٣٩ دقيقة",lenEn:"1h 39m",q:"HD",genres:["جريمة","إثارة"],trend:307},
+{id:"royal-wedding",ar:"الزفاف الملكي",en:"Royal Wedding",year:1951,type:"movie",free:true,len:"ساعة و٣٢ دقيقة",lenEn:"1h 32m",q:"HD",genres:["كوميديا","رومانسي","عائلي"],trend:309},
+{id:"only-the-valiant",ar:"الشجعان فقط",en:"Only the Valiant",year:1951,type:"movie",free:true,len:"ساعة و٤٥ دقيقة",lenEn:"1h 45m",q:"HD",genres:["أكشن","دراما","مغامرات"],trend:310},
+{id:"impact-1949",ar:"الصدمة",en:"Impact",year:1949,type:"movie",free:true,len:"ساعة و٥٠ دقيقة",lenEn:"1h 50m",q:"HD",genres:["جريمة","دراما","إثارة"],trend:311},
+{id:"doa-1949",ar:"ميت عند الوصول",en:"D.O.A.",year:1949,type:"movie",free:true,len:"ساعة و٢٣ دقيقة",lenEn:"1h 23m",q:"HD",genres:["جريمة","إثارة"],trend:312},
+{id:"my-favorite-brunette",ar:"سمرائي المفضلة",en:"My Favorite Brunette",year:1947,type:"movie",free:true,len:"ساعة و٢٧ دقيقة",lenEn:"1h 27m",q:"HD",genres:["كوميديا","جريمة"],trend:313},
+{id:"the-stranger",ar:"الغريب",en:"The Stranger",year:1946,type:"movie",free:true,len:"ساعة و٣١ دقيقة",lenEn:"1h 31m",q:"HD",genres:["إثارة","دراما","جريمة"],trend:314},
+{id:"dressed-to-kill-1946",ar:"مرتدياً للقتل",en:"Dressed to Kill",year:1946,type:"movie",free:true,len:"ساعة و١٢ دقيقة",lenEn:"1h 12m",q:"HD",genres:["جريمة","إثارة"],trend:315},
+{id:"sherlock-secret-weapon",ar:"شيرلوك هولمز والسلاح السري",en:"Sherlock Holmes and the Secret Weapon",year:1943,type:"movie",free:true,len:"ساعة و٨ دقائق",lenEn:"1h 8m",q:"HD",genres:["جريمة","إثارة","مغامرات"],trend:317},
+{id:"jungle-book-1942",ar:"كتاب الأدغال (١٩٤٢)",en:"Jungle Book (1942)",year:1942,type:"movie",free:true,len:"ساعة و٤٥ دقيقة",lenEn:"1h 45m",q:"HD",genres:["مغامرات","عائلي","دراما"],trend:318},
+{id:"penny-serenade",ar:"أغنية البنس",en:"Penny Serenade",year:1941,type:"movie",free:true,len:"ساعة و٥٩ دقيقة",lenEn:"1h 59m",q:"HD",genres:["دراما","رومانسي"],trend:319},
+{id:"meet-john-doe",ar:"قابل جون دو",en:"Meet John Doe",year:1941,type:"movie",free:true,len:"ساعتان ودقيقتان",lenEn:"2h 2m",q:"HD",genres:["دراما","كوميديا"],trend:320},
+{id:"santa-fe-trail",ar:"درب سانتا في",en:"Santa Fe Trail",year:1940,type:"movie",free:true,len:"ساعة و٥٠ دقيقة",lenEn:"1h 50m",q:"HD",genres:["أكشن","مغامرات","دراما"],trend:321},
+{id:"little-princess",ar:"الأميرة الصغيرة",en:"The Little Princess",year:1939,type:"movie",free:true,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"HD",genres:["دراما","عائلي"],trend:322},
+{id:"gullivers-travels",ar:"رحلات غاليفر",en:"Gulliver's Travels",year:1939,type:"movie",free:true,len:"ساعة و١٣ دقيقة",lenEn:"1h 13m",q:"HD",genres:["أنيميشن","مغامرات","عائلي"],trend:323},
+{id:"flying-deuces",ar:"الطائران المجنونان",en:"The Flying Deuces",year:1939,type:"movie",free:true,len:"ساعة و٨ دقائق",lenEn:"1h 8m",q:"HD",genres:["كوميديا","مغامرات"],trend:324},
+{id:"star-is-born-1937",ar:"وُلد نجم",en:"A Star Is Born",year:1937,type:"movie",free:true,len:"ساعة و٥١ دقيقة",lenEn:"1h 51m",q:"HD",genres:["دراما","رومانسي"],trend:325},
+{id:"nothing-sacred",ar:"لا شيء مقدس",en:"Nothing Sacred",year:1937,type:"movie",free:true,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"HD",genres:["كوميديا","رومانسي"],trend:326},
+{id:"as-you-like-it-1936",ar:"كما تشاء",en:"As You Like It",year:1936,type:"movie",free:true,len:"ساعة و٣٦ دقيقة",lenEn:"1h 36m",q:"HD",genres:["كوميديا","رومانسي","دراما"],trend:327},
+{id:"secret-agent-1936",ar:"العميل السري",en:"Secret Agent",year:1936,type:"movie",free:true,len:"ساعة و٢٦ دقيقة",lenEn:"1h 26m",q:"HD",genres:["إثارة","جريمة"],trend:328},
+{id:"the-ghoul-1933",ar:"الغول",en:"The Ghoul",year:1933,type:"movie",free:true,len:"ساعة و٩ دقائق",lenEn:"1h 9m",q:"HD",genres:["رعب","إثارة"],trend:329},
+{id:"abraham-lincoln-1930",ar:"أبراهام لينكولن",en:"Abraham Lincoln",year:1930,type:"movie",free:true,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"HD",genres:["دراما"],trend:330},
+{id:"iron-mask-1929",ar:"القناع الحديدي",en:"The Iron Mask",year:1929,type:"movie",free:true,len:"ساعة و١٢ دقيقة",lenEn:"1h 12m",q:"HD",genres:["مغامرات","أكشن","دراما"],trend:331},
+{id:"phantom-opera-1925",ar:"شبح الأوبرا (١٩٢٥)",en:"The Phantom of the Opera (1925)",year:1925,type:"movie",free:true,len:"ساعة و٤٦ دقيقة",lenEn:"1h 46m",q:"HD",genres:["رعب","دراما","رومانسي"],trend:332},
+{id:"battleship-potemkin",ar:"المدرعة بوتمكين",en:"Battleship Potemkin",year:1925,type:"movie",free:true,len:"ساعة و١٣ دقيقة",lenEn:"1h 13m",q:"HD",genres:["دراما","أكشن"],trend:333},
+{id:"lost-world-1925",ar:"العالم المفقود",en:"The Lost World",year:1925,type:"movie",free:true,len:"ساعة و٨ دقائق",lenEn:"1h 8m",q:"HD",genres:["مغامرات","خيال علمي","فانتازيا"],trend:334},
+{id:"caligari",ar:"مقصورة الدكتور كاليغاري",en:"The Cabinet of Dr. Caligari",year:1920,type:"movie",free:true,len:"٥١ دقيقة",lenEn:"51m",q:"HD",genres:["رعب","إثارة"],trend:335}
 );
 DATA.push(
-{id:"moonbound-2",ar:"إلى القمر ٢ — من أجل البشرية كلها",en:"Moonbound Ep. 2 — For All Humanity",year:2026,rating:null,type:"movie",free:true,short:true,len:"٣٧ دقيقة",lenEn:"37 min",q:"HD",genres:["وثائقي","مغامرات"],trend:10
+{id:"moonbound-2",ar:"إلى القمر ٢ — من أجل البشرية كلها",en:"Moonbound Ep. 2 — For All Humanity",year:2026,type:"movie",free:true,short:true,len:"٣٧ دقيقة",lenEn:"37 min",q:"HD",genres:["وثائقي","مغامرات"],trend:10
 },
-{id:"viridian",ar:"فيريديان",en:"Viridian",year:2026,rating:null,type:"movie",free:true,short:true,len:"٥ دقائق",lenEn:"5 min",q:"HD",genres:["وثائقي"],trend:11
+{id:"viridian",ar:"فيريديان",en:"Viridian",year:2026,type:"movie",free:true,short:true,len:"٥ دقائق",lenEn:"5 min",q:"HD",genres:["وثائقي"],trend:11
 },
-{id:"moonbound-1",ar:"إلى القمر ١ — رسم الطريق",en:"Moonbound Ep. 1 — Charting the Course",year:2025,rating:null,type:"movie",free:true,short:true,len:"٢٢ دقيقة",lenEn:"22 min",q:"HD",genres:["وثائقي","مغامرات"],trend:12
+{id:"moonbound-1",ar:"إلى القمر ١ — رسم الطريق",en:"Moonbound Ep. 1 — Charting the Course",year:2025,type:"movie",free:true,short:true,len:"٢٢ دقيقة",lenEn:"22 min",q:"HD",genres:["وثائقي","مغامرات"],trend:12
 },
-{id:"kartini",ar:"كارتيني",en:"Kartini",year:2025,rating:null,type:"movie",free:true,short:true,len:"٤ دقائق",lenEn:"4 min",q:"HD",genres:["دراما","عائلي"],trend:13
+{id:"kartini",ar:"كارتيني",en:"Kartini",year:2025,type:"movie",free:true,short:true,len:"٤ دقائق",lenEn:"4 min",q:"HD",genres:["دراما","عائلي"],trend:13
 },
-{id:"hacking-at-leaves",ar:"هاكينج آت ليفز",en:"Hacking at Leaves",year:2024,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٨ دقيقة",lenEn:"1h 48m",q:"HD",genres:["وثائقي","دراما"],trend:14,featured:true
+{id:"hacking-at-leaves",ar:"هاكينج آت ليفز",en:"Hacking at Leaves",year:2024,type:"movie",free:true,len:"ساعة و٤٨ دقيقة",lenEn:"1h 48m",q:"HD",genres:["وثائقي","دراما"],trend:14,featured:true
 },
-{id:"quantum-resistance",ar:"المقاومة الكمّية",en:"Quantum Resistance",year:2024,rating:null,type:"movie",free:true,short:true,len:"١١ دقيقة",lenEn:"11 min",q:"HD",genres:["خيال علمي","أكشن"],trend:15
+{id:"quantum-resistance",ar:"المقاومة الكمّية",en:"Quantum Resistance",year:2024,type:"movie",free:true,short:true,len:"١١ دقيقة",lenEn:"11 min",q:"HD",genres:["خيال علمي","أكشن"],trend:15
 },
-{id:"beyond-the-veil",ar:"ما وراء الستار",en:"Beyond the Veil",year:2024,rating:null,type:"movie",free:true,short:true,len:"١٦ دقيقة",lenEn:"16 min",q:"HD",genres:["دراما","عائلي"],trend:16
+{id:"beyond-the-veil",ar:"ما وراء الستار",en:"Beyond the Veil",year:2024,type:"movie",free:true,short:true,len:"١٦ دقيقة",lenEn:"16 min",q:"HD",genres:["دراما","عائلي"],trend:16
 },
-{id:"hereafter",ar:"ما بعد ذلك",en:"Hereafter",year:2024,rating:null,type:"movie",free:true,short:true,len:"٧ دقائق",lenEn:"7 min",q:"HD",genres:["دراما"],trend:17
+{id:"hereafter",ar:"ما بعد ذلك",en:"Hereafter",year:2024,type:"movie",free:true,short:true,len:"٧ دقائق",lenEn:"7 min",q:"HD",genres:["دراما"],trend:17
 },
-{id:"the-sniper",ar:"القناص",en:"The Sniper",year:2024,rating:null,type:"movie",free:true,short:true,len:"٣ دقائق",lenEn:"3 min",q:"HD",genres:["إثارة","أكشن"],trend:18
+{id:"the-sniper",ar:"القناص",en:"The Sniper",year:2024,type:"movie",free:true,short:true,len:"٣ دقائق",lenEn:"3 min",q:"HD",genres:["إثارة","أكشن"],trend:18
 },
-{id:"singularity",ar:"التفرّد",en:"Singularity",year:2026,rating:null,type:"movie",free:true,short:true,len:"٧ دقائق",lenEn:"7 min",q:"HD",genres:["أنيميشن","مغامرات","فانتازيا"],trend:19
+{id:"singularity",ar:"التفرّد",en:"Singularity",year:2026,type:"movie",free:true,short:true,len:"٧ دقائق",lenEn:"7 min",q:"HD",genres:["أنيميشن","مغامرات","فانتازيا"],trend:19
 }
 );
 DATA.push(
-{id:"samam",ar:"سامام (متساوون)",en:"Samam (Equal)",year:2026,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٧ دقيقة",lenEn:"1h 57m",q:"HD",genres:["دراما","عائلي"],trend:1
+{id:"samam",ar:"سامام (متساوون)",en:"Samam (Equal)",year:2026,type:"movie",free:true,len:"ساعة و٥٧ دقيقة",lenEn:"1h 57m",q:"HD",genres:["دراما","عائلي"],trend:1
 },
-{id:"europa-concept",ar:"مفهوم أوروبا — رحلة ناسا إلى قمر المشتري",en:"The Europa Concept",year:2026,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣ دقائق",lenEn:"1h 3m",q:"HD",genres:["وثائقي","مغامرات"],trend:2
+{id:"europa-concept",ar:"مفهوم أوروبا — رحلة ناسا إلى قمر المشتري",en:"The Europa Concept",year:2026,type:"movie",free:true,len:"ساعة و٣ دقائق",lenEn:"1h 3m",q:"HD",genres:["وثائقي","مغامرات"],trend:2
 },
-{id:"our-future",ar:"مستقبلنا — كوكب يصلح للحياة",en:"Our Future: Making Impact for a Livable Planet",year:2026,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"HD",genres:["وثائقي","عائلي"],trend:3
+{id:"our-future",ar:"مستقبلنا — كوكب يصلح للحياة",en:"Our Future: Making Impact for a Livable Planet",year:2026,type:"movie",free:true,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"HD",genres:["وثائقي","عائلي"],trend:3
 },
-{id:"hope-heartland",ar:"أمل في قلب أمريكا",en:"Hope in the Heartland",year:2025,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٩ دقيقة",lenEn:"1h 39m",q:"HD",genres:["وثائقي","دراما"],trend:4
+{id:"hope-heartland",ar:"أمل في قلب أمريكا",en:"Hope in the Heartland",year:2025,type:"movie",free:true,len:"ساعة و٣٩ دقيقة",lenEn:"1h 39m",q:"HD",genres:["وثائقي","دراما"],trend:4
 },
-{id:"hypnagogia",ar:"هيبناغوجيا — بين النوم والحلم",en:"Hypnagogia",year:2025,rating:null,type:"movie",free:true,short:false,len:"٤٢ دقيقة",lenEn:"42 min",q:"HD",genres:["إثارة","خيال علمي","دراما"],trend:5
+{id:"hypnagogia",ar:"هيبناغوجيا — بين النوم والحلم",en:"Hypnagogia",year:2025,type:"movie",free:true,len:"٤٢ دقيقة",lenEn:"42 min",q:"HD",genres:["إثارة","خيال علمي","دراما"],trend:5
 },
-{id:"little-black-submarines",ar:"الغواصات السوداء الصغيرة",en:"Little Black Submarines",year:2024,rating:null,type:"movie",free:true,short:false,len:"ساعتان ودقيقتان",lenEn:"2h 2m",q:"HD",genres:["دراما"],trend:6
+{id:"little-black-submarines",ar:"الغواصات السوداء الصغيرة",en:"Little Black Submarines",year:2024,type:"movie",free:true,len:"ساعتان ودقيقتان",lenEn:"2h 2m",q:"HD",genres:["دراما"],trend:6
 },
-{id:"transpassing",ar:"العبور — بيت الأشباح الهادئ",en:"Transpassing",year:2024,rating:null,type:"movie",free:true,short:false,len:"٥٩ دقيقة",lenEn:"59 min",q:"HD",genres:["رعب","دراما","إثارة"],trend:7
+{id:"transpassing",ar:"العبور — بيت الأشباح الهادئ",en:"Transpassing",year:2024,type:"movie",free:true,len:"٥٩ دقيقة",lenEn:"59 min",q:"HD",genres:["رعب","دراما","إثارة"],trend:7
 },
-{id:"out-of-egypt",ar:"الخروج من مصر — رحلة على خطى التاريخ",en:"Out of Egypt",year:2024,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٧ دقيقة",lenEn:"1h 47m",q:"HD",genres:["وثائقي","مغامرات"],trend:8
+{id:"out-of-egypt",ar:"الخروج من مصر — رحلة على خطى التاريخ",en:"Out of Egypt",year:2024,type:"movie",free:true,len:"ساعة و٤٧ دقيقة",lenEn:"1h 47m",q:"HD",genres:["وثائقي","مغامرات"],trend:8
 },
-{id:"home-washoe",ar:"البيت — إعادة بناء الأمل",en:"Home: Rebuilding Hope for Washoe's Homeless",year:2024,rating:null,type:"movie",free:true,short:false,len:"ساعة",lenEn:"1h",q:"HD",genres:["وثائقي","دراما"],trend:9
+{id:"home-washoe",ar:"البيت — إعادة بناء الأمل",en:"Home: Rebuilding Hope for Washoe's Homeless",year:2024,type:"movie",free:true,len:"ساعة",lenEn:"1h",q:"HD",genres:["وثائقي","دراما"],trend:9
 }
 );
 DATA.push(
-{id:"mutual-aid-fire-2026",ar:"عناصر المساعدة المتبادلة: النار",en:"The Elements of Mutual Aid: Fire",year:2026,rating:null,type:"movie",free:true,short:false,len:"٥٤ دقيقة",lenEn:"54 min",q:"HD",genres:["وثائقي"],trend:21
+{id:"mutual-aid-fire-2026",ar:"عناصر المساعدة المتبادلة: النار",en:"The Elements of Mutual Aid: Fire",year:2026,type:"movie",free:true,len:"٥٤ دقيقة",lenEn:"54 min",q:"HD",genres:["وثائقي"],trend:21
 },
-{id:"charade-1963",ar:"شاراد — لعبة الخداع",en:"Charade",year:1963,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٣ دقيقة",lenEn:"1h 53m",q:"HD",genres:["إثارة","رومانسي","كوميديا"],trend:340
+{id:"charade-1963",ar:"شاراد — لعبة الخداع",en:"Charade",year:1963,type:"movie",free:true,len:"ساعة و٥٣ دقيقة",lenEn:"1h 53m",q:"HD",genres:["إثارة","رومانسي","كوميديا"],trend:340
 }
 );
 DATA.push(
-{id:"mutual-aid-earth-2026",ar:"عناصر المساعدة المتبادلة: الأرض",en:"The Elements of Mutual Aid: Earth",year:2026,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥ دقائق",lenEn:"1h 5m",q:"HD",genres:["وثائقي"],trend:22
+{id:"mutual-aid-earth-2026",ar:"عناصر المساعدة المتبادلة: الأرض",en:"The Elements of Mutual Aid: Earth",year:2026,type:"movie",free:true,len:"ساعة و٥ دقائق",lenEn:"1h 5m",q:"HD",genres:["وثائقي"],trend:22
 },
-{id:"mutual-aid-water-2026",ar:"عناصر المساعدة المتبادلة: الماء",en:"The Elements of Mutual Aid: Water",year:2026,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥ دقائق",lenEn:"1h 5m",q:"HD",genres:["وثائقي"],trend:23
+{id:"mutual-aid-water-2026",ar:"عناصر المساعدة المتبادلة: الماء",en:"The Elements of Mutual Aid: Water",year:2026,type:"movie",free:true,len:"ساعة و٥ دقائق",lenEn:"1h 5m",q:"HD",genres:["وثائقي"],trend:23
 },
-{id:"mutual-aid-air-2026",ar:"عناصر المساعدة المتبادلة: الهواء",en:"The Elements of Mutual Aid: Air",year:2026,rating:null,type:"movie",free:true,short:false,len:"ساعة و٦ دقائق",lenEn:"1h 6m",q:"HD",genres:["وثائقي"],trend:24
+{id:"mutual-aid-air-2026",ar:"عناصر المساعدة المتبادلة: الهواء",en:"The Elements of Mutual Aid: Air",year:2026,type:"movie",free:true,len:"ساعة و٦ دقائق",lenEn:"1h 6m",q:"HD",genres:["وثائقي"],trend:24
 },
-{id:"cosmic-dawn-2025",ar:"الفجر الكوني — قصة تلسكوب جيمس ويب",en:"Cosmic Dawn: The Untold Story of the James Webb Space Telescope",year:2025,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٧ دقيقة",lenEn:"1h 37m",q:"HD",genres:["وثائقي", "مغامرات"],trend:25
+{id:"cosmic-dawn-2025",ar:"الفجر الكوني — قصة تلسكوب جيمس ويب",en:"Cosmic Dawn: The Untold Story of the James Webb Space Telescope",year:2025,type:"movie",free:true,len:"ساعة و٣٧ دقيقة",lenEn:"1h 37m",q:"HD",genres:["وثائقي", "مغامرات"],trend:25
 },
-{id:"limestone-surveyors-2024",ar:"مسّاحو الحجر الجيري",en:"The Limestone Surveyors",year:2024,rating:null,type:"movie",free:true,short:false,len:"٥٠ دقيقة",lenEn:"50 min",q:"HD",genres:["خيال علمي", "إثارة"],trend:26
+{id:"limestone-surveyors-2024",ar:"مسّاحو الحجر الجيري",en:"The Limestone Surveyors",year:2024,type:"movie",free:true,len:"٥٠ دقيقة",lenEn:"50 min",q:"HD",genres:["خيال علمي", "إثارة"],trend:26
 },
-{id:"untitled-2025",ar:"بدون عنوان",en:"untitled",year:2025,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٠ دقائق",lenEn:"1h 10m",q:"HD",genres:["دراما"],trend:27
+{id:"untitled-2025",ar:"بدون عنوان",en:"untitled",year:2025,type:"movie",free:true,len:"ساعة و١٠ دقائق",lenEn:"1h 10m",q:"HD",genres:["دراما"],trend:27
 },
-{id:"play-by-ear",ar:"العب بالسمع — وثائقي الموسيقى المستقلة",en:"Play by Ear: A D.I.Y. Doc",year:2023,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٨ دقيقة",lenEn:"1h 28m",q:"HD",genres:["وثائقي", "دراما"],trend:28
+{id:"play-by-ear",ar:"العب بالسمع — وثائقي الموسيقى المستقلة",en:"Play by Ear: A D.I.Y. Doc",year:2023,type:"movie",free:true,len:"ساعة و٢٨ دقيقة",lenEn:"1h 28m",q:"HD",genres:["وثائقي", "دراما"],trend:28
 },
-{id:"captain-kidd-1945",ar:"الكابتن كيد",en:"Captain Kidd",year:1945,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٨ دقيقة",lenEn:"1h 28m",q:"HD",genres:["مغامرات", "أكشن", "دراما"],trend:341
+{id:"captain-kidd-1945",ar:"الكابتن كيد",en:"Captain Kidd",year:1945,type:"movie",free:true,len:"ساعة و٢٨ دقيقة",lenEn:"1h 28m",q:"HD",genres:["مغامرات", "أكشن", "دراما"],trend:341
 },
-{id:"creature-haunted-sea",ar:"وحش البحر المسكون",en:"Creature from the Haunted Sea",year:1961,rating:null,type:"movie",free:true,short:false,len:"ساعة",lenEn:"1h",q:"HD",genres:["رعب", "كوميديا"],trend:342
+{id:"creature-haunted-sea",ar:"وحش البحر المسكون",en:"Creature from the Haunted Sea",year:1961,type:"movie",free:true,len:"ساعة",lenEn:"1h",q:"HD",genres:["رعب", "كوميديا"],trend:342
 },
-{id:"the-bat-1959",ar:"الخفاش",en:"The Bat",year:1959,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٠ دقيقة",lenEn:"1h 20m",q:"HD",genres:["رعب", "إثارة", "جريمة"],trend:343
+{id:"the-bat-1959",ar:"الخفاش",en:"The Bat",year:1959,type:"movie",free:true,len:"ساعة و٢٠ دقيقة",lenEn:"1h 20m",q:"HD",genres:["رعب", "إثارة", "جريمة"],trend:343
 },
-{id:"the-chase-1946",ar:"المطاردة",en:"The Chase",year:1946,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"HD",genres:["جريمة", "إثارة", "دراما"],trend:344
+{id:"the-chase-1946",ar:"المطاردة",en:"The Chase",year:1946,type:"movie",free:true,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"HD",genres:["جريمة", "إثارة", "دراما"],trend:344
 },
-{id:"star-packer-1934",ar:"حامل النجمة",en:"The Star Packer",year:1934,rating:null,type:"movie",free:true,short:false,len:"٥٥ دقيقة",lenEn:"55 min",q:"HD",genres:["أكشن", "مغامرات"],trend:345
+{id:"star-packer-1934",ar:"حامل النجمة",en:"The Star Packer",year:1934,type:"movie",free:true,len:"٥٥ دقيقة",lenEn:"55 min",q:"HD",genres:["أكشن", "مغامرات"],trend:345
 },
-{id:"days-of-youth-1929",ar:"أيام الشباب",en:"Days of Youth",year:1929,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٩ دقيقة",lenEn:"1h 39m",q:"HD",genres:["كوميديا", "دراما", "رومانسي"],trend:346
+{id:"days-of-youth-1929",ar:"أيام الشباب",en:"Days of Youth",year:1929,type:"movie",free:true,len:"ساعة و٣٩ دقيقة",lenEn:"1h 39m",q:"HD",genres:["كوميديا", "دراما", "رومانسي"],trend:346
 },
-{id:"laurel-hardy-murder-case",ar:"لوريل وهاردي: قضية القتل",en:"The Laurel-Hardy Murder Case",year:1930,rating:null,type:"movie",free:true,short:false,len:"٣١ دقيقة",lenEn:"31 min",q:"HD",genres:["كوميديا", "إثارة"],trend:347
+{id:"laurel-hardy-murder-case",ar:"لوريل وهاردي: قضية القتل",en:"The Laurel-Hardy Murder Case",year:1930,type:"movie",free:true,len:"٣١ دقيقة",lenEn:"31 min",q:"HD",genres:["كوميديا", "إثارة"],trend:347
 },
-{id:"princess-iron-fan-1941",ar:"الأميرة ذات المروحة الحديدية",en:"Princess Iron Fan",year:1941,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٣ دقيقة",lenEn:"1h 13m",q:"HD",genres:["أنيميشن", "مغامرات", "عائلي", "فانتازيا"],trend:348
+{id:"princess-iron-fan-1941",ar:"الأميرة ذات المروحة الحديدية",en:"Princess Iron Fan",year:1941,type:"movie",free:true,len:"ساعة و١٣ دقيقة",lenEn:"1h 13m",q:"HD",genres:["أنيميشن", "مغامرات", "عائلي", "فانتازيا"],trend:348
 }
 );
 DATA.push(
-{id:"righteous-men-2026",ar:"في أرض الرجال الصالحين",en:"In the Land of Righteous Men",year:2026,rating:null,type:"movie",free:true,short:false,len:"٣٦ دقيقة",lenEn:"36m",q:"HD",genres:["وثائقي"],trend:21
+{id:"righteous-men-2026",ar:"في أرض الرجال الصالحين",en:"In the Land of Righteous Men",year:2026,type:"movie",free:true,len:"٣٦ دقيقة",lenEn:"36m",q:"HD",genres:["وثائقي"],trend:21
 }
 );
 DATA.push(
-{id:"the-rake-2024",ar:"الرايك",en:"The Rake",year:2024,rating:null,type:"movie",free:true,short:false,len:"٤٧ دقيقة",lenEn:"47 min",q:"HD",genres:["رعب","إثارة"],trend:8
+{id:"the-rake-2024",ar:"الرايك",en:"The Rake",year:2024,type:"movie",free:true,len:"٤٧ دقيقة",lenEn:"47 min",q:"HD",genres:["رعب","إثارة"],trend:8
 },
-{id:"road-to-bali-1952",ar:"الطريق إلى بالي",en:"Road to Bali",year:1952,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣١ دقيقة",lenEn:"1h 31m",q:"HD",genres:["كوميديا","مغامرات","رومانسي"],trend:110
+{id:"road-to-bali-1952",ar:"الطريق إلى بالي",en:"Road to Bali",year:1952,type:"movie",free:true,len:"ساعة و٣١ دقيقة",lenEn:"1h 31m",q:"HD",genres:["كوميديا","مغامرات","رومانسي"],trend:110
 },
-{id:"jalachhayam-2010",ar:"جالاشايام — أول فيلم هندي بكاميرا موبايل",en:"Jalachhayam",year:2010,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٠ دقيقة",lenEn:"1h 30m",q:"HD",genres:["دراما","عائلي"],trend:100
+{id:"jalachhayam-2010",ar:"جالاشايام — أول فيلم هندي بكاميرا موبايل",en:"Jalachhayam",year:2010,type:"movie",free:true,len:"ساعة و٣٠ دقيقة",lenEn:"1h 30m",q:"HD",genres:["دراما","عائلي"],trend:100
 },
-{id:"jack-and-the-beanstalk-1952",ar:"جاك وحبة الفاصولياء",en:"Jack and the Beanstalk",year:1952,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٢ دقيقة",lenEn:"1h 22m",q:"HD",genres:["كوميديا","عائلي","فانتازيا","مغامرات"],trend:120
+{id:"jack-and-the-beanstalk-1952",ar:"جاك وحبة الفاصولياء",en:"Jack and the Beanstalk",year:1952,type:"movie",free:true,len:"ساعة و٢٢ دقيقة",lenEn:"1h 22m",q:"HD",genres:["كوميديا","عائلي","فانتازيا","مغامرات"],trend:120
 },
-{id:"little-shop-of-horrors-1960",ar:"محل الرعب الصغير",en:"The Little Shop of Horrors",year:1960,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٢ دقيقة",lenEn:"1h 12m",q:"HD",genres:["كوميديا","رعب"],trend:130
+{id:"little-shop-of-horrors-1960",ar:"محل الرعب الصغير",en:"The Little Shop of Horrors",year:1960,type:"movie",free:true,len:"ساعة و١٢ دقيقة",lenEn:"1h 12m",q:"HD",genres:["كوميديا","رعب"],trend:130
 },
-{id:"the-terror-1963",ar:"الرعب — قلعة البارون",en:"The Terror",year:1963,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"HD",genres:["رعب","إثارة"],trend:140
+{id:"the-terror-1963",ar:"الرعب — قلعة البارون",en:"The Terror",year:1963,type:"movie",free:true,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"HD",genres:["رعب","إثارة"],trend:140
 },
-{id:"salt-of-the-earth-1954",ar:"ملح الأرض",en:"Salt of the Earth",year:1954,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٢ دقيقة",lenEn:"1h 32m",q:"HD",genres:["دراما"],trend:95
+{id:"salt-of-the-earth-1954",ar:"ملح الأرض",en:"Salt of the Earth",year:1954,type:"movie",free:true,len:"ساعة و٣٢ دقيقة",lenEn:"1h 32m",q:"HD",genres:["دراما"],trend:95
 },
-{id:"the-inspector-general-1949",ar:"المفتش العام",en:"The Inspector General",year:1949,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٢ دقيقة",lenEn:"1h 42m",q:"SD",genres:["كوميديا","رومانسي"],trend:115
+{id:"the-inspector-general-1949",ar:"المفتش العام",en:"The Inspector General",year:1949,type:"movie",free:true,len:"ساعة و٤٢ دقيقة",lenEn:"1h 42m",q:"SD",genres:["كوميديا","رومانسي"],trend:115
 },
-{id:"africa-screams-1949",ar:"صراخ أفريقيا",en:"Africa Screams",year:1949,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"HD",genres:["كوميديا","مغامرات"],trend:125
+{id:"africa-screams-1949",ar:"صراخ أفريقيا",en:"Africa Screams",year:1949,type:"movie",free:true,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"HD",genres:["كوميديا","مغامرات"],trend:125
 },
-{id:"topper-returns-1941",ar:"عودة توبر",en:"Topper Returns",year:1941,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٨ دقيقة",lenEn:"1h 28m",q:"HD",genres:["كوميديا","إثارة"],trend:135
+{id:"topper-returns-1941",ar:"عودة توبر",en:"Topper Returns",year:1941,type:"movie",free:true,len:"ساعة و٢٨ دقيقة",lenEn:"1h 28m",q:"HD",genres:["كوميديا","إثارة"],trend:135
 },
-{id:"woman-on-the-run-1950",ar:"امرأة هاربة",en:"Woman on the Run",year:1950,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"HD",genres:["جريمة","إثارة","دراما"],trend:105
+{id:"woman-on-the-run-1950",ar:"امرأة هاربة",en:"Woman on the Run",year:1950,type:"movie",free:true,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"HD",genres:["جريمة","إثارة","دراما"],trend:105
 },
-{id:"till-the-clouds-roll-by-1946",ar:"حتى تنقشع الغيوم",en:"Till the Clouds Roll By",year:1946,rating:null,type:"movie",free:true,short:false,len:"ساعتان و١٥ دقيقة",lenEn:"2h 15m",q:"HD",genres:["دراما","رومانسي","عائلي"],trend:145
+{id:"till-the-clouds-roll-by-1946",ar:"حتى تنقشع الغيوم",en:"Till the Clouds Roll By",year:1946,type:"movie",free:true,len:"ساعتان و١٥ دقيقة",lenEn:"2h 15m",q:"HD",genres:["دراما","رومانسي","عائلي"],trend:145
 },
-{id:"things-to-come-1936",ar:"أشياء قادمة — مستقبل البشرية",en:"Things to Come",year:1936,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٥ دقيقة",lenEn:"1h 35m",q:"HD",genres:["خيال علمي","دراما"],trend:155
+{id:"things-to-come-1936",ar:"أشياء قادمة — مستقبل البشرية",en:"Things to Come",year:1936,type:"movie",free:true,len:"ساعة و٣٥ دقيقة",lenEn:"1h 35m",q:"HD",genres:["خيال علمي","دراما"],trend:155
 },
-{id:"momotaro-umi-no-shinpei-1945",ar:"موموتارو — محاربو البحر الإلهيون",en:"Momotaro: Sacred Sailors",year:1945,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"HD",genres:["أنيميشن","مغامرات","عائلي"],trend:150
+{id:"momotaro-umi-no-shinpei-1945",ar:"موموتارو — محاربو البحر الإلهيون",en:"Momotaro: Sacred Sailors",year:1945,type:"movie",free:true,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"HD",genres:["أنيميشن","مغامرات","عائلي"],trend:150
 },
-{id:"momotaro-no-umiwashi-1943",ar:"موموتارو — نسور البحر",en:"Momotaro's Sea Eagles",year:1943,rating:null,type:"movie",free:true,short:false,len:"٣٧ دقيقة",lenEn:"37 min",q:"HD",genres:["أنيميشن","مغامرات","عائلي"],trend:160
+{id:"momotaro-no-umiwashi-1943",ar:"موموتارو — نسور البحر",en:"Momotaro's Sea Eagles",year:1943,type:"movie",free:true,len:"٣٧ دقيقة",lenEn:"37 min",q:"HD",genres:["أنيميشن","مغامرات","عائلي"],trend:160
 },
-{id:"santa-claus-conquers-the-martians-1964",ar:"بابا نويل يغزو المريخ",en:"Santa Claus Conquers the Martians",year:1964,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢١ دقيقة",lenEn:"1h 21m",q:"HD",genres:["عائلي","كوميديا","خيال علمي"],trend:118
+{id:"santa-claus-conquers-the-martians-1964",ar:"بابا نويل يغزو المريخ",en:"Santa Claus Conquers the Martians",year:1964,type:"movie",free:true,len:"ساعة و٢١ دقيقة",lenEn:"1h 21m",q:"HD",genres:["عائلي","كوميديا","خيال علمي"],trend:118
 }
 );
 DATA.push(
-{id:"pendatang-2023",ar:"الوافدون",en:"Pendatang",year:2023,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٨ دقيقة",lenEn:"1h 38m",q:"HD",genres:["إثارة", "دراما"],trend:6
+{id:"pendatang-2023",ar:"الوافدون",en:"Pendatang",year:2023,type:"movie",free:true,len:"ساعة و٣٨ دقيقة",lenEn:"1h 38m",q:"HD",genres:["إثارة", "دراما"],trend:6
 },
-{id:"color-of-space-2022",ar:"لون الفضاء — رواد ناسا",en:"The Color of Space",year:2022,rating:null,type:"movie",free:true,short:false,len:"٥٠ دقيقة",lenEn:"50 min",q:"HD",genres:["وثائقي"],trend:14
+{id:"color-of-space-2022",ar:"لون الفضاء — رواد ناسا",en:"The Color of Space",year:2022,type:"movie",free:true,len:"٥٠ دقيقة",lenEn:"50 min",q:"HD",genres:["وثائقي"],trend:14
 },
-{id:"because-of-him-2021",ar:"بسببه — فيلم مصري قصير",en:"Because of Him",year:2021,rating:null,type:"movie",free:true,short:true,len:"٦ دقائق",lenEn:"6 min",q:"HD",genres:["دراما"],trend:16
+{id:"because-of-him-2021",ar:"بسببه — فيلم مصري قصير",en:"Because of Him",year:2021,type:"movie",free:true,short:true,len:"٦ دقائق",lenEn:"6 min",q:"HD",genres:["دراما"],trend:16
 },
-{id:"apollo-13-home-safe-2020",ar:"أبولو ١٣ — العودة بسلام",en:"Apollo 13: Home Safe",year:2020,rating:null,type:"movie",free:true,short:false,len:"٣٠ دقيقة",lenEn:"30 min",q:"HD",genres:["وثائقي", "مغامرات"],trend:18
+{id:"apollo-13-home-safe-2020",ar:"أبولو ١٣ — العودة بسلام",en:"Apollo 13: Home Safe",year:2020,type:"movie",free:true,len:"٣٠ دقيقة",lenEn:"30 min",q:"HD",genres:["وثائقي", "مغامرات"],trend:18
 },
-{id:"sol-levante-2020",ar:"سول ليفانتي — أنمي",en:"Sol Levante",year:2020,rating:null,type:"movie",free:true,short:true,len:"٤ دقائق",lenEn:"4 min",q:"HD",genres:["أنيميشن", "فانتازيا", "مغامرات"],trend:165
+{id:"sol-levante-2020",ar:"سول ليفانتي — أنمي",en:"Sol Levante",year:2020,type:"movie",free:true,short:true,len:"٤ دقائق",lenEn:"4 min",q:"HD",genres:["أنيميشن", "فانتازيا", "مغامرات"],trend:165
 },
-{id:"morevna-episode-3",ar:"موريفنا — الحلقة ٣: تحت الأرض",en:"Morevna Episode 3: Underground",year:2020,rating:null,type:"movie",free:true,short:true,len:"١٠ دقائق",lenEn:"10 min",q:"HD",genres:["أنيميشن", "خيال علمي", "أكشن"],trend:166
+{id:"morevna-episode-3",ar:"موريفنا — الحلقة ٣: تحت الأرض",en:"Morevna Episode 3: Underground",year:2020,type:"movie",free:true,short:true,len:"١٠ دقائق",lenEn:"10 min",q:"HD",genres:["أنيميشن", "خيال علمي", "أكشن"],trend:166
 },
-{id:"pepper-carrot-potion-contest-2017",ar:"بيبر وكاروت — مسابقة الجرعات",en:"Pepper & Carrot: The Potion Contest",year:2017,rating:null,type:"movie",free:true,short:true,len:"٨ دقائق",lenEn:"8 min",q:"HD",genres:["أنيميشن", "كوميديا", "عائلي", "فانتازيا"],trend:167
+{id:"pepper-carrot-potion-contest-2017",ar:"بيبر وكاروت — مسابقة الجرعات",en:"Pepper & Carrot: The Potion Contest",year:2017,type:"movie",free:true,short:true,len:"٨ دقائق",lenEn:"8 min",q:"HD",genres:["أنيميشن", "كوميديا", "عائلي", "فانتازيا"],trend:167
 },
-{id:"munimji-1955",ar:"مونيمجي — المحاسب",en:"Munimji",year:1955,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣٥ دقيقة",lenEn:"2h 35m",q:"HD",genres:["رومانسي", "دراما", "كوميديا"],trend:92
+{id:"munimji-1955",ar:"مونيمجي — المحاسب",en:"Munimji",year:1955,type:"movie",free:true,len:"ساعتان و٣٥ دقيقة",lenEn:"2h 35m",q:"HD",genres:["رومانسي", "دراما", "كوميديا"],trend:92
 },
-{id:"devdas-1936",ar:"ديفداس",en:"Devdas",year:1936,rating:null,type:"movie",free:true,short:false,len:"ساعتان و١١ دقيقة",lenEn:"2h 11m",q:"HD",genres:["دراما", "رومانسي"],trend:96
+{id:"devdas-1936",ar:"ديفداس",en:"Devdas",year:1936,type:"movie",free:true,len:"ساعتان و١١ دقيقة",lenEn:"2h 11m",q:"HD",genres:["دراما", "رومانسي"],trend:96
 },
-{id:"amar-jyoti-1936",ar:"أمار جيوتي — ملكة القراصنة",en:"Amar Jyoti",year:1936,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣٠ دقيقة",lenEn:"2h 30m",q:"HD",genres:["مغامرات", "دراما"],trend:98
+{id:"amar-jyoti-1936",ar:"أمار جيوتي — ملكة القراصنة",en:"Amar Jyoti",year:1936,type:"movie",free:true,len:"ساعتان و٣٠ دقيقة",lenEn:"2h 30m",q:"HD",genres:["مغامرات", "دراما"],trend:98
 },
-{id:"heart-of-turkey-1934",ar:"أنقرة — قلب تركيا",en:"Ankara — Heart of Turkey",year:1934,rating:null,type:"movie",free:true,short:false,len:"٥٨ دقيقة",lenEn:"58 min",q:"HD",genres:["وثائقي"],trend:170
+{id:"heart-of-turkey-1934",ar:"أنقرة — قلب تركيا",en:"Ankara — Heart of Turkey",year:1934,type:"movie",free:true,len:"٥٨ دقيقة",lenEn:"58 min",q:"HD",genres:["وثائقي"],trend:170
 },
-{id:"dancing-girl-of-izu-1933",ar:"راقصة إيزو",en:"The Dancing Girl of Izu",year:1933,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"HD",genres:["دراما", "رومانسي"],trend:172
+{id:"dancing-girl-of-izu-1933",ar:"راقصة إيزو",en:"The Dancing Girl of Izu",year:1933,type:"movie",free:true,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"HD",genres:["دراما", "رومانسي"],trend:172
 },
-{id:"all-quiet-western-front-1930",ar:"كل شيء هادئ على الجبهة الغربية",en:"All Quiet on the Western Front",year:1930,rating:null,type:"movie",free:true,short:false,len:"ساعتان و١٣ دقيقة",lenEn:"2h 13m",q:"HD",genres:["دراما", "أكشن"],trend:88
+{id:"all-quiet-western-front-1930",ar:"كل شيء هادئ على الجبهة الغربية",en:"All Quiet on the Western Front",year:1930,type:"movie",free:true,len:"ساعتان و١٣ دقيقة",lenEn:"2h 13m",q:"HD",genres:["دراما", "أكشن"],trend:88
 }
 );
 DATA.push(
-{id:"planetary-defenders-2026",ar:"المدافعون عن الكوكب — ده مش تدريب",en:"Planetary Defenders: This Is Not an Exercise",year:2026,rating:null,type:"movie",free:true,short:true,len:"٢٠ دقيقة",lenEn:"20 min",q:"HD",genres:["وثائقي", "مغامرات"],trend:9.5
+{id:"planetary-defenders-2026",ar:"المدافعون عن الكوكب — ده مش تدريب",en:"Planetary Defenders: This Is Not an Exercise",year:2026,type:"movie",free:true,short:true,len:"٢٠ دقيقة",lenEn:"20 min",q:"HD",genres:["وثائقي", "مغامرات"],trend:9.5
 },
-{id:"iraq-1951",ar:"العراق سنة ١٩٥١",en:"Iraq (1951)",year:1951,rating:null,type:"movie",free:true,short:false,len:"٣٤ دقيقة",lenEn:"34 min",q:"SD",genres:["وثائقي"],trend:29.5
+{id:"iraq-1951",ar:"العراق سنة ١٩٥١",en:"Iraq (1951)",year:1951,type:"movie",free:true,len:"٣٤ دقيقة",lenEn:"34 min",q:"SD",genres:["وثائقي"],trend:29.5
 },
-{id:"internets-own-boy-2014",ar:"فتى الإنترنت — قصة آرون سوارتز",en:"The Internet's Own Boy: The Story of Aaron Swartz",year:2014,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٥ دقيقة",lenEn:"1h 45m",q:"HD",genres:["وثائقي", "دراما"],trend:39.5
+{id:"internets-own-boy-2014",ar:"فتى الإنترنت — قصة آرون سوارتز",en:"The Internet's Own Boy: The Story of Aaron Swartz",year:2014,type:"movie",free:true,len:"ساعة و٤٥ دقيقة",lenEn:"1h 45m",q:"HD",genres:["وثائقي", "دراما"],trend:39.5
 },
-{id:"star-wreck-2005",ar:"حطام النجوم — محاكاة ساخرة لستار تريك",en:"Star Wreck: In the Pirkinning",year:2005,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٤ دقيقة",lenEn:"1h 44m",q:"SD",genres:["خيال علمي", "كوميديا", "أكشن"],trend:44.5
+{id:"star-wreck-2005",ar:"حطام النجوم — محاكاة ساخرة لستار تريك",en:"Star Wreck: In the Pirkinning",year:2005,type:"movie",free:true,len:"ساعة و٤٤ دقيقة",lenEn:"1h 44m",q:"SD",genres:["خيال علمي", "كوميديا", "أكشن"],trend:44.5
 },
-{id:"achhut-kanya-1936",ar:"الفتاة المنبوذة",en:"Achhut Kanya",year:1936,rating:null,type:"movie",free:true,short:false,len:"ساعتين و١٦ دقيقة",lenEn:"2h 16m",q:"SD",genres:["دراما", "رومانسي"],trend:97.5
+{id:"achhut-kanya-1936",ar:"الفتاة المنبوذة",en:"Achhut Kanya",year:1936,type:"movie",free:true,len:"ساعتين و١٦ دقيقة",lenEn:"2h 16m",q:"SD",genres:["دراما", "رومانسي"],trend:97.5
 },
-{id:"kumo-to-tulip-1943",ar:"العنكبوت والتوليب — أنمي قديم",en:"Kumo to Tulip (The Spider and the Tulip)",year:1943,rating:null,type:"movie",free:true,short:true,len:"١٥ دقيقة",lenEn:"15 min",q:"SD",genres:["أنيميشن", "عائلي", "دراما"],trend:171.5
+{id:"kumo-to-tulip-1943",ar:"العنكبوت والتوليب — أنمي قديم",en:"Kumo to Tulip (The Spider and the Tulip)",year:1943,type:"movie",free:true,short:true,len:"١٥ دقيقة",lenEn:"15 min",q:"SD",genres:["أنيميشن", "عائلي", "دراما"],trend:171.5
 }
 );
 DATA.push(
-{id:"kde-documentary-2026",ar:"KDE — قصة المستضعفين في البرمجيات الحرة",en:"KDE: The Documentary — The Story of Free Software Underdogs",year:2026,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"HD",genres:["وثائقي"],trend:350.5
+{id:"kde-documentary-2026",ar:"KDE — قصة المستضعفين في البرمجيات الحرة",en:"KDE: The Documentary — The Story of Free Software Underdogs",year:2026,type:"movie",free:true,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"HD",genres:["وثائقي"],trend:350.5
 },
-{id:"comet-3i-atlas-2025",ar:"المذنّب بين النجوم 3I/ATLAS — صور ناسا",en:"NASA Shares Interstellar Comet 3I/ATLAS Images",year:2025,rating:null,type:"movie",free:true,short:false,len:"ساعة",lenEn:"1h",q:"HD",genres:["وثائقي", "خيال علمي"],trend:351.5
+{id:"comet-3i-atlas-2025",ar:"المذنّب بين النجوم 3I/ATLAS — صور ناسا",en:"NASA Shares Interstellar Comet 3I/ATLAS Images",year:2025,type:"movie",free:true,len:"ساعة",lenEn:"1h",q:"HD",genres:["وثائقي", "خيال علمي"],trend:351.5
 },
-{id:"most-dangerous-game-1932",ar:"أخطر لعبة",en:"The Most Dangerous Game",year:1932,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣ دقائق",lenEn:"1h 3m",q:"SD",genres:["رعب", "إثارة", "مغامرات"],trend:352.5
+{id:"most-dangerous-game-1932",ar:"أخطر لعبة",en:"The Most Dangerous Game",year:1932,type:"movie",free:true,len:"ساعة و٣ دقائق",lenEn:"1h 3m",q:"SD",genres:["رعب", "إثارة", "مغامرات"],trend:352.5
 },
-{id:"steamboat-bill-jr-1928",ar:"ستيمبوت بيل الصغير",en:"Steamboat Bill, Jr.",year:1928,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٠ دقائق",lenEn:"1h 10m",q:"SD",genres:["كوميديا", "رومانسي"],trend:353.5
+{id:"steamboat-bill-jr-1928",ar:"ستيمبوت بيل الصغير",en:"Steamboat Bill, Jr.",year:1928,type:"movie",free:true,len:"ساعة و١٠ دقائق",lenEn:"1h 10m",q:"SD",genres:["كوميديا", "رومانسي"],trend:353.5
 },
-{id:"the-freshman-1925",ar:"الطالب الجديد",en:"The Freshman",year:1925,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٥ دقيقة",lenEn:"1h 15m",q:"SD",genres:["كوميديا", "عائلي"],trend:354.5
+{id:"the-freshman-1925",ar:"الطالب الجديد",en:"The Freshman",year:1925,type:"movie",free:true,len:"ساعة و١٥ دقيقة",lenEn:"1h 15m",q:"SD",genres:["كوميديا", "عائلي"],trend:354.5
 },
-{id:"safety-last-1923",ar:"السلامة أخيراً!",en:"Safety Last!",year:1923,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٣ دقيقة",lenEn:"1h 13m",q:"SD",genres:["كوميديا", "رومانسي"],trend:355.5
+{id:"safety-last-1923",ar:"السلامة أخيراً!",en:"Safety Last!",year:1923,type:"movie",free:true,len:"ساعة و١٣ دقيقة",lenEn:"1h 13m",q:"SD",genres:["كوميديا", "رومانسي"],trend:355.5
 },
-{id:"the-kid-1921",ar:"الطفل — تشارلي تشابلن",en:"The Kid",year:1921,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٠ دقائق",lenEn:"1h 10m",q:"SD",genres:["كوميديا", "دراما", "عائلي"],trend:356.5
+{id:"the-kid-1921",ar:"الطفل — تشارلي تشابلن",en:"The Kid",year:1921,type:"movie",free:true,len:"ساعة و١٠ دقائق",lenEn:"1h 10m",q:"SD",genres:["كوميديا", "دراما", "عائلي"],trend:356.5
 },
-{id:"girl-shy-1924",ar:"الخجول من البنات",en:"Girl Shy",year:1924,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"SD",genres:["كوميديا", "رومانسي"],trend:357.5
+{id:"girl-shy-1924",ar:"الخجول من البنات",en:"Girl Shy",year:1924,type:"movie",free:true,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"SD",genres:["كوميديا", "رومانسي"],trend:357.5
 },
-{id:"do-bigha-zameen-1953",ar:"فدانان من الأرض",en:"Do Bigha Zamin",year:1953,rating:null,type:"movie",free:true,short:false,len:"ساعتان",lenEn:"2h",q:"SD",genres:["دراما", "عائلي"],trend:358.5
+{id:"do-bigha-zameen-1953",ar:"فدانان من الأرض",en:"Do Bigha Zamin",year:1953,type:"movie",free:true,len:"ساعتان",lenEn:"2h",q:"SD",genres:["دراما", "عائلي"],trend:358.5
 },
-{id:"albela-1951",ar:"ألبيلا — الكوميديا الغنائية",en:"Albela",year:1951,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣١ دقيقة",lenEn:"2h 31m",q:"SD",genres:["كوميديا", "رومانسي", "عائلي"],trend:359.5
+{id:"albela-1951",ar:"ألبيلا — الكوميديا الغنائية",en:"Albela",year:1951,type:"movie",free:true,len:"ساعتان و٣١ دقيقة",lenEn:"2h 31m",q:"SD",genres:["كوميديا", "رومانسي", "عائلي"],trend:359.5
 },
-{id:"andaz-1949",ar:"أنداز",en:"Andaz",year:1949,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢٧ دقيقة",lenEn:"2h 27m",q:"HD",genres:["دراما", "رومانسي"],trend:58
+{id:"andaz-1949",ar:"أنداز",en:"Andaz",year:1949,type:"movie",free:true,len:"ساعتان و٢٧ دقيقة",lenEn:"2h 27m",q:"HD",genres:["دراما", "رومانسي"],trend:58
 },
-{id:"mother-india-1957",ar:"أم الهند",en:"Mother India",year:1957,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٤٧ دقيقة",lenEn:"2h 47m",q:"HD",genres:["دراما"],trend:66
+{id:"mother-india-1957",ar:"أم الهند",en:"Mother India",year:1957,type:"movie",free:true,len:"ساعتان و٤٧ دقيقة",lenEn:"2h 47m",q:"HD",genres:["دراما"],trend:66
 },
-{id:"mr-mrs-55-1955",ar:"السيد والسيدة ٥٥",en:"Mr. & Mrs. '55",year:1955,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣٢ دقيقة",lenEn:"2h 32m",q:"HD",genres:["كوميديا", "رومانسي"],trend:52
+{id:"mr-mrs-55-1955",ar:"السيد والسيدة ٥٥",en:"Mr. & Mrs. '55",year:1955,type:"movie",free:true,len:"ساعتان و٣٢ دقيقة",lenEn:"2h 32m",q:"HD",genres:["كوميديا", "رومانسي"],trend:52
 },
-{id:"mirza-ghalib-1954",ar:"ميرزا غالب",en:"Mirza Ghalib",year:1954,rating:null,type:"movie",free:true,short:false,len:"ساعتان و١٩ دقيقة",lenEn:"2h 19m",q:"HD",genres:["دراما", "رومانسي"],trend:48
+{id:"mirza-ghalib-1954",ar:"ميرزا غالب",en:"Mirza Ghalib",year:1954,type:"movie",free:true,len:"ساعتان و١٩ دقيقة",lenEn:"2h 19m",q:"HD",genres:["دراما", "رومانسي"],trend:48
 },
-{id:"crossroads-1937",ar:"مفترق الطرق",en:"Crossroads (1937)",year:1937,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٣ دقيقة",lenEn:"1h 43m",q:"HD",genres:["دراما", "كوميديا"],trend:44
+{id:"crossroads-1937",ar:"مفترق الطرق",en:"Crossroads (1937)",year:1937,type:"movie",free:true,len:"ساعة و٤٣ دقيقة",lenEn:"1h 43m",q:"HD",genres:["دراما", "كوميديا"],trend:44
 },
-{id:"song-at-midnight-1937",ar:"أغنية منتصف الليل",en:"Song at Midnight",year:1937,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٨ دقيقة",lenEn:"1h 58m",q:"HD",genres:["رعب", "دراما"],trend:46
+{id:"song-at-midnight-1937",ar:"أغنية منتصف الليل",en:"Song at Midnight",year:1937,type:"movie",free:true,len:"ساعة و٥٨ دقيقة",lenEn:"1h 58m",q:"HD",genres:["رعب", "دراما"],trend:46
 },
-{id:"haji-agha-1933",ar:"حاجي آغا — ممثل السينما",en:"Haji Agha, the Cinema Actor",year:1933,rating:null,type:"movie",free:true,short:false,len:"ساعة و٩ دقائق",lenEn:"1h 9m",q:"HD",genres:["كوميديا"],trend:40
+{id:"haji-agha-1933",ar:"حاجي آغا — ممثل السينما",en:"Haji Agha, the Cinema Actor",year:1933,type:"movie",free:true,len:"ساعة و٩ دقائق",lenEn:"1h 9m",q:"HD",genres:["كوميديا"],trend:40
 },
-{id:"man-with-movie-camera-1929",ar:"رجل مع كاميرا سينما",en:"Man with a Movie Camera",year:1929,rating:null,type:"movie",free:true,short:false,len:"ساعة و٧ دقائق",lenEn:"1h 7m",q:"HD",genres:["وثائقي"],trend:64
+{id:"man-with-movie-camera-1929",ar:"رجل مع كاميرا سينما",en:"Man with a Movie Camera",year:1929,type:"movie",free:true,len:"ساعة و٧ دقائق",lenEn:"1h 7m",q:"HD",genres:["وثائقي"],trend:64
 },
-{id:"little-tadpoles-1960",ar:"الشراغيف تبحث عن أمها",en:"Little Tadpoles Looking for Mama",year:1960,rating:null,type:"movie",free:true,short:true,len:"١٥ دقيقة",lenEn:"15 min",q:"HD",genres:["أنيميشن", "عائلي"],trend:42
+{id:"little-tadpoles-1960",ar:"الشراغيف تبحث عن أمها",en:"Little Tadpoles Looking for Mama",year:1960,type:"movie",free:true,short:true,len:"١٥ دقيقة",lenEn:"15 min",q:"HD",genres:["أنيميشن", "عائلي"],trend:42
 },
-{id:"benkei-ushiwaka-1939",ar:"بينكي وأوشيواكا — أنمي قديم",en:"Benkei tai Ushiwaka",year:1939,rating:null,type:"movie",free:true,short:true,len:"١٣ دقيقة",lenEn:"13 min",q:"HD",genres:["أنيميشن", "مغامرات"],trend:41
+{id:"benkei-ushiwaka-1939",ar:"بينكي وأوشيواكا — أنمي قديم",en:"Benkei tai Ushiwaka",year:1939,type:"movie",free:true,short:true,len:"١٣ دقيقة",lenEn:"13 min",q:"HD",genres:["أنيميشن", "مغامرات"],trend:41
 },
-{id:"flying-ace-1926",ar:"الطيار البارع",en:"The Flying Ace",year:1926,rating:null,type:"movie",free:true,short:false,len:"ساعة و٦ دقائق",lenEn:"1h 6m",q:"HD",genres:["مغامرات", "إثارة"],trend:43
+{id:"flying-ace-1926",ar:"الطيار البارع",en:"The Flying Ace",year:1926,type:"movie",free:true,len:"ساعة و٦ دقائق",lenEn:"1h 6m",q:"HD",genres:["مغامرات", "إثارة"],trend:43
 }
 );
 DATA.push(
-{id:"morevna-episode-4",ar:"موريفنا — الحلقة ٤",en:"Morevna Episode 4",year:2017,rating:null,type:"movie",free:true,short:true,len:"١١ دقيقة",lenEn:"11 min",q:"HD",genres:["أنيميشن", "خيال علمي", "أكشن"],trend:181
+{id:"morevna-episode-4",ar:"موريفنا — الحلقة ٤",en:"Morevna Episode 4",year:2017,type:"movie",free:true,short:true,len:"١١ دقيقة",lenEn:"11 min",q:"HD",genres:["أنيميشن", "خيال علمي", "أكشن"],trend:181
 },
-{id:"norakuro-1934",ar:"نوراكورو — أنمي قديم",en:"Corporal Norakuro",year:1934,rating:null,type:"movie",free:true,short:true,len:"١١ دقيقة",lenEn:"11 min",q:"SD",genres:["أنيميشن", "كوميديا", "عائلي"],trend:182
+{id:"norakuro-1934",ar:"نوراكورو — أنمي قديم",en:"Corporal Norakuro",year:1934,type:"movie",free:true,short:true,len:"١١ دقيقة",lenEn:"11 min",q:"SD",genres:["أنيميشن", "كوميديا", "عائلي"],trend:182
 },
-{id:"anhonee-1952",ar:"أنهوني",en:"Anhonee",year:1952,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٩ دقيقة",lenEn:"1h 59m",q:"SD",genres:["دراما", "رومانسي"],trend:183
+{id:"anhonee-1952",ar:"أنهوني",en:"Anhonee",year:1952,type:"movie",free:true,len:"ساعة و٥٩ دقيقة",lenEn:"1h 59m",q:"SD",genres:["دراما", "رومانسي"],trend:183
 },
-{id:"sikandar-1941",ar:"سيكندر",en:"Sikandar",year:1941,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢٢ دقيقة",lenEn:"2h 22m",q:"SD",genres:["دراما", "مغامرات", "أكشن"],trend:184
+{id:"sikandar-1941",ar:"سيكندر",en:"Sikandar",year:1941,type:"movie",free:true,len:"ساعتان و٢٢ دقيقة",lenEn:"2h 22m",q:"SD",genres:["دراما", "مغامرات", "أكشن"],trend:184
 },
-{id:"lady-vanishes-1938",ar:"السيدة تختفي",en:"The Lady Vanishes",year:1938,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٥ دقيقة",lenEn:"1h 35m",q:"SD",genres:["إثارة", "جريمة", "كوميديا"],trend:185
+{id:"lady-vanishes-1938",ar:"السيدة تختفي",en:"The Lady Vanishes",year:1938,type:"movie",free:true,len:"ساعة و٣٥ دقيقة",lenEn:"1h 35m",q:"SD",genres:["إثارة", "جريمة", "كوميديا"],trend:185
 },
-{id:"cyrano-de-bergerac-1950",ar:"سيرانو دي برجراك",en:"Cyrano de Bergerac",year:1950,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٣ دقيقة",lenEn:"1h 53m",q:"SD",genres:["دراما", "رومانسي", "مغامرات"],trend:186
+{id:"cyrano-de-bergerac-1950",ar:"سيرانو دي برجراك",en:"Cyrano de Bergerac",year:1950,type:"movie",free:true,len:"ساعة و٥٣ دقيقة",lenEn:"1h 53m",q:"SD",genres:["دراما", "رومانسي", "مغامرات"],trend:186
 },
-{id:"quicksand-1950",ar:"الرمال المتحركة",en:"Quicksand",year:1950,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"SD",genres:["جريمة", "إثارة", "دراما"],trend:187
+{id:"quicksand-1950",ar:"الرمال المتحركة",en:"Quicksand",year:1950,type:"movie",free:true,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"SD",genres:["جريمة", "إثارة", "دراما"],trend:187
 },
-{id:"last-man-on-earth-1964",ar:"آخر رجل على الأرض",en:"The Last Man on Earth",year:1964,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٧ دقيقة",lenEn:"1h 27m",q:"SD",genres:["رعب", "خيال علمي", "دراما"],trend:188
+{id:"last-man-on-earth-1964",ar:"آخر رجل على الأرض",en:"The Last Man on Earth",year:1964,type:"movie",free:true,len:"ساعة و٢٧ دقيقة",lenEn:"1h 27m",q:"SD",genres:["رعب", "خيال علمي", "دراما"],trend:188
 },
-{id:"teenagers-from-outer-space-1959",ar:"مراهقون من الفضاء الخارجي",en:"Teenagers from Outer Space",year:1959,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٦ دقيقة",lenEn:"1h 26m",q:"SD",genres:["خيال علمي", "إثارة"],trend:189
+{id:"teenagers-from-outer-space-1959",ar:"مراهقون من الفضاء الخارجي",en:"Teenagers from Outer Space",year:1959,type:"movie",free:true,len:"ساعة و٢٦ دقيقة",lenEn:"1h 26m",q:"SD",genres:["خيال علمي", "إثارة"],trend:189
 },
-{id:"gold-rush-1925",ar:"حمى الذهب",en:"The Gold Rush",year:1925,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٥ دقيقة",lenEn:"1h 35m",q:"SD",genres:["كوميديا", "مغامرات", "رومانسي"],trend:190
+{id:"gold-rush-1925",ar:"حمى الذهب",en:"The Gold Rush",year:1925,type:"movie",free:true,len:"ساعة و٣٥ دقيقة",lenEn:"1h 35m",q:"SD",genres:["كوميديا", "مغامرات", "رومانسي"],trend:190
 },
-{id:"navigator-1924",ar:"الملّاح",en:"The Navigator",year:1924,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥ دقائق",lenEn:"1h 5m",q:"SD",genres:["كوميديا", "مغامرات", "رومانسي"],trend:191
+{id:"navigator-1924",ar:"الملّاح",en:"The Navigator",year:1924,type:"movie",free:true,len:"ساعة و٥ دقائق",lenEn:"1h 5m",q:"SD",genres:["كوميديا", "مغامرات", "رومانسي"],trend:191
 },
-{id:"city-girl-1930",ar:"فتاة المدينة",en:"City Girl",year:1930,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٨ دقيقة",lenEn:"1h 28m",q:"SD",genres:["دراما", "رومانسي"],trend:192
+{id:"city-girl-1930",ar:"فتاة المدينة",en:"City Girl",year:1930,type:"movie",free:true,len:"ساعة و٢٨ دقيقة",lenEn:"1h 28m",q:"SD",genres:["دراما", "رومانسي"],trend:192
 },
-{id:"animal-crackers-1930",ar:"بسكويت الحيوانات",en:"Animal Crackers",year:1930,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٨ دقيقة",lenEn:"1h 38m",q:"SD",genres:["كوميديا"],trend:193
+{id:"animal-crackers-1930",ar:"بسكويت الحيوانات",en:"Animal Crackers",year:1930,type:"movie",free:true,len:"ساعة و٣٨ دقيقة",lenEn:"1h 38m",q:"SD",genres:["كوميديا"],trend:193
 },
-{id:"mother-1926",ar:"الأم",en:"Mother",year:1926,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٧ دقيقة",lenEn:"1h 27m",q:"SD",genres:["دراما"],trend:194
+{id:"mother-1926",ar:"الأم",en:"Mother",year:1926,type:"movie",free:true,len:"ساعة و٢٧ دقيقة",lenEn:"1h 27m",q:"SD",genres:["دراما"],trend:194
 }
 );
 DATA.push(
-{id:"color-of-space-ep2",ar:"لون الفضاء ٢ — فيكتور غلوفر",en:"The Color of Space Ep. 2 — Victor Glover",year:2024,rating:null,type:"movie",free:true,short:true,len:"٢٧ دقيقة",lenEn:"27 min",q:"HD",genres:["وثائقي"],trend:13.5
+{id:"color-of-space-ep2",ar:"لون الفضاء ٢ — فيكتور غلوفر",en:"The Color of Space Ep. 2 — Victor Glover",year:2024,type:"movie",free:true,short:true,len:"٢٧ دقيقة",lenEn:"27 min",q:"HD",genres:["وثائقي"],trend:13.5
 },
-{id:"color-of-space-ep1",ar:"لون الفضاء ١ — تشارلي بولدن",en:"The Color of Space Ep. 1 — Charlie Bolden",year:2023,rating:null,type:"movie",free:true,short:true,len:"٢٠ دقيقة",lenEn:"20 min",q:"HD",genres:["وثائقي"],trend:13.6
+{id:"color-of-space-ep1",ar:"لون الفضاء ١ — تشارلي بولدن",en:"The Color of Space Ep. 1 — Charlie Bolden",year:2023,type:"movie",free:true,short:true,len:"٢٠ دقيقة",lenEn:"20 min",q:"HD",genres:["وثائقي"],trend:13.6
 }
 );
 DATA.push(
-{id:"pepper-carrot-ep4-2022",ar:"بيبر وكاروت ٤: ضربة عبقرية",en:"Pepper & Carrot Ep. 4: Stroke of Genius",year:2022,rating:null,type:"movie",free:true,short:true,len:"٤ دقائق",lenEn:"4 min",q:"HD",genres:["أنيميشن","كوميديا","عائلي"],trend:30
+{id:"pepper-carrot-ep4-2022",ar:"بيبر وكاروت ٤: ضربة عبقرية",en:"Pepper & Carrot Ep. 4: Stroke of Genius",year:2022,type:"movie",free:true,short:true,len:"٤ دقائق",lenEn:"4 min",q:"HD",genres:["أنيميشن","كوميديا","عائلي"],trend:30
 },
-{id:"pepper-carrot-ep3-2022",ar:"بيبر وكاروت ٣: المكونات السرية",en:"Pepper & Carrot Ep. 3: The Secret Ingredients",year:2022,rating:null,type:"movie",free:true,short:true,len:"٤ دقائق",lenEn:"4 min",q:"HD",genres:["أنيميشن","كوميديا","عائلي"],trend:31
+{id:"pepper-carrot-ep3-2022",ar:"بيبر وكاروت ٣: المكونات السرية",en:"Pepper & Carrot Ep. 3: The Secret Ingredients",year:2022,type:"movie",free:true,short:true,len:"٤ دقائق",lenEn:"4 min",q:"HD",genres:["أنيميشن","كوميديا","عائلي"],trend:31
 },
-{id:"barsoum-1923",ar:"برسوم يبحث عن وظيفة",en:"Barsoum Looking for a Job",year:1923,rating:null,type:"movie",free:true,short:true,len:"١٥ دقيقة",lenEn:"15 min",q:"SD",genres:["كوميديا"],trend:32
+{id:"barsoum-1923",ar:"برسوم يبحث عن وظيفة",en:"Barsoum Looking for a Job",year:1923,type:"movie",free:true,short:true,len:"١٥ دقيقة",lenEn:"15 min",q:"SD",genres:["كوميديا"],trend:32
 },
-{id:"alibaba-1937",ar:"علي بابا (١٩٣٧)",en:"Alibaba (1937)",year:1937,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٤ دقيقة",lenEn:"1h 54m",q:"SD",genres:["مغامرات","فانتازيا","عائلي"],trend:35
+{id:"alibaba-1937",ar:"علي بابا (١٩٣٧)",en:"Alibaba (1937)",year:1937,type:"movie",free:true,len:"ساعة و٥٤ دقيقة",lenEn:"1h 54m",q:"SD",genres:["مغامرات","فانتازيا","عائلي"],trend:35
 },
-{id:"raja-harishchandra-1913",ar:"الملك هاريششاندرا",en:"Raja Harishchandra",year:1913,rating:null,type:"movie",free:true,short:false,len:"٣٢ دقيقة",lenEn:"32 min",q:"SD",genres:["دراما","فانتازيا"],trend:36
+{id:"raja-harishchandra-1913",ar:"الملك هاريششاندرا",en:"Raja Harishchandra",year:1913,type:"movie",free:true,len:"٣٢ دقيقة",lenEn:"32 min",q:"SD",genres:["دراما","فانتازيا"],trend:36
 },
-{id:"our-hospitality-1923",ar:"ضيافتنا",en:"Our Hospitality",year:1923,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"SD",genres:["كوميديا","مغامرات","رومانسي"],trend:37
+{id:"our-hospitality-1923",ar:"ضيافتنا",en:"Our Hospitality",year:1923,type:"movie",free:true,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"SD",genres:["كوميديا","مغامرات","رومانسي"],trend:37
 },
-{id:"seven-chances-1925",ar:"سبع فرص",en:"Seven Chances",year:1925,rating:null,type:"movie",free:true,short:false,len:"٥٧ دقيقة",lenEn:"57 min",q:"SD",genres:["كوميديا","رومانسي"],trend:38
+{id:"seven-chances-1925",ar:"سبع فرص",en:"Seven Chances",year:1925,type:"movie",free:true,len:"٥٧ دقيقة",lenEn:"57 min",q:"SD",genres:["كوميديا","رومانسي"],trend:38
 }
 );
 DATA.push(
-{id:"thief-of-bagdad-1924",ar:"لص بغداد",en:"The Thief of Bagdad",year:1924,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢٠ دقيقة",lenEn:"2h 20m",q:"SD",genres:["مغامرات","فانتازيا","رومانسي"],trend:39
+{id:"thief-of-bagdad-1924",ar:"لص بغداد",en:"The Thief of Bagdad",year:1924,type:"movie",free:true,len:"ساعتان و٢٠ دقيقة",lenEn:"2h 20m",q:"SD",genres:["مغامرات","فانتازيا","رومانسي"],trend:39
 },
-{id:"robin-hood-1922",ar:"روبن هود",en:"Robin Hood",year:1922,rating:null,type:"movie",free:true,short:false,len:"ساعتان و١٣ دقيقة",lenEn:"2h 13m",q:"SD",genres:["مغامرات","أكشن","رومانسي"],trend:40
+{id:"robin-hood-1922",ar:"روبن هود",en:"Robin Hood",year:1922,type:"movie",free:true,len:"ساعتان و١٣ دقيقة",lenEn:"2h 13m",q:"SD",genres:["مغامرات","أكشن","رومانسي"],trend:40
 },
-{id:"peter-pan-1924",ar:"بيتر بان",en:"Peter Pan",year:1924,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٠ دقيقة",lenEn:"1h 40m",q:"SD",genres:["عائلي","فانتازيا","مغامرات"],trend:41
+{id:"peter-pan-1924",ar:"بيتر بان",en:"Peter Pan",year:1924,type:"movie",free:true,len:"ساعة و٤٠ دقيقة",lenEn:"1h 40m",q:"SD",genres:["عائلي","فانتازيا","مغامرات"],trend:41
 },
-{id:"mark-of-zorro-1920",ar:"علامة زورو",en:"The Mark of Zorro",year:1920,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"SD",genres:["أكشن","مغامرات","رومانسي"],trend:42
+{id:"mark-of-zorro-1920",ar:"علامة زورو",en:"The Mark of Zorro",year:1920,type:"movie",free:true,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"SD",genres:["أكشن","مغامرات","رومانسي"],trend:42
 },
-{id:"dr-jekyll-mr-hyde-1920",ar:"دكتور جيكل ومستر هايد",en:"Dr. Jekyll and Mr. Hyde",year:1920,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٢ دقيقة",lenEn:"1h 22m",q:"SD",genres:["رعب","دراما"],trend:43
+{id:"dr-jekyll-mr-hyde-1920",ar:"دكتور جيكل ومستر هايد",en:"Dr. Jekyll and Mr. Hyde",year:1920,type:"movie",free:true,len:"ساعة و٢٢ دقيقة",lenEn:"1h 22m",q:"SD",genres:["رعب","دراما"],trend:43
 },
-{id:"angel-and-the-badman-1947",ar:"الملاك والرجل الشرير",en:"Angel and the Badman",year:1947,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٠ دقيقة",lenEn:"1h 40m",q:"SD",genres:["أكشن","رومانسي","دراما"],trend:44
+{id:"angel-and-the-badman-1947",ar:"الملاك والرجل الشرير",en:"Angel and the Badman",year:1947,type:"movie",free:true,len:"ساعة و٤٠ دقيقة",lenEn:"1h 40m",q:"SD",genres:["أكشن","رومانسي","دراما"],trend:44
 },
-{id:"white-zombie-1932",ar:"الزومبي الأبيض",en:"White Zombie",year:1932,rating:null,type:"movie",free:true,short:false,len:"ساعة و٧ دقائق",lenEn:"1h 7m",q:"SD",genres:["رعب","رومانسي"],trend:45
+{id:"white-zombie-1932",ar:"الزومبي الأبيض",en:"White Zombie",year:1932,type:"movie",free:true,len:"ساعة و٧ دقائق",lenEn:"1h 7m",q:"SD",genres:["رعب","رومانسي"],trend:45
 },
-{id:"kismet-1943",ar:"قسمت — النصيب",en:"Kismet",year:1943,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٨ دقيقة",lenEn:"1h 58m",q:"SD",genres:["دراما","رومانسي"],trend:46
+{id:"kismet-1943",ar:"قسمت — النصيب",en:"Kismet",year:1943,type:"movie",free:true,len:"ساعة و٥٨ دقيقة",lenEn:"1h 58m",q:"SD",genres:["دراما","رومانسي"],trend:46
 }
 );
 DATA.push(
-{id:"sabotage-1936",ar:"التخريب — هيتشكوك",en:"Sabotage",year:1936,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٦ دقيقة",lenEn:"1h 16m",q:"SD",genres:["إثارة", "جريمة"],trend:47
+{id:"sabotage-1936",ar:"التخريب — هيتشكوك",en:"Sabotage",year:1936,type:"movie",free:true,len:"ساعة و١٦ دقيقة",lenEn:"1h 16m",q:"SD",genres:["إثارة", "جريمة"],trend:47
 },
-{id:"young-and-innocent-1937",ar:"شاب وبريء — هيتشكوك",en:"Young and Innocent",year:1937,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٢ دقيقة",lenEn:"1h 22m",q:"SD",genres:["إثارة", "رومانسي"],trend:48
+{id:"young-and-innocent-1937",ar:"شاب وبريء — هيتشكوك",en:"Young and Innocent",year:1937,type:"movie",free:true,len:"ساعة و٢٢ دقيقة",lenEn:"1h 22m",q:"SD",genres:["إثارة", "رومانسي"],trend:48
 },
-{id:"jamaica-inn-1939",ar:"نزل جامايكا — هيتشكوك",en:"Jamaica Inn",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٩ دقيقة",lenEn:"1h 39m",q:"SD",genres:["مغامرات", "إثارة"],trend:49
+{id:"jamaica-inn-1939",ar:"نزل جامايكا — هيتشكوك",en:"Jamaica Inn",year:1939,type:"movie",free:true,len:"ساعة و٣٩ دقيقة",lenEn:"1h 39m",q:"SD",genres:["مغامرات", "إثارة"],trend:49
 },
-{id:"the-red-house-1947",ar:"البيت الأحمر",en:"The Red House",year:1947,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٠ دقيقة",lenEn:"1h 40m",q:"SD",genres:["إثارة", "دراما"],trend:50
+{id:"the-red-house-1947",ar:"البيت الأحمر",en:"The Red House",year:1947,type:"movie",free:true,len:"ساعة و٤٠ دقيقة",lenEn:"1h 40m",q:"SD",genres:["إثارة", "دراما"],trend:50
 },
-{id:"he-walked-by-night-1948",ar:"كان يمشي ليلاً",en:"He Walked by Night",year:1948,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"SD",genres:["جريمة", "إثارة"],trend:51
+{id:"he-walked-by-night-1948",ar:"كان يمشي ليلاً",en:"He Walked by Night",year:1948,type:"movie",free:true,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"SD",genres:["جريمة", "إثارة"],trend:51
 },
-{id:"second-chorus-1940",ar:"الكورس الثاني — فريد أستير",en:"Second Chorus",year:1940,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٤ دقيقة",lenEn:"1h 24m",q:"SD",genres:["كوميديا", "رومانسي"],trend:52
+{id:"second-chorus-1940",ar:"الكورس الثاني — فريد أستير",en:"Second Chorus",year:1940,type:"movie",free:true,len:"ساعة و٢٤ دقيقة",lenEn:"1h 24m",q:"SD",genres:["كوميديا", "رومانسي"],trend:52
 },
-{id:"abilene-town-1946",ar:"بلدة أبيلين",en:"Abilene Town",year:1946,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"SD",genres:["أكشن", "مغامرات"],trend:53
+{id:"abilene-town-1946",ar:"بلدة أبيلين",en:"Abilene Town",year:1946,type:"movie",free:true,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"SD",genres:["أكشن", "مغامرات"],trend:53
 },
-{id:"scarlet-pimpernel-1934",ar:"زهرة العهد القرمزية",en:"The Scarlet Pimpernel",year:1934,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"SD",genres:["مغامرات", "رومانسي"],trend:54
+{id:"scarlet-pimpernel-1934",ar:"زهرة العهد القرمزية",en:"The Scarlet Pimpernel",year:1934,type:"movie",free:true,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"SD",genres:["مغامرات", "رومانسي"],trend:54
 },
-{id:"fog-island-1945",ar:"جزيرة الضباب",en:"Fog Island",year:1945,rating:null,type:"movie",free:true,short:false,len:"ساعة و٩ دقائق",lenEn:"1h 9m",q:"SD",genres:["إثارة", "جريمة"],trend:55
+{id:"fog-island-1945",ar:"جزيرة الضباب",en:"Fog Island",year:1945,type:"movie",free:true,len:"ساعة و٩ دقائق",lenEn:"1h 9m",q:"SD",genres:["إثارة", "جريمة"],trend:55
 },
-{id:"strange-illusion-1945",ar:"وهم غريب",en:"Strange Illusion",year:1945,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"SD",genres:["إثارة", "دراما"],trend:56
+{id:"strange-illusion-1945",ar:"وهم غريب",en:"Strange Illusion",year:1945,type:"movie",free:true,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"SD",genres:["إثارة", "دراما"],trend:56
 },
-{id:"pot-o-gold-1941",ar:"وعاء الذهب — جيمس ستيوارت",en:"Pot o' Gold",year:1941,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٦ دقيقة",lenEn:"1h 26m",q:"SD",genres:["كوميديا", "رومانسي"],trend:57
+{id:"pot-o-gold-1941",ar:"وعاء الذهب — جيمس ستيوارت",en:"Pot o' Gold",year:1941,type:"movie",free:true,len:"ساعة و٢٦ دقيقة",lenEn:"1h 26m",q:"SD",genres:["كوميديا", "رومانسي"],trend:57
 },
-{id:"utopia-1951",ar:"يوتوبيا — لوريل وهاردي",en:"Utopia",year:1951,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢٢ دقيقة",lenEn:"2h 22m",q:"SD",genres:["كوميديا", "مغامرات"],trend:58
+{id:"utopia-1951",ar:"يوتوبيا — لوريل وهاردي",en:"Utopia",year:1951,type:"movie",free:true,len:"ساعتان و٢٢ دقيقة",lenEn:"2h 22m",q:"SD",genres:["كوميديا", "مغامرات"],trend:58
 }
 );
 DATA.push(
-{id:"sunrise-1927",ar:"شروق الشمس — مورناو",en:"Sunrise: A Song of Two Humans",year:1927,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٤ دقيقة",lenEn:"1h 34m",q:"SD",genres:["دراما", "رومانسي"],trend:40
+{id:"sunrise-1927",ar:"شروق الشمس — مورناو",en:"Sunrise: A Song of Two Humans",year:1927,type:"movie",free:true,len:"ساعة و٣٤ دقيقة",lenEn:"1h 34m",q:"SD",genres:["دراما", "رومانسي"],trend:40
 },
-{id:"the-circus-1928",ar:"السيرك — تشارلي تشابلن",en:"The Circus",year:1928,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٢ دقيقة",lenEn:"1h 12m",q:"HD",genres:["كوميديا", "عائلي"],trend:41
+{id:"the-circus-1928",ar:"السيرك — تشارلي تشابلن",en:"The Circus",year:1928,type:"movie",free:true,len:"ساعة و١٢ دقيقة",lenEn:"1h 12m",q:"HD",genres:["كوميديا", "عائلي"],trend:41
 },
-{id:"the-cameraman-1928",ar:"المصوّر — باستر كيتون",en:"The Cameraman",year:1928,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٠ دقائق",lenEn:"1h 10m",q:"SD",genres:["كوميديا", "رومانسي"],trend:42
+{id:"the-cameraman-1928",ar:"المصوّر — باستر كيتون",en:"The Cameraman",year:1928,type:"movie",free:true,len:"ساعة و١٠ دقائق",lenEn:"1h 10m",q:"SD",genres:["كوميديا", "رومانسي"],trend:42
 },
-{id:"blackmail-1929",ar:"الابتزاز — هيتشكوك",en:"Blackmail",year:1929,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"SD",genres:["إثارة", "جريمة"],trend:43
+{id:"blackmail-1929",ar:"الابتزاز — هيتشكوك",en:"Blackmail",year:1929,type:"movie",free:true,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"SD",genres:["إثارة", "جريمة"],trend:43
 },
-{id:"berlin-symphony-1927",ar:"برلين: سيمفونية مدينة عظيمة",en:"Berlin: Symphony of a Great City",year:1927,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["وثائقي"],trend:44
+{id:"berlin-symphony-1927",ar:"برلين: سيمفونية مدينة عظيمة",en:"Berlin: Symphony of a Great City",year:1927,type:"movie",free:true,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["وثائقي"],trend:44
 },
-{id:"fathers-little-dividend-1951",ar:"حفيدة الأب — إليزابيث تايلور",en:"Father's Little Dividend",year:1951,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢١ دقيقة",lenEn:"1h 21m",q:"SD",genres:["كوميديا", "عائلي"],trend:45
+{id:"fathers-little-dividend-1951",ar:"حفيدة الأب — إليزابيث تايلور",en:"Father's Little Dividend",year:1951,type:"movie",free:true,len:"ساعة و٢١ دقيقة",lenEn:"1h 21m",q:"SD",genres:["كوميديا", "عائلي"],trend:45
 },
-{id:"martha-ivers-1946",ar:"الحب الغريب لمارثا آيفرز",en:"The Strange Love of Martha Ivers",year:1946,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٦ دقيقة",lenEn:"1h 56m",q:"SD",genres:["إثارة", "جريمة", "دراما"],trend:46
+{id:"martha-ivers-1946",ar:"الحب الغريب لمارثا آيفرز",en:"The Strange Love of Martha Ivers",year:1946,type:"movie",free:true,len:"ساعة و٥٦ دقيقة",lenEn:"1h 56m",q:"SD",genres:["إثارة", "جريمة", "دراما"],trend:46
 },
-{id:"the-southerner-1945",ar:"الجنوبي — جان رينوار",en:"The Southerner",year:1945,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٢ دقيقة",lenEn:"1h 32m",q:"SD",genres:["دراما", "عائلي"],trend:47
+{id:"the-southerner-1945",ar:"الجنوبي — جان رينوار",en:"The Southerner",year:1945,type:"movie",free:true,len:"ساعة و٣٢ دقيقة",lenEn:"1h 32m",q:"SD",genres:["دراما", "عائلي"],trend:47
 },
-{id:"the-bigamist-1953",ar:"الرجل ذو الزوجتين",en:"The Bigamist",year:1953,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"SD",genres:["دراما", "جريمة"],trend:48
+{id:"the-bigamist-1953",ar:"الرجل ذو الزوجتين",en:"The Bigamist",year:1953,type:"movie",free:true,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"SD",genres:["دراما", "جريمة"],trend:48
 },
-{id:"waltzes-from-vienna-1934",ar:"فالس من فيينا — هيتشكوك",en:"Waltzes from Vienna",year:1934,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٧ دقيقة",lenEn:"1h 17m",q:"SD",genres:["كوميديا", "رومانسي"],trend:49
+{id:"waltzes-from-vienna-1934",ar:"فالس من فيينا — هيتشكوك",en:"Waltzes from Vienna",year:1934,type:"movie",free:true,len:"ساعة و١٧ دقيقة",lenEn:"1h 17m",q:"SD",genres:["كوميديا", "رومانسي"],trend:49
 },
-{id:"dishonored-lady-1947",ar:"السيدة المتهمة — هيدي لامار",en:"Dishonored Lady",year:1947,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٤ دقيقة",lenEn:"1h 24m",q:"SD",genres:["إثارة", "جريمة"],trend:50
+{id:"dishonored-lady-1947",ar:"السيدة المتهمة — هيدي لامار",en:"Dishonored Lady",year:1947,type:"movie",free:true,len:"ساعة و٢٤ دقيقة",lenEn:"1h 24m",q:"SD",genres:["إثارة", "جريمة"],trend:50
 },
-{id:"bucket-of-blood-1959",ar:"دلو الدم",en:"A Bucket of Blood",year:1959,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥ دقائق",lenEn:"1h 5m",q:"SD",genres:["رعب", "كوميديا"],trend:51
+{id:"bucket-of-blood-1959",ar:"دلو الدم",en:"A Bucket of Blood",year:1959,type:"movie",free:true,len:"ساعة و٥ دقائق",lenEn:"1h 5m",q:"SD",genres:["رعب", "كوميديا"],trend:51
 },
-{id:"killer-shrews-1959",ar:"الزبابات القاتلة",en:"The Killer Shrews",year:1959,rating:null,type:"movie",free:true,short:false,len:"ساعة و٩ دقائق",lenEn:"1h 9m",q:"SD",genres:["رعب", "خيال علمي"],trend:52
+{id:"killer-shrews-1959",ar:"الزبابات القاتلة",en:"The Killer Shrews",year:1959,type:"movie",free:true,len:"ساعة و٩ دقائق",lenEn:"1h 9m",q:"SD",genres:["رعب", "خيال علمي"],trend:52
 },
-{id:"alexander-nevsky-1938",ar:"ألكسندر نيفسكي",en:"Alexander Nevsky",year:1938,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٨ دقيقة",lenEn:"1h 48m",q:"SD",genres:["أكشن", "دراما", "مغامرات"],trend:53
+{id:"alexander-nevsky-1938",ar:"ألكسندر نيفسكي",en:"Alexander Nevsky",year:1938,type:"movie",free:true,len:"ساعة و٤٨ دقيقة",lenEn:"1h 48m",q:"SD",genres:["أكشن", "دراما", "مغامرات"],trend:53
 }
 );
 DATA.push(
-{id:"the-divorcee-1930",ar:"المطلقة — نورما شيرر",en:"The Divorcee",year:1930,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٢ دقيقة",lenEn:"1h 22m",q:"HD",genres:["دراما","رومانسي"],trend:360
+{id:"the-divorcee-1930",ar:"المطلقة — نورما شيرر",en:"The Divorcee",year:1930,type:"movie",free:true,len:"ساعة و٢٢ دقيقة",lenEn:"1h 22m",q:"HD",genres:["دراما","رومانسي"],trend:360
 },
-{id:"go-west-1925",ar:"اذهب غرباً — باستر كيتون",en:"Go West",year:1925,rating:null,type:"movie",free:true,short:false,len:"ساعة و٨ دقائق",lenEn:"1h 8m",q:"HD",genres:["كوميديا","مغامرات"],trend:361
+{id:"go-west-1925",ar:"اذهب غرباً — باستر كيتون",en:"Go West",year:1925,type:"movie",free:true,len:"ساعة و٨ دقائق",lenEn:"1h 8m",q:"HD",genres:["كوميديا","مغامرات"],trend:361
 },
-{id:"the-kid-brother-1927",ar:"الأخ الصغير — هارولد لويد",en:"The Kid Brother",year:1927,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٢ دقيقة",lenEn:"1h 22m",q:"HD",genres:["كوميديا","رومانسي"],trend:362
+{id:"the-kid-brother-1927",ar:"الأخ الصغير — هارولد لويد",en:"The Kid Brother",year:1927,type:"movie",free:true,len:"ساعة و٢٢ دقيقة",lenEn:"1h 22m",q:"HD",genres:["كوميديا","رومانسي"],trend:362
 },
-{id:"speedy-1928",ar:"سبيدي — هارولد لويد",en:"Speedy",year:1928,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٦ دقيقة",lenEn:"1h 26m",q:"HD",genres:["كوميديا","رومانسي"],trend:363
+{id:"speedy-1928",ar:"سبيدي — هارولد لويد",en:"Speedy",year:1928,type:"movie",free:true,len:"ساعة و٢٦ دقيقة",lenEn:"1h 26m",q:"HD",genres:["كوميديا","رومانسي"],trend:363
 },
-{id:"the-lodger-1927",ar:"النزيل — هيتشكوك",en:"The Lodger: A Story of the London Fog",year:1927,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣١ دقيقة",lenEn:"1h 31m",q:"HD",genres:["إثارة","جريمة"],trend:364
+{id:"the-lodger-1927",ar:"النزيل — هيتشكوك",en:"The Lodger: A Story of the London Fog",year:1927,type:"movie",free:true,len:"ساعة و٣١ دقيقة",lenEn:"1h 31m",q:"HD",genres:["إثارة","جريمة"],trend:364
 },
-{id:"faust-1926",ar:"فاوست — مورناو",en:"Faust",year:1926,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٦ دقيقة",lenEn:"1h 46m",q:"HD",genres:["فانتازيا","دراما","رعب"],trend:365
+{id:"faust-1926",ar:"فاوست — مورناو",en:"Faust",year:1926,type:"movie",free:true,len:"ساعة و٤٦ دقيقة",lenEn:"1h 46m",q:"HD",genres:["فانتازيا","دراما","رعب"],trend:365
 },
-{id:"college-1927",ar:"الجامعة — باستر كيتون",en:"College",year:1927,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥ دقائق",lenEn:"1h 5m",q:"HD",genres:["كوميديا","رومانسي"],trend:366
+{id:"college-1927",ar:"الجامعة — باستر كيتون",en:"College",year:1927,type:"movie",free:true,len:"ساعة و٥ دقائق",lenEn:"1h 5m",q:"HD",genres:["كوميديا","رومانسي"],trend:366
 },
-{id:"the-pilgrim-1923",ar:"الحاج — تشارلي تشابلن",en:"The Pilgrim",year:1923,rating:null,type:"movie",free:true,short:false,len:"٤٧ دقيقة",lenEn:"47m",q:"HD",genres:["كوميديا"],trend:367
+{id:"the-pilgrim-1923",ar:"الحاج — تشارلي تشابلن",en:"The Pilgrim",year:1923,type:"movie",free:true,len:"٤٧ دقيقة",lenEn:"47m",q:"HD",genres:["كوميديا"],trend:367
 },
-{id:"the-big-parade-1925",ar:"العرض الكبير — ملحمة الحرب",en:"The Big Parade",year:1925,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣١ دقيقة",lenEn:"2h 31m",q:"HD",genres:["دراما","رومانسي","أكشن"],trend:368
+{id:"the-big-parade-1925",ar:"العرض الكبير — ملحمة الحرب",en:"The Big Parade",year:1925,type:"movie",free:true,len:"ساعتان و٣١ دقيقة",lenEn:"2h 31m",q:"HD",genres:["دراما","رومانسي","أكشن"],trend:368
 },
-{id:"ben-hur-1925",ar:"بن هور — ملحمة المسيح",en:"Ben-Hur: A Tale of the Christ",year:1925,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢١ دقيقة",lenEn:"2h 21m",q:"HD",genres:["مغامرات","دراما","أكشن"],trend:369
+{id:"ben-hur-1925",ar:"بن هور — ملحمة المسيح",en:"Ben-Hur: A Tale of the Christ",year:1925,type:"movie",free:true,len:"ساعتان و٢١ دقيقة",lenEn:"2h 21m",q:"HD",genres:["مغامرات","دراما","أكشن"],trend:369
 },
-{id:"the-cocoanuts-1929",ar:"جوز الهند — الإخوة ماركس",en:"The Cocoanuts",year:1929,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"HD",genres:["كوميديا"],trend:370
+{id:"the-cocoanuts-1929",ar:"جوز الهند — الإخوة ماركس",en:"The Cocoanuts",year:1929,type:"movie",free:true,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"HD",genres:["كوميديا"],trend:370
 },
-{id:"the-crowd-1928",ar:"الزحام — كينج فيدور",en:"The Crowd",year:1928,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"HD",genres:["دراما","رومانسي"],trend:371
+{id:"the-crowd-1928",ar:"الزحام — كينج فيدور",en:"The Crowd",year:1928,type:"movie",free:true,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"HD",genres:["دراما","رومانسي"],trend:371
 },
-{id:"the-wind-1928",ar:"الريح — ليليان غيش",en:"The Wind",year:1928,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٥ دقيقة",lenEn:"1h 15m",q:"HD",genres:["دراما","رومانسي"],trend:372
+{id:"the-wind-1928",ar:"الريح — ليليان غيش",en:"The Wind",year:1928,type:"movie",free:true,len:"ساعة و١٥ دقيقة",lenEn:"1h 15m",q:"HD",genres:["دراما","رومانسي"],trend:372
 }
 );
 DATA.push(
-{id:"passion-joan-of-arc-1928",ar:"آلام جان دارك — دراير",en:"The Passion of Joan of Arc",year:1928,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٢ دقيقة",lenEn:"1h 22m",q:"HD",genres:["دراما"],trend:373
+{id:"passion-joan-of-arc-1928",ar:"آلام جان دارك — دراير",en:"The Passion of Joan of Arc",year:1928,type:"movie",free:true,len:"ساعة و٢٢ دقيقة",lenEn:"1h 22m",q:"HD",genres:["دراما"],trend:373
 },
-{id:"the-goddess-1934",ar:"الإلهة — روان لينغيو",en:"The Goddess",year:1934,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٣ دقيقة",lenEn:"1h 13m",q:"HD",genres:["دراما"],trend:374
+{id:"the-goddess-1934",ar:"الإلهة — روان لينغيو",en:"The Goddess",year:1934,type:"movie",free:true,len:"ساعة و١٣ دقيقة",lenEn:"1h 13m",q:"HD",genres:["دراما"],trend:374
 },
-{id:"i-was-born-but-1932",ar:"وُلدتُ لكن… — أوزو",en:"I Was Born, But...",year:1932,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣١ دقيقة",lenEn:"1h 31m",q:"HD",genres:["كوميديا","دراما","عائلي"],trend:375
+{id:"i-was-born-but-1932",ar:"وُلدتُ لكن… — أوزو",en:"I Was Born, But...",year:1932,type:"movie",free:true,len:"ساعة و٣١ دقيقة",lenEn:"1h 31m",q:"HD",genres:["كوميديا","دراما","عائلي"],trend:375
 },
-{id:"the-last-laugh-1924",ar:"الضحكة الأخيرة — مورناو",en:"The Last Laugh",year:1924,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٨ دقيقة",lenEn:"1h 28m",q:"HD",genres:["دراما"],trend:376
+{id:"the-last-laugh-1924",ar:"الضحكة الأخيرة — مورناو",en:"The Last Laugh",year:1924,type:"movie",free:true,len:"ساعة و٢٨ دقيقة",lenEn:"1h 28m",q:"HD",genres:["دراما"],trend:376
 },
-{id:"the-devil-bat-1940",ar:"خفاش الشيطان — بيلا لوغوسي",en:"The Devil Bat",year:1940,rating:null,type:"movie",free:true,short:false,len:"ساعة و٨ دقائق",lenEn:"1h 8m",q:"HD",genres:["رعب","إثارة"],trend:377
+{id:"the-devil-bat-1940",ar:"خفاش الشيطان — بيلا لوغوسي",en:"The Devil Bat",year:1940,type:"movie",free:true,len:"ساعة و٨ دقائق",lenEn:"1h 8m",q:"HD",genres:["رعب","إثارة"],trend:377
 },
-{id:"the-vampire-bat-1933",ar:"الخفاش مصاص الدماء",en:"The Vampire Bat",year:1933,rating:null,type:"movie",free:true,short:false,len:"ساعة واحدة",lenEn:"1h",q:"HD",genres:["رعب","إثارة"],trend:378
+{id:"the-vampire-bat-1933",ar:"الخفاش مصاص الدماء",en:"The Vampire Bat",year:1933,type:"movie",free:true,len:"ساعة واحدة",lenEn:"1h",q:"HD",genres:["رعب","إثارة"],trend:378
 },
-{id:"made-for-each-other-1939",ar:"خُلقا لبعضهما — جيمس ستيوارت",en:"Made for Each Other",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٠ دقيقة",lenEn:"1h 30m",q:"HD",genres:["رومانسي","دراما","كوميديا"],trend:379
+{id:"made-for-each-other-1939",ar:"خُلقا لبعضهما — جيمس ستيوارت",en:"Made for Each Other",year:1939,type:"movie",free:true,len:"ساعة و٣٠ دقيقة",lenEn:"1h 30m",q:"HD",genres:["رومانسي","دراما","كوميديا"],trend:379
 },
-{id:"eternally-yours-1939",ar:"لك إلى الأبد",en:"Eternally Yours",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣١ دقيقة",lenEn:"1h 31m",q:"HD",genres:["كوميديا","رومانسي"],trend:380
+{id:"eternally-yours-1939",ar:"لك إلى الأبد",en:"Eternally Yours",year:1939,type:"movie",free:true,len:"ساعة و٣١ دقيقة",lenEn:"1h 31m",q:"HD",genres:["كوميديا","رومانسي"],trend:380
 },
-{id:"black-dragons-1942",ar:"التنانين السوداء — لوغوسي",en:"Black Dragons",year:1942,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"HD",genres:["إثارة","جريمة"],trend:381
+{id:"black-dragons-1942",ar:"التنانين السوداء — لوغوسي",en:"Black Dragons",year:1942,type:"movie",free:true,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"HD",genres:["إثارة","جريمة"],trend:381
 },
-{id:"the-death-kiss-1932",ar:"قبلة الموت",en:"The Death Kiss",year:1932,rating:null,type:"movie",free:true,short:false,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"HD",genres:["جريمة","إثارة"],trend:382
+{id:"the-death-kiss-1932",ar:"قبلة الموت",en:"The Death Kiss",year:1932,type:"movie",free:true,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"HD",genres:["جريمة","إثارة"],trend:382
 }
 );
 DATA.push(
-{id:"metropolis-1927",ar:"متروبوليس — مدينة المستقبل",en:"Metropolis",year:1927,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣٠ دقيقة",lenEn:"2h 30m",q:"HD",genres:["خيال علمي", "دراما"],trend:383
+{id:"metropolis-1927",ar:"متروبوليس — مدينة المستقبل",en:"Metropolis",year:1927,type:"movie",free:true,len:"ساعتان و٣٠ دقيقة",lenEn:"2h 30m",q:"HD",genres:["خيال علمي", "دراما"],trend:383
 },
-{id:"wings-1927",ar:"أجنحة — أول أوسكار في التاريخ",en:"Wings",year:1927,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢٤ دقيقة",lenEn:"2h 24m",q:"HD",genres:["أكشن", "دراما", "رومانسي"],trend:384
+{id:"wings-1927",ar:"أجنحة — أول أوسكار في التاريخ",en:"Wings",year:1927,type:"movie",free:true,len:"ساعتان و٢٤ دقيقة",lenEn:"2h 24m",q:"HD",genres:["أكشن", "دراما", "رومانسي"],trend:384
 },
-{id:"the-39-steps-1935",ar:"الدرجات الـ٣٩ — هيتشكوك",en:"The 39 Steps",year:1935,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٣ دقيقة",lenEn:"1h 23m",q:"HD",genres:["إثارة", "مغامرات"],trend:385
+{id:"the-39-steps-1935",ar:"الدرجات الـ٣٩ — هيتشكوك",en:"The 39 Steps",year:1935,type:"movie",free:true,len:"ساعة و٢٣ دقيقة",lenEn:"1h 23m",q:"HD",genres:["إثارة", "مغامرات"],trend:385
 },
-{id:"topper-1937",ar:"توبر — الأشباح المرحة",en:"Topper",year:1937,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٧ دقيقة",lenEn:"1h 37m",q:"HD",genres:["كوميديا", "فانتازيا", "رومانسي"],trend:386
+{id:"topper-1937",ar:"توبر — الأشباح المرحة",en:"Topper",year:1937,type:"movie",free:true,len:"ساعة و٣٧ دقيقة",lenEn:"1h 37m",q:"HD",genres:["كوميديا", "فانتازيا", "رومانسي"],trend:386
 },
-{id:"street-angel-1928",ar:"ملاك الشارع (١٩٢٨)",en:"Street Angel",year:1928,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"HD",genres:["دراما", "رومانسي"],trend:387
+{id:"street-angel-1928",ar:"ملاك الشارع (١٩٢٨)",en:"Street Angel",year:1928,type:"movie",free:true,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"HD",genres:["دراما", "رومانسي"],trend:387
 },
-{id:"the-last-command-1928",ar:"الأمر الأخير",en:"The Last Command",year:1928,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"HD",genres:["دراما"],trend:388
+{id:"the-last-command-1928",ar:"الأمر الأخير",en:"The Last Command",year:1928,type:"movie",free:true,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"HD",genres:["دراما"],trend:388
 },
-{id:"woman-in-the-moon-1929",ar:"امرأة على القمر",en:"Woman in the Moon",year:1929,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٤٦ دقيقة",lenEn:"2h 46m",q:"HD",genres:["خيال علمي", "مغامرات"],trend:389
+{id:"woman-in-the-moon-1929",ar:"امرأة على القمر",en:"Woman in the Moon",year:1929,type:"movie",free:true,len:"ساعتان و٤٦ دقيقة",lenEn:"2h 46m",q:"HD",genres:["خيال علمي", "مغامرات"],trend:389
 },
-{id:"murder-1930",ar:"جريمة قتل! — هيتشكوك",en:"Murder!",year:1930,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٢ دقيقة",lenEn:"1h 42m",q:"HD",genres:["جريمة", "إثارة"],trend:390
+{id:"murder-1930",ar:"جريمة قتل! — هيتشكوك",en:"Murder!",year:1930,type:"movie",free:true,len:"ساعة و٤٢ دقيقة",lenEn:"1h 42m",q:"HD",genres:["جريمة", "إثارة"],trend:390
 },
-{id:"the-front-page-1931",ar:"الصفحة الأولى",en:"The Front Page",year:1931,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٠ دقيقة",lenEn:"1h 40m",q:"SD",genres:["كوميديا", "جريمة"],trend:391
+{id:"the-front-page-1931",ar:"الصفحة الأولى",en:"The Front Page",year:1931,type:"movie",free:true,len:"ساعة و٤٠ دقيقة",lenEn:"1h 40m",q:"SD",genres:["كوميديا", "جريمة"],trend:391
 },
-{id:"farewell-to-arms-1932",ar:"وداعاً للسلاح",en:"A Farewell to Arms",year:1932,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"SD",genres:["دراما", "رومانسي"],trend:392
+{id:"farewell-to-arms-1932",ar:"وداعاً للسلاح",en:"A Farewell to Arms",year:1932,type:"movie",free:true,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"SD",genres:["دراما", "رومانسي"],trend:392
 },
-{id:"show-people-1928",ar:"أهل السينما — كوميديا هوليوود",en:"Show People",year:1928,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"HD",genres:["كوميديا", "رومانسي"],trend:393
+{id:"show-people-1928",ar:"أهل السينما — كوميديا هوليوود",en:"Show People",year:1928,type:"movie",free:true,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"HD",genres:["كوميديا", "رومانسي"],trend:393
 },
-{id:"street-angel-1937",ar:"ملاك الشارع — الفيلم الصيني الغنائي",en:"Street Angel (Malu Tianshi)",year:1937,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٠ دقيقة",lenEn:"1h 30m",q:"SD",genres:["دراما", "رومانسي"],trend:394
+{id:"street-angel-1937",ar:"ملاك الشارع — الفيلم الصيني الغنائي",en:"Street Angel (Malu Tianshi)",year:1937,type:"movie",free:true,len:"ساعة و٣٠ دقيقة",lenEn:"1h 30m",q:"SD",genres:["دراما", "رومانسي"],trend:394
 },
-{id:"robot-monster-1953",ar:"وحش الروبوت",en:"Robot Monster",year:1953,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣ دقائق",lenEn:"1h 3m",q:"HD",genres:["خيال علمي", "رعب"],trend:395
+{id:"robot-monster-1953",ar:"وحش الروبوت",en:"Robot Monster",year:1953,type:"movie",free:true,len:"ساعة و٣ دقائق",lenEn:"1h 3m",q:"HD",genres:["خيال علمي", "رعب"],trend:395
 },
-{id:"plan-9-1959",ar:"الخطة ٩ من الفضاء الخارجي",en:"Plan 9 from Outer Space",year:1959,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"HD",genres:["خيال علمي", "رعب"],trend:396
+{id:"plan-9-1959",ar:"الخطة ٩ من الفضاء الخارجي",en:"Plan 9 from Outer Space",year:1959,type:"movie",free:true,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"HD",genres:["خيال علمي", "رعب"],trend:396
 }
 );
 DATA.push(
-{id:"rich-and-strange-1931",ar:"غني وغريب — هيتشكوك",en:"Rich and Strange",year:1931,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٣ دقيقة",lenEn:"1h 23m",q:"SD",genres:["دراما", "رومانسي", "كوميديا"],trend:397
+{id:"rich-and-strange-1931",ar:"غني وغريب — هيتشكوك",en:"Rich and Strange",year:1931,type:"movie",free:true,len:"ساعة و٢٣ دقيقة",lenEn:"1h 23m",q:"SD",genres:["دراما", "رومانسي", "كوميديا"],trend:397
 },
-{id:"the-skin-game-1931",ar:"لعبة الجلد — هيتشكوك",en:"The Skin Game",year:1931,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"SD",genres:["دراما", "إثارة"],trend:398
+{id:"the-skin-game-1931",ar:"لعبة الجلد — هيتشكوك",en:"The Skin Game",year:1931,type:"movie",free:true,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"SD",genres:["دراما", "إثارة"],trend:398
 },
-{id:"man-who-knew-too-much-1934",ar:"الرجل الذي عرف أكثر من اللازم — هيتشكوك",en:"The Man Who Knew Too Much",year:1934,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٦ دقيقة",lenEn:"1h 16m",q:"HD",genres:["إثارة", "جريمة"],trend:399
+{id:"man-who-knew-too-much-1934",ar:"الرجل الذي عرف أكثر من اللازم — هيتشكوك",en:"The Man Who Knew Too Much",year:1934,type:"movie",free:true,len:"ساعة و١٦ دقيقة",lenEn:"1h 16m",q:"HD",genres:["إثارة", "جريمة"],trend:399
 },
-{id:"amazing-adventure-1936",ar:"المغامرة المذهلة — كاري غرانت",en:"The Amazing Adventure",year:1936,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢ دقيقة",lenEn:"1h 2m",q:"SD",genres:["دراما", "رومانسي", "كوميديا"],trend:400
+{id:"amazing-adventure-1936",ar:"المغامرة المذهلة — كاري غرانت",en:"The Amazing Adventure",year:1936,type:"movie",free:true,len:"ساعة و٢ دقيقة",lenEn:"1h 2m",q:"SD",genres:["دراما", "رومانسي", "كوميديا"],trend:400
 },
-{id:"thirteenth-guest-1932",ar:"الضيف الثالث عشر",en:"The Thirteenth Guest",year:1932,rating:null,type:"movie",free:true,short:false,len:"ساعة و٩ دقيقة",lenEn:"1h 9m",q:"SD",genres:["جريمة", "إثارة"],trend:401
+{id:"thirteenth-guest-1932",ar:"الضيف الثالث عشر",en:"The Thirteenth Guest",year:1932,type:"movie",free:true,len:"ساعة و٩ دقيقة",lenEn:"1h 9m",q:"SD",genres:["جريمة", "إثارة"],trend:401
 },
-{id:"monster-walks-1932",ar:"الوحش يمشي",en:"The Monster Walks",year:1932,rating:null,type:"movie",free:true,short:false,len:"٥٩ دقيقة",lenEn:"59m",q:"SD",genres:["رعب", "جريمة"],trend:402
+{id:"monster-walks-1932",ar:"الوحش يمشي",en:"The Monster Walks",year:1932,type:"movie",free:true,len:"٥٩ دقيقة",lenEn:"59m",q:"SD",genres:["رعب", "جريمة"],trend:402
 },
-{id:"the-lucky-texan-1934",ar:"التكساسي المحظوظ — جون واين",en:"The Lucky Texan",year:1934,rating:null,type:"movie",free:true,short:false,len:"٥٤ دقيقة",lenEn:"54m",q:"SD",genres:["أكشن", "مغامرات"],trend:403
+{id:"the-lucky-texan-1934",ar:"التكساسي المحظوظ — جون واين",en:"The Lucky Texan",year:1934,type:"movie",free:true,len:"٥٤ دقيقة",lenEn:"54m",q:"SD",genres:["أكشن", "مغامرات"],trend:403
 },
-{id:"randy-rides-alone-1934",ar:"راندي يركب وحده — جون واين",en:"Randy Rides Alone",year:1934,rating:null,type:"movie",free:true,short:false,len:"٥٢ دقيقة",lenEn:"52m",q:"SD",genres:["أكشن", "مغامرات"],trend:404
+{id:"randy-rides-alone-1934",ar:"راندي يركب وحده — جون واين",en:"Randy Rides Alone",year:1934,type:"movie",free:true,len:"٥٢ دقيقة",lenEn:"52m",q:"SD",genres:["أكشن", "مغامرات"],trend:404
 },
-{id:"murder-by-television-1935",ar:"القتل عبر التلفزيون",en:"Murder by Television",year:1935,rating:null,type:"movie",free:true,short:false,len:"٥٤ دقيقة",lenEn:"54m",q:"SD",genres:["جريمة", "خيال علمي"],trend:405
+{id:"murder-by-television-1935",ar:"القتل عبر التلفزيون",en:"Murder by Television",year:1935,type:"movie",free:true,len:"٥٤ دقيقة",lenEn:"54m",q:"SD",genres:["جريمة", "خيال علمي"],trend:405
 },
-{id:"mr-wong-detective-1938",ar:"المحقق مستر وونغ — بوريس كارلوف",en:"Mr. Wong, Detective",year:1938,rating:null,type:"movie",free:true,short:false,len:"ساعة و٨ دقيقة",lenEn:"1h 8m",q:"SD",genres:["جريمة", "إثارة"],trend:406
+{id:"mr-wong-detective-1938",ar:"المحقق مستر وونغ — بوريس كارلوف",en:"Mr. Wong, Detective",year:1938,type:"movie",free:true,len:"ساعة و٨ دقيقة",lenEn:"1h 8m",q:"SD",genres:["جريمة", "إثارة"],trend:406
 },
-{id:"face-at-the-window-1939",ar:"الوجه عند النافذة",en:"The Face at the Window",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥ دقيقة",lenEn:"1h 5m",q:"SD",genres:["رعب", "جريمة"],trend:407
+{id:"face-at-the-window-1939",ar:"الوجه عند النافذة",en:"The Face at the Window",year:1939,type:"movie",free:true,len:"ساعة و٥ دقيقة",lenEn:"1h 5m",q:"SD",genres:["رعب", "جريمة"],trend:407
 },
-{id:"phantom-of-chinatown-1940",ar:"شبح الحي الصيني",en:"Phantom of Chinatown",year:1940,rating:null,type:"movie",free:true,short:false,len:"ساعة و١ دقيقة",lenEn:"1h 1m",q:"SD",genres:["جريمة", "مغامرات"],trend:408
+{id:"phantom-of-chinatown-1940",ar:"شبح الحي الصيني",en:"Phantom of Chinatown",year:1940,type:"movie",free:true,len:"ساعة و١ دقيقة",lenEn:"1h 1m",q:"SD",genres:["جريمة", "مغامرات"],trend:408
 },
-{id:"king-of-the-zombies-1941",ar:"ملك الزومبي",en:"King of the Zombies",year:1941,rating:null,type:"movie",free:true,short:false,len:"ساعة و٧ دقيقة",lenEn:"1h 7m",q:"SD",genres:["رعب", "كوميديا"],trend:409
+{id:"king-of-the-zombies-1941",ar:"ملك الزومبي",en:"King of the Zombies",year:1941,type:"movie",free:true,len:"ساعة و٧ دقيقة",lenEn:"1h 7m",q:"SD",genres:["رعب", "كوميديا"],trend:409
 },
-{id:"the-mad-monster-1942",ar:"الوحش المجنون",en:"The Mad Monster",year:1942,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٧ دقيقة",lenEn:"1h 17m",q:"SD",genres:["رعب", "خيال علمي"],trend:410
+{id:"the-mad-monster-1942",ar:"الوحش المجنون",en:"The Mad Monster",year:1942,type:"movie",free:true,len:"ساعة و١٧ دقيقة",lenEn:"1h 17m",q:"SD",genres:["رعب", "خيال علمي"],trend:410
 },
-{id:"the-black-raven-1943",ar:"الغراب الأسود",en:"The Black Raven",year:1943,rating:null,type:"movie",free:true,short:false,len:"ساعة و١ دقيقة",lenEn:"1h 1m",q:"SD",genres:["جريمة", "إثارة"],trend:411
+{id:"the-black-raven-1943",ar:"الغراب الأسود",en:"The Black Raven",year:1943,type:"movie",free:true,len:"ساعة و١ دقيقة",lenEn:"1h 1m",q:"SD",genres:["جريمة", "إثارة"],trend:411
 },
-{id:"dead-men-walk-1943",ar:"الموتى يمشون",en:"Dead Men Walk",year:1943,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣ دقيقة",lenEn:"1h 3m",q:"SD",genres:["رعب"],trend:412
+{id:"dead-men-walk-1943",ar:"الموتى يمشون",en:"Dead Men Walk",year:1943,type:"movie",free:true,len:"ساعة و٣ دقيقة",lenEn:"1h 3m",q:"SD",genres:["رعب"],trend:412
 },
-{id:"woman-in-green-1945",ar:"المرأة ذات الأخضر — شرلوك هولمز",en:"Sherlock Holmes and the Woman in Green",year:1945,rating:null,type:"movie",free:true,short:false,len:"ساعة و٧ دقيقة",lenEn:"1h 7m",q:"SD",genres:["جريمة", "إثارة"],trend:413
+{id:"woman-in-green-1945",ar:"المرأة ذات الأخضر — شرلوك هولمز",en:"Sherlock Holmes and the Woman in Green",year:1945,type:"movie",free:true,len:"ساعة و٧ دقيقة",lenEn:"1h 7m",q:"SD",genres:["جريمة", "إثارة"],trend:413
 },
-{id:"terror-by-night-1946",ar:"رعب في الليل — شرلوك هولمز",en:"Terror by Night",year:1946,rating:null,type:"movie",free:true,short:false,len:"٥٨ دقيقة",lenEn:"58m",q:"SD",genres:["جريمة", "إثارة"],trend:414
+{id:"terror-by-night-1946",ar:"رعب في الليل — شرلوك هولمز",en:"Terror by Night",year:1946,type:"movie",free:true,len:"٥٨ دقيقة",lenEn:"58m",q:"SD",genres:["جريمة", "إثارة"],trend:414
 },
-{id:"scared-to-death-1947",ar:"خائف حتى الموت — بالألوان",en:"Scared to Death",year:1947,rating:null,type:"movie",free:true,short:false,len:"ساعة و٧ دقيقة",lenEn:"1h 7m",q:"HD",genres:["رعب", "جريمة"],trend:415
+{id:"scared-to-death-1947",ar:"خائف حتى الموت — بالألوان",en:"Scared to Death",year:1947,type:"movie",free:true,len:"ساعة و٧ دقيقة",lenEn:"1h 7m",q:"HD",genres:["رعب", "جريمة"],trend:415
 },
-{id:"phantom-from-space-1953",ar:"شبح من الفضاء",en:"Phantom from Space",year:1953,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٢ دقيقة",lenEn:"1h 12m",q:"SD",genres:["خيال علمي", "إثارة"],trend:416
+{id:"phantom-from-space-1953",ar:"شبح من الفضاء",en:"Phantom from Space",year:1953,type:"movie",free:true,len:"ساعة و١٢ دقيقة",lenEn:"1h 12m",q:"SD",genres:["خيال علمي", "إثارة"],trend:416
 },
-{id:"killers-from-space-1954",ar:"قتلة من الفضاء",en:"Killers from Space",year:1954,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"SD",genres:["خيال علمي", "إثارة"],trend:417
+{id:"killers-from-space-1954",ar:"قتلة من الفضاء",en:"Killers from Space",year:1954,type:"movie",free:true,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"SD",genres:["خيال علمي", "إثارة"],trend:417
 },
-{id:"the-screaming-skull-1958",ar:"الجمجمة الصارخة",en:"The Screaming Skull",year:1958,rating:null,type:"movie",free:true,short:false,len:"ساعة و٧ دقيقة",lenEn:"1h 7m",q:"SD",genres:["رعب"],trend:418
+{id:"the-screaming-skull-1958",ar:"الجمجمة الصارخة",en:"The Screaming Skull",year:1958,type:"movie",free:true,len:"ساعة و٧ دقيقة",lenEn:"1h 7m",q:"SD",genres:["رعب"],trend:418
 },
-{id:"giant-gila-monster-1959",ar:"وحش جيلا العملاق",en:"The Giant Gila Monster",year:1959,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"HD",genres:["خيال علمي", "رعب"],trend:419
+{id:"giant-gila-monster-1959",ar:"وحش جيلا العملاق",en:"The Giant Gila Monster",year:1959,type:"movie",free:true,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"HD",genres:["خيال علمي", "رعب"],trend:419
 }
 );
 DATA.push(
-{id:"life-with-father-1947",ar:"الحياة مع الأب",en:"Life with Father",year:1947,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٨ دقيقة",lenEn:"1h 58m",q:"HD",genres:["كوميديا", "عائلي"],trend:420
+{id:"life-with-father-1947",ar:"الحياة مع الأب",en:"Life with Father",year:1947,type:"movie",free:true,len:"ساعة و٥٨ دقيقة",lenEn:"1h 58m",q:"HD",genres:["كوميديا", "عائلي"],trend:420
 },
-{id:"at-war-with-the-army-1950",ar:"في حرب مع الجيش",en:"At War with the Army",year:1950,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٢ دقيقة",lenEn:"1h 32m",q:"SD",genres:["كوميديا", "عائلي"],trend:421
+{id:"at-war-with-the-army-1950",ar:"في حرب مع الجيش",en:"At War with the Army",year:1950,type:"movie",free:true,len:"ساعة و٣٢ دقيقة",lenEn:"1h 32m",q:"SD",genres:["كوميديا", "عائلي"],trend:421
 },
-{id:"the-last-time-i-saw-paris-1954",ar:"آخر مرة رأيت باريس",en:"The Last Time I Saw Paris",year:1954,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٦ دقيقة",lenEn:"1h 56m",q:"SD",genres:["رومانسي", "دراما"],trend:422
+{id:"the-last-time-i-saw-paris-1954",ar:"آخر مرة رأيت باريس",en:"The Last Time I Saw Paris",year:1954,type:"movie",free:true,len:"ساعة و٥٦ دقيقة",lenEn:"1h 56m",q:"SD",genres:["رومانسي", "دراما"],trend:422
 },
-{id:"one-eyed-jacks-1961",ar:"الولد الأعور — مارلون براندو",en:"One-Eyed Jacks",year:1961,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢١ دقيقة",lenEn:"2h 21m",q:"HD",genres:["مغامرات", "دراما", "أكشن"],trend:423
+{id:"one-eyed-jacks-1961",ar:"الولد الأعور — مارلون براندو",en:"One-Eyed Jacks",year:1961,type:"movie",free:true,len:"ساعتان و٢١ دقيقة",lenEn:"2h 21m",q:"HD",genres:["مغامرات", "دراما", "أكشن"],trend:423
 },
-{id:"cause-for-alarm-1951",ar:"سبب للإنذار",en:"Cause for Alarm!",year:1951,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"SD",genres:["إثارة", "دراما"],trend:424
+{id:"cause-for-alarm-1951",ar:"سبب للإنذار",en:"Cause for Alarm!",year:1951,type:"movie",free:true,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"SD",genres:["إثارة", "دراما"],trend:424
 },
-{id:"dick-tracy-meets-gruesome-1947",ar:"ديك تريسي يواجه غروسوم",en:"Dick Tracy Meets Gruesome",year:1947,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥ دقيقة",lenEn:"1h 5m",q:"SD",genres:["جريمة", "أكشن"],trend:425
+{id:"dick-tracy-meets-gruesome-1947",ar:"ديك تريسي يواجه غروسوم",en:"Dick Tracy Meets Gruesome",year:1947,type:"movie",free:true,len:"ساعة و٥ دقيقة",lenEn:"1h 5m",q:"SD",genres:["جريمة", "أكشن"],trend:425
 },
-{id:"the-man-who-cheated-himself-1950",ar:"الرجل الذي خدع نفسه",en:"The Man Who Cheated Himself",year:1950,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٠ دقيقة",lenEn:"1h 20m",q:"SD",genres:["جريمة", "دراما", "إثارة"],trend:426
+{id:"the-man-who-cheated-himself-1950",ar:"الرجل الذي خدع نفسه",en:"The Man Who Cheated Himself",year:1950,type:"movie",free:true,len:"ساعة و٢٠ دقيقة",lenEn:"1h 20m",q:"SD",genres:["جريمة", "دراما", "إثارة"],trend:426
 },
-{id:"of-human-bondage-1934",ar:"من عبودية الإنسان — بيت ديفيس",en:"Of Human Bondage",year:1934,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٣ دقيقة",lenEn:"1h 23m",q:"SD",genres:["دراما", "رومانسي"],trend:427
+{id:"of-human-bondage-1934",ar:"من عبودية الإنسان — بيت ديفيس",en:"Of Human Bondage",year:1934,type:"movie",free:true,len:"ساعة و٢٣ دقيقة",lenEn:"1h 23m",q:"SD",genres:["دراما", "رومانسي"],trend:427
 },
-{id:"doomed-to-die-1940",ar:"محكوم عليه بالموت — مستر وونغ",en:"Doomed to Die",year:1940,rating:null,type:"movie",free:true,short:false,len:"ساعة و٧ دقيقة",lenEn:"1h 7m",q:"SD",genres:["جريمة", "إثارة"],trend:428
+{id:"doomed-to-die-1940",ar:"محكوم عليه بالموت — مستر وونغ",en:"Doomed to Die",year:1940,type:"movie",free:true,len:"ساعة و٧ دقيقة",lenEn:"1h 7m",q:"SD",genres:["جريمة", "إثارة"],trend:428
 },
-{id:"the-corpse-vanishes-1942",ar:"الجثة تختفي",en:"The Corpse Vanishes",year:1942,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣ دقيقة",lenEn:"1h 3m",q:"SD",genres:["رعب", "جريمة"],trend:429
+{id:"the-corpse-vanishes-1942",ar:"الجثة تختفي",en:"The Corpse Vanishes",year:1942,type:"movie",free:true,len:"ساعة و٣ دقيقة",lenEn:"1h 3m",q:"SD",genres:["رعب", "جريمة"],trend:429
 },
-{id:"invisible-ghost-1941",ar:"الشبح الخفي",en:"Invisible Ghost",year:1941,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥ دقيقة",lenEn:"1h 5m",q:"SD",genres:["رعب", "إثارة"],trend:430
+{id:"invisible-ghost-1941",ar:"الشبح الخفي",en:"Invisible Ghost",year:1941,type:"movie",free:true,len:"ساعة و٥ دقيقة",lenEn:"1h 5m",q:"SD",genres:["رعب", "إثارة"],trend:430
 },
-{id:"bowery-at-midnight-1942",ar:"باوري في منتصف الليل",en:"Bowery at Midnight",year:1942,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢ دقيقة",lenEn:"1h 2m",q:"SD",genres:["رعب", "جريمة"],trend:431
+{id:"bowery-at-midnight-1942",ar:"باوري في منتصف الليل",en:"Bowery at Midnight",year:1942,type:"movie",free:true,len:"ساعة و٢ دقيقة",lenEn:"1h 2m",q:"SD",genres:["رعب", "جريمة"],trend:431
 },
-{id:"unknown-world-1951",ar:"العالم المجهول",en:"Unknown World",year:1951,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"SD",genres:["خيال علمي", "مغامرات"],trend:432
+{id:"unknown-world-1951",ar:"العالم المجهول",en:"Unknown World",year:1951,type:"movie",free:true,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"SD",genres:["خيال علمي", "مغامرات"],trend:432
 }
 );
 DATA.push(
-{id:"great-st-louis-bank-robbery-1959",ar:"سرقة بنك سانت لويس الكبرى",en:"The Great St. Louis Bank Robbery",year:1959,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"SD",genres:["جريمة", "دراما", "إثارة"],trend:433
+{id:"great-st-louis-bank-robbery-1959",ar:"سرقة بنك سانت لويس الكبرى",en:"The Great St. Louis Bank Robbery",year:1959,type:"movie",free:true,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"SD",genres:["جريمة", "دراما", "إثارة"],trend:433
 },
-{id:"spies-1928",ar:"الجواسيس — فريتز لانغ",en:"Spies",year:1928,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣٠ دقيقة",lenEn:"2h 30m",q:"SD",genres:["إثارة", "جريمة", "مغامرات"],trend:435
+{id:"spies-1928",ar:"الجواسيس — فريتز لانغ",en:"Spies",year:1928,type:"movie",free:true,len:"ساعتان و٣٠ دقيقة",lenEn:"2h 30m",q:"SD",genres:["إثارة", "جريمة", "مغامرات"],trend:435
 },
-{id:"aelita-1924",ar:"أيليتا: ملكة المريخ",en:"Aelita: Queen of Mars",year:1924,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢١ دقيقة",lenEn:"1h 21m",q:"SD",genres:["خيال علمي", "مغامرات", "دراما"],trend:436
+{id:"aelita-1924",ar:"أيليتا: ملكة المريخ",en:"Aelita: Queen of Mars",year:1924,type:"movie",free:true,len:"ساعة و٢١ دقيقة",lenEn:"1h 21m",q:"SD",genres:["خيال علمي", "مغامرات", "دراما"],trend:436
 },
-{id:"the-golem-1920",ar:"الغولم",en:"The Golem",year:1920,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٦ دقيقة",lenEn:"1h 16m",q:"SD",genres:["رعب", "فانتازيا", "دراما"],trend:437
+{id:"the-golem-1920",ar:"الغولم",en:"The Golem",year:1920,type:"movie",free:true,len:"ساعة و١٦ دقيقة",lenEn:"1h 16m",q:"SD",genres:["رعب", "فانتازيا", "دراما"],trend:437
 },
-{id:"tormented-1960",ar:"المعذَّب",en:"Tormented",year:1960,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٦ دقيقة",lenEn:"1h 16m",q:"SD",genres:["رعب", "إثارة", "دراما"],trend:438
+{id:"tormented-1960",ar:"المعذَّب",en:"Tormented",year:1960,type:"movie",free:true,len:"ساعة و١٦ دقيقة",lenEn:"1h 16m",q:"SD",genres:["رعب", "إثارة", "دراما"],trend:438
 },
-{id:"attack-of-the-giant-leeches-1959",ar:"هجوم العلق العملاق",en:"Attack of the Giant Leeches",year:1959,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["رعب", "خيال علمي"],trend:439
+{id:"attack-of-the-giant-leeches-1959",ar:"هجوم العلق العملاق",en:"Attack of the Giant Leeches",year:1959,type:"movie",free:true,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["رعب", "خيال علمي"],trend:439
 },
-{id:"amazing-transparent-man-1960",ar:"الرجل الشفاف المذهل",en:"The Amazing Transparent Man",year:1960,rating:null,type:"movie",free:true,short:false,len:"٥٧ دقيقة",lenEn:"57m",q:"SD",genres:["خيال علمي", "جريمة", "إثارة"],trend:440
+{id:"amazing-transparent-man-1960",ar:"الرجل الشفاف المذهل",en:"The Amazing Transparent Man",year:1960,type:"movie",free:true,len:"٥٧ دقيقة",lenEn:"57m",q:"SD",genres:["خيال علمي", "جريمة", "إثارة"],trend:440
 },
-{id:"brain-from-planet-arous-1957",ar:"العقل من كوكب آروس",en:"The Brain from Planet Arous",year:1957,rating:null,type:"movie",free:true,short:false,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["خيال علمي", "رعب"],trend:441
+{id:"brain-from-planet-arous-1957",ar:"العقل من كوكب آروس",en:"The Brain from Planet Arous",year:1957,type:"movie",free:true,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["خيال علمي", "رعب"],trend:441
 },
-{id:"mystery-of-mr-wong-1939",ar:"لغز مستر وونغ",en:"The Mystery of Mr. Wong",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٠ دقائق",lenEn:"1h 10m",q:"SD",genres:["جريمة", "إثارة"],trend:442
+{id:"mystery-of-mr-wong-1939",ar:"لغز مستر وونغ",en:"The Mystery of Mr. Wong",year:1939,type:"movie",free:true,len:"ساعة و١٠ دقائق",lenEn:"1h 10m",q:"SD",genres:["جريمة", "إثارة"],trend:442
 },
-{id:"dick-tracy-vs-cueball-1946",ar:"ديك تريسي ضد كيوبول",en:"Dick Tracy vs. Cueball",year:1946,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["جريمة", "أكشن"],trend:443
+{id:"dick-tracy-vs-cueball-1946",ar:"ديك تريسي ضد كيوبول",en:"Dick Tracy vs. Cueball",year:1946,type:"movie",free:true,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["جريمة", "أكشن"],trend:443
 },
-{id:"spooks-run-wild-1941",ar:"الأشباح تنطلق",en:"Spooks Run Wild",year:1941,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤ دقائق",lenEn:"1h 4m",q:"SD",genres:["كوميديا", "رعب", "عائلي"],trend:444
+{id:"spooks-run-wild-1941",ar:"الأشباح تنطلق",en:"Spooks Run Wild",year:1941,type:"movie",free:true,len:"ساعة و٤ دقائق",lenEn:"1h 4m",q:"SD",genres:["كوميديا", "رعب", "عائلي"],trend:444
 },
-{id:"kid-dynamite-1943",ar:"الطفل الديناميت",en:"Kid Dynamite",year:1943,rating:null,type:"movie",free:true,short:false,len:"ساعة و٦ دقائق",lenEn:"1h 6m",q:"SD",genres:["كوميديا", "دراما", "عائلي"],trend:445
+{id:"kid-dynamite-1943",ar:"الطفل الديناميت",en:"Kid Dynamite",year:1943,type:"movie",free:true,len:"ساعة و٦ دقائق",lenEn:"1h 6m",q:"SD",genres:["كوميديا", "دراما", "عائلي"],trend:445
 }
 );
 DATA.push(
-{id:"city-of-the-dead-1960",ar:"مدينة الموتى — فندق الرعب",en:"The City of the Dead (Horror Hotel)",year:1960,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٦ دقيقة",lenEn:"1h 16m",q:"SD",genres:["رعب", "إثارة"],trend:446
+{id:"city-of-the-dead-1960",ar:"مدينة الموتى — فندق الرعب",en:"The City of the Dead (Horror Hotel)",year:1960,type:"movie",free:true,len:"ساعة و١٦ دقيقة",lenEn:"1h 16m",q:"SD",genres:["رعب", "إثارة"],trend:446
 },
-{id:"angel-on-my-shoulder-1946",ar:"ملاك على كتفي",en:"Angel on My Shoulder",year:1946,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"SD",genres:["كوميديا", "فانتازيا", "دراما"],trend:447
+{id:"angel-on-my-shoulder-1946",ar:"ملاك على كتفي",en:"Angel on My Shoulder",year:1946,type:"movie",free:true,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"SD",genres:["كوميديا", "فانتازيا", "دراما"],trend:447
 },
-{id:"behave-yourself-1951",ar:"تصرّف كويس!",en:"Behave Yourself!",year:1951,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٠ دقيقة",lenEn:"1h 20m",q:"SD",genres:["كوميديا", "جريمة"],trend:448
+{id:"behave-yourself-1951",ar:"تصرّف كويس!",en:"Behave Yourself!",year:1951,type:"movie",free:true,len:"ساعة و٢٠ دقيقة",lenEn:"1h 20m",q:"SD",genres:["كوميديا", "جريمة"],trend:448
 },
-{id:"phantom-ship-1936",ar:"السفينة الشبح",en:"The Phantom Ship",year:1936,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقة",lenEn:"1h 1m",q:"SD",genres:["إثارة", "دراما", "جريمة"],trend:449
+{id:"phantom-ship-1936",ar:"السفينة الشبح",en:"The Phantom Ship",year:1936,type:"movie",free:true,len:"ساعة ودقيقة",lenEn:"1h 1m",q:"SD",genres:["إثارة", "دراما", "جريمة"],trend:449
 },
-{id:"in-which-we-serve-1942",ar:"في خدمة الوطن",en:"In Which We Serve",year:1942,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٩ دقيقة",lenEn:"1h 49m",q:"SD",genres:["دراما", "أكشن"],trend:450
+{id:"in-which-we-serve-1942",ar:"في خدمة الوطن",en:"In Which We Serve",year:1942,type:"movie",free:true,len:"ساعة و٤٩ دقيقة",lenEn:"1h 49m",q:"SD",genres:["دراما", "أكشن"],trend:450
 },
-{id:"transatlantic-tunnel-1935",ar:"نفق عبر الأطلسي",en:"Transatlantic Tunnel",year:1935,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"SD",genres:["خيال علمي", "دراما", "مغامرات"],trend:451
+{id:"transatlantic-tunnel-1935",ar:"نفق عبر الأطلسي",en:"Transatlantic Tunnel",year:1935,type:"movie",free:true,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"SD",genres:["خيال علمي", "دراما", "مغامرات"],trend:451
 },
-{id:"nancy-drew-reporter-1939",ar:"نانسي درو الصحفية",en:"Nancy Drew... Reporter",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و٨ دقائق",lenEn:"1h 8m",q:"SD",genres:["جريمة", "كوميديا", "عائلي"],trend:452
+{id:"nancy-drew-reporter-1939",ar:"نانسي درو الصحفية",en:"Nancy Drew... Reporter",year:1939,type:"movie",free:true,len:"ساعة و٨ دقائق",lenEn:"1h 8m",q:"SD",genres:["جريمة", "كوميديا", "عائلي"],trend:452
 },
-{id:"jackie-robinson-story-1950",ar:"قصة جاكي روبنسون",en:"The Jackie Robinson Story",year:1950,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٧ دقيقة",lenEn:"1h 17m",q:"SD",genres:["دراما", "عائلي"],trend:453
+{id:"jackie-robinson-story-1950",ar:"قصة جاكي روبنسون",en:"The Jackie Robinson Story",year:1950,type:"movie",free:true,len:"ساعة و١٧ دقيقة",lenEn:"1h 17m",q:"SD",genres:["دراما", "عائلي"],trend:453
 },
-{id:"first-spaceship-on-venus-1960",ar:"أول سفينة فضاء إلى الزهرة",en:"First Spaceship on Venus",year:1960,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"SD",genres:["خيال علمي", "مغامرات"],trend:454
+{id:"first-spaceship-on-venus-1960",ar:"أول سفينة فضاء إلى الزهرة",en:"First Spaceship on Venus",year:1960,type:"movie",free:true,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"SD",genres:["خيال علمي", "مغامرات"],trend:454
 },
-{id:"assignment-outer-space-1960",ar:"مهمة في الفضاء الخارجي",en:"Assignment Outer Space",year:1960,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٣ دقيقة",lenEn:"1h 13m",q:"SD",genres:["خيال علمي", "مغامرات", "إثارة"],trend:455
+{id:"assignment-outer-space-1960",ar:"مهمة في الفضاء الخارجي",en:"Assignment Outer Space",year:1960,type:"movie",free:true,len:"ساعة و١٣ دقيقة",lenEn:"1h 13m",q:"SD",genres:["خيال علمي", "مغامرات", "إثارة"],trend:455
 },
-{id:"oliver-twist-1933",ar:"أوليفر تويست",en:"Oliver Twist",year:1933,rating:null,type:"movie",free:true,short:false,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["دراما", "عائلي"],trend:456
+{id:"oliver-twist-1933",ar:"أوليفر تويست",en:"Oliver Twist",year:1933,type:"movie",free:true,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["دراما", "عائلي"],trend:456
 },
-{id:"boys-of-the-city-1940",ar:"أولاد المدينة",en:"Boys of the City",year:1940,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["كوميديا", "رعب", "عائلي"],trend:457
+{id:"boys-of-the-city-1940",ar:"أولاد المدينة",en:"Boys of the City",year:1940,type:"movie",free:true,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["كوميديا", "رعب", "عائلي"],trend:457
 },
-{id:"my-dear-secretary-1948",ar:"سكرتيرتي العزيزة",en:"My Dear Secretary",year:1948,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٤ دقيقة",lenEn:"1h 34m",q:"SD",genres:["كوميديا", "رومانسي"],trend:458
+{id:"my-dear-secretary-1948",ar:"سكرتيرتي العزيزة",en:"My Dear Secretary",year:1948,type:"movie",free:true,len:"ساعة و٣٤ دقيقة",lenEn:"1h 34m",q:"SD",genres:["كوميديا", "رومانسي"],trend:458
 }
 );
 DATA.push(
-{id:"horror-express-1972",ar:"قطار الرعب",en:"Horror Express",year:1972,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٨ دقيقة",lenEn:"1h 28m",q:"SD",genres:["رعب", "خيال علمي", "إثارة"],trend:459
+{id:"horror-express-1972",ar:"قطار الرعب",en:"Horror Express",year:1972,type:"movie",free:true,len:"ساعة و٢٨ دقيقة",lenEn:"1h 28m",q:"SD",genres:["رعب", "خيال علمي", "إثارة"],trend:459
 },
-{id:"eegah-1962",ar:"إيغاه — رجل الكهف",en:"Eegah",year:1962,rating:null,type:"movie",free:true,short:false,len:"ساعة ونصف",lenEn:"1h 30m",q:"SD",genres:["مغامرات", "رعب", "عائلي"],trend:460
+{id:"eegah-1962",ar:"إيغاه — رجل الكهف",en:"Eegah",year:1962,type:"movie",free:true,len:"ساعة ونصف",lenEn:"1h 30m",q:"SD",genres:["مغامرات", "رعب", "عائلي"],trend:460
 },
-{id:"phantom-planet-1961",ar:"الكوكب الشبح",en:"The Phantom Planet",year:1961,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٢ دقيقة",lenEn:"1h 22m",q:"SD",genres:["خيال علمي", "مغامرات"],trend:461
+{id:"phantom-planet-1961",ar:"الكوكب الشبح",en:"The Phantom Planet",year:1961,type:"movie",free:true,len:"ساعة و٢٢ دقيقة",lenEn:"1h 22m",q:"SD",genres:["خيال علمي", "مغامرات"],trend:461
 },
-{id:"wasp-woman-1959",ar:"المرأة الدبور",en:"The Wasp Woman",year:1959,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٣ دقيقة",lenEn:"1h 13m",q:"SD",genres:["رعب", "خيال علمي"],trend:462
+{id:"wasp-woman-1959",ar:"المرأة الدبور",en:"The Wasp Woman",year:1959,type:"movie",free:true,len:"ساعة و١٣ دقيقة",lenEn:"1h 13m",q:"SD",genres:["رعب", "خيال علمي"],trend:462
 },
-{id:"jail-bait-1954",ar:"طُعم السجن",en:"Jail Bait",year:1954,rating:null,type:"movie",free:true,short:false,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["جريمة", "دراما"],trend:463
+{id:"jail-bait-1954",ar:"طُعم السجن",en:"Jail Bait",year:1954,type:"movie",free:true,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["جريمة", "دراما"],trend:463
 },
-{id:"please-murder-me-1956",ar:"من فضلك اقتلني",en:"Please Murder Me",year:1956,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٥ دقيقة",lenEn:"1h 15m",q:"SD",genres:["جريمة", "إثارة", "دراما"],trend:464
+{id:"please-murder-me-1956",ar:"من فضلك اقتلني",en:"Please Murder Me",year:1956,type:"movie",free:true,len:"ساعة و١٥ دقيقة",lenEn:"1h 15m",q:"SD",genres:["جريمة", "إثارة", "دراما"],trend:464
 },
-{id:"inner-sanctum-1948",ar:"الحرم الداخلي — لغز القطار",en:"Inner Sanctum",year:1948,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["إثارة", "جريمة", "رعب"],trend:465
+{id:"inner-sanctum-1948",ar:"الحرم الداخلي — لغز القطار",en:"Inner Sanctum",year:1948,type:"movie",free:true,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["إثارة", "جريمة", "رعب"],trend:465
 },
-{id:"dick-tracy-detective-1945",ar:"ديك تريسي المحقق",en:"Dick Tracy Detective",year:1945,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقة",lenEn:"1h 1m",q:"SD",genres:["جريمة", "أكشن"],trend:466
+{id:"dick-tracy-detective-1945",ar:"ديك تريسي المحقق",en:"Dick Tracy Detective",year:1945,type:"movie",free:true,len:"ساعة ودقيقة",lenEn:"1h 1m",q:"SD",genres:["جريمة", "أكشن"],trend:466
 },
-{id:"scarlet-clue-1945",ar:"الدليل القرمزي — تشارلي تشان",en:"The Scarlet Clue",year:1945,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥ دقائق",lenEn:"1h 5m",q:"SD",genres:["جريمة", "إثارة", "كوميديا"],trend:467
+{id:"scarlet-clue-1945",ar:"الدليل القرمزي — تشارلي تشان",en:"The Scarlet Clue",year:1945,type:"movie",free:true,len:"ساعة و٥ دقائق",lenEn:"1h 5m",q:"SD",genres:["جريمة", "إثارة", "كوميديا"],trend:467
 },
-{id:"tarzans-revenge-1938",ar:"انتقام طرزان",en:"Tarzan's Revenge",year:1938,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٠ دقائق",lenEn:"1h 10m",q:"SD",genres:["مغامرات", "أكشن", "عائلي"],trend:468
+{id:"tarzans-revenge-1938",ar:"انتقام طرزان",en:"Tarzan's Revenge",year:1938,type:"movie",free:true,len:"ساعة و١٠ دقائق",lenEn:"1h 10m",q:"SD",genres:["مغامرات", "أكشن", "عائلي"],trend:468
 },
-{id:"mr-robinson-crusoe-1932",ar:"السيد روبنسون كروزو",en:"Mr. Robinson Crusoe",year:1932,rating:null,type:"movie",free:true,short:false,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["مغامرات", "كوميديا", "عائلي"],trend:469
+{id:"mr-robinson-crusoe-1932",ar:"السيد روبنسون كروزو",en:"Mr. Robinson Crusoe",year:1932,type:"movie",free:true,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["مغامرات", "كوميديا", "عائلي"],trend:469
 },
-{id:"evil-brain-outer-space-1964",ar:"العقل الشرير من الفضاء",en:"Evil Brain from Outer Space",year:1964,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"SD",genres:["خيال علمي", "أكشن", "مغامرات"],trend:470
+{id:"evil-brain-outer-space-1964",ar:"العقل الشرير من الفضاء",en:"Evil Brain from Outer Space",year:1964,type:"movie",free:true,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"SD",genres:["خيال علمي", "أكشن", "مغامرات"],trend:470
 },
-{id:"the-sadist-1963",ar:"السادي",en:"The Sadist",year:1963,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٢ دقيقة",lenEn:"1h 32m",q:"SD",genres:["إثارة", "جريمة", "دراما"],trend:471
+{id:"the-sadist-1963",ar:"السادي",en:"The Sadist",year:1963,type:"movie",free:true,len:"ساعة و٣٢ دقيقة",lenEn:"1h 32m",q:"SD",genres:["إثارة", "جريمة", "دراما"],trend:471
 }
 );
 DATA.push(
-{id:"mr-wong-chinatown-1939",ar:"مستر وونغ في الحي الصيني",en:"Mr. Wong in Chinatown",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["جريمة", "إثارة"],trend:474
+{id:"mr-wong-chinatown-1939",ar:"مستر وونغ في الحي الصيني",en:"Mr. Wong in Chinatown",year:1939,type:"movie",free:true,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["جريمة", "إثارة"],trend:474
 },
-{id:"fatal-hour-1940",ar:"الساعة القاتلة",en:"The Fatal Hour",year:1940,rating:null,type:"movie",free:true,short:false,len:"ساعة و٦ دقائق",lenEn:"1h 6m",q:"SD",genres:["جريمة", "إثارة"],trend:475
+{id:"fatal-hour-1940",ar:"الساعة القاتلة",en:"The Fatal Hour",year:1940,type:"movie",free:true,len:"ساعة و٦ دقائق",lenEn:"1h 6m",q:"SD",genres:["جريمة", "إثارة"],trend:475
 },
-{id:"monster-maker-1944",ar:"صانع الوحوش",en:"The Monster Maker",year:1944,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["رعب", "إثارة"],trend:476
+{id:"monster-maker-1944",ar:"صانع الوحوش",en:"The Monster Maker",year:1944,type:"movie",free:true,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["رعب", "إثارة"],trend:476
 },
-{id:"lady-confesses-1945",ar:"السيدة تعترف",en:"The Lady Confesses",year:1945,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤ دقائق",lenEn:"1h 4m",q:"SD",genres:["جريمة", "دراما", "إثارة"],trend:477
+{id:"lady-confesses-1945",ar:"السيدة تعترف",en:"The Lady Confesses",year:1945,type:"movie",free:true,len:"ساعة و٤ دقائق",lenEn:"1h 4m",q:"SD",genres:["جريمة", "دراما", "إثارة"],trend:477
 },
-{id:"voodoo-man-1944",ar:"رجل الفودو",en:"Voodoo Man",year:1944,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["رعب", "إثارة"],trend:478
+{id:"voodoo-man-1944",ar:"رجل الفودو",en:"Voodoo Man",year:1944,type:"movie",free:true,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["رعب", "إثارة"],trend:478
 },
-{id:"dick-tracy-dilemma-1947",ar:"مأزق ديك تريسي",en:"Dick Tracy's Dilemma",year:1947,rating:null,type:"movie",free:true,short:false,len:"ساعة",lenEn:"1h 0m",q:"SD",genres:["جريمة", "أكشن"],trend:479
+{id:"dick-tracy-dilemma-1947",ar:"مأزق ديك تريسي",en:"Dick Tracy's Dilemma",year:1947,type:"movie",free:true,len:"ساعة",lenEn:"1h 0m",q:"SD",genres:["جريمة", "أكشن"],trend:479
 },
-{id:"that-gang-of-mine-1940",ar:"عصابة الحي",en:"That Gang of Mine",year:1940,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقة",lenEn:"1h 1m",q:"SD",genres:["كوميديا", "دراما", "عائلي"],trend:480
+{id:"that-gang-of-mine-1940",ar:"عصابة الحي",en:"That Gang of Mine",year:1940,type:"movie",free:true,len:"ساعة ودقيقة",lenEn:"1h 1m",q:"SD",genres:["كوميديا", "دراما", "عائلي"],trend:480
 },
-{id:"flying-wild-1941",ar:"مغامرة الطيران",en:"Flying Wild",year:1941,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقة",lenEn:"1h 1m",q:"SD",genres:["كوميديا", "أكشن", "مغامرات"],trend:481
+{id:"flying-wild-1941",ar:"مغامرة الطيران",en:"Flying Wild",year:1941,type:"movie",free:true,len:"ساعة ودقيقة",lenEn:"1h 1m",q:"SD",genres:["كوميديا", "أكشن", "مغامرات"],trend:481
 },
-{id:"bowery-blitzkrieg-1941",ar:"معركة الباوري",en:"Bowery Blitzkrieg",year:1941,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣ دقائق",lenEn:"1h 3m",q:"SD",genres:["كوميديا", "أكشن", "دراما"],trend:482
+{id:"bowery-blitzkrieg-1941",ar:"معركة الباوري",en:"Bowery Blitzkrieg",year:1941,type:"movie",free:true,len:"ساعة و٣ دقائق",lenEn:"1h 3m",q:"SD",genres:["كوميديا", "أكشن", "دراما"],trend:482
 },
-{id:"smart-alecks-1942",ar:"الشباب الأذكياء",en:"Smart Alecks",year:1942,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥ دقائق",lenEn:"1h 5m",q:"SD",genres:["كوميديا", "جريمة", "عائلي"],trend:483
+{id:"smart-alecks-1942",ar:"الشباب الأذكياء",en:"Smart Alecks",year:1942,type:"movie",free:true,len:"ساعة و٥ دقائق",lenEn:"1h 5m",q:"SD",genres:["كوميديا", "جريمة", "عائلي"],trend:483
 },
-{id:"million-dollar-kid-1944",ar:"الولد المليونير",en:"Million Dollar Kid",year:1944,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤ دقائق",lenEn:"1h 4m",q:"SD",genres:["كوميديا", "دراما", "عائلي"],trend:484
+{id:"million-dollar-kid-1944",ar:"الولد المليونير",en:"Million Dollar Kid",year:1944,type:"movie",free:true,len:"ساعة و٤ دقائق",lenEn:"1h 4m",q:"SD",genres:["كوميديا", "دراما", "عائلي"],trend:484
 }
 );
 DATA.push(
-{id:"pride-of-bowery-1940",ar:"فخر الباوري",en:"Pride of the Bowery",year:1940,rating:null,type:"movie",free:true,short:false,len:"ساعة",lenEn:"1h 0m",q:"SD",genres:["كوميديا", "دراما", "عائلي"],trend:485
+{id:"pride-of-bowery-1940",ar:"فخر الباوري",en:"Pride of the Bowery",year:1940,type:"movie",free:true,len:"ساعة",lenEn:"1h 0m",q:"SD",genres:["كوميديا", "دراما", "عائلي"],trend:485
 },
-{id:"west-of-divide-1934",ar:"غرب الممر",en:"West of the Divide",year:1934,rating:null,type:"movie",free:true,short:false,len:"٥٣ دقيقة",lenEn:"53m",q:"SD",genres:["أكشن", "مغامرات", "دراما"],trend:486
+{id:"west-of-divide-1934",ar:"غرب الممر",en:"West of the Divide",year:1934,type:"movie",free:true,len:"٥٣ دقيقة",lenEn:"53m",q:"SD",genres:["أكشن", "مغامرات", "دراما"],trend:486
 },
-{id:"texas-terror-1935",ar:"إرهاب تكساس",en:"Texas Terror",year:1935,rating:null,type:"movie",free:true,short:false,len:"٥٢ دقيقة",lenEn:"52m",q:"SD",genres:["أكشن", "مغامرات", "دراما"],trend:487
+{id:"texas-terror-1935",ar:"إرهاب تكساس",en:"Texas Terror",year:1935,type:"movie",free:true,len:"٥٢ دقيقة",lenEn:"52m",q:"SD",genres:["أكشن", "مغامرات", "دراما"],trend:487
 },
-{id:"kennel-murder-case-1933",ar:"قضية قتل مربي الكلاب",en:"The Kennel Murder Case",year:1933,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٣ دقيقة",lenEn:"1h 13m",q:"SD",genres:["جريمة", "إثارة"],trend:488
+{id:"kennel-murder-case-1933",ar:"قضية قتل مربي الكلاب",en:"The Kennel Murder Case",year:1933,type:"movie",free:true,len:"ساعة و١٣ دقيقة",lenEn:"1h 13m",q:"SD",genres:["جريمة", "إثارة"],trend:488
 },
-{id:"mysterious-mr-wong-1934",ar:"مستر وونغ الغامض",en:"The Mysterious Mr. Wong",year:1934,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["جريمة", "إثارة"],trend:489
+{id:"mysterious-mr-wong-1934",ar:"مستر وونغ الغامض",en:"The Mysterious Mr. Wong",year:1934,type:"movie",free:true,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["جريمة", "إثارة"],trend:489
 },
-{id:"shadow-strikes-1937",ar:"الظل يضرب",en:"The Shadow Strikes",year:1937,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["جريمة", "إثارة", "أكشن"],trend:490
+{id:"shadow-strikes-1937",ar:"الظل يضرب",en:"The Shadow Strikes",year:1937,type:"movie",free:true,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["جريمة", "إثارة", "أكشن"],trend:490
 },
-{id:"international-crime-1938",ar:"جريمة دولية",en:"International Crime",year:1938,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤ دقائق",lenEn:"1h 4m",q:"SD",genres:["جريمة", "إثارة"],trend:491
+{id:"international-crime-1938",ar:"جريمة دولية",en:"International Crime",year:1938,type:"movie",free:true,len:"ساعة و٤ دقائق",lenEn:"1h 4m",q:"SD",genres:["جريمة", "إثارة"],trend:491
 },
-{id:"lets-get-tough-1942",ar:"هيا للقتال!",en:"Let's Get Tough!",year:1942,rating:null,type:"movie",free:true,short:false,len:"٥٤ دقيقة",lenEn:"54m",q:"SD",genres:["كوميديا", "أكشن", "مغامرات"],trend:492
+{id:"lets-get-tough-1942",ar:"هيا للقتال!",en:"Let's Get Tough!",year:1942,type:"movie",free:true,len:"٥٤ دقيقة",lenEn:"54m",q:"SD",genres:["كوميديا", "أكشن", "مغامرات"],trend:492
 },
-{id:"neath-brooklyn-bridge-1942",ar:"تحت جسر بروكلين",en:"'Neath Brooklyn Bridge",year:1942,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقة",lenEn:"1h 1m",q:"SD",genres:["كوميديا", "دراما", "جريمة"],trend:493
+{id:"neath-brooklyn-bridge-1942",ar:"تحت جسر بروكلين",en:"'Neath Brooklyn Bridge",year:1942,type:"movie",free:true,len:"ساعة ودقيقة",lenEn:"1h 1m",q:"SD",genres:["كوميديا", "دراما", "جريمة"],trend:493
 },
-{id:"mr-wise-guy-1942",ar:"السيد الحكيم",en:"Mr. Wise Guy",year:1942,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤ دقائق",lenEn:"1h 4m",q:"SD",genres:["كوميديا", "دراما", "جريمة"],trend:494
+{id:"mr-wise-guy-1942",ar:"السيد الحكيم",en:"Mr. Wise Guy",year:1942,type:"movie",free:true,len:"ساعة و٤ دقائق",lenEn:"1h 4m",q:"SD",genres:["كوميديا", "دراما", "جريمة"],trend:494
 },
-{id:"clancy-street-boys-1943",ar:"أولاد شارع كلانسي",en:"Clancy Street Boys",year:1943,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥ دقائق",lenEn:"1h 5m",q:"SD",genres:["كوميديا", "عائلي"],trend:495
+{id:"clancy-street-boys-1943",ar:"أولاد شارع كلانسي",en:"Clancy Street Boys",year:1943,type:"movie",free:true,len:"ساعة و٥ دقائق",lenEn:"1h 5m",q:"SD",genres:["كوميديا", "عائلي"],trend:495
 },
-{id:"ape-man-1943",ar:"رجل القرد",en:"The Ape Man",year:1943,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤ دقائق",lenEn:"1h 4m",q:"SD",genres:["رعب", "إثارة"],trend:496
+{id:"ape-man-1943",ar:"رجل القرد",en:"The Ape Man",year:1943,type:"movie",free:true,len:"ساعة و٤ دقائق",lenEn:"1h 4m",q:"SD",genres:["رعب", "إثارة"],trend:496
 },
-{id:"rocketship-x-m-1950",ar:"سفينة الصواريخ إكس-إم",en:"Rocketship X-M",year:1950,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"HD",genres:["خيال علمي", "مغامرات", "دراما"],trend:497
+{id:"rocketship-x-m-1950",ar:"سفينة الصواريخ إكس-إم",en:"Rocketship X-M",year:1950,type:"movie",free:true,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"HD",genres:["خيال علمي", "مغامرات", "دراما"],trend:497
 }
 );
 DATA.push(
-{id:"tere-naam-2003",ar:"تيري نام",en:"Tere Naam",year:2003,rating:null,type:"movie",free:true,short:false,len:"2h 11m",lenEn:"2h 11m",q:"HD",genres:["رومانسي", "دراما"],trend:40,featured:false},
-{id:"rockstar-2011",ar:"نجم روك",en:"Rockstar",year:2011,rating:null,type:"movie",free:true,short:false,len:"2h 31m",lenEn:"2h 31m",q:"HD",genres:["دراما", "رومانسي"],trend:40,featured:false},
-{id:"housefull-2010",ar:"هاوسفول",en:"Housefull",year:2010,rating:null,type:"movie",free:true,short:false,len:"2h 18m",lenEn:"2h 18m",q:"HD",genres:["كوميديا"],trend:40,featured:false},
-{id:"drona-2008",ar:"درونا",en:"Drona",year:2008,rating:null,type:"movie",free:true,short:false,len:"2h 18m",lenEn:"2h 18m",q:"HD",genres:["فانتازيا", "مغامرات"],trend:40,featured:false},
-{id:"sunday-2008",ar:"الأحد",en:"Sunday",year:2008,rating:null,type:"movie",free:true,short:false,len:"2h 5m",lenEn:"2h 5m",q:"HD",genres:["كوميديا", "جريمة"],trend:40,featured:false},
-{id:"chalo-dilli-2011",ar:"هيا إلى دلهي",en:"Chalo Dilli",year:2011,rating:null,type:"movie",free:true,short:false,len:"1h 50m",lenEn:"1h 50m",q:"HD",genres:["كوميديا", "دراما"],trend:40,featured:false},
-{id:"paathshaala-2010",ar:"المدرسة",en:"Paathshaala",year:2010,rating:null,type:"movie",free:true,short:false,len:"1h 57m",lenEn:"1h 57m",q:"HD",genres:["دراما", "عائلي"],trend:40,featured:false},
-{id:"golmaal-returns-2008",ar:"غولمال ريتيرنز",en:"Golmaal Returns",year:2008,rating:null,type:"movie",free:true,short:false,len:"2h 10m",lenEn:"2h 10m",q:"HD",genres:["كوميديا"],trend:40,featured:false},
-{id:"blue-2009",ar:"الأزرق",en:"Blue",year:2009,rating:null,type:"movie",free:true,short:false,len:"1h 51m",lenEn:"1h 51m",q:"HD",genres:["أكشن", "مغامرات"],trend:40,featured:false},
-{id:"white-tiger-2012",ar:"النمر الأبيض",en:"White Tiger",year:2012,rating:null,type:"movie",free:true,short:false,len:"1h 48m",lenEn:"1h 48m",q:"HD",genres:["حرب", "دراما"],trend:40,featured:false}
+{id:"tere-naam-2003",ar:"تيري نام",en:"Tere Naam",year:2003,type:"movie",free:true,len:"2h 11m",lenEn:"2h 11m",q:"HD",genres:["رومانسي", "دراما"],trend:40},
+{id:"rockstar-2011",ar:"نجم روك",en:"Rockstar",year:2011,type:"movie",free:true,len:"2h 31m",lenEn:"2h 31m",q:"HD",genres:["دراما", "رومانسي"],trend:40},
+{id:"housefull-2010",ar:"هاوسفول",en:"Housefull",year:2010,type:"movie",free:true,len:"2h 18m",lenEn:"2h 18m",q:"HD",genres:["كوميديا"],trend:40},
+{id:"drona-2008",ar:"درونا",en:"Drona",year:2008,type:"movie",free:true,len:"2h 18m",lenEn:"2h 18m",q:"HD",genres:["فانتازيا", "مغامرات"],trend:40},
+{id:"sunday-2008",ar:"الأحد",en:"Sunday",year:2008,type:"movie",free:true,len:"2h 5m",lenEn:"2h 5m",q:"HD",genres:["كوميديا", "جريمة"],trend:40},
+{id:"chalo-dilli-2011",ar:"هيا إلى دلهي",en:"Chalo Dilli",year:2011,type:"movie",free:true,len:"1h 50m",lenEn:"1h 50m",q:"HD",genres:["كوميديا", "دراما"],trend:40},
+{id:"paathshaala-2010",ar:"المدرسة",en:"Paathshaala",year:2010,type:"movie",free:true,len:"1h 57m",lenEn:"1h 57m",q:"HD",genres:["دراما", "عائلي"],trend:40},
+{id:"golmaal-returns-2008",ar:"غولمال ريتيرنز",en:"Golmaal Returns",year:2008,type:"movie",free:true,len:"2h 10m",lenEn:"2h 10m",q:"HD",genres:["كوميديا"],trend:40},
+{id:"blue-2009",ar:"الأزرق",en:"Blue",year:2009,type:"movie",free:true,len:"1h 51m",lenEn:"1h 51m",q:"HD",genres:["أكشن", "مغامرات"],trend:40},
+{id:"white-tiger-2012",ar:"النمر الأبيض",en:"White Tiger",year:2012,type:"movie",free:true,len:"1h 48m",lenEn:"1h 48m",q:"HD",genres:["حرب", "دراما"],trend:40}
 );
-DATA.push({id:"banat-el-shams-2015",ar:"بنات الشمس",en:"Güneşin Kızları (Daughters of the Sun)",year:2015,rating:null,type:"series",free:true,short:false,len:"٣٩ حلقة كاملة",lenEn:"39 full episodes",q:"HD",genres:["دراما", "رومانسي"],trend:2,featured:true,series:true
+DATA.push({id:"banat-el-shams-2015",ar:"بنات الشمس",en:"Güneşin Kızları (Daughters of the Sun)",year:2015,type:"series",free:true,len:"٣٩ حلقة كاملة",lenEn:"39 full episodes",q:"HD",genres:["دراما", "رومانسي"],trend:2,featured:true,series:true
 });
 DATA.forEach(function(m){ byId[m.id]=m; });
 DATA.push(
-{id:"tarzan-green-goddess-1938",ar:"طرزان والإلهة الخضراء",en:"Tarzan and the Green Goddess",year:1938,rating:null,type:"movie",free:true,short:false,len:"ساعة و٧ دقائق",lenEn:"1h 7m",q:"SD",genres:["مغامرات", "أكشن", "عائلي"],trend:498
+{id:"tarzan-green-goddess-1938",ar:"طرزان والإلهة الخضراء",en:"Tarzan and the Green Goddess",year:1938,type:"movie",free:true,len:"ساعة و٧ دقائق",lenEn:"1h 7m",q:"SD",genres:["مغامرات", "أكشن", "عائلي"],trend:498
 },
-{id:"private-snuffy-smith-1942",ar:"الجندي سنافي سميث",en:"Private Snuffy Smith",year:1942,rating:null,type:"movie",free:true,short:false,len:"ساعة و٦ دقائق",lenEn:"1h 6m",q:"SD",genres:["كوميديا", "عائلي"],trend:499
+{id:"private-snuffy-smith-1942",ar:"الجندي سنافي سميث",en:"Private Snuffy Smith",year:1942,type:"movie",free:true,len:"ساعة و٦ دقائق",lenEn:"1h 6m",q:"SD",genres:["كوميديا", "عائلي"],trend:499
 },
-{id:"girl-o-my-dreams-1934",ar:"فتاة أحلامي",en:"Girl o' My Dreams",year:1934,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣ دقائق",lenEn:"1h 3m",q:"SD",genres:["كوميديا", "رومانسي"],trend:500
+{id:"girl-o-my-dreams-1934",ar:"فتاة أحلامي",en:"Girl o' My Dreams",year:1934,type:"movie",free:true,len:"ساعة و٣ دقائق",lenEn:"1h 3m",q:"SD",genres:["كوميديا", "رومانسي"],trend:500
 },
-{id:"the-gorilla-1939",ar:"الغوريلا",en:"The Gorilla",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و٦ دقائق",lenEn:"1h 6m",q:"SD",genres:["كوميديا", "رعب", "جريمة"],trend:501
+{id:"the-gorilla-1939",ar:"الغوريلا",en:"The Gorilla",year:1939,type:"movie",free:true,len:"ساعة و٦ دقائق",lenEn:"1h 6m",q:"SD",genres:["كوميديا", "رعب", "جريمة"],trend:501
 },
-{id:"rogues-tavern-1936",ar:"حانة الأوغاد",en:"Rogue's Tavern",year:1936,rating:null,type:"movie",free:true,short:false,len:"ساعة و٩ دقائق",lenEn:"1h 9m",q:"SD",genres:["جريمة", "إثارة", "رعب"],trend:502
+{id:"rogues-tavern-1936",ar:"حانة الأوغاد",en:"Rogue's Tavern",year:1936,type:"movie",free:true,len:"ساعة و٩ دقائق",lenEn:"1h 9m",q:"SD",genres:["جريمة", "إثارة", "رعب"],trend:502
 },
-{id:"bluebeard-1944",ar:"ذو اللحية الزرقاء",en:"Bluebeard",year:1944,rating:null,type:"movie",free:true,short:false,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["رعب", "دراما", "جريمة"],trend:503
+{id:"bluebeard-1944",ar:"ذو اللحية الزرقاء",en:"Bluebeard",year:1944,type:"movie",free:true,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["رعب", "دراما", "جريمة"],trend:503
 },
-{id:"incredible-petrified-world-1957",ar:"العالم المتحجر المذهل",en:"The Incredible Petrified World",year:1957,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣ دقائق",lenEn:"1h 3m",q:"SD",genres:["خيال علمي", "مغامرات"],trend:504
+{id:"incredible-petrified-world-1957",ar:"العالم المتحجر المذهل",en:"The Incredible Petrified World",year:1957,type:"movie",free:true,len:"ساعة و٣ دقائق",lenEn:"1h 3m",q:"SD",genres:["خيال علمي", "مغامرات"],trend:504
 },
-{id:"indestructible-man-1956",ar:"الرجل الذي لا يُدمَّر",en:"Indestructible Man",year:1956,rating:null,type:"movie",free:true,short:false,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["خيال علمي", "رعب", "جريمة"],trend:505
+{id:"indestructible-man-1956",ar:"الرجل الذي لا يُدمَّر",en:"Indestructible Man",year:1956,type:"movie",free:true,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["خيال علمي", "رعب", "جريمة"],trend:505
 },
-{id:"hi-de-ho-1947",ar:"هاي دي هو",en:"Hi De Ho",year:1947,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣ دقائق",lenEn:"1h 3m",q:"SD",genres:["كوميديا", "دراما"],trend:506
+{id:"hi-de-ho-1947",ar:"هاي دي هو",en:"Hi De Ho",year:1947,type:"movie",free:true,len:"ساعة و٣ دقائق",lenEn:"1h 3m",q:"SD",genres:["كوميديا", "دراما"],trend:506
 },
-{id:"ghost-walks-1934",ar:"الشبح يمشي",en:"The Ghost Walks",year:1934,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣ دقائق",lenEn:"1h 3m",q:"SD",genres:["جريمة", "إثارة", "كوميديا"],trend:507
+{id:"ghost-walks-1934",ar:"الشبح يمشي",en:"The Ghost Walks",year:1934,type:"movie",free:true,len:"ساعة و٣ دقائق",lenEn:"1h 3m",q:"SD",genres:["جريمة", "إثارة", "كوميديا"],trend:507
 },
-{id:"eye-creatures-1965",ar:"مخلوقات العيون",en:"The Eye Creatures",year:1965,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٦ دقيقة",lenEn:"1h 16m",q:"SD",genres:["خيال علمي", "رعب"],trend:508
+{id:"eye-creatures-1965",ar:"مخلوقات العيون",en:"The Eye Creatures",year:1965,type:"movie",free:true,len:"ساعة و١٦ دقيقة",lenEn:"1h 16m",q:"SD",genres:["خيال علمي", "رعب"],trend:508
 },
-{id:"gammera-invincible-1966",ar:"غاميرا الذي لا يُقهر",en:"Gammera the Invincible",year:1966,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"SD",genres:["خيال علمي", "أكشن", "عائلي"],trend:509
+{id:"gammera-invincible-1966",ar:"غاميرا الذي لا يُقهر",en:"Gammera the Invincible",year:1966,type:"movie",free:true,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"SD",genres:["خيال علمي", "أكشن", "عائلي"],trend:509
 },
-{id:"planet-outlaws-1953",ar:"خارجون على الكوكب",en:"Planet Outlaws",year:1953,rating:null,type:"movie",free:true,short:false,len:"ساعة و٩ دقائق",lenEn:"1h 9m",q:"SD",genres:["خيال علمي", "مغامرات", "أكشن"],trend:510
+{id:"planet-outlaws-1953",ar:"خارجون على الكوكب",en:"Planet Outlaws",year:1953,type:"movie",free:true,len:"ساعة و٩ دقائق",lenEn:"1h 9m",q:"SD",genres:["خيال علمي", "مغامرات", "أكشن"],trend:510
 }
 );
 DATA.push(
-{id:"amazing-mr-x-1948",ar:"السيد إكس المدهش",en:"The Amazing Mr. X",year:1948,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"SD",genres:["إثارة", "فانتازيا", "دراما"],trend:511
+{id:"amazing-mr-x-1948",ar:"السيد إكس المدهش",en:"The Amazing Mr. X",year:1948,type:"movie",free:true,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"SD",genres:["إثارة", "فانتازيا", "دراما"],trend:511
 },
-{id:"green-glove-1952",ar:"القفاز الأخضر",en:"The Green Glove",year:1952,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"SD",genres:["مغامرات", "إثارة", "جريمة"],trend:512
+{id:"green-glove-1952",ar:"القفاز الأخضر",en:"The Green Glove",year:1952,type:"movie",free:true,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"SD",genres:["مغامرات", "إثارة", "جريمة"],trend:512
 },
-{id:"hercules-against-moon-men-1964",ar:"هرقل ضد رجال القمر",en:"Hercules Against the Moon Men",year:1964,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٧ دقيقة",lenEn:"1h 27m",q:"SD",genres:["مغامرات", "فانتازيا", "خيال علمي"],trend:513
+{id:"hercules-against-moon-men-1964",ar:"هرقل ضد رجال القمر",en:"Hercules Against the Moon Men",year:1964,type:"movie",free:true,len:"ساعة و٢٧ دقيقة",lenEn:"1h 27m",q:"SD",genres:["مغامرات", "فانتازيا", "خيال علمي"],trend:513
 },
-{id:"yongary-1967",ar:"يونغاري — وحش الأعماق",en:"Yongary, Monster from the Deep",year:1967,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"SD",genres:["خيال علمي", "مغامرات", "عائلي"],trend:514
+{id:"yongary-1967",ar:"يونغاري — وحش الأعماق",en:"Yongary, Monster from the Deep",year:1967,type:"movie",free:true,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"SD",genres:["خيال علمي", "مغامرات", "عائلي"],trend:514
 },
-{id:"zontar-thing-from-venus-1966",ar:"زونتار — مخلوق كوكب الزهرة",en:"Zontar, the Thing from Venus",year:1966,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٠ دقيقة",lenEn:"1h 20m",q:"SD",genres:["خيال علمي", "رعب"],trend:515
+{id:"zontar-thing-from-venus-1966",ar:"زونتار — مخلوق كوكب الزهرة",en:"Zontar, the Thing from Venus",year:1966,type:"movie",free:true,len:"ساعة و٢٠ دقيقة",lenEn:"1h 20m",q:"SD",genres:["خيال علمي", "رعب"],trend:515
 },
-{id:"snow-creature-1954",ar:"مخلوق الثلج",en:"The Snow Creature",year:1954,rating:null,type:"movie",free:true,short:false,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["رعب", "مغامرات"],trend:516
+{id:"snow-creature-1954",ar:"مخلوق الثلج",en:"The Snow Creature",year:1954,type:"movie",free:true,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["رعب", "مغامرات"],trend:516
 },
-{id:"bloodlust-1961",ar:"شهوة الدم",en:"Bloodlust!",year:1961,rating:null,type:"movie",free:true,short:false,len:"ساعة و٨ دقائق",lenEn:"1h 8m",q:"SD",genres:["رعب", "مغامرات", "إثارة"],trend:517
+{id:"bloodlust-1961",ar:"شهوة الدم",en:"Bloodlust!",year:1961,type:"movie",free:true,len:"ساعة و٨ دقائق",lenEn:"1h 8m",q:"SD",genres:["رعب", "مغامرات", "إثارة"],trend:517
 },
-{id:"five-minutes-to-live-1961",ar:"خمس دقائق للعيش",en:"Five Minutes to Live",year:1961,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"SD",genres:["جريمة", "إثارة"],trend:518
+{id:"five-minutes-to-live-1961",ar:"خمس دقائق للعيش",en:"Five Minutes to Live",year:1961,type:"movie",free:true,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"SD",genres:["جريمة", "إثارة"],trend:518
 },
-{id:"lady-in-death-house-1944",ar:"سيدة بيت الموت",en:"Lady in the Death House",year:1944,rating:null,type:"movie",free:true,short:false,len:"٥٥ دقيقة",lenEn:"55m",q:"SD",genres:["جريمة", "إثارة", "دراما"],trend:519
+{id:"lady-in-death-house-1944",ar:"سيدة بيت الموت",en:"Lady in the Death House",year:1944,type:"movie",free:true,len:"٥٥ دقيقة",lenEn:"55m",q:"SD",genres:["جريمة", "إثارة", "دراما"],trend:519
 },
-{id:"parole-inc-1948",ar:"شركة الإفراج المشروط",en:"Parole, Inc.",year:1948,rating:null,type:"movie",free:true,short:false,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["جريمة", "إثارة"],trend:520
+{id:"parole-inc-1948",ar:"شركة الإفراج المشروط",en:"Parole, Inc.",year:1948,type:"movie",free:true,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["جريمة", "إثارة"],trend:520
 },
-{id:"convicts-code-1939",ar:"قانون السجين",en:"Convict's Code",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣ دقائق",lenEn:"1h 3m",q:"SD",genres:["جريمة", "دراما"],trend:521
+{id:"convicts-code-1939",ar:"قانون السجين",en:"Convict's Code",year:1939,type:"movie",free:true,len:"ساعة و٣ دقائق",lenEn:"1h 3m",q:"SD",genres:["جريمة", "دراما"],trend:521
 },
-{id:"two-dollar-bettor-1951",ar:"مقامر الدولارين",en:"Two Dollar Bettor",year:1951,rating:null,type:"movie",free:true,short:false,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["دراما", "جريمة"],trend:522
+{id:"two-dollar-bettor-1951",ar:"مقامر الدولارين",en:"Two Dollar Bettor",year:1951,type:"movie",free:true,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["دراما", "جريمة"],trend:522
 },
-{id:"destroy-all-planets-1968",ar:"تدمير كل الكواكب — غاميرا",en:"Destroy All Planets",year:1968,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٠ دقيقة",lenEn:"1h 30m",q:"SD",genres:["خيال علمي", "مغامرات", "عائلي"],trend:523
+{id:"destroy-all-planets-1968",ar:"تدمير كل الكواكب — غاميرا",en:"Destroy All Planets",year:1968,type:"movie",free:true,len:"ساعة و٣٠ دقيقة",lenEn:"1h 30m",q:"SD",genres:["خيال علمي", "مغامرات", "عائلي"],trend:523
 }
 );
 DATA.forEach(function(m){ byId[m.id]=m; });
@@ -1566,51 +1566,51 @@ var COUNTRY_BY_ID = {"banat-el-shams-2015":"تركيا","ala-gothety-2013":"مص
 ,"casablanca-2019":"مصر","tattah-2013":"مصر","teta-raheeba-2012":"مصر","el-anesa-mami-2012":"مصر","x-large-2011":"مصر","asal-aswad-2010":"مصر","omar-w-salma-2-2009":"مصر","karkar-2007":"مصر","andaleeb-el-dokki-2007":"مصر","keda-reda-2007":"مصر","golmaal-again-2017":"الهند","khiladi-786-2012":"الهند","khatta-meetha-2010":"الهند","blue-2009":"الهند","golmaal-returns-2008":"الهند","jab-we-met-2007":"الهند","welcome-2007":"الهند","dhamaal-2007":"الهند","mohamed-hussein-2019":"مصر","oqdet-el-khawaga-2018":"مصر","men-30-sana-2016":"مصر","hayaty-mbahdala-2015":"مصر","tom-we-jimmy-2013":"مصر","housefull-3-2016":"الهند","dishoom-2016":"الهند","housefull-2-2012":"الهند","rockstar-2011":"الهند","paathshaala-2010":"الهند","de-dana-dan-2009":"الهند","drona-2008":"الهند","zarf-tarek-2006":"مصر","ya-ana-ya-khalty-2005":"مصر","zaki-shan-2005":"مصر","saye-bahr-2004":"مصر","mujhse-shaadi-karogi-2004":"الهند","elly-baly-balk-2003":"مصر","ewa-weshak-2003":"مصر","kallim-mama-2003":"مصر","mafia-2002":"مصر","el-limby-2002":"مصر","devdas-2002":"الهند","hum-kisise-kum-nahin-2002":"الهند","aboud-ala-el-hodoud-1999":"مصر","tesbah-ala-kheir-2017":"مصر","gulizar-2018":"تركيا","housefull-2010":"الهند","heyy-babyy-2007":"الهند","hamaty-bethebny-2014":"مصر","men-dahr-ragel-2015":"مصر","phir-hera-pheri-2006":"الهند","anjaana-anjaani-2010":"الهند","maraty-w-zawgaty-2014":"مصر","el-thaman-2016":"مصر","teri-meri-kahaani-2012":"الهند","road-to-berlin-2015":"روسيا","jaan-e-mann-2006":"الهند","sunday-2008":"الهند","khakee-2004":"الهند","sayed-el-atefy-2005":"مصر","had-samea-haga-2009":"مصر","ezbet-adam-2009":"مصر","deewane-huye-pagal-2005":"الهند","ask-yolu-2006":"تركيا","white-tiger-2012":"روسيا","vaada-raha-2009":"الهند","chalo-dilli-2011":"الهند","hizli-adimlar-2004":"تركيا","abla-tamtam-2018":"مصر","ahwak-2015":"مصر","taht-el-tarabeza-2016":"مصر","ocean-14-2016":"مصر","qosty-biyoujaany-2018":"مصر","el-ferqa-16-egram-2022":"مصر","welcome-back-2015":"الهند","shamitabh-2015":"الهند","raanjhanaa-2013":"الهند","golmaal-fun-unlimited-2006":"الهند","partner-2007":"الهند","tere-naam-2003":"الهند","khaly-men-el-kolesterol-2005":"مصر","gawaz-beqarar-gomhory-2001":"مصر","el-hob-el-awal-2000":"مصر","deewana-1992":"الهند","american-daughter-1995":"روسيا","america-shika-bika-1993":"مصر","ya-azizi-kolna-losous-1989":"مصر","karakon-fel-sharea-1986":"مصر","el-touq-wel-eswera-1986":"مصر","mamnoua-fi-madrasat-el-banat-1986":"مصر","el-halafout-1985":"مصر","talateen-yom-fel-segn-1966":"مصر","ki-and-ka-2016":"الهند","tevar-2015":"الهند","u-me-aur-hum-2008":"الهند","gandhi-my-father-2007":"الهند","khalig-neama-2007":"مصر","bhagam-bhag-2006":"الهند","knight-named-death-2004":"روسيا","aankhen-2002":"الهند","soldier-1998":"الهند","pyar-kiya-toh-darna-kya-1998":"الهند","raja-hindustani-1996":"الهند","hello-brother-1999":"الهند","131-ashghal-1993":"مصر","shams-el-zanaty-1991":"مصر","mosagal-khatar-1991":"مصر","arees-fil-yanasib-1989":"مصر","come-and-see-1985":"روسيا","amar-akbar-anthony-1977":"الهند","deewaar-1975":"الهند","mirror-1975":"روسيا","sabah-el-kheir-ya-zawgaty-1969":"مصر","sayedat-el-qasr-1958":"مصر","cranes-are-flying-1957":"روسيا","abu-halmous-1947":"مصر"}; var COUNTRY_EN = {"أمريكا":"USA","هولندا":"Netherlands","بريطانيا":"United Kingdom","ألمانيا":"Germany","روسيا":"Russia","الهند":"India","إندونيسيا":"Indonesia","النمسا":"Austria","كندا":"Canada","غير معروف":"Unknown","اليابان":"Japan","الصين":"China","البرازيل":"Brazil","ماليزيا":"Malaysia","مصر":"Egypt","فرنسا":"France","تركيا":"Turkey","العراق":"Iraq","فنلندا":"Finland","إيطاليا":"Italy","إسبانيا":"Spain","كوريا الجنوبية":"South Korea","السويد":"Sweden","الدنمارك":"Denmark","إيران":"Iran","تونس":"Tunisia"};
 var COUNTRY_FLAG = {"أمريكا":"🇺🇸","هولندا":"🇳🇱","بريطانيا":"🇬🇧","ألمانيا":"🇩🇪","روسيا":"🇷🇺","الهند":"🇮🇳","إندونيسيا":"🇮🇩","النمسا":"🇦🇹","كندا":"🇨🇦","غير معروف":"🌍","اليابان":"🇯🇵","الصين":"🇨🇳","البرازيل":"🇧🇷","ماليزيا":"🇲🇾","مصر":"🇪🇬","فرنسا":"🇫🇷","تركيا":"🇹🇷","العراق":"🇮🇶","فنلندا":"🇫🇮","إيطاليا":"🇮🇹","إسبانيا":"🇪🇸","كوريا الجنوبية":"🇰🇷","السويد":"🇸🇪","الدنمارك":"🇩🇰","إيران":"🇮🇷","تونس":"🇹🇳"};
 DATA.push(
-{id:"ala-gothety-2013",ar:"على جثتي (غيبوبة رايح جاي)",en:"Over My Dead Body (Ala Gothety)",year:2013,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٢ دقيقة",lenEn:"1h 42m",q:"HD",genres:["كوميديا", "دراما"],trend:11,featured:false},
-{id:"innahom-yasreqoun-1994",ar:"إنهم يسرقون الأرانب",en:"They Steal the Rabbits",year:1994,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٩ دقيقة",lenEn:"1h 39m",q:"HD",genres:["كوميديا"],trend:12,featured:false},
-{id:"el-halfout-1984",ar:"الهلفوت",en:"El Halfout",year:1984,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٠ دقيقة",lenEn:"1h 50m",q:"HD",genres:["دراما", "أكشن"],trend:13,featured:false},
-{id:"meen-feena-el-haramy-1987",ar:"مين فينا الحرامي",en:"Who Is the Thief Among Us",year:1987,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٢ دقيقة",lenEn:"1h 52m",q:"HD",genres:["كوميديا", "جريمة"],trend:14,featured:false},
-{id:"gharib-fi-bayti-1982",ar:"غريب في بيتي",en:"A Stranger in My House",year:1982,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٣ دقيقة",lenEn:"1h 53m",q:"HD",genres:["كوميديا", "رومانسي"],trend:15,featured:false},
-{id:"el-shaqqa-men-haqq-1985",ar:"الشقة من حق الزوجة",en:"The Apartment Is the Wife's Right",year:1985,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٧ دقيقة",lenEn:"1h 37m",q:"HD",genres:["كوميديا", "دراما"],trend:16,featured:false},
-{id:"mister-karate-1993",ar:"مستر كراتيه",en:"Mr. Karate",year:1993,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٢ دقيقة",lenEn:"1h 32m",q:"HD",genres:["أكشن", "دراما"],trend:17,featured:false},
-{id:"ahlam-hind-1988",ar:"أحلام هند وكاميليا",en:"Dreams of Hind and Camilia",year:1988,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٤ دقيقة",lenEn:"1h 34m",q:"HD",genres:["دراما"],trend:18,featured:false},
-{id:"chakravyuh-2012",ar:"شاكرافيوه",en:"Chakravyuh",year:2012,rating:null,type:"movie",free:true,short:false,len:"ساعتين و١٩ دقيقة",lenEn:"2h 19m",q:"HD",genres:["أكشن", "دراما"],trend:21,featured:false},
-{id:"desi-boyz-2011",ar:"ديسي بويز",en:"Desi Boyz",year:2011,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٤ دقيقة",lenEn:"1h 54m",q:"HD",genres:["كوميديا", "دراما"],trend:22,featured:false},
-{id:"go-goa-gone-2013",ar:"غو غوا غون",en:"Go Goa Gone",year:2013,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"HD",genres:["كوميديا", "رعب"],trend:23,featured:false},
-{id:"banjo-2016",ar:"البانجو",en:"Banjo",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعتين و١٠ دقيقة",lenEn:"2h 10m",q:"HD",genres:["دراما", "كوميديا"],trend:24,featured:false},
-{id:"table-no-21-2013",ar:"طاولة رقم ٢١",en:"Table No. 21",year:2013,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٩ دقيقة",lenEn:"1h 39m",q:"HD",genres:["إثارة", "دراما"],trend:27,featured:false},
-{id:"dishkiyaoon-2014",ar:"ديشكياون",en:"Dishkiyaoon",year:2014,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٣ دقيقة",lenEn:"1h 53m",q:"HD",genres:["جريمة", "أكشن"],trend:28,featured:false},
-{id:"lateef-2015",ar:"لطيف",en:"Lateef",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥١ دقيقة",lenEn:"1h 51m",q:"HD",genres:["دراما", "جريمة"],trend:29,featured:false},
-{id:"phobia-2016",ar:"فوبيا",en:"Phobia",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٢ دقيقة",lenEn:"1h 42m",q:"HD",genres:["إثارة", "دراما"],trend:30,featured:false},
-{id:"mukkabaaz-2017",ar:"الملاكم",en:"Mukkabaaz",year:2017,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٢٩ دقيقة",lenEn:"2h 29m",q:"HD",genres:["دراما", "رومانسي"],trend:31,featured:false},
-{id:"highway-2014",ar:"الطريق السريع",en:"Highway",year:2014,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٧ دقيقة",lenEn:"2h 7m",q:"HD",genres:["دراما", "رومانسي"],trend:35,featured:false},
-{id:"khata-meetha-2010",ar:"حلو وحامض",en:"Khatta Meetha",year:2010,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٣٠ دقيقة",lenEn:"2h 30m",q:"HD",genres:["كوميديا", "دراما"],trend:38,featured:false},
-{id:"cok-ask-2024",ar:"حب كثير",en:"Çok Aşk (Lots of Love)",year:2024,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٠ دقيقة",lenEn:"1h 40m",q:"HD",genres:["كوميديا", "رومانسي"],trend:39,featured:true},
-{id:"lohusa-2024",ar:"النفساء",en:"Lohusa",year:2024,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٨ دقيقة",lenEn:"1h 58m",q:"HD",genres:["كوميديا", "دراما"],trend:40,featured:true},
-{id:"oregon-2023",ar:"أوريغون",en:"Oregon",year:2023,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"HD",genres:["كوميديا", "دراما"],trend:41,featured:true},
-{id:"arif-v-216-2018",ar:"عارف ٢١٦",en:"Arif V 216",year:2018,rating:null,type:"movie",free:true,short:false,len:"ساعتين و١ دقيقة",lenEn:"2h 1m",q:"HD",genres:["كوميديا", "خيال علمي"],trend:42,featured:false},
-{id:"ali-baba-2015",ar:"علي بابا والأقزام السبعة",en:"Ali Baba ve 7 Cüceler",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٤ دقيقة",lenEn:"1h 54m",q:"HD",genres:["كوميديا", "مغامرات"],trend:43,featured:false},
-{id:"mucize-2015",ar:"المعجزة",en:"Mucize (The Miracle)",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعتين و١١ دقيقة",lenEn:"2h 11m",q:"HD",genres:["دراما"],trend:44,featured:false},
-{id:"mucize-2-2019",ar:"المعجزة ٢: الحب",en:"Mucize 2: Aşk",year:2019,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٣ دقيقة",lenEn:"2h 3m",q:"HD",genres:["دراما", "رومانسي"],trend:45,featured:false},
-{id:"ay-lav-yu-2010",ar:"أحبك",en:"Ay Lav Yu",year:2010,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"HD",genres:["كوميديا", "رومانسي"],trend:46,featured:false},
-{id:"ask-bu-mu-2018",ar:"هل هذا حب؟",en:"Aşk Bu Mu?",year:2018,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٣ دقيقة",lenEn:"1h 43m",q:"HD",genres:["رومانسي", "كوميديا"],trend:47,featured:false},
-{id:"bizi-hatirla-2018",ar:"تذكّرنا",en:"Bizi Hatırla (Remember Us)",year:2018,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٩ دقيقة",lenEn:"1h 59m",q:"HD",genres:["دراما", "عائلي"],trend:48,featured:false},
-{id:"bizans-oyunlari-2016",ar:"ألعاب بيزنطة",en:"Bizans Oyunları",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"HD",genres:["كوميديا", "مغامرات"],trend:49,featured:false},
-{id:"kim-daha-mutlu-2022",ar:"من الأسعد؟",en:"Kim Daha Mutlu",year:2022,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٥ دقيقة",lenEn:"1h 35m",q:"HD",genres:["كوميديا", "رومانسي"],trend:50,featured:true},
-{id:"kizim-icin-2013",ar:"من أجل ابنتي",en:"Kızım İçin",year:2013,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٥ دقيقة",lenEn:"1h 35m",q:"HD",genres:["دراما"],trend:51,featured:false},
-{id:"assault-operation",ar:"عملية الاعتداء",en:"Assault Operation",year:2021,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"HD",genres:["أكشن", "جريمة"],trend:52,featured:false},
-{id:"sniper-youk",ar:"القناص",en:"Sniper",year:2020,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٦ دقيقة",lenEn:"1h 36m",q:"HD",genres:["أكشن", "حرب"],trend:53,featured:false},
-{id:"crime-list",ar:"قائمة الجريمة",en:"Crime List",year:2023,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"HD",genres:["جريمة", "إثارة"],trend:54,featured:true},
-{id:"lethal-sword",ar:"السيف القاتل",en:"Lethal Sword",year:2020,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٢ دقيقة",lenEn:"1h 22m",q:"HD",genres:["أكشن", "مغامرات"],trend:55,featured:false},
-{id:"flying-arrow",ar:"السهم الطائر",en:"A Flying Arrow",year:2020,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٨ دقيقة",lenEn:"1h 28m",q:"HD",genres:["أكشن", "مغامرات"],trend:56,featured:false},
-{id:"stalker-1979",ar:"المتعقّب",en:"Stalker",year:1979,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٤١ دقيقة",lenEn:"2h 41m",q:"HD",genres:["خيال علمي", "دراما"],trend:58,featured:false},
-{id:"solaris-1972",ar:"سولاريس",en:"Solaris",year:1972,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٤٦ دقيقة",lenEn:"2h 46m",q:"HD",genres:["خيال علمي", "دراما"],trend:59,featured:false},
-{id:"gentlemen-of-fortune-1971",ar:"سادة الحظ",en:"Gentlemen of Fortune",year:1971,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٦ دقيقة",lenEn:"1h 26m",q:"HD",genres:["كوميديا", "جريمة"],trend:60,featured:false},
-{id:"the-star-2002",ar:"النجمة",en:"The Star (Zvezda)",year:2002,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٧ دقيقة",lenEn:"1h 37m",q:"HD",genres:["حرب", "دراما"],trend:61,featured:false},
-{id:"sahra-iran",ar:"الصحراء",en:"The Desert",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٧ دقيقة",lenEn:"1h 27m",q:"HD",genres:["دراما"],trend:62,featured:false},
-{id:"apple-and-salma",ar:"التفاحة وسلمى",en:"The Apple and Salma",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٤ دقيقة",lenEn:"1h 24m",q:"HD",genres:["دراما", "عائلي"],trend:63,featured:false},
-{id:"eighth-sky",ar:"السماء الثامنة",en:"The Eighth Sky",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعة و٩ دقيقة",lenEn:"1h 9m",q:"HD",genres:["دراما"],trend:64,featured:false},
-{id:"harga-2020",ar:"الحرقة",en:"Harga",year:2020,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٨ دقيقة",lenEn:"1h 38m",q:"HD",genres:["دراما"],trend:65,featured:false}
+{id:"ala-gothety-2013",ar:"على جثتي (غيبوبة رايح جاي)",en:"Over My Dead Body (Ala Gothety)",year:2013,type:"movie",free:true,len:"ساعة و٤٢ دقيقة",lenEn:"1h 42m",q:"HD",genres:["كوميديا", "دراما"],trend:11},
+{id:"innahom-yasreqoun-1994",ar:"إنهم يسرقون الأرانب",en:"They Steal the Rabbits",year:1994,type:"movie",free:true,len:"ساعة و٣٩ دقيقة",lenEn:"1h 39m",q:"HD",genres:["كوميديا"],trend:12},
+{id:"el-halfout-1984",ar:"الهلفوت",en:"El Halfout",year:1984,type:"movie",free:true,len:"ساعة و٥٠ دقيقة",lenEn:"1h 50m",q:"HD",genres:["دراما", "أكشن"],trend:13},
+{id:"meen-feena-el-haramy-1987",ar:"مين فينا الحرامي",en:"Who Is the Thief Among Us",year:1987,type:"movie",free:true,len:"ساعة و٥٢ دقيقة",lenEn:"1h 52m",q:"HD",genres:["كوميديا", "جريمة"],trend:14},
+{id:"gharib-fi-bayti-1982",ar:"غريب في بيتي",en:"A Stranger in My House",year:1982,type:"movie",free:true,len:"ساعة و٥٣ دقيقة",lenEn:"1h 53m",q:"HD",genres:["كوميديا", "رومانسي"],trend:15},
+{id:"el-shaqqa-men-haqq-1985",ar:"الشقة من حق الزوجة",en:"The Apartment Is the Wife's Right",year:1985,type:"movie",free:true,len:"ساعة و٣٧ دقيقة",lenEn:"1h 37m",q:"HD",genres:["كوميديا", "دراما"],trend:16},
+{id:"mister-karate-1993",ar:"مستر كراتيه",en:"Mr. Karate",year:1993,type:"movie",free:true,len:"ساعة و٣٢ دقيقة",lenEn:"1h 32m",q:"HD",genres:["أكشن", "دراما"],trend:17},
+{id:"ahlam-hind-1988",ar:"أحلام هند وكاميليا",en:"Dreams of Hind and Camilia",year:1988,type:"movie",free:true,len:"ساعة و٣٤ دقيقة",lenEn:"1h 34m",q:"HD",genres:["دراما"],trend:18},
+{id:"chakravyuh-2012",ar:"شاكرافيوه",en:"Chakravyuh",year:2012,type:"movie",free:true,len:"ساعتين و١٩ دقيقة",lenEn:"2h 19m",q:"HD",genres:["أكشن", "دراما"],trend:21},
+{id:"desi-boyz-2011",ar:"ديسي بويز",en:"Desi Boyz",year:2011,type:"movie",free:true,len:"ساعة و٥٤ دقيقة",lenEn:"1h 54m",q:"HD",genres:["كوميديا", "دراما"],trend:22},
+{id:"go-goa-gone-2013",ar:"غو غوا غون",en:"Go Goa Gone",year:2013,type:"movie",free:true,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"HD",genres:["كوميديا", "رعب"],trend:23},
+{id:"banjo-2016",ar:"البانجو",en:"Banjo",year:2016,type:"movie",free:true,len:"ساعتين و١٠ دقيقة",lenEn:"2h 10m",q:"HD",genres:["دراما", "كوميديا"],trend:24},
+{id:"table-no-21-2013",ar:"طاولة رقم ٢١",en:"Table No. 21",year:2013,type:"movie",free:true,len:"ساعة و٣٩ دقيقة",lenEn:"1h 39m",q:"HD",genres:["إثارة", "دراما"],trend:27},
+{id:"dishkiyaoon-2014",ar:"ديشكياون",en:"Dishkiyaoon",year:2014,type:"movie",free:true,len:"ساعة و٥٣ دقيقة",lenEn:"1h 53m",q:"HD",genres:["جريمة", "أكشن"],trend:28},
+{id:"lateef-2015",ar:"لطيف",en:"Lateef",year:2015,type:"movie",free:true,len:"ساعة و٥١ دقيقة",lenEn:"1h 51m",q:"HD",genres:["دراما", "جريمة"],trend:29},
+{id:"phobia-2016",ar:"فوبيا",en:"Phobia",year:2016,type:"movie",free:true,len:"ساعة و٤٢ دقيقة",lenEn:"1h 42m",q:"HD",genres:["إثارة", "دراما"],trend:30},
+{id:"mukkabaaz-2017",ar:"الملاكم",en:"Mukkabaaz",year:2017,type:"movie",free:true,len:"ساعتين و٢٩ دقيقة",lenEn:"2h 29m",q:"HD",genres:["دراما", "رومانسي"],trend:31},
+{id:"highway-2014",ar:"الطريق السريع",en:"Highway",year:2014,type:"movie",free:true,len:"ساعتين و٧ دقيقة",lenEn:"2h 7m",q:"HD",genres:["دراما", "رومانسي"],trend:35},
+{id:"khata-meetha-2010",ar:"حلو وحامض",en:"Khatta Meetha",year:2010,type:"movie",free:true,len:"ساعتين و٣٠ دقيقة",lenEn:"2h 30m",q:"HD",genres:["كوميديا", "دراما"],trend:38},
+{id:"cok-ask-2024",ar:"حب كثير",en:"Çok Aşk (Lots of Love)",year:2024,type:"movie",free:true,len:"ساعة و٤٠ دقيقة",lenEn:"1h 40m",q:"HD",genres:["كوميديا", "رومانسي"],trend:39,featured:true},
+{id:"lohusa-2024",ar:"النفساء",en:"Lohusa",year:2024,type:"movie",free:true,len:"ساعة و٥٨ دقيقة",lenEn:"1h 58m",q:"HD",genres:["كوميديا", "دراما"],trend:40,featured:true},
+{id:"oregon-2023",ar:"أوريغون",en:"Oregon",year:2023,type:"movie",free:true,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"HD",genres:["كوميديا", "دراما"],trend:41,featured:true},
+{id:"arif-v-216-2018",ar:"عارف ٢١٦",en:"Arif V 216",year:2018,type:"movie",free:true,len:"ساعتين و١ دقيقة",lenEn:"2h 1m",q:"HD",genres:["كوميديا", "خيال علمي"],trend:42},
+{id:"ali-baba-2015",ar:"علي بابا والأقزام السبعة",en:"Ali Baba ve 7 Cüceler",year:2015,type:"movie",free:true,len:"ساعة و٥٤ دقيقة",lenEn:"1h 54m",q:"HD",genres:["كوميديا", "مغامرات"],trend:43},
+{id:"mucize-2015",ar:"المعجزة",en:"Mucize (The Miracle)",year:2015,type:"movie",free:true,len:"ساعتين و١١ دقيقة",lenEn:"2h 11m",q:"HD",genres:["دراما"],trend:44},
+{id:"mucize-2-2019",ar:"المعجزة ٢: الحب",en:"Mucize 2: Aşk",year:2019,type:"movie",free:true,len:"ساعتين و٣ دقيقة",lenEn:"2h 3m",q:"HD",genres:["دراما", "رومانسي"],trend:45},
+{id:"ay-lav-yu-2010",ar:"أحبك",en:"Ay Lav Yu",year:2010,type:"movie",free:true,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"HD",genres:["كوميديا", "رومانسي"],trend:46},
+{id:"ask-bu-mu-2018",ar:"هل هذا حب؟",en:"Aşk Bu Mu?",year:2018,type:"movie",free:true,len:"ساعة و٤٣ دقيقة",lenEn:"1h 43m",q:"HD",genres:["رومانسي", "كوميديا"],trend:47},
+{id:"bizi-hatirla-2018",ar:"تذكّرنا",en:"Bizi Hatırla (Remember Us)",year:2018,type:"movie",free:true,len:"ساعة و٥٩ دقيقة",lenEn:"1h 59m",q:"HD",genres:["دراما", "عائلي"],trend:48},
+{id:"bizans-oyunlari-2016",ar:"ألعاب بيزنطة",en:"Bizans Oyunları",year:2016,type:"movie",free:true,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"HD",genres:["كوميديا", "مغامرات"],trend:49},
+{id:"kim-daha-mutlu-2022",ar:"من الأسعد؟",en:"Kim Daha Mutlu",year:2022,type:"movie",free:true,len:"ساعة و٣٥ دقيقة",lenEn:"1h 35m",q:"HD",genres:["كوميديا", "رومانسي"],trend:50,featured:true},
+{id:"kizim-icin-2013",ar:"من أجل ابنتي",en:"Kızım İçin",year:2013,type:"movie",free:true,len:"ساعة و٣٥ دقيقة",lenEn:"1h 35m",q:"HD",genres:["دراما"],trend:51},
+{id:"assault-operation",ar:"عملية الاعتداء",en:"Assault Operation",year:2021,type:"movie",free:true,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"HD",genres:["أكشن", "جريمة"],trend:52},
+{id:"sniper-youk",ar:"القناص",en:"Sniper",year:2020,type:"movie",free:true,len:"ساعة و٣٦ دقيقة",lenEn:"1h 36m",q:"HD",genres:["أكشن", "حرب"],trend:53},
+{id:"crime-list",ar:"قائمة الجريمة",en:"Crime List",year:2023,type:"movie",free:true,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"HD",genres:["جريمة", "إثارة"],trend:54,featured:true},
+{id:"lethal-sword",ar:"السيف القاتل",en:"Lethal Sword",year:2020,type:"movie",free:true,len:"ساعة و٢٢ دقيقة",lenEn:"1h 22m",q:"HD",genres:["أكشن", "مغامرات"],trend:55},
+{id:"flying-arrow",ar:"السهم الطائر",en:"A Flying Arrow",year:2020,type:"movie",free:true,len:"ساعة و٢٨ دقيقة",lenEn:"1h 28m",q:"HD",genres:["أكشن", "مغامرات"],trend:56},
+{id:"stalker-1979",ar:"المتعقّب",en:"Stalker",year:1979,type:"movie",free:true,len:"ساعتين و٤١ دقيقة",lenEn:"2h 41m",q:"HD",genres:["خيال علمي", "دراما"],trend:58},
+{id:"solaris-1972",ar:"سولاريس",en:"Solaris",year:1972,type:"movie",free:true,len:"ساعتين و٤٦ دقيقة",lenEn:"2h 46m",q:"HD",genres:["خيال علمي", "دراما"],trend:59},
+{id:"gentlemen-of-fortune-1971",ar:"سادة الحظ",en:"Gentlemen of Fortune",year:1971,type:"movie",free:true,len:"ساعة و٢٦ دقيقة",lenEn:"1h 26m",q:"HD",genres:["كوميديا", "جريمة"],trend:60},
+{id:"the-star-2002",ar:"النجمة",en:"The Star (Zvezda)",year:2002,type:"movie",free:true,len:"ساعة و٣٧ دقيقة",lenEn:"1h 37m",q:"HD",genres:["حرب", "دراما"],trend:61},
+{id:"sahra-iran",ar:"الصحراء",en:"The Desert",year:2015,type:"movie",free:true,len:"ساعة و٢٧ دقيقة",lenEn:"1h 27m",q:"HD",genres:["دراما"],trend:62},
+{id:"apple-and-salma",ar:"التفاحة وسلمى",en:"The Apple and Salma",year:2015,type:"movie",free:true,len:"ساعة و٢٤ دقيقة",lenEn:"1h 24m",q:"HD",genres:["دراما", "عائلي"],trend:63},
+{id:"eighth-sky",ar:"السماء الثامنة",en:"The Eighth Sky",year:2015,type:"movie",free:true,len:"ساعة و٩ دقيقة",lenEn:"1h 9m",q:"HD",genres:["دراما"],trend:64},
+{id:"harga-2020",ar:"الحرقة",en:"Harga",year:2020,type:"movie",free:true,len:"ساعة و٣٨ دقيقة",lenEn:"1h 38m",q:"HD",genres:["دراما"],trend:65}
 );
 DATA.forEach(function(m){ m.country = COUNTRY_BY_ID[m.id] || "أمريكا"; });
 function countryLabel(c){ return LANG==="ar" ? c : (COUNTRY_EN[c] || c); }
@@ -1673,476 +1673,476 @@ document.head.appendChild(sc);
 return AR_SUB_LOADING[id];
 }
 DATA.push(
-{id:"milky-way-1936",ar:"طريق التبانة",en:"The Milky Way",year:1936,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٧ دقيقة",lenEn:"1h 27m",q:"SD",genres:["كوميديا", "رومانسي"],trend:524
+{id:"milky-way-1936",ar:"طريق التبانة",en:"The Milky Way",year:1936,type:"movie",free:true,len:"ساعة و٢٧ دقيقة",lenEn:"1h 27m",q:"SD",genres:["كوميديا", "رومانسي"],trend:524
 },
-{id:"hercules-unchained-1959",ar:"هرقل المتحرر",en:"Hercules Unchained",year:1959,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٦ دقيقة",lenEn:"1h 36m",q:"SD",genres:["مغامرات", "فانتازيا", "أكشن"],trend:525
+{id:"hercules-unchained-1959",ar:"هرقل المتحرر",en:"Hercules Unchained",year:1959,type:"movie",free:true,len:"ساعة و٣٦ دقيقة",lenEn:"1h 36m",q:"SD",genres:["مغامرات", "فانتازيا", "أكشن"],trend:525
 },
-{id:"attack-of-the-monsters-1969",ar:"هجوم الوحوش — غاميرا",en:"Attack of the Monsters",year:1969,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٠ دقيقة",lenEn:"1h 20m",q:"SD",genres:["خيال علمي", "مغامرات", "عائلي"],trend:526
+{id:"attack-of-the-monsters-1969",ar:"هجوم الوحوش — غاميرا",en:"Attack of the Monsters",year:1969,type:"movie",free:true,len:"ساعة و٢٠ دقيقة",lenEn:"1h 20m",q:"SD",genres:["خيال علمي", "مغامرات", "عائلي"],trend:526
 },
-{id:"memphis-belle-1944",ar:"ممفيس بيل — قصة قلعة طائرة",en:"The Memphis Belle: A Story of a Flying Fortress",year:1944,rating:null,type:"movie",free:true,short:false,len:"٤٢ دقيقة",lenEn:"42m",q:"SD",genres:["وثائقي"],trend:527
+{id:"memphis-belle-1944",ar:"ممفيس بيل — قصة قلعة طائرة",en:"The Memphis Belle: A Story of a Flying Fortress",year:1944,type:"movie",free:true,len:"٤٢ دقيقة",lenEn:"42m",q:"SD",genres:["وثائقي"],trend:527
 },
-{id:"king-solomons-mines-1937",ar:"مناجم الملك سليمان",en:"King Solomon's Mines",year:1937,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٠ دقيقة",lenEn:"1h 20m",q:"SD",genres:["مغامرات", "دراما"],trend:528
+{id:"king-solomons-mines-1937",ar:"مناجم الملك سليمان",en:"King Solomon's Mines",year:1937,type:"movie",free:true,len:"ساعة و٢٠ دقيقة",lenEn:"1h 20m",q:"SD",genres:["مغامرات", "دراما"],trend:528
 },
-{id:"rock-rock-rock-1956",ar:"روك روك روك",en:"Rock, Rock, Rock",year:1956,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"SD",genres:["كوميديا", "رومانسي", "عائلي"],trend:529
+{id:"rock-rock-rock-1956",ar:"روك روك روك",en:"Rock, Rock, Rock",year:1956,type:"movie",free:true,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"SD",genres:["كوميديا", "رومانسي", "عائلي"],trend:529
 },
-{id:"bride-of-the-gorilla-1951",ar:"عروس الغوريلا",en:"Bride of the Gorilla",year:1951,rating:null,type:"movie",free:true,short:false,len:"٥٦ دقيقة",lenEn:"56m",q:"SD",genres:["رعب", "دراما"],trend:530
+{id:"bride-of-the-gorilla-1951",ar:"عروس الغوريلا",en:"Bride of the Gorilla",year:1951,type:"movie",free:true,len:"٥٦ دقيقة",lenEn:"56m",q:"SD",genres:["رعب", "دراما"],trend:530
 },
-{id:"sign-of-four-1932",ar:"علامة الأربعة — شيرلوك هولمز",en:"The Sign of Four",year:1932,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٣ دقيقة",lenEn:"1h 13m",q:"SD",genres:["جريمة", "إثارة"],trend:531
+{id:"sign-of-four-1932",ar:"علامة الأربعة — شيرلوك هولمز",en:"The Sign of Four",year:1932,type:"movie",free:true,len:"ساعة و١٣ دقيقة",lenEn:"1h 13m",q:"SD",genres:["جريمة", "إثارة"],trend:531
 },
-{id:"little-lord-fauntleroy-1936",ar:"اللورد الصغير فونتلروي",en:"Little Lord Fauntleroy",year:1936,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"SD",genres:["دراما", "عائلي"],trend:532
+{id:"little-lord-fauntleroy-1936",ar:"اللورد الصغير فونتلروي",en:"Little Lord Fauntleroy",year:1936,type:"movie",free:true,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"SD",genres:["دراما", "عائلي"],trend:532
 },
-{id:"two-weeks-to-live-1943",ar:"أسبوعان للعيش",en:"Two Weeks to Live",year:1943,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"SD",genres:["كوميديا"],trend:533
+{id:"two-weeks-to-live-1943",ar:"أسبوعان للعيش",en:"Two Weeks to Live",year:1943,type:"movie",free:true,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"SD",genres:["كوميديا"],trend:533
 },
-{id:"we-dive-at-dawn-1943",ar:"نغوص عند الفجر",en:"We Dive at Dawn",year:1943,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"SD",genres:["دراما", "أكشن"],trend:534
+{id:"we-dive-at-dawn-1943",ar:"نغوص عند الفجر",en:"We Dive at Dawn",year:1943,type:"movie",free:true,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"SD",genres:["دراما", "أكشن"],trend:534
 },
-{id:"kansas-pacific-1953",ar:"كانساس باسيفيك",en:"Kansas Pacific",year:1953,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٢ دقيقة",lenEn:"1h 12m",q:"SD",genres:["أكشن", "مغامرات"],trend:535
+{id:"kansas-pacific-1953",ar:"كانساس باسيفيك",en:"Kansas Pacific",year:1953,type:"movie",free:true,len:"ساعة و١٢ دقيقة",lenEn:"1h 12m",q:"SD",genres:["أكشن", "مغامرات"],trend:535
 },
-{id:"brain-that-wouldnt-die-1962",ar:"المخ الذي رفض الموت",en:"The Brain That Wouldn't Die",year:1962,rating:null,type:"movie",free:true,short:false,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["رعب", "خيال علمي"],trend:536
+{id:"brain-that-wouldnt-die-1962",ar:"المخ الذي رفض الموت",en:"The Brain That Wouldn't Die",year:1962,type:"movie",free:true,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["رعب", "خيال علمي"],trend:536
 });
 DATA.push(
-{id:"ki-and-ka-2016",ar:"كي آند كا",en:"Ki & Ka",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٩ دقيقة",lenEn:"1h 59m",q:"HD",genres:["كوميديا", "رومانسي", "دراما"],trend:602
+{id:"ki-and-ka-2016",ar:"كي آند كا",en:"Ki & Ka",year:2016,type:"movie",free:true,len:"ساعة و٥٩ دقيقة",lenEn:"1h 59m",q:"HD",genres:["كوميديا", "رومانسي", "دراما"],trend:602
 },
-{id:"tevar-2015",ar:"تيفار",en:"Tevar",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣٠ دقيقة",lenEn:"2h 30m",q:"HD",genres:["أكشن", "رومانسي"],trend:603
+{id:"tevar-2015",ar:"تيفار",en:"Tevar",year:2015,type:"movie",free:true,len:"ساعتان و٣٠ دقيقة",lenEn:"2h 30m",q:"HD",genres:["أكشن", "رومانسي"],trend:603
 },
-{id:"u-me-aur-hum-2008",ar:"أنت وأنا ونحن",en:"U Me Aur Hum",year:2008,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣٦ دقيقة",lenEn:"2h 36m",q:"HD",genres:["دراما", "رومانسي"],trend:604
+{id:"u-me-aur-hum-2008",ar:"أنت وأنا ونحن",en:"U Me Aur Hum",year:2008,type:"movie",free:true,len:"ساعتان و٣٦ دقيقة",lenEn:"2h 36m",q:"HD",genres:["دراما", "رومانسي"],trend:604
 },
-{id:"gandhi-my-father-2007",ar:"غاندي أبي",en:"Gandhi My Father",year:2007,rating:null,type:"movie",free:true,short:false,len:"ساعتان و١٥ دقيقة",lenEn:"2h 15m",q:"HD",genres:["دراما", "تاريخي"],trend:605
+{id:"gandhi-my-father-2007",ar:"غاندي أبي",en:"Gandhi My Father",year:2007,type:"movie",free:true,len:"ساعتان و١٥ دقيقة",lenEn:"2h 15m",q:"HD",genres:["دراما", "تاريخي"],trend:605
 },
-{id:"khalig-neama-2007",ar:"خليج نعمة",en:"Khalig Neama (Naama Bay)",year:2007,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٣ دقيقة",lenEn:"1h 43m",q:"HD",genres:["رومانسي", "دراما"],trend:606
+{id:"khalig-neama-2007",ar:"خليج نعمة",en:"Khalig Neama (Naama Bay)",year:2007,type:"movie",free:true,len:"ساعة و٤٣ دقيقة",lenEn:"1h 43m",q:"HD",genres:["رومانسي", "دراما"],trend:606
 },
-{id:"bhagam-bhag-2006",ar:"بهاغام بهاغ",en:"Bhagam Bhag",year:2006,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣٣ دقيقة",lenEn:"2h 33m",q:"HD",genres:["كوميديا", "جريمة"],trend:607
+{id:"bhagam-bhag-2006",ar:"بهاغام بهاغ",en:"Bhagam Bhag",year:2006,type:"movie",free:true,len:"ساعتان و٣٣ دقيقة",lenEn:"2h 33m",q:"HD",genres:["كوميديا", "جريمة"],trend:607
 },
-{id:"knight-named-death-2004",ar:"فارس اسمه الموت",en:"A Knight Named Death",year:2004,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٦ دقيقة",lenEn:"1h 46m",q:"HD",genres:["دراما", "تاريخي", "إثارة"],trend:608
+{id:"knight-named-death-2004",ar:"فارس اسمه الموت",en:"A Knight Named Death",year:2004,type:"movie",free:true,len:"ساعة و٤٦ دقيقة",lenEn:"1h 46m",q:"HD",genres:["دراما", "تاريخي", "إثارة"],trend:608
 },
-{id:"aankhen-2002",ar:"آنكهي — العيون",en:"Aankhen",year:2002,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣٨ دقيقة",lenEn:"2h 38m",q:"HD",genres:["إثارة", "جريمة", "دراما"],trend:609
+{id:"aankhen-2002",ar:"آنكهي — العيون",en:"Aankhen",year:2002,type:"movie",free:true,len:"ساعتان و٣٨ دقيقة",lenEn:"2h 38m",q:"HD",genres:["إثارة", "جريمة", "دراما"],trend:609
 },
-{id:"soldier-1998",ar:"سولجار — الجندي",en:"Soldier",year:1998,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣٥ دقيقة",lenEn:"2h 35m",q:"HD",genres:["أكشن", "رومانسي"],trend:610
+{id:"soldier-1998",ar:"سولجار — الجندي",en:"Soldier",year:1998,type:"movie",free:true,len:"ساعتان و٣٥ دقيقة",lenEn:"2h 35m",q:"HD",genres:["أكشن", "رومانسي"],trend:610
 },
-{id:"pyar-kiya-toh-darna-kya-1998",ar:"بيار كيا تو دارنا كيا",en:"Pyaar Kiya To Darna Kya",year:1998,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣٣ دقيقة",lenEn:"2h 33m",q:"HD",genres:["رومانسي", "كوميديا"],trend:611
+{id:"pyar-kiya-toh-darna-kya-1998",ar:"بيار كيا تو دارنا كيا",en:"Pyaar Kiya To Darna Kya",year:1998,type:"movie",free:true,len:"ساعتان و٣٣ دقيقة",lenEn:"2h 33m",q:"HD",genres:["رومانسي", "كوميديا"],trend:611
 },
-{id:"raja-hindustani-1996",ar:"راجا هندوستاني",en:"Raja Hindustani",year:1996,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٥٠ دقيقة",lenEn:"2h 50m",q:"HD",genres:["رومانسي", "دراما"],trend:612
+{id:"raja-hindustani-1996",ar:"راجا هندوستاني",en:"Raja Hindustani",year:1996,type:"movie",free:true,len:"ساعتان و٥٠ دقيقة",lenEn:"2h 50m",q:"HD",genres:["رومانسي", "دراما"],trend:612
 },
-{id:"hello-brother-1999",ar:"هالو برازر",en:"Hello Brother",year:1999,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٩ دقائق",lenEn:"2h 9m",q:"HD",genres:["كوميديا", "رومانسي", "أكشن"],trend:613
+{id:"hello-brother-1999",ar:"هالو برازر",en:"Hello Brother",year:1999,type:"movie",free:true,len:"ساعتان و٩ دقائق",lenEn:"2h 9m",q:"HD",genres:["كوميديا", "رومانسي", "أكشن"],trend:613
 },
-{id:"131-ashghal-1993",ar:"١٣١ أشغال",en:"131 Ashghal",year:1993,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٥ دقيقة",lenEn:"1h 55m",q:"HD",genres:["جريمة", "دراما", "إثارة"],trend:614
+{id:"131-ashghal-1993",ar:"١٣١ أشغال",en:"131 Ashghal",year:1993,type:"movie",free:true,len:"ساعة و٥٥ دقيقة",lenEn:"1h 55m",q:"HD",genres:["جريمة", "دراما", "إثارة"],trend:614
 },
-{id:"shams-el-zanaty-1991",ar:"شمس الزناتي",en:"Shams El Zanaty",year:1991,rating:null,type:"movie",free:true,short:false,len:"ساعتان و١٠ دقائق",lenEn:"2h 10m",q:"HD",genres:["أكشن", "مغامرات"],trend:615
+{id:"shams-el-zanaty-1991",ar:"شمس الزناتي",en:"Shams El Zanaty",year:1991,type:"movie",free:true,len:"ساعتان و١٠ دقائق",lenEn:"2h 10m",q:"HD",genres:["أكشن", "مغامرات"],trend:615
 },
-{id:"mosagal-khatar-1991",ar:"مسجل خطر",en:"Mosagal Khatar (Registered Dangerous)",year:1991,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٩ دقيقة",lenEn:"1h 49m",q:"HD",genres:["أكشن", "دراما"],trend:616
+{id:"mosagal-khatar-1991",ar:"مسجل خطر",en:"Mosagal Khatar (Registered Dangerous)",year:1991,type:"movie",free:true,len:"ساعة و٤٩ دقيقة",lenEn:"1h 49m",q:"HD",genres:["أكشن", "دراما"],trend:616
 },
-{id:"arees-fil-yanasib-1989",ar:"عريس في اليانصيب",en:"Arees Fil Yanasib (A Groom in the Lottery)",year:1989,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٥ دقيقة",lenEn:"1h 45m",q:"HD",genres:["كوميديا", "رومانسي"],trend:617
+{id:"arees-fil-yanasib-1989",ar:"عريس في اليانصيب",en:"Arees Fil Yanasib (A Groom in the Lottery)",year:1989,type:"movie",free:true,len:"ساعة و٤٥ دقيقة",lenEn:"1h 45m",q:"HD",genres:["كوميديا", "رومانسي"],trend:617
 },
-{id:"come-and-see-1985",ar:"تعال وشاهد",en:"Come and See",year:1985,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢٣ دقيقة",lenEn:"2h 23m",q:"HD",genres:["دراما", "حرب"],trend:618
+{id:"come-and-see-1985",ar:"تعال وشاهد",en:"Come and See",year:1985,type:"movie",free:true,len:"ساعتان و٢٣ دقيقة",lenEn:"2h 23m",q:"HD",genres:["دراما", "حرب"],trend:618
 },
-{id:"amar-akbar-anthony-1977",ar:"أمر أكبر أنتوني",en:"Amar Akbar Anthony",year:1977,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٤٧ دقيقة",lenEn:"2h 47m",q:"HD",genres:["كوميديا", "دراما", "أكشن"],trend:619
+{id:"amar-akbar-anthony-1977",ar:"أمر أكبر أنتوني",en:"Amar Akbar Anthony",year:1977,type:"movie",free:true,len:"ساعتان و٤٧ دقيقة",lenEn:"2h 47m",q:"HD",genres:["كوميديا", "دراما", "أكشن"],trend:619
 },
-{id:"deewaar-1975",ar:"ديوار — الجدار",en:"Deewaar",year:1975,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٤٦ دقيقة",lenEn:"2h 46m",q:"HD",genres:["دراما", "جريمة", "أكشن"],trend:620
+{id:"deewaar-1975",ar:"ديوار — الجدار",en:"Deewaar",year:1975,type:"movie",free:true,len:"ساعتان و٤٦ دقيقة",lenEn:"2h 46m",q:"HD",genres:["دراما", "جريمة", "أكشن"],trend:620
 },
-{id:"mirror-1975",ar:"المرآة",en:"Mirror",year:1975,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٦ دقيقة",lenEn:"1h 46m",q:"HD",genres:["دراما"],trend:621
+{id:"mirror-1975",ar:"المرآة",en:"Mirror",year:1975,type:"movie",free:true,len:"ساعة و٤٦ دقيقة",lenEn:"1h 46m",q:"HD",genres:["دراما"],trend:621
 },
-{id:"sabah-el-kheir-ya-zawgaty-1969",ar:"صباح الخير يا زوجتي العزيزة",en:"Sabah El Kheir Ya Zawgaty El Aziza",year:1969,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٥ دقيقة",lenEn:"1h 35m",q:"HD",genres:["كوميديا", "رومانسي"],trend:622
+{id:"sabah-el-kheir-ya-zawgaty-1969",ar:"صباح الخير يا زوجتي العزيزة",en:"Sabah El Kheir Ya Zawgaty El Aziza",year:1969,type:"movie",free:true,len:"ساعة و٣٥ دقيقة",lenEn:"1h 35m",q:"HD",genres:["كوميديا", "رومانسي"],trend:622
 },
-{id:"sayedat-el-qasr-1958",ar:"سيدة القصر",en:"Sayedat El Qasr (Lady of the Palace)",year:1958,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"HD",genres:["رومانسي", "دراما"],trend:623
+{id:"sayedat-el-qasr-1958",ar:"سيدة القصر",en:"Sayedat El Qasr (Lady of the Palace)",year:1958,type:"movie",free:true,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"HD",genres:["رومانسي", "دراما"],trend:623
 },
-{id:"cranes-are-flying-1957",ar:"عندما تمر طيور الكركي",en:"The Cranes Are Flying",year:1957,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٦ دقيقة",lenEn:"1h 36m",q:"HD",genres:["دراما", "رومانسي", "حرب"],trend:624
+{id:"cranes-are-flying-1957",ar:"عندما تمر طيور الكركي",en:"The Cranes Are Flying",year:1957,type:"movie",free:true,len:"ساعة و٣٦ دقيقة",lenEn:"1h 36m",q:"HD",genres:["دراما", "رومانسي", "حرب"],trend:624
 },
-{id:"abu-halmous-1947",ar:"أبو حلموس",en:"Abu Halmous",year:1947,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"HD",genres:["كوميديا"],trend:625
-});
-DATA.forEach(function(m){ byId[m.id]=m; m.country = COUNTRY_BY_ID[m.id] || "أمريكا"; });
-DATA.push(
-{id:"ten-commandments-1923",ar:"الوصايا العشر",en:"The Ten Commandments",year:1923,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢٥ دقيقة",lenEn:"2h 25m",q:"SD",genres:["دراما", "مغامرات", "عائلي"],trend:537
-},
-{id:"black-pirate-1926",ar:"القرصان الأسود",en:"The Black Pirate",year:1926,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٥ دقيقة",lenEn:"1h 35m",q:"SD",genres:["مغامرات", "أكشن", "رومانسي"],trend:538
-},
-{id:"grandmas-boy-1922",ar:"حفيد الجدة",en:"Grandma's Boy",year:1922,rating:null,type:"movie",free:true,short:false,len:"٥٦ دقيقة",lenEn:"56m",q:"SD",genres:["كوميديا", "رومانسي", "عائلي"],trend:539
-},
-{id:"night-counting-years-1969",ar:"المومياء",en:"The Night of Counting the Years",year:1969,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٤ دقيقة",lenEn:"1h 44m",q:"SD",genres:["دراما", "إثارة"],trend:540
-},
-{id:"scrooge-1935",ar:"سكروج — ترنيمة عيد الميلاد",en:"Scrooge",year:1935,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"SD",genres:["دراما", "عائلي", "فانتازيا"],trend:541
-},
-{id:"study-in-scarlet-1933",ar:"دراسة في اللون القرمزي",en:"A Study in Scarlet",year:1933,rating:null,type:"movie",free:true,short:false,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["جريمة", "إثارة"],trend:542
-},
-{id:"little-men-1940",ar:"رجال صغار",en:"Little Men",year:1940,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٣ دقيقة",lenEn:"1h 23m",q:"SD",genres:["دراما", "عائلي", "كوميديا"],trend:543
-},
-{id:"our-town-1940",ar:"بلدتنا",en:"Our Town",year:1940,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٧ دقيقة",lenEn:"1h 27m",q:"SD",genres:["دراما", "رومانسي"],trend:544
-},
-{id:"great-commandment-1939",ar:"الوصية العظمى",en:"The Great Commandment",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٠ دقيقة",lenEn:"1h 20m",q:"SD",genres:["دراما", "عائلي"],trend:545
-},
-{id:"hercules-babylon-1964",ar:"هرقل وطغاة بابل",en:"Hercules and the Tyrants of Babylon",year:1964,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"SD",genres:["مغامرات", "أكشن", "فانتازيا"],trend:546
-},
-{id:"attack-from-space-1964",ar:"هجوم من الفضاء",en:"Attack from Space",year:1964,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٦ دقيقة",lenEn:"1h 16m",q:"SD",genres:["خيال علمي", "مغامرات", "عائلي"],trend:547
-},
-{id:"the-hoodlum-1951",ar:"البلطجي",en:"The Hoodlum",year:1951,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["جريمة", "دراما", "إثارة"],trend:548
-},
-{id:"my-pal-trigger-1946",ar:"صديقي تريغر",en:"My Pal Trigger",year:1946,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"SD",genres:["مغامرات", "عائلي", "أكشن"],trend:549
-});
-DATA.push(
-{id:"the-second-woman-1950",ar:"المرأة الثانية",en:"The Second Woman",year:1950,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣١ دقيقة",lenEn:"1h 31m",q:"SD",genres:["دراما", "إثارة", "رومانسي"],trend:550
-},
-{id:"the-ghost-train-1941",ar:"قطار الأشباح",en:"The Ghost Train",year:1941,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢١ دقيقة",lenEn:"1h 21m",q:"SD",genres:["كوميديا", "رعب", "إثارة"],trend:551
-},
-{id:"dick-tracy-1945",ar:"ديك تريسي",en:"Dick Tracy",year:1945,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقة",lenEn:"1h 1m",q:"SD",genres:["جريمة", "أكشن", "إثارة"],trend:552
-},
-{id:"night-tide-1961",ar:"مدّ الليل",en:"Night Tide",year:1961,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٨ دقيقة",lenEn:"1h 28m",q:"SD",genres:["فانتازيا", "رومانسي", "دراما"],trend:553
-},
-{id:"revenge-of-the-zombies-1943",ar:"انتقام الزومبي",en:"Revenge of the Zombies",year:1943,rating:null,type:"movie",free:true,short:false,len:"٥٩ دقيقة",lenEn:"59m",q:"SD",genres:["رعب", "إثارة"],trend:554
-},
-{id:"beast-from-haunted-cave-1959",ar:"وحش الكهف المسكون",en:"Beast from Haunted Cave",year:1959,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٢ دقيقة",lenEn:"1h 12m",q:"SD",genres:["رعب", "خيال علمي", "إثارة"],trend:555
-},
-{id:"cat-women-of-the-moon-1953",ar:"نساء القمر القطط",en:"Cat-Women of the Moon",year:1953,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤ دقائق",lenEn:"1h 4m",q:"SD",genres:["خيال علمي", "مغامرات"],trend:556
-},
-{id:"missile-to-the-moon-1958",ar:"صاروخ إلى القمر",en:"Missile to the Moon",year:1958,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٧ دقيقة",lenEn:"1h 17m",q:"SD",genres:["خيال علمي", "مغامرات"],trend:557
-},
-{id:"valley-of-the-zombies-1946",ar:"وادي الزومبي",en:"Valley of the Zombies",year:1946,rating:null,type:"movie",free:true,short:false,len:"٥٥ دقيقة",lenEn:"55m",q:"SD",genres:["رعب", "إثارة", "جريمة"],trend:558
-},
-{id:"a-shriek-in-the-night-1933",ar:"صرخة في الليل",en:"A Shriek in the Night",year:1933,rating:null,type:"movie",free:true,short:false,len:"ساعة و٧ دقائق",lenEn:"1h 7m",q:"SD",genres:["جريمة", "إثارة", "كوميديا"],trend:559
-},
-{id:"this-is-the-army-1943",ar:"هذا هو الجيش",en:"This Is the Army",year:1943,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٤ دقيقة",lenEn:"1h 54m",q:"SD",genres:["كوميديا", "دراما", "عائلي"],trend:560
-},
-{id:"house-of-secrets-1936",ar:"بيت الأسرار",en:"House of Secrets",year:1936,rating:null,type:"movie",free:true,short:false,len:"ساعة و٨ دقائق",lenEn:"1h 8m",q:"SD",genres:["إثارة", "جريمة"],trend:561
-},
-{id:"war-comes-to-america-1945",ar:"الحرب تصل إلى أمريكا",en:"War Comes to America",year:1945,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["وثائقي"],trend:562
+{id:"abu-halmous-1947",ar:"أبو حلموس",en:"Abu Halmous",year:1947,type:"movie",free:true,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"HD",genres:["كوميديا"],trend:625
 });
 DATA.forEach(function(m){ byId[m.id]=m; m.country = COUNTRY_BY_ID[m.id] || "أمريكا"; });
 DATA.push(
-{id:"babes-in-toyland-1934",ar:"أطفال في بلاد الألعاب — لوريل وهاردي",en:"Babes in Toyland",year:1934,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"SD",genres:["كوميديا", "فانتازيا", "عائلي"],trend:563
+{id:"ten-commandments-1923",ar:"الوصايا العشر",en:"The Ten Commandments",year:1923,type:"movie",free:true,len:"ساعتان و٢٥ دقيقة",lenEn:"2h 25m",q:"SD",genres:["دراما", "مغامرات", "عائلي"],trend:537
 },
-{id:"blue-steel-1934",ar:"الفولاذ الأزرق",en:"Blue Steel",year:1934,rating:null,type:"movie",free:true,short:false,len:"٥٤ دقيقة",lenEn:"54m",q:"SD",genres:["أكشن", "مغامرات"],trend:564
+{id:"black-pirate-1926",ar:"القرصان الأسود",en:"The Black Pirate",year:1926,type:"movie",free:true,len:"ساعة و٣٥ دقيقة",lenEn:"1h 35m",q:"SD",genres:["مغامرات", "أكشن", "رومانسي"],trend:538
 },
-{id:"too-late-for-tears-1949",ar:"فات الأوان للدموع",en:"Too Late for Tears",year:1949,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"HD",genres:["جريمة", "إثارة", "دراما"],trend:565
+{id:"grandmas-boy-1922",ar:"حفيد الجدة",en:"Grandma's Boy",year:1922,type:"movie",free:true,len:"٥٦ دقيقة",lenEn:"56m",q:"SD",genres:["كوميديا", "رومانسي", "عائلي"],trend:539
 },
-{id:"the-bat-whispers-1930",ar:"همسات الخفاش",en:"The Bat Whispers",year:1930,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"SD",genres:["إثارة", "جريمة", "رعب"],trend:566
+{id:"night-counting-years-1969",ar:"المومياء",en:"The Night of Counting the Years",year:1969,type:"movie",free:true,len:"ساعة و٤٤ دقيقة",lenEn:"1h 44m",q:"SD",genres:["دراما", "إثارة"],trend:540
 },
-{id:"q-planes-1939",ar:"طائرات كيو — غيوم فوق أوروبا",en:"Q Planes",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"SD",genres:["إثارة", "أكشن"],trend:567
+{id:"scrooge-1935",ar:"سكروج — ترنيمة عيد الميلاد",en:"Scrooge",year:1935,type:"movie",free:true,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"SD",genres:["دراما", "عائلي", "فانتازيا"],trend:541
 },
-{id:"the-spy-in-black-1939",ar:"الجاسوس في الأسود",en:"The Spy in Black",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"SD",genres:["إثارة", "دراما"],trend:568
+{id:"study-in-scarlet-1933",ar:"دراسة في اللون القرمزي",en:"A Study in Scarlet",year:1933,type:"movie",free:true,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["جريمة", "إثارة"],trend:542
 },
-{id:"went-the-day-well-1942",ar:"هل مرّ اليوم على ما يرام؟",en:"Went the Day Well?",year:1942,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"SD",genres:["دراما", "إثارة"],trend:569
+{id:"little-men-1940",ar:"رجال صغار",en:"Little Men",year:1940,type:"movie",free:true,len:"ساعة و٢٣ دقيقة",lenEn:"1h 23m",q:"SD",genres:["دراما", "عائلي", "كوميديا"],trend:543
 },
-{id:"the-count-of-monte-cristo-1934",ar:"الكونت دي مونت كريستو",en:"The Count of Monte Cristo",year:1934,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٣ دقيقة",lenEn:"1h 53m",q:"HD",genres:["مغامرات", "دراما", "رومانسي"],trend:570
+{id:"our-town-1940",ar:"بلدتنا",en:"Our Town",year:1940,type:"movie",free:true,len:"ساعة و٢٧ دقيقة",lenEn:"1h 27m",q:"SD",genres:["دراما", "رومانسي"],trend:544
 },
-{id:"the-man-in-the-iron-mask-1939",ar:"الرجل ذو القناع الحديدي",en:"The Man in the Iron Mask",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٢ دقيقة",lenEn:"1h 52m",q:"SD",genres:["مغامرات", "دراما", "أكشن"],trend:571
+{id:"great-commandment-1939",ar:"الوصية العظمى",en:"The Great Commandment",year:1939,type:"movie",free:true,len:"ساعة و٢٠ دقيقة",lenEn:"1h 20m",q:"SD",genres:["دراما", "عائلي"],trend:545
 },
-{id:"ghosts-on-the-loose-1943",ar:"أشباح طليقة",en:"Ghosts on the Loose",year:1943,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥ دقائق",lenEn:"1h 5m",q:"SD",genres:["كوميديا", "رعب", "عائلي"],trend:572
+{id:"hercules-babylon-1964",ar:"هرقل وطغاة بابل",en:"Hercules and the Tyrants of Babylon",year:1964,type:"movie",free:true,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"SD",genres:["مغامرات", "أكشن", "فانتازيا"],trend:546
 },
-{id:"the-trail-beyond-1934",ar:"الدرب البعيد",en:"The Trail Beyond",year:1934,rating:null,type:"movie",free:true,short:false,len:"٥٥ دقيقة",lenEn:"55m",q:"SD",genres:["أكشن", "مغامرات"],trend:573
+{id:"attack-from-space-1964",ar:"هجوم من الفضاء",en:"Attack from Space",year:1964,type:"movie",free:true,len:"ساعة و١٦ دقيقة",lenEn:"1h 16m",q:"SD",genres:["خيال علمي", "مغامرات", "عائلي"],trend:547
 },
-{id:"juggernaut-1936",ar:"العملاق المدمّر — بوريس كارلوف",en:"Juggernaut",year:1936,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["رعب", "إثارة"],trend:574
+{id:"the-hoodlum-1951",ar:"البلطجي",en:"The Hoodlum",year:1951,type:"movie",free:true,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["جريمة", "دراما", "إثارة"],trend:548
 },
-{id:"condemned-to-live-1935",ar:"محكوم عليه أن يعيش",en:"Condemned to Live",year:1935,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥ دقائق",lenEn:"1h 5m",q:"SD",genres:["رعب", "دراما"],trend:575
+{id:"my-pal-trigger-1946",ar:"صديقي تريغر",en:"My Pal Trigger",year:1946,type:"movie",free:true,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"SD",genres:["مغامرات", "عائلي", "أكشن"],trend:549
 });
 DATA.push(
-{id:"miss-london-ltd-1943",ar:"مس لندن المحدودة",en:"Miss London Ltd.",year:1943,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٥ دقيقة",lenEn:"1h 35m",q:"SD",genres:["كوميديا", "عائلي", "رومانسي"],trend:576
+{id:"the-second-woman-1950",ar:"المرأة الثانية",en:"The Second Woman",year:1950,type:"movie",free:true,len:"ساعة و٣١ دقيقة",lenEn:"1h 31m",q:"SD",genres:["دراما", "إثارة", "رومانسي"],trend:550
 },
-{id:"non-stop-new-york-1937",ar:"نيويورك بلا توقف",en:"Non-Stop New York",year:1937,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٢ دقيقة",lenEn:"1h 12m",q:"SD",genres:["إثارة", "جريمة", "خيال علمي"],trend:577
+{id:"the-ghost-train-1941",ar:"قطار الأشباح",en:"The Ghost Train",year:1941,type:"movie",free:true,len:"ساعة و٢١ دقيقة",lenEn:"1h 21m",q:"SD",genres:["كوميديا", "رعب", "إثارة"],trend:551
 },
-{id:"murder-baskervilles-1937",ar:"جريمة في باسكرفيل — شيرلوك هولمز",en:"Murder at the Baskervilles",year:1937,rating:null,type:"movie",free:true,short:false,len:"ساعة و٦ دقائق",lenEn:"1h 6m",q:"SD",genres:["جريمة", "إثارة"],trend:578
+{id:"dick-tracy-1945",ar:"ديك تريسي",en:"Dick Tracy",year:1945,type:"movie",free:true,len:"ساعة ودقيقة",lenEn:"1h 1m",q:"SD",genres:["جريمة", "أكشن", "إثارة"],trend:552
 },
-{id:"cosmos-war-planets-1977",ar:"حرب الكواكب",en:"Cosmos: War of the Planets",year:1977,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"SD",genres:["خيال علمي", "مغامرات", "أكشن"],trend:579
+{id:"night-tide-1961",ar:"مدّ الليل",en:"Night Tide",year:1961,type:"movie",free:true,len:"ساعة و٢٨ دقيقة",lenEn:"1h 28m",q:"SD",genres:["فانتازيا", "رومانسي", "دراما"],trend:553
 },
-{id:"wizard-of-oz-1925",ar:"ساحر أوز الصامت",en:"The Wizard of Oz",year:1925,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"SD",genres:["كوميديا", "فانتازيا", "عائلي"],trend:580
+{id:"revenge-of-the-zombies-1943",ar:"انتقام الزومبي",en:"Revenge of the Zombies",year:1943,type:"movie",free:true,len:"٥٩ دقيقة",lenEn:"59m",q:"SD",genres:["رعب", "إثارة"],trend:554
 },
-{id:"under-california-stars-1948",ar:"تحت نجوم كاليفورنيا — روي روجرز",en:"Under California Stars",year:1948,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٢ دقيقة",lenEn:"1h 12m",q:"SD",genres:["أكشن", "مغامرات", "عائلي"],trend:581
+{id:"beast-from-haunted-cave-1959",ar:"وحش الكهف المسكون",en:"Beast from Haunted Cave",year:1959,type:"movie",free:true,len:"ساعة و١٢ دقيقة",lenEn:"1h 12m",q:"SD",genres:["رعب", "خيال علمي", "إثارة"],trend:555
 },
-{id:"private-buckaroo-1942",ar:"الجندي باكارو — الأخوات أندروز",en:"Private Buckaroo",year:1942,rating:null,type:"movie",free:true,short:false,len:"ساعة و٧ دقائق",lenEn:"1h 7m",q:"SD",genres:["كوميديا", "عائلي", "رومانسي"],trend:582
+{id:"cat-women-of-the-moon-1953",ar:"نساء القمر القطط",en:"Cat-Women of the Moon",year:1953,type:"movie",free:true,len:"ساعة و٤ دقائق",lenEn:"1h 4m",q:"SD",genres:["خيال علمي", "مغامرات"],trend:556
 },
-{id:"the-quiet-one-1948",ar:"الولد الهادئ",en:"The Quiet One",year:1948,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤ دقائق",lenEn:"1h 4m",q:"SD",genres:["وثائقي", "دراما", "عائلي"],trend:583
+{id:"missile-to-the-moon-1958",ar:"صاروخ إلى القمر",en:"Missile to the Moon",year:1958,type:"movie",free:true,len:"ساعة و١٧ دقيقة",lenEn:"1h 17m",q:"SD",genres:["خيال علمي", "مغامرات"],trend:557
 },
-{id:"cheers-miss-bishop-1941",ar:"تحية للآنسة بيشوب",en:"Cheers for Miss Bishop",year:1941,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٢ دقيقة",lenEn:"1h 22m",q:"SD",genres:["دراما", "رومانسي", "عائلي"],trend:584
+{id:"valley-of-the-zombies-1946",ar:"وادي الزومبي",en:"Valley of the Zombies",year:1946,type:"movie",free:true,len:"٥٥ دقيقة",lenEn:"55m",q:"SD",genres:["رعب", "إثارة", "جريمة"],trend:558
 },
-{id:"the-brain-eaters-1958",ar:"آكلو الأدمغة",en:"The Brain Eaters",year:1958,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقة",lenEn:"1h 1m",q:"SD",genres:["خيال علمي", "رعب", "إثارة"],trend:585
+{id:"a-shriek-in-the-night-1933",ar:"صرخة في الليل",en:"A Shriek in the Night",year:1933,type:"movie",free:true,len:"ساعة و٧ دقائق",lenEn:"1h 7m",q:"SD",genres:["جريمة", "إثارة", "كوميديا"],trend:559
 },
-{id:"nanook-of-the-north-1922",ar:"نانوك الشمال",en:"Nanook of the North",year:1922,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"SD",genres:["وثائقي", "مغامرات", "عائلي"],trend:586
+{id:"this-is-the-army-1943",ar:"هذا هو الجيش",en:"This Is the Army",year:1943,type:"movie",free:true,len:"ساعة و٥٤ دقيقة",lenEn:"1h 54m",q:"SD",genres:["كوميديا", "دراما", "عائلي"],trend:560
 },
-{id:"destiny-1921",ar:"القدر — فريتز لانغ",en:"Destiny",year:1921,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٨ دقيقة",lenEn:"1h 38m",q:"SD",genres:["فانتازيا", "دراما", "رومانسي"],trend:587
+{id:"house-of-secrets-1936",ar:"بيت الأسرار",en:"House of Secrets",year:1936,type:"movie",free:true,len:"ساعة و٨ دقائق",lenEn:"1h 8m",q:"SD",genres:["إثارة", "جريمة"],trend:561
 },
-{id:"paris-qui-dort-1925",ar:"باريس النائمة — الشعاع المجنون",en:"The Crazy Ray (Paris qui dort)",year:1925,rating:null,type:"movie",free:true,short:false,len:"٥٢ دقيقة",lenEn:"52m",q:"SD",genres:["خيال علمي", "كوميديا", "رومانسي"],trend:588
-});
-DATA.push(
-{id:"its-a-wonderful-life-1946",ar:"إنها حياة رائعة — جيمس ستيوارت",en:"It's a Wonderful Life",year:1946,rating:null,type:"movie",free:true,short:false,len:"ساعتين و١١ دقيقة",lenEn:"2h 11m",q:"SD",genres:["دراما", "رومانسي", "عائلي"],trend:589
-},
-{id:"bicycle-thieves-1948",ar:"سارق الدراجة — دي سيكا",en:"Bicycle Thieves",year:1948,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"SD",genres:["دراما", "عائلي"],trend:590
-},
-{id:"gospel-matthew-1964",ar:"إنجيل متى — بازوليني",en:"The Gospel According to St. Matthew",year:1964,rating:null,type:"movie",free:true,short:false,len:"ساعتين و١٧ دقيقة",lenEn:"2h 17m",q:"SD",genres:["دراما"],trend:591
-},
-{id:"m-1931",ar:"إم — فريتز لانغ",en:"M",year:1931,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٩ دقيقة",lenEn:"1h 49m",q:"HD",genres:["جريمة", "إثارة", "دراما"],trend:592
-},
-{id:"vampyr-1932",ar:"مصاص الدماء — دراير",en:"Vampyr",year:1932,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"SD",genres:["رعب", "فانتازيا"],trend:593
-},
-{id:"phantom-carriage-1921",ar:"عربة الشبح — شوستروم",en:"The Phantom Carriage",year:1921,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٦ دقيقة",lenEn:"1h 46m",q:"HD",genres:["دراما", "فانتازيا"],trend:594
-},
-{id:"master-of-house-1925",ar:"سيد البيت — دراير",en:"Master of the House",year:1925,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٧ دقيقة",lenEn:"1h 47m",q:"HD",genres:["دراما", "كوميديا", "عائلي"],trend:595
-},
-{id:"hunchback-notre-dame-1923",ar:"أحدب نوتردام — لون تشاني",en:"The Hunchback of Notre Dame",year:1923,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"SD",genres:["دراما", "رومانسي", "مغامرات"],trend:596
-},
-{id:"three-musketeers-1921",ar:"الفرسان الثلاثة — دوغلاس فيربانكس",en:"The Three Musketeers",year:1921,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٨ دقائق",lenEn:"2h 8m",q:"SD",genres:["مغامرات", "أكشن", "رومانسي"],trend:597
-},
-{id:"hot-water-1924",ar:"ماء ساخن — هارولد لويد",en:"Hot Water",year:1924,rating:null,type:"movie",free:true,short:false,len:"ساعة",lenEn:"1h",q:"SD",genres:["كوميديا", "عائلي", "رومانسي"],trend:598
-},
-{id:"tokyo-chorus-1931",ar:"جوقة طوكيو — أوزو",en:"Tokyo Chorus",year:1931,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣١ دقيقة",lenEn:"1h 31m",q:"SD",genres:["دراما", "كوميديا", "عائلي"],trend:599
-},
-{id:"yahya-el-hob-1938",ar:"يحيا الحب — محمد عبد الوهاب وليلى مراد",en:"Long Live Love (Yahya El Hob)",year:1938,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٧ دقائق",lenEn:"2h 7m",q:"SD",genres:["رومانسي", "كوميديا", "دراما"],trend:600
-},
-{id:"anbar-1948",ar:"عنبر — ليلى مراد وأنور وجدي",en:"Anbar",year:1948,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٣ دقائق",lenEn:"2h 3m",q:"SD",genres:["رومانسي", "كوميديا", "دراما"],trend:601
+{id:"war-comes-to-america-1945",ar:"الحرب تصل إلى أمريكا",en:"War Comes to America",year:1945,type:"movie",free:true,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["وثائقي"],trend:562
 });
 DATA.forEach(function(m){ byId[m.id]=m; m.country = COUNTRY_BY_ID[m.id] || "أمريكا"; });
 DATA.push(
-{id:"sahib-el-maqam-2020",ar:"صاحب المقام",en:"Sahib El Maqam",year:2020,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٦ دقيقة",lenEn:"1h 46m",q:"HD",genres:["دراما", "فانتازيا"],trend:45
+{id:"babes-in-toyland-1934",ar:"أطفال في بلاد الألعاب — لوريل وهاردي",en:"Babes in Toyland",year:1934,type:"movie",free:true,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"SD",genres:["كوميديا", "فانتازيا", "عائلي"],trend:563
 },
-{id:"saba-el-baramba-2019",ar:"سبع البرمبة",en:"Saba El Baramba",year:2019,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٩ دقيقة",lenEn:"1h 39m",q:"HD",genres:["كوميديا", "أكشن"],trend:46
+{id:"blue-steel-1934",ar:"الفولاذ الأزرق",en:"Blue Steel",year:1934,type:"movie",free:true,len:"٥٤ دقيقة",lenEn:"54m",q:"SD",genres:["أكشن", "مغامرات"],trend:564
 },
-{id:"khayal-maata-2019",ar:"خيال مآتة",en:"Khayal Maata",year:2019,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٠ دقيقة",lenEn:"1h 30m",q:"HD",genres:["كوميديا", "دراما"],trend:47
+{id:"too-late-for-tears-1949",ar:"فات الأوان للدموع",en:"Too Late for Tears",year:1949,type:"movie",free:true,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"HD",genres:["جريمة", "إثارة", "دراما"],trend:565
 },
-{id:"bani-adam-2018",ar:"بني آدم",en:"Bani Adam",year:2018,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"HD",genres:["إثارة", "جريمة", "دراما"],trend:48
+{id:"the-bat-whispers-1930",ar:"همسات الخفاش",en:"The Bat Whispers",year:1930,type:"movie",free:true,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"SD",genres:["إثارة", "جريمة", "رعب"],trend:566
 },
-{id:"raghda-motawahisha-2018",ar:"رغدة متوحشة",en:"Raghda Motawahisha",year:2018,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"HD",genres:["كوميديا"],trend:49
+{id:"q-planes-1939",ar:"طائرات كيو — غيوم فوق أوروبا",en:"Q Planes",year:1939,type:"movie",free:true,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"SD",genres:["إثارة", "أكشن"],trend:567
 },
-{id:"el-khalia-2017",ar:"الخلية",en:"The Cell",year:2017,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٦ دقائق",lenEn:"2h 6m",q:"HD",genres:["أكشن", "إثارة", "جريمة"],trend:50
+{id:"the-spy-in-black-1939",ar:"الجاسوس في الأسود",en:"The Spy in Black",year:1939,type:"movie",free:true,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"SD",genres:["إثارة", "دراما"],trend:568
 },
-{id:"bank-el-haz-2017",ar:"بنك الحظ",en:"Bank of Luck",year:2017,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٠ دقيقة",lenEn:"1h 50m",q:"HD",genres:["كوميديا", "جريمة"],trend:51
+{id:"went-the-day-well-1942",ar:"هل مرّ اليوم على ما يرام؟",en:"Went the Day Well?",year:1942,type:"movie",free:true,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"SD",genres:["دراما", "إثارة"],trend:569
 },
-{id:"el-kenz-2017",ar:"الكنز: الحقيقة والخيال",en:"The Treasure: Truth and Imagination",year:2017,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣٧ دقيقة",lenEn:"2h 37m",q:"HD",genres:["دراما", "مغامرات", "إثارة"],trend:52
+{id:"the-count-of-monte-cristo-1934",ar:"الكونت دي مونت كريستو",en:"The Count of Monte Cristo",year:1934,type:"movie",free:true,len:"ساعة و٥٣ دقيقة",lenEn:"1h 53m",q:"HD",genres:["مغامرات", "دراما", "رومانسي"],trend:570
 },
-{id:"gawab-eateqal-2017",ar:"جواب اعتقال",en:"Arrest Warrant",year:2017,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٩ دقيقة",lenEn:"1h 39m",q:"HD",genres:["أكشن", "جريمة", "دراما"],trend:53
+{id:"the-man-in-the-iron-mask-1939",ar:"الرجل ذو القناع الحديدي",en:"The Man in the Iron Mask",year:1939,type:"movie",free:true,len:"ساعة و٥٢ دقيقة",lenEn:"1h 52m",q:"SD",genres:["مغامرات", "دراما", "أكشن"],trend:571
 },
-{id:"horoub-edterary-2017",ar:"هروب اضطراري",en:"Forced Escape",year:2017,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٥ دقيقة",lenEn:"1h 45m",q:"HD",genres:["أكشن", "إثارة", "جريمة"],trend:54
+{id:"ghosts-on-the-loose-1943",ar:"أشباح طليقة",en:"Ghosts on the Loose",year:1943,type:"movie",free:true,len:"ساعة و٥ دقائق",lenEn:"1h 5m",q:"SD",genres:["كوميديا", "رعب", "عائلي"],trend:572
 },
-{id:"kheir-we-baraka-2017",ar:"خير وبركة",en:"Kheir We Baraka",year:2017,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"HD",genres:["كوميديا"],trend:55
+{id:"the-trail-beyond-1934",ar:"الدرب البعيد",en:"The Trail Beyond",year:1934,type:"movie",free:true,len:"٥٥ دقيقة",lenEn:"55m",q:"SD",genres:["أكشن", "مغامرات"],trend:573
 },
-{id:"abu-shanab-2016",ar:"أبو شنب",en:"Abu Shanab",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٩ دقيقة",lenEn:"1h 49m",q:"HD",genres:["كوميديا", "أكشن"],trend:56
+{id:"juggernaut-1936",ar:"العملاق المدمّر — بوريس كارلوف",en:"Juggernaut",year:1936,type:"movie",free:true,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["رعب", "إثارة"],trend:574
 },
-{id:"shadd-agzaa-2015",ar:"شد أجزاء",en:"Shadd Agzaa",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٩ دقيقة",lenEn:"1h 39m",q:"HD",genres:["أكشن", "دراما"],trend:57
-},
-{id:"el-harb-el-alamia-el-talta-2014",ar:"الحرب العالمية الثالثة",en:"The Third World War",year:2014,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٦ دقيقة",lenEn:"1h 46m",q:"HD",genres:["كوميديا", "فانتازيا", "مغامرات"],trend:58
+{id:"condemned-to-live-1935",ar:"محكوم عليه أن يعيش",en:"Condemned to Live",year:1935,type:"movie",free:true,len:"ساعة و٥ دقائق",lenEn:"1h 5m",q:"SD",genres:["رعب", "دراما"],trend:575
 });
 DATA.push(
-{id:"casablanca-2019",ar:"كازابلانكا",en:"Casablanca",year:2019,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٠ دقيقة",lenEn:"1h 40m",q:"HD",genres:["أكشن", "جريمة", "إثارة"],trend:59
+{id:"miss-london-ltd-1943",ar:"مس لندن المحدودة",en:"Miss London Ltd.",year:1943,type:"movie",free:true,len:"ساعة و٣٥ دقيقة",lenEn:"1h 35m",q:"SD",genres:["كوميديا", "عائلي", "رومانسي"],trend:576
 },
-{id:"tattah-2013",ar:"تتح",en:"Tattah",year:2013,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥١ دقيقة",lenEn:"1h 51m",q:"HD",genres:["كوميديا", "أكشن"],trend:60
+{id:"non-stop-new-york-1937",ar:"نيويورك بلا توقف",en:"Non-Stop New York",year:1937,type:"movie",free:true,len:"ساعة و١٢ دقيقة",lenEn:"1h 12m",q:"SD",genres:["إثارة", "جريمة", "خيال علمي"],trend:577
 },
-{id:"teta-raheeba-2012",ar:"تيته رهيبة",en:"Teta Raheeba (My Horrible Grandma)",year:2012,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٠ دقيقة",lenEn:"1h 40m",q:"HD",genres:["كوميديا", "عائلي"],trend:61
+{id:"murder-baskervilles-1937",ar:"جريمة في باسكرفيل — شيرلوك هولمز",en:"Murder at the Baskervilles",year:1937,type:"movie",free:true,len:"ساعة و٦ دقائق",lenEn:"1h 6m",q:"SD",genres:["جريمة", "إثارة"],trend:578
 },
-{id:"el-anesa-mami-2012",ar:"الآنسة مامي",en:"El Anesa Mami (Miss Mami)",year:2012,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٠ دقيقة",lenEn:"1h 30m",q:"HD",genres:["كوميديا", "رومانسي", "عائلي"],trend:62
+{id:"cosmos-war-planets-1977",ar:"حرب الكواكب",en:"Cosmos: War of the Planets",year:1977,type:"movie",free:true,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"SD",genres:["خيال علمي", "مغامرات", "أكشن"],trend:579
 },
-{id:"x-large-2011",ar:"إكس لارج",en:"X-Large",year:2011,rating:null,type:"movie",free:true,short:false,len:"ساعتان و١٥ دقيقة",lenEn:"2h 15m",q:"HD",genres:["كوميديا", "رومانسي", "دراما"],trend:63
+{id:"wizard-of-oz-1925",ar:"ساحر أوز الصامت",en:"The Wizard of Oz",year:1925,type:"movie",free:true,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"SD",genres:["كوميديا", "فانتازيا", "عائلي"],trend:580
 },
-{id:"asal-aswad-2010",ar:"عسل أسود",en:"Asal Aswad (Black Honey)",year:2010,rating:null,type:"movie",free:true,short:false,len:"ساعتان و١١ دقيقة",lenEn:"2h 11m",q:"HD",genres:["كوميديا", "دراما"],trend:64
+{id:"under-california-stars-1948",ar:"تحت نجوم كاليفورنيا — روي روجرز",en:"Under California Stars",year:1948,type:"movie",free:true,len:"ساعة و١٢ دقيقة",lenEn:"1h 12m",q:"SD",genres:["أكشن", "مغامرات", "عائلي"],trend:581
 },
-{id:"omar-w-salma-2-2009",ar:"عمر وسلمى ٢",en:"Omar w Salma 2",year:2009,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٠ دقيقة",lenEn:"1h 40m",q:"HD",genres:["كوميديا", "رومانسي", "عائلي"],trend:65
+{id:"private-buckaroo-1942",ar:"الجندي باكارو — الأخوات أندروز",en:"Private Buckaroo",year:1942,type:"movie",free:true,len:"ساعة و٧ دقائق",lenEn:"1h 7m",q:"SD",genres:["كوميديا", "عائلي", "رومانسي"],trend:582
 },
-{id:"karkar-2007",ar:"كركر",en:"Karkar",year:2007,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٤ دقيقة",lenEn:"1h 44m",q:"HD",genres:["كوميديا"],trend:66
+{id:"the-quiet-one-1948",ar:"الولد الهادئ",en:"The Quiet One",year:1948,type:"movie",free:true,len:"ساعة و٤ دقائق",lenEn:"1h 4m",q:"SD",genres:["وثائقي", "دراما", "عائلي"],trend:583
 },
-{id:"andaleeb-el-dokki-2007",ar:"عندليب الدقي",en:"Andaleeb El Dokki",year:2007,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٩ دقيقة",lenEn:"1h 59m",q:"HD",genres:["كوميديا", "رومانسي"],trend:67
+{id:"cheers-miss-bishop-1941",ar:"تحية للآنسة بيشوب",en:"Cheers for Miss Bishop",year:1941,type:"movie",free:true,len:"ساعة و٢٢ دقيقة",lenEn:"1h 22m",q:"SD",genres:["دراما", "رومانسي", "عائلي"],trend:584
 },
-{id:"keda-reda-2007",ar:"كده رضا",en:"Keda Reda",year:2007,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٣ دقيقة",lenEn:"1h 53m",q:"HD",genres:["كوميديا", "جريمة"],trend:68
+{id:"the-brain-eaters-1958",ar:"آكلو الأدمغة",en:"The Brain Eaters",year:1958,type:"movie",free:true,len:"ساعة ودقيقة",lenEn:"1h 1m",q:"SD",genres:["خيال علمي", "رعب", "إثارة"],trend:585
 },
-{id:"golmaal-again-2017",ar:"غولمال أغاين",en:"Golmaal Again",year:2017,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢٥ دقيقة",lenEn:"2h 25m",q:"HD",genres:["كوميديا", "رعب", "عائلي"],trend:69
+{id:"nanook-of-the-north-1922",ar:"نانوك الشمال",en:"Nanook of the North",year:1922,type:"movie",free:true,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"SD",genres:["وثائقي", "مغامرات", "عائلي"],trend:586
 },
-{id:"khiladi-786-2012",ar:"خيلادي ٧٨٦",en:"Khiladi 786",year:2012,rating:null,type:"movie",free:true,short:false,len:"ساعتان و١٢ دقيقة",lenEn:"2h 12m",q:"HD",genres:["كوميديا", "أكشن", "رومانسي"],trend:70
+{id:"destiny-1921",ar:"القدر — فريتز لانغ",en:"Destiny",year:1921,type:"movie",free:true,len:"ساعة و٣٨ دقيقة",lenEn:"1h 38m",q:"SD",genres:["فانتازيا", "دراما", "رومانسي"],trend:587
 },
-{id:"khatta-meetha-2010",ar:"كهاتا ميهتا — الحلو والحامض",en:"Khatta Meetha",year:2010,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣٠ دقيقة",lenEn:"2h 30m",q:"HD",genres:["كوميديا", "دراما"],trend:71
-},
-{id:"jab-we-met-2007",ar:"جب وي مت — عندما التقينا",en:"Jab We Met",year:2007,rating:null,type:"movie",free:true,short:false,len:"ساعتان و١٦ دقيقة",lenEn:"2h 16m",q:"HD",genres:["رومانسي", "كوميديا", "دراما"],trend:74
-},
-{id:"welcome-2007",ar:"ويلكم — أهلاً وسهلاً",en:"Welcome",year:2007,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢٩ دقيقة",lenEn:"2h 29m",q:"HD",genres:["كوميديا", "رومانسي", "جريمة"],trend:75
-},
-{id:"dhamaal-2007",ar:"دهامال — الكنز",en:"Dhamaal",year:2007,rating:null,type:"movie",free:true,short:false,len:"ساعتان ودقيقة",lenEn:"2h 1m",q:"HD",genres:["كوميديا", "مغامرات"],trend:76
+{id:"paris-qui-dort-1925",ar:"باريس النائمة — الشعاع المجنون",en:"The Crazy Ray (Paris qui dort)",year:1925,type:"movie",free:true,len:"٥٢ دقيقة",lenEn:"52m",q:"SD",genres:["خيال علمي", "كوميديا", "رومانسي"],trend:588
 });
 DATA.push(
-{id:"mohamed-hussein-2019",ar:"محمد حسين",en:"Mohamed Hussein",year:2019,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٧ دقيقة",lenEn:"1h 47m",q:"HD",genres:["كوميديا"],trend:35
+{id:"its-a-wonderful-life-1946",ar:"إنها حياة رائعة — جيمس ستيوارت",en:"It's a Wonderful Life",year:1946,type:"movie",free:true,len:"ساعتين و١١ دقيقة",lenEn:"2h 11m",q:"SD",genres:["دراما", "رومانسي", "عائلي"],trend:589
 },
-{id:"oqdet-el-khawaga-2018",ar:"عقدة الخواجة",en:"Oqdet El Khawaga (The Foreigner Complex)",year:2018,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"HD",genres:["كوميديا", "رومانسي"],trend:36
+{id:"bicycle-thieves-1948",ar:"سارق الدراجة — دي سيكا",en:"Bicycle Thieves",year:1948,type:"movie",free:true,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"SD",genres:["دراما", "عائلي"],trend:590
 },
-{id:"men-30-sana-2016",ar:"من ٣٠ سنة",en:"Men 30 Sana (30 Years Ago)",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٢٥ دقيقة",lenEn:"2h 25m",q:"HD",genres:["دراما", "إثارة"],trend:37
+{id:"gospel-matthew-1964",ar:"إنجيل متى — بازوليني",en:"The Gospel According to St. Matthew",year:1964,type:"movie",free:true,len:"ساعتين و١٧ دقيقة",lenEn:"2h 17m",q:"SD",genres:["دراما"],trend:591
 },
-{id:"hayaty-mbahdala-2015",ar:"حياتي مبهدلة",en:"Hayaty Mbahdala (My Life Is a Mess)",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٠ دقيقة",lenEn:"1h 40m",q:"HD",genres:["كوميديا", "أكشن"],trend:38
+{id:"m-1931",ar:"إم — فريتز لانغ",en:"M",year:1931,type:"movie",free:true,len:"ساعة و٤٩ دقيقة",lenEn:"1h 49m",q:"HD",genres:["جريمة", "إثارة", "دراما"],trend:592
 },
-{id:"tom-we-jimmy-2013",ar:"توم وجيمي",en:"Tom & Jimmy",year:2013,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٨ دقيقة",lenEn:"1h 48m",q:"HD",genres:["كوميديا", "عائلي"],trend:39
+{id:"vampyr-1932",ar:"مصاص الدماء — دراير",en:"Vampyr",year:1932,type:"movie",free:true,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"SD",genres:["رعب", "فانتازيا"],trend:593
 },
-{id:"housefull-3-2016",ar:"هاوسفول ٣",en:"Housefull 3",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٨ دقائق",lenEn:"2h 8m",q:"HD",genres:["كوميديا", "رومانسي"],trend:40
+{id:"phantom-carriage-1921",ar:"عربة الشبح — شوستروم",en:"The Phantom Carriage",year:1921,type:"movie",free:true,len:"ساعة و٤٦ دقيقة",lenEn:"1h 46m",q:"HD",genres:["دراما", "فانتازيا"],trend:594
 },
-{id:"dishoom-2016",ar:"ديشوم",en:"Dishoom",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعتين ودقيقة",lenEn:"2h 1m",q:"HD",genres:["أكشن", "كوميديا"],trend:41
+{id:"master-of-house-1925",ar:"سيد البيت — دراير",en:"Master of the House",year:1925,type:"movie",free:true,len:"ساعة و٤٧ دقيقة",lenEn:"1h 47m",q:"HD",genres:["دراما", "كوميديا", "عائلي"],trend:595
 },
-{id:"housefull-2-2012",ar:"هاوسفول ٢",en:"Housefull 2",year:2012,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٣٣ دقيقة",lenEn:"2h 33m",q:"HD",genres:["كوميديا"],trend:42
+{id:"hunchback-notre-dame-1923",ar:"أحدب نوتردام — لون تشاني",en:"The Hunchback of Notre Dame",year:1923,type:"movie",free:true,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"SD",genres:["دراما", "رومانسي", "مغامرات"],trend:596
 },
-{id:"de-dana-dan-2009",ar:"دي دانا دان",en:"De Dana Dan",year:2009,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٤٠ دقيقة",lenEn:"2h 40m",q:"HD",genres:["كوميديا"],trend:45
+{id:"three-musketeers-1921",ar:"الفرسان الثلاثة — دوغلاس فيربانكس",en:"The Three Musketeers",year:1921,type:"movie",free:true,len:"ساعتين و٨ دقائق",lenEn:"2h 8m",q:"SD",genres:["مغامرات", "أكشن", "رومانسي"],trend:597
 },
-{id:"zarf-tarek-2006",ar:"ظرف طارق",en:"Zarf Tarek (Tarek's Situation)",year:2006,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٧ دقيقة",lenEn:"1h 17m",q:"HD",genres:["كوميديا", "رومانسي"],trend:47
+{id:"hot-water-1924",ar:"ماء ساخن — هارولد لويد",en:"Hot Water",year:1924,type:"movie",free:true,len:"ساعة",lenEn:"1h",q:"SD",genres:["كوميديا", "عائلي", "رومانسي"],trend:598
 },
-{id:"ya-ana-ya-khalty-2005",ar:"يا أنا يا خالتي",en:"Ya Ana Ya Khalty",year:2005,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٥ دقيقة",lenEn:"1h 45m",q:"HD",genres:["كوميديا"],trend:48
+{id:"tokyo-chorus-1931",ar:"جوقة طوكيو — أوزو",en:"Tokyo Chorus",year:1931,type:"movie",free:true,len:"ساعة و٣١ دقيقة",lenEn:"1h 31m",q:"SD",genres:["دراما", "كوميديا", "عائلي"],trend:599
 },
-{id:"zaki-shan-2005",ar:"زكي شان",en:"Zaki Shan",year:2005,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٩ دقيقة",lenEn:"1h 49m",q:"HD",genres:["كوميديا", "أكشن"],trend:49
+{id:"yahya-el-hob-1938",ar:"يحيا الحب — محمد عبد الوهاب وليلى مراد",en:"Long Live Love (Yahya El Hob)",year:1938,type:"movie",free:true,len:"ساعتين و٧ دقائق",lenEn:"2h 7m",q:"SD",genres:["رومانسي", "كوميديا", "دراما"],trend:600
 },
-{id:"saye-bahr-2004",ar:"صايع بحر",en:"Saye Bahr",year:2004,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥١ دقيقة",lenEn:"1h 51m",q:"HD",genres:["كوميديا", "دراما"],trend:50
-},
-{id:"mujhse-shaadi-karogi-2004",ar:"هل تتزوجيني؟",en:"Mujhse Shaadi Karogi",year:2004,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٣١ دقيقة",lenEn:"2h 31m",q:"HD",genres:["كوميديا", "رومانسي"],trend:51
-},
-{id:"elly-baly-balk-2003",ar:"اللي بالي بالك",en:"Elly Baly Balk",year:2003,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٢ دقيقة",lenEn:"1h 52m",q:"HD",genres:["كوميديا", "أكشن"],trend:52
-},
-{id:"ewa-weshak-2003",ar:"اوعى وشك",en:"Ewa Weshak",year:2003,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٥ دقيقة",lenEn:"1h 45m",q:"HD",genres:["كوميديا", "أكشن"],trend:53
-},
-{id:"kallim-mama-2003",ar:"كلم ماما",en:"Kallim Mama",year:2003,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٦ دقيقة",lenEn:"1h 26m",q:"HD",genres:["كوميديا", "عائلي"],trend:54
-},
-{id:"mafia-2002",ar:"مافيا",en:"Mafia",year:2002,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٢ دقيقة",lenEn:"1h 52m",q:"HD",genres:["أكشن", "إثارة"],trend:55
-},
-{id:"el-limby-2002",ar:"اللمبي",en:"El Limby",year:2002,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"HD",genres:["كوميديا"],trend:56
-},
-{id:"devdas-2002",ar:"ديفداس",en:"Devdas",year:2002,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٥٥ دقيقة",lenEn:"2h 55m",q:"HD",genres:["دراما", "رومانسي"],trend:57
-},
-{id:"hum-kisise-kum-nahin-2002",ar:"لسنا أقل من أحد",en:"Hum Kisise Kum Nahin",year:2002,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٣٧ دقيقة",lenEn:"2h 37m",q:"HD",genres:["كوميديا", "رومانسي", "أكشن"],trend:58
-},
-{id:"aboud-ala-el-hodoud-1999",ar:"عبود على الحدود",en:"Aboud Ala El Hodoud",year:1999,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٥ دقيقة",lenEn:"1h 45m",q:"HD",genres:["كوميديا"],trend:59
+{id:"anbar-1948",ar:"عنبر — ليلى مراد وأنور وجدي",en:"Anbar",year:1948,type:"movie",free:true,len:"ساعتين و٣ دقائق",lenEn:"2h 3m",q:"SD",genres:["رومانسي", "كوميديا", "دراما"],trend:601
 });
 DATA.forEach(function(m){ byId[m.id]=m; m.country = COUNTRY_BY_ID[m.id] || "أمريكا"; });
 DATA.push(
-{id:"tesbah-ala-kheir-2017",ar:"تصبح على خير",en:"Tesbah Ala Kheir (Good Night)",year:2017,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"HD",genres:["كوميديا", "رومانسي", "دراما"],trend:33
+{id:"sahib-el-maqam-2020",ar:"صاحب المقام",en:"Sahib El Maqam",year:2020,type:"movie",free:true,len:"ساعة و٤٦ دقيقة",lenEn:"1h 46m",q:"HD",genres:["دراما", "فانتازيا"],trend:45
 },
-{id:"gulizar-2018",ar:"جوليزار",en:"Gülizar",year:2018,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥١ دقيقة",lenEn:"1h 51m",q:"HD",genres:["دراما", "رومانسي"],trend:34
+{id:"saba-el-baramba-2019",ar:"سبع البرمبة",en:"Saba El Baramba",year:2019,type:"movie",free:true,len:"ساعة و٣٩ دقيقة",lenEn:"1h 39m",q:"HD",genres:["كوميديا", "أكشن"],trend:46
 },
-{id:"heyy-babyy-2007",ar:"هي بابي",en:"Heyy Babyy",year:2007,rating:null,type:"movie",free:true,short:false,len:"ساعتان و١٨ دقيقة",lenEn:"2h 18m",q:"HD",genres:["كوميديا", "دراما", "عائلي"],trend:36
+{id:"khayal-maata-2019",ar:"خيال مآتة",en:"Khayal Maata",year:2019,type:"movie",free:true,len:"ساعة و٣٠ دقيقة",lenEn:"1h 30m",q:"HD",genres:["كوميديا", "دراما"],trend:47
 },
-{id:"hamaty-bethebny-2014",ar:"حماتي بتحبني",en:"Hamaty Bethebny (My Mother-in-Law Loves Me)",year:2014,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٦ دقيقة",lenEn:"1h 36m",q:"HD",genres:["كوميديا", "رومانسي", "عائلي"],trend:37
+{id:"bani-adam-2018",ar:"بني آدم",en:"Bani Adam",year:2018,type:"movie",free:true,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"HD",genres:["إثارة", "جريمة", "دراما"],trend:48
 },
-{id:"men-dahr-ragel-2015",ar:"من ضهر راجل",en:"Men Dahr Ragel (From a Man's Back)",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢٣ دقيقة",lenEn:"2h 23m",q:"HD",genres:["دراما", "أكشن", "رياضة"],trend:38
+{id:"raghda-motawahisha-2018",ar:"رغدة متوحشة",en:"Raghda Motawahisha",year:2018,type:"movie",free:true,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"HD",genres:["كوميديا"],trend:49
 },
-{id:"phir-hera-pheri-2006",ar:"فير هيرا فيري",en:"Phir Hera Pheri",year:2006,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٨ دقائق",lenEn:"2h 8m",q:"HD",genres:["كوميديا", "جريمة"],trend:39
+{id:"el-khalia-2017",ar:"الخلية",en:"The Cell",year:2017,type:"movie",free:true,len:"ساعتان و٦ دقائق",lenEn:"2h 6m",q:"HD",genres:["أكشن", "إثارة", "جريمة"],trend:50
 },
-{id:"anjaana-anjaani-2010",ar:"أنجانا أنجاني",en:"Anjaana Anjaani",year:2010,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢٥ دقيقة",lenEn:"2h 25m",q:"HD",genres:["رومانسي", "كوميديا", "دراما"],trend:40
+{id:"bank-el-haz-2017",ar:"بنك الحظ",en:"Bank of Luck",year:2017,type:"movie",free:true,len:"ساعة و٥٠ دقيقة",lenEn:"1h 50m",q:"HD",genres:["كوميديا", "جريمة"],trend:51
 },
-{id:"maraty-w-zawgaty-2014",ar:"مراتي وزوجتي",en:"Maraty W Zawgaty (My Wife and My Spouse)",year:2014,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٠ دقيقة",lenEn:"1h 30m",q:"HD",genres:["كوميديا", "رومانسي"],trend:41
+{id:"el-kenz-2017",ar:"الكنز: الحقيقة والخيال",en:"The Treasure: Truth and Imagination",year:2017,type:"movie",free:true,len:"ساعتان و٣٧ دقيقة",lenEn:"2h 37m",q:"HD",genres:["دراما", "مغامرات", "إثارة"],trend:52
 },
-{id:"el-thaman-2016",ar:"الثمن",en:"El Thaman (The Price)",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٢ دقيقة",lenEn:"1h 32m",q:"HD",genres:["دراما", "غموض", "إثارة"],trend:42
+{id:"gawab-eateqal-2017",ar:"جواب اعتقال",en:"Arrest Warrant",year:2017,type:"movie",free:true,len:"ساعة و٣٩ دقيقة",lenEn:"1h 39m",q:"HD",genres:["أكشن", "جريمة", "دراما"],trend:53
 },
-{id:"teri-meri-kahaani-2012",ar:"تيري ميري كاهاني",en:"Teri Meri Kahaani (Your Story, My Story)",year:2012,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٢ دقيقة",lenEn:"1h 52m",q:"HD",genres:["رومانسي", "دراما", "كوميديا"],trend:43
+{id:"horoub-edterary-2017",ar:"هروب اضطراري",en:"Forced Escape",year:2017,type:"movie",free:true,len:"ساعة و٤٥ دقيقة",lenEn:"1h 45m",q:"HD",genres:["أكشن", "إثارة", "جريمة"],trend:54
 },
-{id:"road-to-berlin-2015",ar:"الطريق إلى برلين",en:"Road to Berlin",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٦ دقيقة",lenEn:"1h 26m",q:"HD",genres:["حرب", "دراما", "تاريخي"],trend:44
+{id:"kheir-we-baraka-2017",ar:"خير وبركة",en:"Kheir We Baraka",year:2017,type:"movie",free:true,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"HD",genres:["كوميديا"],trend:55
 },
-{id:"jaan-e-mann-2006",ar:"جانيمان",en:"Jaan-E-Mann",year:2006,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٥١ دقيقة",lenEn:"2h 51m",q:"HD",genres:["رومانسي", "كوميديا", "دراما"],trend:45
+{id:"abu-shanab-2016",ar:"أبو شنب",en:"Abu Shanab",year:2016,type:"movie",free:true,len:"ساعة و٤٩ دقيقة",lenEn:"1h 49m",q:"HD",genres:["كوميديا", "أكشن"],trend:56
 },
-{id:"khakee-2004",ar:"كهاكي",en:"Khakee",year:2004,rating:null,type:"movie",free:true,short:false,len:"٣ ساعات ودقيقة",lenEn:"3h 1m",q:"HD",genres:["أكشن", "إثارة", "جريمة"],trend:47
+{id:"shadd-agzaa-2015",ar:"شد أجزاء",en:"Shadd Agzaa",year:2015,type:"movie",free:true,len:"ساعة و٣٩ دقيقة",lenEn:"1h 39m",q:"HD",genres:["أكشن", "دراما"],trend:57
 },
-{id:"sayed-el-atefy-2005",ar:"سيد العاطفي",en:"Sayed El Atefy",year:2005,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٧ دقيقة",lenEn:"1h 27m",q:"HD",genres:["كوميديا", "رومانسي", "دراما"],trend:48
+{id:"el-harb-el-alamia-el-talta-2014",ar:"الحرب العالمية الثالثة",en:"The Third World War",year:2014,type:"movie",free:true,len:"ساعة و٤٦ دقيقة",lenEn:"1h 46m",q:"HD",genres:["كوميديا", "فانتازيا", "مغامرات"],trend:58
+});
+DATA.push(
+{id:"casablanca-2019",ar:"كازابلانكا",en:"Casablanca",year:2019,type:"movie",free:true,len:"ساعة و٤٠ دقيقة",lenEn:"1h 40m",q:"HD",genres:["أكشن", "جريمة", "إثارة"],trend:59
 },
-{id:"had-samea-haga-2009",ar:"حد سامع حاجة؟",en:"Had Samea Haga? (Can Anyone Hear Anything?)",year:2009,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٤ دقيقة",lenEn:"1h 24m",q:"HD",genres:["كوميديا", "رعب", "غموض"],trend:49
+{id:"tattah-2013",ar:"تتح",en:"Tattah",year:2013,type:"movie",free:true,len:"ساعة و٥١ دقيقة",lenEn:"1h 51m",q:"HD",genres:["كوميديا", "أكشن"],trend:60
 },
-{id:"ezbet-adam-2009",ar:"عزبة آدم",en:"Ezbet Adam",year:2009,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٥ دقيقة",lenEn:"1h 35m",q:"HD",genres:["دراما", "كوميديا"],trend:50
+{id:"teta-raheeba-2012",ar:"تيته رهيبة",en:"Teta Raheeba (My Horrible Grandma)",year:2012,type:"movie",free:true,len:"ساعة و٤٠ دقيقة",lenEn:"1h 40m",q:"HD",genres:["كوميديا", "عائلي"],trend:61
 },
-{id:"deewane-huye-pagal-2005",ar:"ديواني هوي باغال",en:"Deewane Huye Paagal",year:2005,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣١ دقيقة",lenEn:"2h 31m",q:"HD",genres:["كوميديا", "رومانسي", "أكشن"],trend:51
+{id:"el-anesa-mami-2012",ar:"الآنسة مامي",en:"El Anesa Mami (Miss Mami)",year:2012,type:"movie",free:true,len:"ساعة و٣٠ دقيقة",lenEn:"1h 30m",q:"HD",genres:["كوميديا", "رومانسي", "عائلي"],trend:62
 },
-{id:"ask-yolu-2006",ar:"طريق الحب",en:"Aşk Yolu (The Road of Love)",year:2006,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٩ دقيقة",lenEn:"1h 39m",q:"HD",genres:["دراما", "رومانسي"],trend:52
+{id:"x-large-2011",ar:"إكس لارج",en:"X-Large",year:2011,type:"movie",free:true,len:"ساعتان و١٥ دقيقة",lenEn:"2h 15m",q:"HD",genres:["كوميديا", "رومانسي", "دراما"],trend:63
 },
-{id:"vaada-raha-2009",ar:"وعد راها",en:"Vaada Raha (I Promise)",year:2009,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٢ دقيقة",lenEn:"1h 42m",q:"HD",genres:["دراما", "رومانسي"],trend:54
+{id:"asal-aswad-2010",ar:"عسل أسود",en:"Asal Aswad (Black Honey)",year:2010,type:"movie",free:true,len:"ساعتان و١١ دقيقة",lenEn:"2h 11m",q:"HD",genres:["كوميديا", "دراما"],trend:64
 },
-{id:"hizli-adimlar-2004",ar:"خطوات سريعة",en:"Hızlı Adımlar (Fast Steps)",year:2004,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٦ دقيقة",lenEn:"1h 26m",q:"HD",genres:["كوميديا", "دراما"],trend:56
+{id:"omar-w-salma-2-2009",ar:"عمر وسلمى ٢",en:"Omar w Salma 2",year:2009,type:"movie",free:true,len:"ساعة و٤٠ دقيقة",lenEn:"1h 40m",q:"HD",genres:["كوميديا", "رومانسي", "عائلي"],trend:65
+},
+{id:"karkar-2007",ar:"كركر",en:"Karkar",year:2007,type:"movie",free:true,len:"ساعة و٤٤ دقيقة",lenEn:"1h 44m",q:"HD",genres:["كوميديا"],trend:66
+},
+{id:"andaleeb-el-dokki-2007",ar:"عندليب الدقي",en:"Andaleeb El Dokki",year:2007,type:"movie",free:true,len:"ساعة و٥٩ دقيقة",lenEn:"1h 59m",q:"HD",genres:["كوميديا", "رومانسي"],trend:67
+},
+{id:"keda-reda-2007",ar:"كده رضا",en:"Keda Reda",year:2007,type:"movie",free:true,len:"ساعة و٥٣ دقيقة",lenEn:"1h 53m",q:"HD",genres:["كوميديا", "جريمة"],trend:68
+},
+{id:"golmaal-again-2017",ar:"غولمال أغاين",en:"Golmaal Again",year:2017,type:"movie",free:true,len:"ساعتان و٢٥ دقيقة",lenEn:"2h 25m",q:"HD",genres:["كوميديا", "رعب", "عائلي"],trend:69
+},
+{id:"khiladi-786-2012",ar:"خيلادي ٧٨٦",en:"Khiladi 786",year:2012,type:"movie",free:true,len:"ساعتان و١٢ دقيقة",lenEn:"2h 12m",q:"HD",genres:["كوميديا", "أكشن", "رومانسي"],trend:70
+},
+{id:"khatta-meetha-2010",ar:"كهاتا ميهتا — الحلو والحامض",en:"Khatta Meetha",year:2010,type:"movie",free:true,len:"ساعتان و٣٠ دقيقة",lenEn:"2h 30m",q:"HD",genres:["كوميديا", "دراما"],trend:71
+},
+{id:"jab-we-met-2007",ar:"جب وي مت — عندما التقينا",en:"Jab We Met",year:2007,type:"movie",free:true,len:"ساعتان و١٦ دقيقة",lenEn:"2h 16m",q:"HD",genres:["رومانسي", "كوميديا", "دراما"],trend:74
+},
+{id:"welcome-2007",ar:"ويلكم — أهلاً وسهلاً",en:"Welcome",year:2007,type:"movie",free:true,len:"ساعتان و٢٩ دقيقة",lenEn:"2h 29m",q:"HD",genres:["كوميديا", "رومانسي", "جريمة"],trend:75
+},
+{id:"dhamaal-2007",ar:"دهامال — الكنز",en:"Dhamaal",year:2007,type:"movie",free:true,len:"ساعتان ودقيقة",lenEn:"2h 1m",q:"HD",genres:["كوميديا", "مغامرات"],trend:76
+});
+DATA.push(
+{id:"mohamed-hussein-2019",ar:"محمد حسين",en:"Mohamed Hussein",year:2019,type:"movie",free:true,len:"ساعة و٤٧ دقيقة",lenEn:"1h 47m",q:"HD",genres:["كوميديا"],trend:35
+},
+{id:"oqdet-el-khawaga-2018",ar:"عقدة الخواجة",en:"Oqdet El Khawaga (The Foreigner Complex)",year:2018,type:"movie",free:true,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"HD",genres:["كوميديا", "رومانسي"],trend:36
+},
+{id:"men-30-sana-2016",ar:"من ٣٠ سنة",en:"Men 30 Sana (30 Years Ago)",year:2016,type:"movie",free:true,len:"ساعتين و٢٥ دقيقة",lenEn:"2h 25m",q:"HD",genres:["دراما", "إثارة"],trend:37
+},
+{id:"hayaty-mbahdala-2015",ar:"حياتي مبهدلة",en:"Hayaty Mbahdala (My Life Is a Mess)",year:2015,type:"movie",free:true,len:"ساعة و٤٠ دقيقة",lenEn:"1h 40m",q:"HD",genres:["كوميديا", "أكشن"],trend:38
+},
+{id:"tom-we-jimmy-2013",ar:"توم وجيمي",en:"Tom & Jimmy",year:2013,type:"movie",free:true,len:"ساعة و٤٨ دقيقة",lenEn:"1h 48m",q:"HD",genres:["كوميديا", "عائلي"],trend:39
+},
+{id:"housefull-3-2016",ar:"هاوسفول ٣",en:"Housefull 3",year:2016,type:"movie",free:true,len:"ساعتين و٨ دقائق",lenEn:"2h 8m",q:"HD",genres:["كوميديا", "رومانسي"],trend:40
+},
+{id:"dishoom-2016",ar:"ديشوم",en:"Dishoom",year:2016,type:"movie",free:true,len:"ساعتين ودقيقة",lenEn:"2h 1m",q:"HD",genres:["أكشن", "كوميديا"],trend:41
+},
+{id:"housefull-2-2012",ar:"هاوسفول ٢",en:"Housefull 2",year:2012,type:"movie",free:true,len:"ساعتين و٣٣ دقيقة",lenEn:"2h 33m",q:"HD",genres:["كوميديا"],trend:42
+},
+{id:"de-dana-dan-2009",ar:"دي دانا دان",en:"De Dana Dan",year:2009,type:"movie",free:true,len:"ساعتين و٤٠ دقيقة",lenEn:"2h 40m",q:"HD",genres:["كوميديا"],trend:45
+},
+{id:"zarf-tarek-2006",ar:"ظرف طارق",en:"Zarf Tarek (Tarek's Situation)",year:2006,type:"movie",free:true,len:"ساعة و١٧ دقيقة",lenEn:"1h 17m",q:"HD",genres:["كوميديا", "رومانسي"],trend:47
+},
+{id:"ya-ana-ya-khalty-2005",ar:"يا أنا يا خالتي",en:"Ya Ana Ya Khalty",year:2005,type:"movie",free:true,len:"ساعة و٤٥ دقيقة",lenEn:"1h 45m",q:"HD",genres:["كوميديا"],trend:48
+},
+{id:"zaki-shan-2005",ar:"زكي شان",en:"Zaki Shan",year:2005,type:"movie",free:true,len:"ساعة و٤٩ دقيقة",lenEn:"1h 49m",q:"HD",genres:["كوميديا", "أكشن"],trend:49
+},
+{id:"saye-bahr-2004",ar:"صايع بحر",en:"Saye Bahr",year:2004,type:"movie",free:true,len:"ساعة و٥١ دقيقة",lenEn:"1h 51m",q:"HD",genres:["كوميديا", "دراما"],trend:50
+},
+{id:"mujhse-shaadi-karogi-2004",ar:"هل تتزوجيني؟",en:"Mujhse Shaadi Karogi",year:2004,type:"movie",free:true,len:"ساعتين و٣١ دقيقة",lenEn:"2h 31m",q:"HD",genres:["كوميديا", "رومانسي"],trend:51
+},
+{id:"elly-baly-balk-2003",ar:"اللي بالي بالك",en:"Elly Baly Balk",year:2003,type:"movie",free:true,len:"ساعة و٥٢ دقيقة",lenEn:"1h 52m",q:"HD",genres:["كوميديا", "أكشن"],trend:52
+},
+{id:"ewa-weshak-2003",ar:"اوعى وشك",en:"Ewa Weshak",year:2003,type:"movie",free:true,len:"ساعة و٤٥ دقيقة",lenEn:"1h 45m",q:"HD",genres:["كوميديا", "أكشن"],trend:53
+},
+{id:"kallim-mama-2003",ar:"كلم ماما",en:"Kallim Mama",year:2003,type:"movie",free:true,len:"ساعة و٢٦ دقيقة",lenEn:"1h 26m",q:"HD",genres:["كوميديا", "عائلي"],trend:54
+},
+{id:"mafia-2002",ar:"مافيا",en:"Mafia",year:2002,type:"movie",free:true,len:"ساعة و٥٢ دقيقة",lenEn:"1h 52m",q:"HD",genres:["أكشن", "إثارة"],trend:55
+},
+{id:"el-limby-2002",ar:"اللمبي",en:"El Limby",year:2002,type:"movie",free:true,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"HD",genres:["كوميديا"],trend:56
+},
+{id:"devdas-2002",ar:"ديفداس",en:"Devdas",year:2002,type:"movie",free:true,len:"ساعتين و٥٥ دقيقة",lenEn:"2h 55m",q:"HD",genres:["دراما", "رومانسي"],trend:57
+},
+{id:"hum-kisise-kum-nahin-2002",ar:"لسنا أقل من أحد",en:"Hum Kisise Kum Nahin",year:2002,type:"movie",free:true,len:"ساعتين و٣٧ دقيقة",lenEn:"2h 37m",q:"HD",genres:["كوميديا", "رومانسي", "أكشن"],trend:58
+},
+{id:"aboud-ala-el-hodoud-1999",ar:"عبود على الحدود",en:"Aboud Ala El Hodoud",year:1999,type:"movie",free:true,len:"ساعة و٤٥ دقيقة",lenEn:"1h 45m",q:"HD",genres:["كوميديا"],trend:59
 });
 DATA.forEach(function(m){ byId[m.id]=m; m.country = COUNTRY_BY_ID[m.id] || "أمريكا"; });
 DATA.push(
-{id:"abla-tamtam-2018",ar:"الأبلة طم طم",en:"Abla Tamtam",year:2018,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"HD",genres:["كوميديا", "عائلي"],trend:31
+{id:"tesbah-ala-kheir-2017",ar:"تصبح على خير",en:"Tesbah Ala Kheir (Good Night)",year:2017,type:"movie",free:true,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"HD",genres:["كوميديا", "رومانسي", "دراما"],trend:33
 },
-{id:"ahwak-2015",ar:"أهواك",en:"Ahwak",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٤ دقيقة",lenEn:"1h 34m",q:"HD",genres:["رومانسي", "كوميديا", "دراما"],trend:32
+{id:"gulizar-2018",ar:"جوليزار",en:"Gülizar",year:2018,type:"movie",free:true,len:"ساعة و٥١ دقيقة",lenEn:"1h 51m",q:"HD",genres:["دراما", "رومانسي"],trend:34
 },
-{id:"taht-el-tarabeza-2016",ar:"تحت الترابيزة",en:"Taht El Tarabeza (Under the Table)",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٣ دقيقة",lenEn:"1h 43m",q:"HD",genres:["كوميديا", "دراما"],trend:57
+{id:"heyy-babyy-2007",ar:"هي بابي",en:"Heyy Babyy",year:2007,type:"movie",free:true,len:"ساعتان و١٨ دقيقة",lenEn:"2h 18m",q:"HD",genres:["كوميديا", "دراما", "عائلي"],trend:36
 },
-{id:"ocean-14-2016",ar:"أوشن ١٤",en:"Ocean 14",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٧ دقيقة",lenEn:"1h 37m",q:"HD",genres:["كوميديا", "أكشن"],trend:58
+{id:"hamaty-bethebny-2014",ar:"حماتي بتحبني",en:"Hamaty Bethebny (My Mother-in-Law Loves Me)",year:2014,type:"movie",free:true,len:"ساعة و٣٦ دقيقة",lenEn:"1h 36m",q:"HD",genres:["كوميديا", "رومانسي", "عائلي"],trend:37
 },
-{id:"qosty-biyoujaany-2018",ar:"قسطي بيوجعني",en:"Qosty Biyoujaany (My Installment Hurts)",year:2018,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٣ دقيقة",lenEn:"1h 53m",q:"HD",genres:["كوميديا", "دراما"],trend:59
-});
-DATA.push(
-{id:"el-ferqa-16-egram-2022",ar:"الفرقة ١٦ إجرام",en:"El Ferqa 16 Egram (Squad 16 Crime)",year:2022,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٢ دقيقة",lenEn:"1h 32m",q:"HD",genres:["كوميديا", "أكشن"],trend:30
+{id:"men-dahr-ragel-2015",ar:"من ضهر راجل",en:"Men Dahr Ragel (From a Man's Back)",year:2015,type:"movie",free:true,len:"ساعتان و٢٣ دقيقة",lenEn:"2h 23m",q:"HD",genres:["دراما", "أكشن", "رياضة"],trend:38
 },
-{id:"welcome-back-2015",ar:"ويلكم باك",en:"Welcome Back",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٢٦ دقيقة",lenEn:"2h 26m",q:"HD",genres:["كوميديا", "أكشن"],trend:31
+{id:"phir-hera-pheri-2006",ar:"فير هيرا فيري",en:"Phir Hera Pheri",year:2006,type:"movie",free:true,len:"ساعتان و٨ دقائق",lenEn:"2h 8m",q:"HD",genres:["كوميديا", "جريمة"],trend:39
 },
-{id:"shamitabh-2015",ar:"شاميتاب",en:"Shamitabh",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعتين و١٩ دقيقة",lenEn:"2h 19m",q:"HD",genres:["دراما", "كوميديا"],trend:32
+{id:"anjaana-anjaani-2010",ar:"أنجانا أنجاني",en:"Anjaana Anjaani",year:2010,type:"movie",free:true,len:"ساعتان و٢٥ دقيقة",lenEn:"2h 25m",q:"HD",genres:["رومانسي", "كوميديا", "دراما"],trend:40
 },
-{id:"raanjhanaa-2013",ar:"رانجهانا",en:"Raanjhanaa",year:2013,rating:null,type:"movie",free:true,short:false,len:"ساعتين و١٣ دقيقة",lenEn:"2h 13m",q:"HD",genres:["رومانسي", "دراما"],trend:33
+{id:"maraty-w-zawgaty-2014",ar:"مراتي وزوجتي",en:"Maraty W Zawgaty (My Wife and My Spouse)",year:2014,type:"movie",free:true,len:"ساعة و٣٠ دقيقة",lenEn:"1h 30m",q:"HD",genres:["كوميديا", "رومانسي"],trend:41
 },
-{id:"golmaal-fun-unlimited-2006",ar:"غولمال — ضحك بلا حدود",en:"Golmaal: Fun Unlimited",year:2006,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٢٩ دقيقة",lenEn:"2h 29m",q:"HD",genres:["كوميديا"],trend:34
+{id:"el-thaman-2016",ar:"الثمن",en:"El Thaman (The Price)",year:2016,type:"movie",free:true,len:"ساعة و٣٢ دقيقة",lenEn:"1h 32m",q:"HD",genres:["دراما", "غموض", "إثارة"],trend:42
 },
-{id:"partner-2007",ar:"الشريك",en:"Partner",year:2007,rating:null,type:"movie",free:true,short:false,len:"ساعتين و١٧ دقيقة",lenEn:"2h 17m",q:"HD",genres:["كوميديا", "رومانسي"],trend:35
+{id:"teri-meri-kahaani-2012",ar:"تيري ميري كاهاني",en:"Teri Meri Kahaani (Your Story, My Story)",year:2012,type:"movie",free:true,len:"ساعة و٥٢ دقيقة",lenEn:"1h 52m",q:"HD",genres:["رومانسي", "دراما", "كوميديا"],trend:43
 },
-{id:"khaly-men-el-kolesterol-2005",ar:"خالي من الكوليسترول",en:"Khaly Men El Kolesterol (Cholesterol Free)",year:2005,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٨ دقيقة",lenEn:"1h 28m",q:"HD",genres:["كوميديا", "دراما"],trend:37
+{id:"road-to-berlin-2015",ar:"الطريق إلى برلين",en:"Road to Berlin",year:2015,type:"movie",free:true,len:"ساعة و٢٦ دقيقة",lenEn:"1h 26m",q:"HD",genres:["حرب", "دراما", "تاريخي"],trend:44
 },
-{id:"gawaz-beqarar-gomhory-2001",ar:"جواز بقرار جمهوري",en:"Gawaz Beqarar Gomhory (Marriage by Presidential Decree)",year:2001,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٤ دقيقة",lenEn:"1h 44m",q:"HD",genres:["كوميديا", "رومانسي"],trend:38
+{id:"jaan-e-mann-2006",ar:"جانيمان",en:"Jaan-E-Mann",year:2006,type:"movie",free:true,len:"ساعتان و٥١ دقيقة",lenEn:"2h 51m",q:"HD",genres:["رومانسي", "كوميديا", "دراما"],trend:45
 },
-{id:"el-hob-el-awal-2000",ar:"الحب الأول",en:"El Hob El Awal (First Love)",year:2000,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٤ دقائق",lenEn:"2h 4m",q:"HD",genres:["رومانسي", "كوميديا", "دراما"],trend:39
+{id:"khakee-2004",ar:"كهاكي",en:"Khakee",year:2004,type:"movie",free:true,len:"٣ ساعات ودقيقة",lenEn:"3h 1m",q:"HD",genres:["أكشن", "إثارة", "جريمة"],trend:47
 },
-{id:"deewana-1992",ar:"ديوانا",en:"Deewana",year:1992,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٣٦ دقيقة",lenEn:"2h 36m",q:"HD",genres:["رومانسي", "دراما", "أكشن"],trend:40
+{id:"sayed-el-atefy-2005",ar:"سيد العاطفي",en:"Sayed El Atefy",year:2005,type:"movie",free:true,len:"ساعة و٢٧ دقيقة",lenEn:"1h 27m",q:"HD",genres:["كوميديا", "رومانسي", "دراما"],trend:48
 },
-{id:"american-daughter-1995",ar:"الابنة الأمريكية",en:"American Daughter",year:1995,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"HD",genres:["دراما", "عائلي"],trend:41
+{id:"had-samea-haga-2009",ar:"حد سامع حاجة؟",en:"Had Samea Haga? (Can Anyone Hear Anything?)",year:2009,type:"movie",free:true,len:"ساعة و٢٤ دقيقة",lenEn:"1h 24m",q:"HD",genres:["كوميديا", "رعب", "غموض"],trend:49
 },
-{id:"america-shika-bika-1993",ar:"أمريكا شيكا بيكا",en:"America Shika Bika",year:1993,rating:null,type:"movie",free:true,short:false,len:"ساعتين ودقيقة",lenEn:"2h 1m",q:"HD",genres:["كوميديا", "دراما"],trend:42
+{id:"ezbet-adam-2009",ar:"عزبة آدم",en:"Ezbet Adam",year:2009,type:"movie",free:true,len:"ساعة و٣٥ دقيقة",lenEn:"1h 35m",q:"HD",genres:["دراما", "كوميديا"],trend:50
 },
-{id:"ya-azizi-kolna-losous-1989",ar:"يا عزيزي كلنا لصوص",en:"Ya Azizi Kolna Losous (My Dear, We Are All Thieves)",year:1989,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٣ دقيقة",lenEn:"1h 53m",q:"HD",genres:["كوميديا", "جريمة"],trend:43
+{id:"deewane-huye-pagal-2005",ar:"ديواني هوي باغال",en:"Deewane Huye Paagal",year:2005,type:"movie",free:true,len:"ساعتان و٣١ دقيقة",lenEn:"2h 31m",q:"HD",genres:["كوميديا", "رومانسي", "أكشن"],trend:51
 },
-{id:"karakon-fel-sharea-1986",ar:"كراكون في الشارع",en:"Karakon Fel Sharea (A Police Station in the Street)",year:1986,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٦ دقيقة",lenEn:"1h 46m",q:"HD",genres:["كوميديا", "دراما"],trend:44
+{id:"ask-yolu-2006",ar:"طريق الحب",en:"Aşk Yolu (The Road of Love)",year:2006,type:"movie",free:true,len:"ساعة و٣٩ دقيقة",lenEn:"1h 39m",q:"HD",genres:["دراما", "رومانسي"],trend:52
 },
-{id:"el-touq-wel-eswera-1986",ar:"الطوق والأسورة",en:"El Touq Wel Eswera (The Collar and the Bracelet)",year:1986,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٢ دقيقة",lenEn:"1h 52m",q:"HD",genres:["دراما"],trend:45
+{id:"vaada-raha-2009",ar:"وعد راها",en:"Vaada Raha (I Promise)",year:2009,type:"movie",free:true,len:"ساعة و٤٢ دقيقة",lenEn:"1h 42m",q:"HD",genres:["دراما", "رومانسي"],trend:54
 },
-{id:"mamnoua-fi-madrasat-el-banat-1986",ar:"ممنوع في مدرسة البنات",en:"Mamnoua Fi Madrasat El Banat (Forbidden in the Girls' School)",year:1986,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"HD",genres:["كوميديا"],trend:46
-},
-{id:"el-halafout-1985",ar:"الهلفوت",en:"El Halafout",year:1985,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٦ دقيقة",lenEn:"1h 56m",q:"HD",genres:["كوميديا", "أكشن"],trend:47
-},
-{id:"talateen-yom-fel-segn-1966",ar:"ثلاثون يوم في السجن",en:"Talateen Yom Fel Segn (Thirty Days in Prison)",year:1966,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٥ دقيقة",lenEn:"1h 45m",q:"HD",genres:["كوميديا"],trend:48
+{id:"hizli-adimlar-2004",ar:"خطوات سريعة",en:"Hızlı Adımlar (Fast Steps)",year:2004,type:"movie",free:true,len:"ساعة و٢٦ دقيقة",lenEn:"1h 26m",q:"HD",genres:["كوميديا", "دراما"],trend:56
 });
 DATA.forEach(function(m){ byId[m.id]=m; m.country = COUNTRY_BY_ID[m.id] || "أمريكا"; });
 DATA.push(
-{id:"yom-lel-setat-2016",ar:"يوم للستات",en:"A Day for Women",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٦ دقيقة",lenEn:"1h 46m",q:"HD",genres:["دراما"],trend:29
+{id:"abla-tamtam-2018",ar:"الأبلة طم طم",en:"Abla Tamtam",year:2018,type:"movie",free:true,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"HD",genres:["كوميديا", "عائلي"],trend:31
 },
-{id:"warda-2014",ar:"وردة",en:"Warda",year:2014,rating:null,type:"movie",free:true,short:false,len:"٤٦ دقيقة",lenEn:"46m",q:"HD",genres:["رعب", "إثارة"],trend:42
+{id:"ahwak-2015",ar:"أهواك",en:"Ahwak",year:2015,type:"movie",free:true,len:"ساعة و٣٤ دقيقة",lenEn:"1h 34m",q:"HD",genres:["رومانسي", "كوميديا", "دراما"],trend:32
 },
-{id:"halahal-2020",ar:"حلال",en:"Halahal",year:2020,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"HD",genres:["إثارة", "جريمة", "دراما"],trend:34
+{id:"taht-el-tarabeza-2016",ar:"تحت الترابيزة",en:"Taht El Tarabeza (Under the Table)",year:2016,type:"movie",free:true,len:"ساعة و٤٣ دقيقة",lenEn:"1h 43m",q:"HD",genres:["كوميديا", "دراما"],trend:57
 },
-{id:"sniff-2017",ar:"شم",en:"Sniff",year:2017,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"HD",genres:["عائلي", "مغامرات", "كوميديا"],trend:35
+{id:"ocean-14-2016",ar:"أوشن ١٤",en:"Ocean 14",year:2016,type:"movie",free:true,len:"ساعة و٣٧ دقيقة",lenEn:"1h 37m",q:"HD",genres:["كوميديا", "أكشن"],trend:58
 },
-{id:"coffee-bloom-2015",ar:"زهرة القهوة",en:"Coffee Bloom",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٠ دقيقة",lenEn:"1h 30m",q:"HD",genres:["رومانسي", "دراما"],trend:40
+{id:"qosty-biyoujaany-2018",ar:"قسطي بيوجعني",en:"Qosty Biyoujaany (My Installment Hurts)",year:2018,type:"movie",free:true,len:"ساعة و٥٣ دقيقة",lenEn:"1h 53m",q:"HD",genres:["كوميديا", "دراما"],trend:59
+});
+DATA.push(
+{id:"el-ferqa-16-egram-2022",ar:"الفرقة ١٦ إجرام",en:"El Ferqa 16 Egram (Squad 16 Crime)",year:2022,type:"movie",free:true,len:"ساعة و٣٢ دقيقة",lenEn:"1h 32m",q:"HD",genres:["كوميديا", "أكشن"],trend:30
 },
-{id:"jamun-2021",ar:"جامون",en:"Jamun",year:2021,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"HD",genres:["دراما", "عائلي"],trend:29
+{id:"welcome-back-2015",ar:"ويلكم باك",en:"Welcome Back",year:2015,type:"movie",free:true,len:"ساعتين و٢٦ دقيقة",lenEn:"2h 26m",q:"HD",genres:["كوميديا", "أكشن"],trend:31
 },
-{id:"anwar-ka-ajab-kissa-2020",ar:"قصة أنور الغريبة",en:"Anwar Ka Ajab Kissa",year:2020,rating:null,type:"movie",free:true,short:false,len:"ساعتين ودقيقتين",lenEn:"2h 2m",q:"HD",genres:["دراما", "كوميديا", "جريمة"],trend:41
+{id:"shamitabh-2015",ar:"شاميتاب",en:"Shamitabh",year:2015,type:"movie",free:true,len:"ساعتين و١٩ دقيقة",lenEn:"2h 19m",q:"HD",genres:["دراما", "كوميديا"],trend:32
 },
-{id:"r-rajkumar-2013",ar:"راج كومار",en:"R... Rajkumar",year:2013,rating:null,type:"movie",free:true,short:false,len:"ساعتين و١٩ دقيقة",lenEn:"2h 19m",q:"HD",genres:["أكشن", "رومانسي", "جريمة"],trend:43
+{id:"raanjhanaa-2013",ar:"رانجهانا",en:"Raanjhanaa",year:2013,type:"movie",free:true,len:"ساعتين و١٣ دقيقة",lenEn:"2h 13m",q:"HD",genres:["رومانسي", "دراما"],trend:33
 },
-{id:"koyelaanchal-2014",ar:"كويلانشال",en:"Koyelaanchal",year:2014,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٢٠ دقيقة",lenEn:"2h 20m",q:"HD",genres:["أكشن", "جريمة", "إثارة"],trend:47
+{id:"golmaal-fun-unlimited-2006",ar:"غولمال — ضحك بلا حدود",en:"Golmaal: Fun Unlimited",year:2006,type:"movie",free:true,len:"ساعتين و٢٩ دقيقة",lenEn:"2h 29m",q:"HD",genres:["كوميديا"],trend:34
 },
-{id:"main-aur-mr-riight-2014",ar:"أنا ومستر رايت",en:"Main Aur Mr Riight",year:2014,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٣ دقائق",lenEn:"2h 3m",q:"HD",genres:["رومانسي", "كوميديا"],trend:46
+{id:"partner-2007",ar:"الشريك",en:"Partner",year:2007,type:"movie",free:true,len:"ساعتين و١٧ دقيقة",lenEn:"2h 17m",q:"HD",genres:["كوميديا", "رومانسي"],trend:35
 },
-{id:"ankhon-dekhi-2014",ar:"بعينيّ",en:"Ankhon Dekhi",year:2014,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٤ دقيقة",lenEn:"1h 44m",q:"HD",genres:["كوميديا", "دراما"],trend:45
+{id:"khaly-men-el-kolesterol-2005",ar:"خالي من الكوليسترول",en:"Khaly Men El Kolesterol (Cholesterol Free)",year:2005,type:"movie",free:true,len:"ساعة و٢٨ دقيقة",lenEn:"1h 28m",q:"HD",genres:["كوميديا", "دراما"],trend:37
 },
-{id:"aarakshan-2011",ar:"آراكشهان",en:"Aarakshan",year:2011,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٣٨ دقيقة",lenEn:"2h 38m",q:"HD",genres:["دراما"],trend:44
+{id:"gawaz-beqarar-gomhory-2001",ar:"جواز بقرار جمهوري",en:"Gawaz Beqarar Gomhory (Marriage by Presidential Decree)",year:2001,type:"movie",free:true,len:"ساعة و٤٤ دقيقة",lenEn:"1h 44m",q:"HD",genres:["كوميديا", "رومانسي"],trend:38
 },
-{id:"mutluluk-zamani-2017",ar:"زمن السعادة",en:"Mutluluk Zamanı (Time of Happiness)",year:2017,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٤ دقيقة",lenEn:"1h 44m",q:"HD",genres:["رومانسي", "كوميديا"],trend:30
+{id:"el-hob-el-awal-2000",ar:"الحب الأول",en:"El Hob El Awal (First Love)",year:2000,type:"movie",free:true,len:"ساعتين و٤ دقائق",lenEn:"2h 4m",q:"HD",genres:["رومانسي", "كوميديا", "دراما"],trend:39
 },
-{id:"pek-yakinda-2014",ar:"بالقريب العاجل",en:"Pek Yakında (Coming Soon)",year:2014,rating:null,type:"movie",free:true,short:false,len:"ساعتين و١٤ دقيقة",lenEn:"2h 14m",q:"HD",genres:["كوميديا", "دراما"],trend:32
+{id:"deewana-1992",ar:"ديوانا",en:"Deewana",year:1992,type:"movie",free:true,len:"ساعتين و٣٦ دقيقة",lenEn:"2h 36m",q:"HD",genres:["رومانسي", "دراما", "أكشن"],trend:40
 },
-{id:"gorumce-2016",ar:"أخت الزوج",en:"Görümce (Sister-in-Law)",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٣ دقيقة",lenEn:"1h 53m",q:"HD",genres:["كوميديا", "رومانسي"],trend:31
+{id:"american-daughter-1995",ar:"الابنة الأمريكية",en:"American Daughter",year:1995,type:"movie",free:true,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"HD",genres:["دراما", "عائلي"],trend:41
 },
-{id:"karakomik-2-arada-2019",ar:"ما بين اثنين",en:"Karakomik Filmler: 2 Arada",year:2019,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣ دقائق",lenEn:"1h 3m",q:"HD",genres:["كوميديا", "دراما"],trend:36
+{id:"america-shika-bika-1993",ar:"أمريكا شيكا بيكا",en:"America Shika Bika",year:1993,type:"movie",free:true,len:"ساعتين ودقيقة",lenEn:"2h 1m",q:"HD",genres:["كوميديا", "دراما"],trend:42
 },
-{id:"karakomik-kacamak-2019",ar:"الهروب",en:"Karakomik Filmler: Kaçamak",year:2019,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقة",lenEn:"1h 1m",q:"HD",genres:["كوميديا"],trend:37
+{id:"ya-azizi-kolna-losous-1989",ar:"يا عزيزي كلنا لصوص",en:"Ya Azizi Kolna Losous (My Dear, We Are All Thieves)",year:1989,type:"movie",free:true,len:"ساعة و٥٣ دقيقة",lenEn:"1h 53m",q:"HD",genres:["كوميديا", "جريمة"],trend:43
 },
-{id:"su-ve-ates-2013",ar:"الماء والنار",en:"Su ve Ateş (Water and Fire)",year:2013,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٩ دقيقة",lenEn:"1h 49m",q:"HD",genres:["رومانسي", "دراما"],trend:48
+{id:"karakon-fel-sharea-1986",ar:"كراكون في الشارع",en:"Karakon Fel Sharea (A Police Station in the Street)",year:1986,type:"movie",free:true,len:"ساعة و٤٦ دقيقة",lenEn:"1h 46m",q:"HD",genres:["كوميديا", "دراما"],trend:44
 },
-{id:"ikinci-sans-2016",ar:"فرصة ثانية",en:"İkinci Şans (Second Chance)",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٢ دقيقة",lenEn:"1h 32m",q:"HD",genres:["رومانسي", "دراما"],trend:38
+{id:"el-touq-wel-eswera-1986",ar:"الطوق والأسورة",en:"El Touq Wel Eswera (The Collar and the Bracelet)",year:1986,type:"movie",free:true,len:"ساعة و٥٢ دقيقة",lenEn:"1h 52m",q:"HD",genres:["دراما"],trend:45
 },
-{id:"cocuklar-sana-emanet-2018",ar:"الأطفال أمانة عندك",en:"Çocuklar Sana Emanet (Entrusted)",year:2018,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٧ دقيقة",lenEn:"1h 37m",q:"HD",genres:["دراما", "إثارة"],trend:33
+{id:"mamnoua-fi-madrasat-el-banat-1986",ar:"ممنوع في مدرسة البنات",en:"Mamnoua Fi Madrasat El Banat (Forbidden in the Girls' School)",year:1986,type:"movie",free:true,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"HD",genres:["كوميديا"],trend:46
 },
-{id:"her-sey-asktan-2016",ar:"كل شيء بسبب الحب",en:"Her Şey Aşktan (All Because of Love)",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٧ دقيقة",lenEn:"1h 37m",q:"HD",genres:["رومانسي", "كوميديا"],trend:39
+{id:"el-halafout-1985",ar:"الهلفوت",en:"El Halafout",year:1985,type:"movie",free:true,len:"ساعة و٥٦ دقيقة",lenEn:"1h 56m",q:"HD",genres:["كوميديا", "أكشن"],trend:47
+},
+{id:"talateen-yom-fel-segn-1966",ar:"ثلاثون يوم في السجن",en:"Talateen Yom Fel Segn (Thirty Days in Prison)",year:1966,type:"movie",free:true,len:"ساعة و٤٥ دقيقة",lenEn:"1h 45m",q:"HD",genres:["كوميديا"],trend:48
+});
+DATA.forEach(function(m){ byId[m.id]=m; m.country = COUNTRY_BY_ID[m.id] || "أمريكا"; });
+DATA.push(
+{id:"yom-lel-setat-2016",ar:"يوم للستات",en:"A Day for Women",year:2016,type:"movie",free:true,len:"ساعة و٤٦ دقيقة",lenEn:"1h 46m",q:"HD",genres:["دراما"],trend:29
+},
+{id:"warda-2014",ar:"وردة",en:"Warda",year:2014,type:"movie",free:true,len:"٤٦ دقيقة",lenEn:"46m",q:"HD",genres:["رعب", "إثارة"],trend:42
+},
+{id:"halahal-2020",ar:"حلال",en:"Halahal",year:2020,type:"movie",free:true,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"HD",genres:["إثارة", "جريمة", "دراما"],trend:34
+},
+{id:"sniff-2017",ar:"شم",en:"Sniff",year:2017,type:"movie",free:true,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"HD",genres:["عائلي", "مغامرات", "كوميديا"],trend:35
+},
+{id:"coffee-bloom-2015",ar:"زهرة القهوة",en:"Coffee Bloom",year:2015,type:"movie",free:true,len:"ساعة و٣٠ دقيقة",lenEn:"1h 30m",q:"HD",genres:["رومانسي", "دراما"],trend:40
+},
+{id:"jamun-2021",ar:"جامون",en:"Jamun",year:2021,type:"movie",free:true,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"HD",genres:["دراما", "عائلي"],trend:29
+},
+{id:"anwar-ka-ajab-kissa-2020",ar:"قصة أنور الغريبة",en:"Anwar Ka Ajab Kissa",year:2020,type:"movie",free:true,len:"ساعتين ودقيقتين",lenEn:"2h 2m",q:"HD",genres:["دراما", "كوميديا", "جريمة"],trend:41
+},
+{id:"r-rajkumar-2013",ar:"راج كومار",en:"R... Rajkumar",year:2013,type:"movie",free:true,len:"ساعتين و١٩ دقيقة",lenEn:"2h 19m",q:"HD",genres:["أكشن", "رومانسي", "جريمة"],trend:43
+},
+{id:"koyelaanchal-2014",ar:"كويلانشال",en:"Koyelaanchal",year:2014,type:"movie",free:true,len:"ساعتين و٢٠ دقيقة",lenEn:"2h 20m",q:"HD",genres:["أكشن", "جريمة", "إثارة"],trend:47
+},
+{id:"main-aur-mr-riight-2014",ar:"أنا ومستر رايت",en:"Main Aur Mr Riight",year:2014,type:"movie",free:true,len:"ساعتين و٣ دقائق",lenEn:"2h 3m",q:"HD",genres:["رومانسي", "كوميديا"],trend:46
+},
+{id:"ankhon-dekhi-2014",ar:"بعينيّ",en:"Ankhon Dekhi",year:2014,type:"movie",free:true,len:"ساعة و٤٤ دقيقة",lenEn:"1h 44m",q:"HD",genres:["كوميديا", "دراما"],trend:45
+},
+{id:"aarakshan-2011",ar:"آراكشهان",en:"Aarakshan",year:2011,type:"movie",free:true,len:"ساعتين و٣٨ دقيقة",lenEn:"2h 38m",q:"HD",genres:["دراما"],trend:44
+},
+{id:"mutluluk-zamani-2017",ar:"زمن السعادة",en:"Mutluluk Zamanı (Time of Happiness)",year:2017,type:"movie",free:true,len:"ساعة و٤٤ دقيقة",lenEn:"1h 44m",q:"HD",genres:["رومانسي", "كوميديا"],trend:30
+},
+{id:"pek-yakinda-2014",ar:"بالقريب العاجل",en:"Pek Yakında (Coming Soon)",year:2014,type:"movie",free:true,len:"ساعتين و١٤ دقيقة",lenEn:"2h 14m",q:"HD",genres:["كوميديا", "دراما"],trend:32
+},
+{id:"gorumce-2016",ar:"أخت الزوج",en:"Görümce (Sister-in-Law)",year:2016,type:"movie",free:true,len:"ساعة و٥٣ دقيقة",lenEn:"1h 53m",q:"HD",genres:["كوميديا", "رومانسي"],trend:31
+},
+{id:"karakomik-2-arada-2019",ar:"ما بين اثنين",en:"Karakomik Filmler: 2 Arada",year:2019,type:"movie",free:true,len:"ساعة و٣ دقائق",lenEn:"1h 3m",q:"HD",genres:["كوميديا", "دراما"],trend:36
+},
+{id:"karakomik-kacamak-2019",ar:"الهروب",en:"Karakomik Filmler: Kaçamak",year:2019,type:"movie",free:true,len:"ساعة ودقيقة",lenEn:"1h 1m",q:"HD",genres:["كوميديا"],trend:37
+},
+{id:"su-ve-ates-2013",ar:"الماء والنار",en:"Su ve Ateş (Water and Fire)",year:2013,type:"movie",free:true,len:"ساعة و٤٩ دقيقة",lenEn:"1h 49m",q:"HD",genres:["رومانسي", "دراما"],trend:48
+},
+{id:"ikinci-sans-2016",ar:"فرصة ثانية",en:"İkinci Şans (Second Chance)",year:2016,type:"movie",free:true,len:"ساعة و٣٢ دقيقة",lenEn:"1h 32m",q:"HD",genres:["رومانسي", "دراما"],trend:38
+},
+{id:"cocuklar-sana-emanet-2018",ar:"الأطفال أمانة عندك",en:"Çocuklar Sana Emanet (Entrusted)",year:2018,type:"movie",free:true,len:"ساعة و٣٧ دقيقة",lenEn:"1h 37m",q:"HD",genres:["دراما", "إثارة"],trend:33
+},
+{id:"her-sey-asktan-2016",ar:"كل شيء بسبب الحب",en:"Her Şey Aşktan (All Because of Love)",year:2016,type:"movie",free:true,len:"ساعة و٣٧ دقيقة",lenEn:"1h 37m",q:"HD",genres:["رومانسي", "كوميديا"],trend:39
 });
 DATA.forEach(function(m){ byId[m.id]=m; m.country = COUNTRY_BY_ID[m.id] || "أمريكا"; });
 /* إضافة مراجعة: فيلم تركي مترجم عربي من قناة Avşar Film الرسمية */
-DATA.push({id:"ruzgar-2018",ar:"رياح",en:"Rüzgar (Wind)",year:2018,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"HD",genres:["كوميديا","رومانسي","عائلي"],trend:30
+DATA.push({id:"ruzgar-2018",ar:"رياح",en:"Rüzgar (Wind)",year:2018,type:"movie",free:true,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"HD",genres:["كوميديا","رومانسي","عائلي"],trend:30
 });
 COUNTRY_BY_ID["ruzgar-2018"]="تركيا";
 POSTER_CHUNK["ruzgar-2018"]=156;
-WATCH["ruzgar-2018"]={p:"YouTube — Avşar Film",url:"https://www.youtube.com/watch?v=2KZEnKDuGCw",kind:"youtube",yt:"2KZEnKDuGCw",channel:"Avşar Film"};
+WATCH["ruzgar-2018"]={kind:"youtube",yt:"2KZEnKDuGCw",channel:"Avşar Film"};
 DATA.forEach(function(m){ byId[m.id]=m; m.country = COUNTRY_BY_ID[m.id] || "أمريكا"; });
 /* إضافات مراجعة: أفلام مشهورة مترجمة عربي من قنوات رسمية */
 DATA.push(
-{id:"color-of-paradise-1999",ar:"لون الله",en:"The Color of Paradise (Rang-e Khoda)",year:1999,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٠ دقيقة",lenEn:"1h 30m",q:"HD",genres:["دراما","عائلي"],trend:28
+{id:"color-of-paradise-1999",ar:"لون الله",en:"The Color of Paradise (Rang-e Khoda)",year:1999,type:"movie",free:true,len:"ساعة و٣٠ دقيقة",lenEn:"1h 30m",q:"HD",genres:["دراما","عائلي"],trend:28
 },
-{id:"god-is-close-2006",ar:"الله قريب",en:"God Is Close (Khoda Nazdik Ast)",year:2006,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٢ دقيقة",lenEn:"1h 22m",q:"HD",genres:["دراما","رومانسي"],trend:29
+{id:"god-is-close-2006",ar:"الله قريب",en:"God Is Close (Khoda Nazdik Ast)",year:2006,type:"movie",free:true,len:"ساعة و٢٢ دقيقة",lenEn:"1h 22m",q:"HD",genres:["دراما","رومانسي"],trend:29
 },
-{id:"bhoot-returns-2012",ar:"عودة بهوت",en:"Bhoot Returns",year:2012,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٨ دقيقة",lenEn:"1h 28m",q:"HD",genres:["رعب","إثارة"],trend:31
+{id:"bhoot-returns-2012",ar:"عودة بهوت",en:"Bhoot Returns",year:2012,type:"movie",free:true,len:"ساعة و٢٨ دقيقة",lenEn:"1h 28m",q:"HD",genres:["رعب","إثارة"],trend:31
 });
 COUNTRY_BY_ID["color-of-paradise-1999"]="إيران";
 COUNTRY_BY_ID["god-is-close-2006"]="إيران";
@@ -2150,257 +2150,439 @@ COUNTRY_BY_ID["bhoot-returns-2012"]="الهند";
 POSTER_CHUNK["color-of-paradise-1999"]=156;
 POSTER_CHUNK["god-is-close-2006"]=156;
 POSTER_CHUNK["bhoot-returns-2012"]=156;
-WATCH["color-of-paradise-1999"]={p:"YouTube — إشراق ISHRAQ Production",url:"https://www.youtube.com/watch?v=LirgGbCdmRY",kind:"youtube",yt:"LirgGbCdmRY",channel:"إشراق - ISHRAQ Production"};
-WATCH["god-is-close-2006"]={p:"YouTube — إشراق ISHRAQ Production",url:"https://www.youtube.com/watch?v=59dUMVR-3I0",kind:"youtube",yt:"59dUMVR-3I0",channel:"إشراق - ISHRAQ Production"};
-WATCH["bhoot-returns-2012"]={p:"YouTube — Eros Universe Bollywood Arabic",url:"https://www.youtube.com/watch?v=xOjAspLfcNQ",kind:"youtube",yt:"xOjAspLfcNQ",channel:"Eros Universe Bollywood Arabic"};
+WATCH["color-of-paradise-1999"]={kind:"youtube",yt:"LirgGbCdmRY",channel:"إشراق - ISHRAQ Production"};
+WATCH["god-is-close-2006"]={kind:"youtube",yt:"59dUMVR-3I0",channel:"إشراق - ISHRAQ Production"};
+WATCH["bhoot-returns-2012"]={kind:"youtube",yt:"xOjAspLfcNQ",channel:"Eros Universe Bollywood Arabic"};
 DATA.forEach(function(m){ byId[m.id]=m; m.country = COUNTRY_BY_ID[m.id] || "أمريكا"; });
 /* دفعة جديدة: أفلام مشهورة مترجمة ومدبلجة عربي من قنوات رسمية، تمثيل حقيقي */
 DATA.push(
-{id:"evim-sensin-2012",ar:"أنت موطني (أنت منزلي)",en:"Evim Sensin (You Are My Home)",year:2012,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٨ دقيقة",lenEn:"1h 38m",q:"HD",genres:["دراما", "رومانسي"],trend:6,featured:false
+{id:"evim-sensin-2012",ar:"أنت موطني (أنت منزلي)",en:"Evim Sensin (You Are My Home)",year:2012,type:"movie",free:true,len:"ساعة و٣٨ دقيقة",lenEn:"1h 38m",q:"HD",genres:["دراما", "رومانسي"],trend:6
 },
-{id:"sadece-sen-2014",ar:"أنت فقط",en:"Sadece Sen (Only You)",year:2014,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"HD",genres:["دراما", "رومانسي"],trend:7,featured:false
+{id:"sadece-sen-2014",ar:"أنت فقط",en:"Sadece Sen (Only You)",year:2014,type:"movie",free:true,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"HD",genres:["دراما", "رومانسي"],trend:7
 },
-{id:"gunesi-gordum-2009",ar:"رأيت الشمس",en:"Güneşi Gördüm (I Saw the Sun)",year:2009,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٦ دقيقة",lenEn:"1h 56m",q:"HD",genres:["دراما"],trend:8,featured:false
+{id:"gunesi-gordum-2009",ar:"رأيت الشمس",en:"Güneşi Gördüm (I Saw the Sun)",year:2009,type:"movie",free:true,len:"ساعة و٥٦ دقيقة",lenEn:"1h 56m",q:"HD",genres:["دراما"],trend:8
 },
-{id:"beyaz-melek-2007",ar:"الملاك الأبيض",en:"Beyaz Melek (White Angel)",year:2007,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٧ دقيقة",lenEn:"1h 57m",q:"HD",genres:["دراما", "عائلي"],trend:9,featured:false
+{id:"beyaz-melek-2007",ar:"الملاك الأبيض",en:"Beyaz Melek (White Angel)",year:2007,type:"movie",free:true,len:"ساعة و٥٧ دقيقة",lenEn:"1h 57m",q:"HD",genres:["دراما", "عائلي"],trend:9
 },
-{id:"bes-minare-2010",ar:"خمس مآذن في نيويورك",en:"New York'ta Beş Minare (Five Minarets in New York)",year:2010,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٢ دقيقة",lenEn:"1h 52m",q:"HD",genres:["أكشن", "جريمة", "إثارة"],trend:10,featured:false
+{id:"bes-minare-2010",ar:"خمس مآذن في نيويورك",en:"New York'ta Beş Minare (Five Minarets in New York)",year:2010,type:"movie",free:true,len:"ساعة و٥٢ دقيقة",lenEn:"1h 52m",q:"HD",genres:["أكشن", "جريمة", "إثارة"],trend:10
 },
-{id:"hijack-2008",ar:"اختطاف",en:"Hijack",year:2008,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٧ دقيقة",lenEn:"1h 57m",q:"HD",genres:["إثارة", "أكشن"],trend:11,featured:false
+{id:"hijack-2008",ar:"اختطاف",en:"Hijack",year:2008,type:"movie",free:true,len:"ساعة و٥٧ دقيقة",lenEn:"1h 57m",q:"HD",genres:["إثارة", "أكشن"],trend:11
 },
-{id:"hum-tumhare-hain-sanam-2002",ar:"هم تمهاري هين سانام",en:"Hum Tumhare Hain Sanam",year:2002,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٤٨ دقيقة",lenEn:"2h 48m",q:"HD",genres:["دراما", "رومانسي"],trend:12,featured:false
+{id:"hum-tumhare-hain-sanam-2002",ar:"هم تمهاري هين سانام",en:"Hum Tumhare Hain Sanam",year:2002,type:"movie",free:true,len:"ساعتان و٤٨ دقيقة",lenEn:"2h 48m",q:"HD",genres:["دراما", "رومانسي"],trend:12
 },
-{id:"filhaal-2001",ar:"فيلهال",en:"Filhaal",year:2001,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣١ دقيقة",lenEn:"2h 31m",q:"HD",genres:["دراما"],trend:13,featured:false
+{id:"filhaal-2001",ar:"فيلهال",en:"Filhaal",year:2001,type:"movie",free:true,len:"ساعتان و٣١ دقيقة",lenEn:"2h 31m",q:"HD",genres:["دراما"],trend:13
 },
-{id:"ekkees-tareekh-2018",ar:"٢١ تاريخ",en:"Ekkees Tareekh Shubh Muhurat",year:2018,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٤ دقيقة",lenEn:"1h 34m",q:"HD",genres:["كوميديا", "دراما"],trend:14,featured:false
+{id:"ekkees-tareekh-2018",ar:"٢١ تاريخ",en:"Ekkees Tareekh Shubh Muhurat",year:2018,type:"movie",free:true,len:"ساعة و٣٤ دقيقة",lenEn:"1h 34m",q:"HD",genres:["كوميديا", "دراما"],trend:14
 },
-{id:"fida-2004",ar:"فدا",en:"Fida",year:2004,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٦ دقيقة",lenEn:"1h 56m",q:"HD",genres:["إثارة", "رومانسي"],trend:15,featured:false
+{id:"fida-2004",ar:"فدا",en:"Fida",year:2004,type:"movie",free:true,len:"ساعة و٥٦ دقيقة",lenEn:"1h 56m",q:"HD",genres:["إثارة", "رومانسي"],trend:15
 },
-{id:"har-dil-jo-pyar-karega-2000",ar:"هار دل جو بيار كاريجا",en:"Har Dil Jo Pyar Karega",year:2000,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣١ دقيقة",lenEn:"2h 31m",q:"HD",genres:["رومانسي", "كوميديا", "دراما"],trend:16,featured:false
+{id:"har-dil-jo-pyar-karega-2000",ar:"هار دل جو بيار كاريجا",en:"Har Dil Jo Pyar Karega",year:2000,type:"movie",free:true,len:"ساعتان و٣١ دقيقة",lenEn:"2h 31m",q:"HD",genres:["رومانسي", "كوميديا", "دراما"],trend:16
 },
-{id:"fury-12-hours-2024",ar:"غضب ١٢ ساعة",en:"Fury 12 Hours",year:2024,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٣ دقيقة",lenEn:"1h 23m",q:"HD",genres:["أكشن", "إثارة"],trend:17,featured:false
+{id:"fury-12-hours-2024",ar:"غضب ١٢ ساعة",en:"Fury 12 Hours",year:2024,type:"movie",free:true,len:"ساعة و٢٣ دقيقة",lenEn:"1h 23m",q:"HD",genres:["أكشن", "إثارة"],trend:17
 },
-{id:"snake-2022",ar:"الثعبان",en:"Snake",year:2022,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"HD",genres:["أكشن", "مغامرات", "رعب"],trend:18,featured:false
+{id:"snake-2022",ar:"الثعبان",en:"Snake",year:2022,type:"movie",free:true,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"HD",genres:["أكشن", "مغامرات", "رعب"],trend:18
 },
-{id:"mountain-king-2021",ar:"ملك الجبل",en:"Mountain King",year:2021,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٧ دقيقة",lenEn:"1h 27m",q:"HD",genres:["أكشن", "مغامرات"],trend:19,featured:false
+{id:"mountain-king-2021",ar:"ملك الجبل",en:"Mountain King",year:2021,type:"movie",free:true,len:"ساعة و٢٧ دقيقة",lenEn:"1h 27m",q:"HD",genres:["أكشن", "مغامرات"],trend:19
 },
-{id:"the-fighter-china-2022",ar:"المقاتل",en:"The Fighter",year:2022,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣١ دقيقة",lenEn:"1h 31m",q:"HD",genres:["أكشن", "دراما"],trend:20,featured:false
+{id:"the-fighter-china-2022",ar:"المقاتل",en:"The Fighter",year:2022,type:"movie",free:true,len:"ساعة و٣١ دقيقة",lenEn:"1h 31m",q:"HD",genres:["أكشن", "دراما"],trend:20
 },
-{id:"walking-to-school-2022",ar:"الذهاب إلى المدرسة",en:"Walking to School",year:2022,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٦ دقيقة",lenEn:"1h 26m",q:"HD",genres:["دراما", "عائلي"],trend:21,featured:false
+{id:"walking-to-school-2022",ar:"الذهاب إلى المدرسة",en:"Walking to School",year:2022,type:"movie",free:true,len:"ساعة و٢٦ دقيقة",lenEn:"1h 26m",q:"HD",genres:["دراما", "عائلي"],trend:21
 },
-{id:"oversize-love-2020",ar:"الحب الكبير",en:"Oversize Love",year:2020,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٤ دقيقة",lenEn:"1h 44m",q:"HD",genres:["كوميديا", "رومانسي"],trend:22,featured:false
+{id:"oversize-love-2020",ar:"الحب الكبير",en:"Oversize Love",year:2020,type:"movie",free:true,len:"ساعة و٤٤ دقيقة",lenEn:"1h 44m",q:"HD",genres:["كوميديا", "رومانسي"],trend:22
 },
-{id:"i-want-to-go-to-your-world-2022",ar:"أريد أن أذهب إلى عالمك",en:"I Want to Go to Your World",year:2022,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٤ دقيقة",lenEn:"1h 34m",q:"HD",genres:["رومانسي", "كوميديا", "خيال علمي"],trend:23,featured:false
+{id:"i-want-to-go-to-your-world-2022",ar:"أريد أن أذهب إلى عالمك",en:"I Want to Go to Your World",year:2022,type:"movie",free:true,len:"ساعة و٣٤ دقيقة",lenEn:"1h 34m",q:"HD",genres:["رومانسي", "كوميديا", "خيال علمي"],trend:23
 },
-{id:"scent-of-josephs-shirt-1995",ar:"رائحة قميص يوسف",en:"The Scent of Joseph's Shirt",year:1995,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٥ دقيقة",lenEn:"1h 35m",q:"HD",genres:["دراما"],trend:24,featured:false
+{id:"scent-of-josephs-shirt-1995",ar:"رائحة قميص يوسف",en:"The Scent of Joseph's Shirt",year:1995,type:"movie",free:true,len:"ساعة و٣٥ دقيقة",lenEn:"1h 35m",q:"HD",genres:["دراما"],trend:24
 },
-{id:"aboud-2008",ar:"عبود",en:"Aboud",year:2008,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"HD",genres:["دراما", "عائلي"],trend:25,featured:false
+{id:"aboud-2008",ar:"عبود",en:"Aboud",year:2008,type:"movie",free:true,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"HD",genres:["دراما", "عائلي"],trend:25
 },
-{id:"farewell-my-friend-2003",ar:"وداعاً يا صديقي",en:"Farewell, My Friend",year:2003,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٦ دقيقة",lenEn:"1h 26m",q:"HD",genres:["دراما"],trend:26,featured:false
+{id:"farewell-my-friend-2003",ar:"وداعاً يا صديقي",en:"Farewell, My Friend",year:2003,type:"movie",free:true,len:"ساعة و٢٦ دقيقة",lenEn:"1h 26m",q:"HD",genres:["دراما"],trend:26
 },
-{id:"moscow-does-not-believe-in-tears-1980",ar:"موسكو لا تؤمن بالدموع",en:"Moscow Does Not Believe in Tears",year:1980,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢٨ دقيقة",lenEn:"2h 28m",q:"HD",genres:["دراما", "رومانسي"],trend:27,featured:false
+{id:"moscow-does-not-believe-in-tears-1980",ar:"موسكو لا تؤمن بالدموع",en:"Moscow Does Not Believe in Tears",year:1980,type:"movie",free:true,len:"ساعتان و٢٨ دقيقة",lenEn:"2h 28m",q:"HD",genres:["دراما", "رومانسي"],trend:27
 },
-{id:"railway-station-for-two-1982",ar:"محطة قطار لاثنين",en:"Railway Station for Two",year:1982,rating:null,type:"movie",free:true,short:false,len:"ساعتان و١٨ دقيقة",lenEn:"2h 18m",q:"HD",genres:["دراما", "رومانسي"],trend:28,featured:false
+{id:"railway-station-for-two-1982",ar:"محطة قطار لاثنين",en:"Railway Station for Two",year:1982,type:"movie",free:true,len:"ساعتان و١٨ دقيقة",lenEn:"2h 18m",q:"HD",genres:["دراما", "رومانسي"],trend:28
 },
-{id:"love-and-doves-1984",ar:"الحب والحمام",en:"Love and Doves",year:1984,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٥ دقيقة",lenEn:"1h 45m",q:"HD",genres:["كوميديا", "رومانسي", "دراما"],trend:29,featured:false
+{id:"love-and-doves-1984",ar:"الحب والحمام",en:"Love and Doves",year:1984,type:"movie",free:true,len:"ساعة و٤٥ دقيقة",lenEn:"1h 45m",q:"HD",genres:["كوميديا", "رومانسي", "دراما"],trend:29
 });
 COUNTRY_BY_ID["evim-sensin-2012"]="تركيا";
 POSTER_CHUNK["evim-sensin-2012"]=157;
-WATCH["evim-sensin-2012"]={p:"YouTube — Avşar Film",url:"https://www.youtube.com/watch?v=cvTVQs-n54Q",kind:"youtube",yt:"cvTVQs-n54Q",channel:"Avşar Film"};
+WATCH["evim-sensin-2012"]={kind:"youtube",yt:"cvTVQs-n54Q",channel:"Avşar Film"};
 COUNTRY_BY_ID["sadece-sen-2014"]="تركيا";
 POSTER_CHUNK["sadece-sen-2014"]=157;
-WATCH["sadece-sen-2014"]={p:"YouTube — Boyut Film",url:"https://www.youtube.com/watch?v=7c3WQ8gF0QI",kind:"youtube",yt:"7c3WQ8gF0QI",channel:"Boyut Film"};
+WATCH["sadece-sen-2014"]={kind:"youtube",yt:"7c3WQ8gF0QI",channel:"Boyut Film"};
 COUNTRY_BY_ID["gunesi-gordum-2009"]="تركيا";
 POSTER_CHUNK["gunesi-gordum-2009"]=157;
-WATCH["gunesi-gordum-2009"]={p:"YouTube — Boyut Film",url:"https://www.youtube.com/watch?v=-5X8YYbSgUo",kind:"youtube",yt:"-5X8YYbSgUo",channel:"Boyut Film"};
+WATCH["gunesi-gordum-2009"]={kind:"youtube",yt:"-5X8YYbSgUo",channel:"Boyut Film"};
 COUNTRY_BY_ID["beyaz-melek-2007"]="تركيا";
 POSTER_CHUNK["beyaz-melek-2007"]=157;
-WATCH["beyaz-melek-2007"]={p:"YouTube — Boyut Film",url:"https://www.youtube.com/watch?v=DiDSpALOJLM",kind:"youtube",yt:"DiDSpALOJLM",channel:"Boyut Film"};
+WATCH["beyaz-melek-2007"]={kind:"youtube",yt:"DiDSpALOJLM",channel:"Boyut Film"};
 COUNTRY_BY_ID["bes-minare-2010"]="تركيا";
 POSTER_CHUNK["bes-minare-2010"]=157;
-WATCH["bes-minare-2010"]={p:"YouTube — Boyut Film",url:"https://www.youtube.com/watch?v=AywFVNXoIXk",kind:"youtube",yt:"AywFVNXoIXk",channel:"Boyut Film"};
+WATCH["bes-minare-2010"]={kind:"youtube",yt:"AywFVNXoIXk",channel:"Boyut Film"};
 COUNTRY_BY_ID["hijack-2008"]="الهند";
 POSTER_CHUNK["hijack-2008"]=157;
-WATCH["hijack-2008"]={p:"YouTube — Eros Universe Bollywood Arabic",url:"https://www.youtube.com/watch?v=37c1u2-By0A",kind:"youtube",yt:"37c1u2-By0A",channel:"Eros Universe Bollywood Arabic"};
+WATCH["hijack-2008"]={kind:"youtube",yt:"37c1u2-By0A",channel:"Eros Universe Bollywood Arabic"};
 COUNTRY_BY_ID["hum-tumhare-hain-sanam-2002"]="الهند";
 POSTER_CHUNK["hum-tumhare-hain-sanam-2002"]=157;
-WATCH["hum-tumhare-hain-sanam-2002"]={p:"YouTube — Eros Universe Bollywood Arabic",url:"https://www.youtube.com/watch?v=eejPxP5daA4",kind:"youtube",yt:"eejPxP5daA4",channel:"Eros Universe Bollywood Arabic"};
+WATCH["hum-tumhare-hain-sanam-2002"]={kind:"youtube",yt:"eejPxP5daA4",channel:"Eros Universe Bollywood Arabic"};
 COUNTRY_BY_ID["filhaal-2001"]="الهند";
 POSTER_CHUNK["filhaal-2001"]=157;
-WATCH["filhaal-2001"]={p:"YouTube — Eros Universe Bollywood Arabic",url:"https://www.youtube.com/watch?v=ztdHcHmiRGU",kind:"youtube",yt:"ztdHcHmiRGU",channel:"Eros Universe Bollywood Arabic"};
+WATCH["filhaal-2001"]={kind:"youtube",yt:"ztdHcHmiRGU",channel:"Eros Universe Bollywood Arabic"};
 COUNTRY_BY_ID["ekkees-tareekh-2018"]="الهند";
 POSTER_CHUNK["ekkees-tareekh-2018"]=157;
-WATCH["ekkees-tareekh-2018"]={p:"YouTube — Shemaroo Bollywood Arabic Dubbed",url:"https://www.youtube.com/watch?v=xX1iS7kbH2U",kind:"youtube",yt:"xX1iS7kbH2U",channel:"Shemaroo Bollywood Arabic Dubbed"};
+WATCH["ekkees-tareekh-2018"]={kind:"youtube",yt:"xX1iS7kbH2U",channel:"Shemaroo Bollywood Arabic Dubbed"};
 COUNTRY_BY_ID["fida-2004"]="الهند";
 POSTER_CHUNK["fida-2004"]=157;
-WATCH["fida-2004"]={p:"YouTube — Shemaroo Bollywood Arabic Dubbed",url:"https://www.youtube.com/watch?v=hOaokb2KngA",kind:"youtube",yt:"hOaokb2KngA",channel:"Shemaroo Bollywood Arabic Dubbed"};
+WATCH["fida-2004"]={kind:"youtube",yt:"hOaokb2KngA",channel:"Shemaroo Bollywood Arabic Dubbed"};
 COUNTRY_BY_ID["har-dil-jo-pyar-karega-2000"]="الهند";
 POSTER_CHUNK["har-dil-jo-pyar-karega-2000"]=157;
-WATCH["har-dil-jo-pyar-karega-2000"]={p:"YouTube — Shemaroo Bollywood Arabic Dubbed",url:"https://www.youtube.com/watch?v=WdedbJdSAiw",kind:"youtube",yt:"WdedbJdSAiw",channel:"Shemaroo Bollywood Arabic Dubbed"};
+WATCH["har-dil-jo-pyar-karega-2000"]={kind:"youtube",yt:"WdedbJdSAiw",channel:"Shemaroo Bollywood Arabic Dubbed"};
 COUNTRY_BY_ID["fury-12-hours-2024"]="الصين";
 POSTER_CHUNK["fury-12-hours-2024"]=157;
-WATCH["fury-12-hours-2024"]={p:"YouTube — YOUKU Arabic",url:"https://www.youtube.com/watch?v=x8k0VzbgYqo",kind:"youtube",yt:"x8k0VzbgYqo",channel:"YOUKU Arabic"};
+WATCH["fury-12-hours-2024"]={kind:"youtube",yt:"x8k0VzbgYqo",channel:"YOUKU Arabic"};
 COUNTRY_BY_ID["snake-2022"]="الصين";
 POSTER_CHUNK["snake-2022"]=157;
-WATCH["snake-2022"]={p:"YouTube — YOUKU Arabic",url:"https://www.youtube.com/watch?v=O7Hqyb5IO0k",kind:"youtube",yt:"O7Hqyb5IO0k",channel:"YOUKU Arabic"};
+WATCH["snake-2022"]={kind:"youtube",yt:"O7Hqyb5IO0k",channel:"YOUKU Arabic"};
 COUNTRY_BY_ID["mountain-king-2021"]="الصين";
 POSTER_CHUNK["mountain-king-2021"]=157;
-WATCH["mountain-king-2021"]={p:"YouTube — YOUKU Arabic",url:"https://www.youtube.com/watch?v=CxhvTW-8QME",kind:"youtube",yt:"CxhvTW-8QME",channel:"YOUKU Arabic"};
+WATCH["mountain-king-2021"]={kind:"youtube",yt:"CxhvTW-8QME",channel:"YOUKU Arabic"};
 COUNTRY_BY_ID["the-fighter-china-2022"]="الصين";
 POSTER_CHUNK["the-fighter-china-2022"]=157;
-WATCH["the-fighter-china-2022"]={p:"YouTube — القناة الرسمية لأفلام الصين",url:"https://www.youtube.com/watch?v=rucTB1sdjew",kind:"youtube",yt:"rucTB1sdjew",channel:"القناة الرسمية لأفلام الصين"};
+WATCH["the-fighter-china-2022"]={kind:"youtube",yt:"rucTB1sdjew",channel:"القناة الرسمية لأفلام الصين"};
 COUNTRY_BY_ID["walking-to-school-2022"]="الصين";
 POSTER_CHUNK["walking-to-school-2022"]=157;
-WATCH["walking-to-school-2022"]={p:"YouTube — القناة الرسمية لأفلام الصين",url:"https://www.youtube.com/watch?v=TwMve9_LtbE",kind:"youtube",yt:"TwMve9_LtbE",channel:"القناة الرسمية لأفلام الصين"};
+WATCH["walking-to-school-2022"]={kind:"youtube",yt:"TwMve9_LtbE",channel:"القناة الرسمية لأفلام الصين"};
 COUNTRY_BY_ID["oversize-love-2020"]="الصين";
 POSTER_CHUNK["oversize-love-2020"]=157;
-WATCH["oversize-love-2020"]={p:"YouTube — Huashi TV - مسلسلات صينية بالعربية",url:"https://www.youtube.com/watch?v=QNlfj5yttrg",kind:"youtube",yt:"QNlfj5yttrg",channel:"Huashi TV - مسلسلات صينية بالعربية"};
+WATCH["oversize-love-2020"]={kind:"youtube",yt:"QNlfj5yttrg",channel:"Huashi TV - مسلسلات صينية بالعربية"};
 COUNTRY_BY_ID["i-want-to-go-to-your-world-2022"]="الصين";
 POSTER_CHUNK["i-want-to-go-to-your-world-2022"]=157;
-WATCH["i-want-to-go-to-your-world-2022"]={p:"YouTube — Huashi TV - مسلسلات صينية بالعربية",url:"https://www.youtube.com/watch?v=bW0805tVRYw",kind:"youtube",yt:"bW0805tVRYw",channel:"Huashi TV - مسلسلات صينية بالعربية"};
+WATCH["i-want-to-go-to-your-world-2022"]={kind:"youtube",yt:"bW0805tVRYw",channel:"Huashi TV - مسلسلات صينية بالعربية"};
 COUNTRY_BY_ID["scent-of-josephs-shirt-1995"]="إيران";
 POSTER_CHUNK["scent-of-josephs-shirt-1995"]=157;
-WATCH["scent-of-josephs-shirt-1995"]={p:"YouTube — إشراق - ISHRAQ Production",url:"https://www.youtube.com/watch?v=Pzb5jsAWh14",kind:"youtube",yt:"Pzb5jsAWh14",channel:"إشراق - ISHRAQ Production"};
+WATCH["scent-of-josephs-shirt-1995"]={kind:"youtube",yt:"Pzb5jsAWh14",channel:"إشراق - ISHRAQ Production"};
 COUNTRY_BY_ID["aboud-2008"]="إيران";
 POSTER_CHUNK["aboud-2008"]=157;
-WATCH["aboud-2008"]={p:"YouTube — إشراق - ISHRAQ Production",url:"https://www.youtube.com/watch?v=nJU5_MVDtf8",kind:"youtube",yt:"nJU5_MVDtf8",channel:"إشراق - ISHRAQ Production"};
+WATCH["aboud-2008"]={kind:"youtube",yt:"nJU5_MVDtf8",channel:"إشراق - ISHRAQ Production"};
 COUNTRY_BY_ID["farewell-my-friend-2003"]="إيران";
 POSTER_CHUNK["farewell-my-friend-2003"]=157;
-WATCH["farewell-my-friend-2003"]={p:"YouTube — إشراق - ISHRAQ Production",url:"https://www.youtube.com/watch?v=OriBlTXY8J0",kind:"youtube",yt:"OriBlTXY8J0",channel:"إشراق - ISHRAQ Production"};
+WATCH["farewell-my-friend-2003"]={kind:"youtube",yt:"OriBlTXY8J0",channel:"إشراق - ISHRAQ Production"};
 COUNTRY_BY_ID["moscow-does-not-believe-in-tears-1980"]="روسيا";
 POSTER_CHUNK["moscow-does-not-believe-in-tears-1980"]=157;
-WATCH["moscow-does-not-believe-in-tears-1980"]={p:"YouTube — Mosfilm",url:"https://www.youtube.com/watch?v=NTWA_7-ld_U",kind:"youtube",yt:"NTWA_7-ld_U",channel:"Mosfilm"};
+WATCH["moscow-does-not-believe-in-tears-1980"]={kind:"youtube",yt:"NTWA_7-ld_U",channel:"Mosfilm"};
 COUNTRY_BY_ID["railway-station-for-two-1982"]="روسيا";
 POSTER_CHUNK["railway-station-for-two-1982"]=157;
-WATCH["railway-station-for-two-1982"]={p:"YouTube — Mosfilm",url:"https://www.youtube.com/watch?v=bUya5DBvw_g",kind:"youtube",yt:"bUya5DBvw_g",channel:"Mosfilm"};
+WATCH["railway-station-for-two-1982"]={kind:"youtube",yt:"bUya5DBvw_g",channel:"Mosfilm"};
 COUNTRY_BY_ID["love-and-doves-1984"]="روسيا";
 POSTER_CHUNK["love-and-doves-1984"]=157;
-WATCH["love-and-doves-1984"]={p:"YouTube — Mosfilm",url:"https://www.youtube.com/watch?v=CLjLLHDUiiA",kind:"youtube",yt:"CLjLLHDUiiA",channel:"Mosfilm"};
+WATCH["love-and-doves-1984"]={kind:"youtube",yt:"CLjLLHDUiiA",channel:"Mosfilm"};
 DATA.forEach(function(m){ byId[m.id]=m; m.country = COUNTRY_BY_ID[m.id] || "أمريكا"; });
 /* دفعة ٢٠ ديسمبر ٢٠٢٦: مشهور وحديث من قنوات رسمية — سينرجي وسعدي جوهر والعدل جروب ويوكو وموسفيلم وغيرها. كل عنوان اتفحص: كامل، قابل للتشغيل جوه الموقع، وعربي أو بترجمة عربية. البوسترات ملفات صغيرة لوحدها بتتحمل عند الظهور بس. */
 DATA.push(
-{id:"ali-klay-2026",ar:"علي كلاي",en:"Ali Klay",year:2026,rating:null,type:"movie",free:true,short:false,len:"٣ ساعات و١ دقيقة",lenEn:"3h 1m",q:"HD",genres:["دراما", "أكشن"],trend:4,featured:false,seriesFilm:true},
-{id:"ras-el-afaa-2026",ar:"رأس الأفعى",en:"Ras El Afaa (Head of the Snake)",year:2026,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣٨ دقيقة",lenEn:"2h 38m",q:"HD",genres:["أكشن", "إثارة", "دراما"],trend:5,featured:false,seriesFilm:true},
-{id:"el-ghawy-2025",ar:"الغاوي",en:"El Ghawy",year:2025,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣١ دقيقة",lenEn:"1h 31m",q:"HD",genres:["دراما", "إثارة"],trend:6,featured:false,seriesFilm:true},
-{id:"fahd-el-batal-2025",ar:"فهد البطل",en:"Fahd El Batal",year:2025,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢ دقيقة",lenEn:"2h 2m",q:"HD",genres:["دراما", "أكشن"],trend:7,featured:false,seriesFilm:true},
-{id:"hakim-basha-2025",ar:"حكيم باشا",en:"Hakim Basha",year:2025,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣ دقيقة",lenEn:"2h 3m",q:"HD",genres:["دراما"],trend:8,featured:false,seriesFilm:true},
-{id:"w-teqabel-habib-2025",ar:"وتقابل حبيب",en:"W Teqabel Habib",year:2025,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٧ دقيقة",lenEn:"1h 57m",q:"HD",genres:["رومانسي", "دراما"],trend:9,featured:false,seriesFilm:true},
-{id:"haqq-arab-2024",ar:"حق عرب",en:"Haqq Arab",year:2024,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢٩ دقيقة",lenEn:"2h 29m",q:"HD",genres:["دراما", "أكشن"],trend:10,featured:false,seriesFilm:true},
-{id:"baet-el-refaei-2024",ar:"بيت الرفاعي",en:"Baet El Refaei",year:2024,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣١ دقيقة",lenEn:"2h 31m",q:"HD",genres:["دراما", "جريمة"],trend:11,featured:false,seriesFilm:true},
-{id:"jaafar-el-omda-2023",ar:"جعفر العمدة",en:"Jaafar El Omda",year:2023,rating:null,type:"movie",free:true,short:false,len:"٤ ساعات و٣٦ دقيقة",lenEn:"4h 36m",q:"HD",genres:["دراما"],trend:12,featured:false,seriesFilm:true},
-{id:"taht-el-wesaya-2023",ar:"تحت الوصاية",en:"Taht El Wesaya (Under Guardianship)",year:2023,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٤ دقيقة",lenEn:"2h 4m",q:"HD",genres:["دراما"],trend:13,featured:false,seriesFilm:true},
-{id:"el-saffara-2023",ar:"الصفارة",en:"El Saffara (The Whistle)",year:2023,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٩ دقيقة",lenEn:"1h 59m",q:"HD",genres:["كوميديا", "فانتازيا"],trend:14,featured:false,seriesFilm:true},
-{id:"1000-hamdellah-2023",ar:"١٠٠٠ حمد الله على السلامة",en:"1000 Hamdellah Ala El Salama",year:2023,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٣ دقيقة",lenEn:"1h 53m",q:"HD",genres:["كوميديا", "عائلي"],trend:15,featured:false,seriesFilm:true},
-{id:"el-ekhteyar-3-2022",ar:"الاختيار ٣",en:"El Ekhteyar 3 (The Choice 3)",year:2022,rating:null,type:"movie",free:true,short:false,len:"٣ ساعات و٥ دقيقة",lenEn:"3h 5m",q:"HD",genres:["دراما", "حرب"],trend:16,featured:false,seriesFilm:true},
-{id:"gizeeret-ghomam-2022",ar:"جزيرة غمام",en:"Gizeeret Ghomam",year:2022,rating:null,type:"movie",free:true,short:false,len:"٣ ساعات و٢٠ دقيقة",lenEn:"3h 20m",q:"HD",genres:["دراما"],trend:17,featured:false,seriesFilm:true},
-{id:"el-kabir-awy-6-2022",ar:"الكبير أوي ٦",en:"El Kabir Awy 6",year:2022,rating:null,type:"movie",free:true,short:false,len:"٣ ساعات و٤٦ دقيقة",lenEn:"3h 46m",q:"HD",genres:["كوميديا"],trend:18,featured:false,seriesFilm:true},
-{id:"el-nemr-2021",ar:"النمر",en:"El Nemr (The Tiger)",year:2021,rating:null,type:"movie",free:true,short:false,len:"٣ ساعات و٢٦ دقيقة",lenEn:"3h 26m",q:"HD",genres:["أكشن", "دراما"],trend:19,featured:false,seriesFilm:true},
-{id:"nasl-el-aghrab-2021",ar:"نسل الأغراب",en:"Nasl El Aghrab",year:2021,rating:null,type:"movie",free:true,short:false,len:"٣ ساعات و٣٨ دقيقة",lenEn:"3h 38m",q:"HD",genres:["دراما", "أكشن"],trend:20,featured:false,seriesFilm:true},
-{id:"el-ekhteyar-2-2021",ar:"الاختيار ٢",en:"El Ekhteyar 2 (The Choice 2)",year:2021,rating:null,type:"movie",free:true,short:false,len:"٣ ساعات و٤٩ دقيقة",lenEn:"3h 49m",q:"HD",genres:["أكشن", "حرب", "دراما"],trend:21,featured:false,seriesFilm:true},
-{id:"el-qahera-kabul-2021",ar:"القاهرة كابول",en:"Cairo Kabul",year:2021,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٥٩ دقيقة",lenEn:"2h 59m",q:"HD",genres:["دراما", "إثارة"],trend:22,featured:false,seriesFilm:true},
-{id:"el-prince-2020",ar:"البرنس",en:"El Prince (The Prince)",year:2020,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣٤ دقيقة",lenEn:"2h 34m",q:"HD",genres:["دراما"],trend:23,featured:false,seriesFilm:true},
-{id:"el-ekhteyar-2020",ar:"الاختيار",en:"El Ekhteyar (The Choice)",year:2020,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣٣ دقيقة",lenEn:"2h 33m",q:"HD",genres:["حرب", "دراما", "أكشن"],trend:24,featured:false,seriesFilm:true},
-{id:"nesr-el-saeed-2018",ar:"نسر الصعيد",en:"Nesr El Saeed",year:2018,rating:null,type:"movie",free:true,short:false,len:"٤ ساعات و٥٠ دقيقة",lenEn:"4h 50m",q:"HD",genres:["أكشن", "دراما"],trend:25,featured:false,seriesFilm:true},
-{id:"siccin-9-2026",ar:"سجّين ٩",en:"Siccin 9",year:2026,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣١ دقيقة",lenEn:"1h 31m",q:"HD",genres:["رعب", "إثارة"],trend:26,featured:false},
-{id:"siccin-7-2024",ar:"سجّين ٧",en:"Siccin 7",year:2024,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٤ دقيقة",lenEn:"1h 34m",q:"HD",genres:["رعب", "إثارة"],trend:27,featured:false},
-{id:"ask-tesadufleri-sever-2011",ar:"الحب يحب الصدف",en:"Aşk Tesadüfleri Sever (Love Likes Coincidences)",year:2011,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢ دقيقة",lenEn:"2h 2m",q:"HD",genres:["رومانسي", "دراما"],trend:28,featured:false},
-{id:"sniper-vengeance-2022",ar:"انتقام القناص",en:"Sniper Vengeance",year:2022,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٣ دقيقة",lenEn:"1h 23m",q:"HD",genres:["أكشن", "حرب"],trend:29,featured:false},
-{id:"huge-shark-2021",ar:"القرش الضخم",en:"Huge Shark",year:2021,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥ دقيقة",lenEn:"1h 5m",q:"HD",genres:["مغامرات", "إثارة"],trend:30,featured:false},
-{id:"grave-robbers-dragon-2022",ar:"لصوص القبور: تشكيل التنين",en:"Grave Robbers – The Dragon Formation",year:2022,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٧ دقيقة",lenEn:"1h 17m",q:"HD",genres:["أكشن", "مغامرات"],trend:31,featured:false},
-{id:"grey-wolf-2023",ar:"مغاوير الذئب: العمل الخطر",en:"Grey Wolf: The Desperate Action",year:2023,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"HD",genres:["أكشن", "حرب"],trend:32,featured:false},
-{id:"raging-fire-youku-2023",ar:"نيران مستعرة",en:"Raging Fire",year:2023,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٥ دقيقة",lenEn:"1h 15m",q:"HD",genres:["أكشن", "جريمة"],trend:33,featured:false},
-{id:"fat-buddies-2018",ar:"رفاق بدناء",en:"Fat Buddies",year:2018,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٩ دقيقة",lenEn:"1h 49m",q:"HD",genres:["كوميديا", "أكشن"],trend:34,featured:false},
-{id:"over-again-2019",ar:"مرة أخرى",en:"Over Again",year:2019,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"HD",genres:["فانتازيا", "دراما"],trend:35,featured:false},
-{id:"science-sensibility-2017",ar:"العلم والعاطفة",en:"Science & Sensibility",year:2017,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٨ دقيقة",lenEn:"1h 38m",q:"HD",genres:["كوميديا", "رومانسي"],trend:36,featured:false},
-{id:"tango-charlie-2005",ar:"تانجو تشارلي",en:"Tango Charlie",year:2005,rating:null,type:"movie",free:true,short:false,len:"ساعتان و١٨ دقيقة",lenEn:"2h 18m",q:"HD",genres:["حرب", "أكشن"],trend:37,featured:false},
-{id:"dil-ka-rishta-2003",ar:"دل كا ريشتا — علاقة القلب",en:"Dil Ka Rishta",year:2003,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢٤ دقيقة",lenEn:"2h 24m",q:"HD",genres:["رومانسي", "دراما"],trend:38,featured:false},
-{id:"jab-pyaar-kisise-1998",ar:"عندما يحدث الحب",en:"Jab Pyaar Kisise Hota Hai",year:1998,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣٠ دقيقة",lenEn:"2h 30m",q:"HD",genres:["رومانسي", "كوميديا"],trend:39,featured:false},
-{id:"judwaa-1997",ar:"التوأم — جودوا",en:"Judwaa",year:1997,rating:null,type:"movie",free:true,short:false,len:"ساعتان و١٣ دقيقة",lenEn:"2h 13m",q:"HD",genres:["كوميديا", "أكشن"],trend:40,featured:false},
-{id:"nanhe-jaisalmer-2007",ar:"نانهي جايسالمر",en:"Nanhe Jaisalmer",year:2007,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٩ دقيقة",lenEn:"1h 49m",q:"HD",genres:["عائلي", "دراما"],trend:41,featured:false},
-{id:"on-the-road-to-berlin-2015",ar:"في الطريق إلى برلين",en:"On the Road to Berlin",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٦ دقيقة",lenEn:"1h 26m",q:"HD",genres:["حرب", "دراما"],trend:42,featured:false},
-{id:"viy-1967",ar:"فيي — الشيطان",en:"Viy",year:1967,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٦ دقيقة",lenEn:"1h 16m",q:"HD",genres:["رعب", "فانتازيا"],trend:43,featured:false},
-{id:"white-sun-desert-1970",ar:"شمس الصحراء البيضاء",en:"White Sun of the Desert",year:1970,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٣ دقيقة",lenEn:"1h 23m",q:"HD",genres:["مغامرات", "دراما"],trend:44,featured:false}
+{id:"ali-klay-2026",ar:"علي كلاي",en:"Ali Klay",year:2026,type:"movie",free:true,len:"٣ ساعات و١ دقيقة",lenEn:"3h 1m",q:"HD",genres:["دراما", "أكشن"],trend:4,seriesFilm:true},
+{id:"ras-el-afaa-2026",ar:"رأس الأفعى",en:"Ras El Afaa (Head of the Snake)",year:2026,type:"movie",free:true,len:"ساعتان و٣٨ دقيقة",lenEn:"2h 38m",q:"HD",genres:["أكشن", "إثارة", "دراما"],trend:5,seriesFilm:true},
+{id:"el-ghawy-2025",ar:"الغاوي",en:"El Ghawy",year:2025,type:"movie",free:true,len:"ساعة و٣١ دقيقة",lenEn:"1h 31m",q:"HD",genres:["دراما", "إثارة"],trend:6,seriesFilm:true},
+{id:"fahd-el-batal-2025",ar:"فهد البطل",en:"Fahd El Batal",year:2025,type:"movie",free:true,len:"ساعتان و٢ دقيقة",lenEn:"2h 2m",q:"HD",genres:["دراما", "أكشن"],trend:7,seriesFilm:true},
+{id:"hakim-basha-2025",ar:"حكيم باشا",en:"Hakim Basha",year:2025,type:"movie",free:true,len:"ساعتان و٣ دقيقة",lenEn:"2h 3m",q:"HD",genres:["دراما"],trend:8,seriesFilm:true},
+{id:"w-teqabel-habib-2025",ar:"وتقابل حبيب",en:"W Teqabel Habib",year:2025,type:"movie",free:true,len:"ساعة و٥٧ دقيقة",lenEn:"1h 57m",q:"HD",genres:["رومانسي", "دراما"],trend:9,seriesFilm:true},
+{id:"haqq-arab-2024",ar:"حق عرب",en:"Haqq Arab",year:2024,type:"movie",free:true,len:"ساعتان و٢٩ دقيقة",lenEn:"2h 29m",q:"HD",genres:["دراما", "أكشن"],trend:10,seriesFilm:true},
+{id:"baet-el-refaei-2024",ar:"بيت الرفاعي",en:"Baet El Refaei",year:2024,type:"movie",free:true,len:"ساعتان و٣١ دقيقة",lenEn:"2h 31m",q:"HD",genres:["دراما", "جريمة"],trend:11,seriesFilm:true},
+{id:"jaafar-el-omda-2023",ar:"جعفر العمدة",en:"Jaafar El Omda",year:2023,type:"movie",free:true,len:"٤ ساعات و٣٦ دقيقة",lenEn:"4h 36m",q:"HD",genres:["دراما"],trend:12,seriesFilm:true},
+{id:"taht-el-wesaya-2023",ar:"تحت الوصاية",en:"Taht El Wesaya (Under Guardianship)",year:2023,type:"movie",free:true,len:"ساعتان و٤ دقيقة",lenEn:"2h 4m",q:"HD",genres:["دراما"],trend:13,seriesFilm:true},
+{id:"el-saffara-2023",ar:"الصفارة",en:"El Saffara (The Whistle)",year:2023,type:"movie",free:true,len:"ساعة و٥٩ دقيقة",lenEn:"1h 59m",q:"HD",genres:["كوميديا", "فانتازيا"],trend:14,seriesFilm:true},
+{id:"1000-hamdellah-2023",ar:"١٠٠٠ حمد الله على السلامة",en:"1000 Hamdellah Ala El Salama",year:2023,type:"movie",free:true,len:"ساعة و٥٣ دقيقة",lenEn:"1h 53m",q:"HD",genres:["كوميديا", "عائلي"],trend:15,seriesFilm:true},
+{id:"el-ekhteyar-3-2022",ar:"الاختيار ٣",en:"El Ekhteyar 3 (The Choice 3)",year:2022,type:"movie",free:true,len:"٣ ساعات و٥ دقيقة",lenEn:"3h 5m",q:"HD",genres:["دراما", "حرب"],trend:16,seriesFilm:true},
+{id:"gizeeret-ghomam-2022",ar:"جزيرة غمام",en:"Gizeeret Ghomam",year:2022,type:"movie",free:true,len:"٣ ساعات و٢٠ دقيقة",lenEn:"3h 20m",q:"HD",genres:["دراما"],trend:17,seriesFilm:true},
+{id:"el-kabir-awy-6-2022",ar:"الكبير أوي ٦",en:"El Kabir Awy 6",year:2022,type:"movie",free:true,len:"٣ ساعات و٤٦ دقيقة",lenEn:"3h 46m",q:"HD",genres:["كوميديا"],trend:18,seriesFilm:true},
+{id:"el-nemr-2021",ar:"النمر",en:"El Nemr (The Tiger)",year:2021,type:"movie",free:true,len:"٣ ساعات و٢٦ دقيقة",lenEn:"3h 26m",q:"HD",genres:["أكشن", "دراما"],trend:19,seriesFilm:true},
+{id:"nasl-el-aghrab-2021",ar:"نسل الأغراب",en:"Nasl El Aghrab",year:2021,type:"movie",free:true,len:"٣ ساعات و٣٨ دقيقة",lenEn:"3h 38m",q:"HD",genres:["دراما", "أكشن"],trend:20,seriesFilm:true},
+{id:"el-ekhteyar-2-2021",ar:"الاختيار ٢",en:"El Ekhteyar 2 (The Choice 2)",year:2021,type:"movie",free:true,len:"٣ ساعات و٤٩ دقيقة",lenEn:"3h 49m",q:"HD",genres:["أكشن", "حرب", "دراما"],trend:21,seriesFilm:true},
+{id:"el-qahera-kabul-2021",ar:"القاهرة كابول",en:"Cairo Kabul",year:2021,type:"movie",free:true,len:"ساعتان و٥٩ دقيقة",lenEn:"2h 59m",q:"HD",genres:["دراما", "إثارة"],trend:22,seriesFilm:true},
+{id:"el-prince-2020",ar:"البرنس",en:"El Prince (The Prince)",year:2020,type:"movie",free:true,len:"ساعتان و٣٤ دقيقة",lenEn:"2h 34m",q:"HD",genres:["دراما"],trend:23,seriesFilm:true},
+{id:"el-ekhteyar-2020",ar:"الاختيار",en:"El Ekhteyar (The Choice)",year:2020,type:"movie",free:true,len:"ساعتان و٣٣ دقيقة",lenEn:"2h 33m",q:"HD",genres:["حرب", "دراما", "أكشن"],trend:24,seriesFilm:true},
+{id:"nesr-el-saeed-2018",ar:"نسر الصعيد",en:"Nesr El Saeed",year:2018,type:"movie",free:true,len:"٤ ساعات و٥٠ دقيقة",lenEn:"4h 50m",q:"HD",genres:["أكشن", "دراما"],trend:25,seriesFilm:true},
+{id:"siccin-9-2026",ar:"سجّين ٩",en:"Siccin 9",year:2026,type:"movie",free:true,len:"ساعة و٣١ دقيقة",lenEn:"1h 31m",q:"HD",genres:["رعب", "إثارة"],trend:26},
+{id:"siccin-7-2024",ar:"سجّين ٧",en:"Siccin 7",year:2024,type:"movie",free:true,len:"ساعة و٣٤ دقيقة",lenEn:"1h 34m",q:"HD",genres:["رعب", "إثارة"],trend:27},
+{id:"ask-tesadufleri-sever-2011",ar:"الحب يحب الصدف",en:"Aşk Tesadüfleri Sever (Love Likes Coincidences)",year:2011,type:"movie",free:true,len:"ساعتان و٢ دقيقة",lenEn:"2h 2m",q:"HD",genres:["رومانسي", "دراما"],trend:28},
+{id:"sniper-vengeance-2022",ar:"انتقام القناص",en:"Sniper Vengeance",year:2022,type:"movie",free:true,len:"ساعة و٢٣ دقيقة",lenEn:"1h 23m",q:"HD",genres:["أكشن", "حرب"],trend:29},
+{id:"huge-shark-2021",ar:"القرش الضخم",en:"Huge Shark",year:2021,type:"movie",free:true,len:"ساعة و٥ دقيقة",lenEn:"1h 5m",q:"HD",genres:["مغامرات", "إثارة"],trend:30},
+{id:"grave-robbers-dragon-2022",ar:"لصوص القبور: تشكيل التنين",en:"Grave Robbers – The Dragon Formation",year:2022,type:"movie",free:true,len:"ساعة و١٧ دقيقة",lenEn:"1h 17m",q:"HD",genres:["أكشن", "مغامرات"],trend:31},
+{id:"grey-wolf-2023",ar:"مغاوير الذئب: العمل الخطر",en:"Grey Wolf: The Desperate Action",year:2023,type:"movie",free:true,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"HD",genres:["أكشن", "حرب"],trend:32},
+{id:"raging-fire-youku-2023",ar:"نيران مستعرة",en:"Raging Fire",year:2023,type:"movie",free:true,len:"ساعة و١٥ دقيقة",lenEn:"1h 15m",q:"HD",genres:["أكشن", "جريمة"],trend:33},
+{id:"fat-buddies-2018",ar:"رفاق بدناء",en:"Fat Buddies",year:2018,type:"movie",free:true,len:"ساعة و٤٩ دقيقة",lenEn:"1h 49m",q:"HD",genres:["كوميديا", "أكشن"],trend:34},
+{id:"over-again-2019",ar:"مرة أخرى",en:"Over Again",year:2019,type:"movie",free:true,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"HD",genres:["فانتازيا", "دراما"],trend:35},
+{id:"science-sensibility-2017",ar:"العلم والعاطفة",en:"Science & Sensibility",year:2017,type:"movie",free:true,len:"ساعة و٣٨ دقيقة",lenEn:"1h 38m",q:"HD",genres:["كوميديا", "رومانسي"],trend:36},
+{id:"tango-charlie-2005",ar:"تانجو تشارلي",en:"Tango Charlie",year:2005,type:"movie",free:true,len:"ساعتان و١٨ دقيقة",lenEn:"2h 18m",q:"HD",genres:["حرب", "أكشن"],trend:37},
+{id:"dil-ka-rishta-2003",ar:"دل كا ريشتا — علاقة القلب",en:"Dil Ka Rishta",year:2003,type:"movie",free:true,len:"ساعتان و٢٤ دقيقة",lenEn:"2h 24m",q:"HD",genres:["رومانسي", "دراما"],trend:38},
+{id:"jab-pyaar-kisise-1998",ar:"عندما يحدث الحب",en:"Jab Pyaar Kisise Hota Hai",year:1998,type:"movie",free:true,len:"ساعتان و٣٠ دقيقة",lenEn:"2h 30m",q:"HD",genres:["رومانسي", "كوميديا"],trend:39},
+{id:"judwaa-1997",ar:"التوأم — جودوا",en:"Judwaa",year:1997,type:"movie",free:true,len:"ساعتان و١٣ دقيقة",lenEn:"2h 13m",q:"HD",genres:["كوميديا", "أكشن"],trend:40},
+{id:"nanhe-jaisalmer-2007",ar:"نانهي جايسالمر",en:"Nanhe Jaisalmer",year:2007,type:"movie",free:true,len:"ساعة و٤٩ دقيقة",lenEn:"1h 49m",q:"HD",genres:["عائلي", "دراما"],trend:41},
+{id:"on-the-road-to-berlin-2015",ar:"في الطريق إلى برلين",en:"On the Road to Berlin",year:2015,type:"movie",free:true,len:"ساعة و٢٦ دقيقة",lenEn:"1h 26m",q:"HD",genres:["حرب", "دراما"],trend:42},
+{id:"viy-1967",ar:"فيي — الشيطان",en:"Viy",year:1967,type:"movie",free:true,len:"ساعة و١٦ دقيقة",lenEn:"1h 16m",q:"HD",genres:["رعب", "فانتازيا"],trend:43},
+{id:"white-sun-desert-1970",ar:"شمس الصحراء البيضاء",en:"White Sun of the Desert",year:1970,type:"movie",free:true,len:"ساعة و٢٣ دقيقة",lenEn:"1h 23m",q:"HD",genres:["مغامرات", "دراما"],trend:44}
 );
 COUNTRY_BY_ID["ali-klay-2026"]="مصر";
-WATCH["ali-klay-2026"]={p:"YouTube — Synergy تامر مرسي",url:"https://www.youtube.com/watch?v=czjpifVmmhU",kind:"youtube",yt:"czjpifVmmhU",channel:"Synergy تامر مرسي"};
+WATCH["ali-klay-2026"]={kind:"youtube",yt:"czjpifVmmhU",channel:"Synergy تامر مرسي"};
 COUNTRY_BY_ID["ras-el-afaa-2026"]="مصر";
-WATCH["ras-el-afaa-2026"]={p:"YouTube — Synergy تامر مرسي",url:"https://www.youtube.com/watch?v=9VqA4atkFS8",kind:"youtube",yt:"9VqA4atkFS8",channel:"Synergy تامر مرسي"};
+WATCH["ras-el-afaa-2026"]={kind:"youtube",yt:"9VqA4atkFS8",channel:"Synergy تامر مرسي"};
 COUNTRY_BY_ID["el-ghawy-2025"]="مصر";
-WATCH["el-ghawy-2025"]={p:"YouTube — Synergy تامر مرسي",url:"https://www.youtube.com/watch?v=nN9max87bSo",kind:"youtube",yt:"nN9max87bSo",channel:"Synergy تامر مرسي"};
+WATCH["el-ghawy-2025"]={kind:"youtube",yt:"nN9max87bSo",channel:"Synergy تامر مرسي"};
 COUNTRY_BY_ID["fahd-el-batal-2025"]="مصر";
-WATCH["fahd-el-batal-2025"]={p:"YouTube — Synergy تامر مرسي",url:"https://www.youtube.com/watch?v=XkM4TeqWDwM",kind:"youtube",yt:"XkM4TeqWDwM",channel:"Synergy تامر مرسي"};
+WATCH["fahd-el-batal-2025"]={kind:"youtube",yt:"XkM4TeqWDwM",channel:"Synergy تامر مرسي"};
 COUNTRY_BY_ID["hakim-basha-2025"]="مصر";
-WATCH["hakim-basha-2025"]={p:"YouTube — Synergy تامر مرسي",url:"https://www.youtube.com/watch?v=DlnA7rzg0x0",kind:"youtube",yt:"DlnA7rzg0x0",channel:"Synergy تامر مرسي"};
+WATCH["hakim-basha-2025"]={kind:"youtube",yt:"DlnA7rzg0x0",channel:"Synergy تامر مرسي"};
 COUNTRY_BY_ID["w-teqabel-habib-2025"]="مصر";
-WATCH["w-teqabel-habib-2025"]={p:"YouTube — Synergy تامر مرسي",url:"https://www.youtube.com/watch?v=uNBbPd_UTrQ",kind:"youtube",yt:"uNBbPd_UTrQ",channel:"Synergy تامر مرسي"};
+WATCH["w-teqabel-habib-2025"]={kind:"youtube",yt:"uNBbPd_UTrQ",channel:"Synergy تامر مرسي"};
 COUNTRY_BY_ID["haqq-arab-2024"]="مصر";
-WATCH["haqq-arab-2024"]={p:"YouTube — Synergy تامر مرسي",url:"https://www.youtube.com/watch?v=IOYiTHhNEJs",kind:"youtube",yt:"IOYiTHhNEJs",channel:"Synergy تامر مرسي"};
+WATCH["haqq-arab-2024"]={kind:"youtube",yt:"IOYiTHhNEJs",channel:"Synergy تامر مرسي"};
 COUNTRY_BY_ID["baet-el-refaei-2024"]="مصر";
-WATCH["baet-el-refaei-2024"]={p:"YouTube — Synergy تامر مرسي",url:"https://www.youtube.com/watch?v=7Kl9N-ct_Ms",kind:"youtube",yt:"7Kl9N-ct_Ms",channel:"Synergy تامر مرسي"};
+WATCH["baet-el-refaei-2024"]={kind:"youtube",yt:"7Kl9N-ct_Ms",channel:"Synergy تامر مرسي"};
 COUNTRY_BY_ID["jaafar-el-omda-2023"]="مصر";
-WATCH["jaafar-el-omda-2023"]={p:"YouTube — MediaHub - سعدي جوهر",url:"https://www.youtube.com/watch?v=s_KVYBMdRFI",kind:"youtube",yt:"s_KVYBMdRFI",channel:"MediaHub - سعدي جوهر"};
+WATCH["jaafar-el-omda-2023"]={kind:"youtube",yt:"s_KVYBMdRFI",channel:"MediaHub - سعدي جوهر"};
 COUNTRY_BY_ID["taht-el-wesaya-2023"]="مصر";
-WATCH["taht-el-wesaya-2023"]={p:"YouTube — MediaHub - سعدي جوهر",url:"https://www.youtube.com/watch?v=Se_XrMZK8wU",kind:"youtube",yt:"Se_XrMZK8wU",channel:"MediaHub - سعدي جوهر"};
+WATCH["taht-el-wesaya-2023"]={kind:"youtube",yt:"Se_XrMZK8wU",channel:"MediaHub - سعدي جوهر"};
 COUNTRY_BY_ID["el-saffara-2023"]="مصر";
-WATCH["el-saffara-2023"]={p:"YouTube — MediaHub - سعدي جوهر",url:"https://www.youtube.com/watch?v=FYqNG3zwXL4",kind:"youtube",yt:"FYqNG3zwXL4",channel:"MediaHub - سعدي جوهر"};
+WATCH["el-saffara-2023"]={kind:"youtube",yt:"FYqNG3zwXL4",channel:"MediaHub - سعدي جوهر"};
 COUNTRY_BY_ID["1000-hamdellah-2023"]="مصر";
-WATCH["1000-hamdellah-2023"]={p:"YouTube — EL Adl Group - العدل جروب",url:"https://www.youtube.com/watch?v=P2BmrLE2QSI",kind:"youtube",yt:"P2BmrLE2QSI",channel:"EL Adl Group - العدل جروب"};
+WATCH["1000-hamdellah-2023"]={kind:"youtube",yt:"P2BmrLE2QSI",channel:"EL Adl Group - العدل جروب"};
 COUNTRY_BY_ID["el-ekhteyar-3-2022"]="مصر";
-WATCH["el-ekhteyar-3-2022"]={p:"YouTube — Synergy تامر مرسي",url:"https://www.youtube.com/watch?v=4DQvd5AL3TQ",kind:"youtube",yt:"4DQvd5AL3TQ",channel:"Synergy تامر مرسي"};
+WATCH["el-ekhteyar-3-2022"]={kind:"youtube",yt:"4DQvd5AL3TQ",channel:"Synergy تامر مرسي"};
 COUNTRY_BY_ID["gizeeret-ghomam-2022"]="مصر";
-WATCH["gizeeret-ghomam-2022"]={p:"YouTube — Synergy تامر مرسي",url:"https://www.youtube.com/watch?v=keLoiru5jxg",kind:"youtube",yt:"keLoiru5jxg",channel:"Synergy تامر مرسي"};
+WATCH["gizeeret-ghomam-2022"]={kind:"youtube",yt:"keLoiru5jxg",channel:"Synergy تامر مرسي"};
 COUNTRY_BY_ID["el-kabir-awy-6-2022"]="مصر";
-WATCH["el-kabir-awy-6-2022"]={p:"YouTube — Synergy تامر مرسي",url:"https://www.youtube.com/watch?v=tcFSfoxi0Kk",kind:"youtube",yt:"tcFSfoxi0Kk",channel:"Synergy تامر مرسي"};
+WATCH["el-kabir-awy-6-2022"]={kind:"youtube",yt:"tcFSfoxi0Kk",channel:"Synergy تامر مرسي"};
 COUNTRY_BY_ID["el-nemr-2021"]="مصر";
-WATCH["el-nemr-2021"]={p:"YouTube — Synergy تامر مرسي",url:"https://www.youtube.com/watch?v=_fklM2REWiQ",kind:"youtube",yt:"_fklM2REWiQ",channel:"Synergy تامر مرسي"};
+WATCH["el-nemr-2021"]={kind:"youtube",yt:"_fklM2REWiQ",channel:"Synergy تامر مرسي"};
 COUNTRY_BY_ID["nasl-el-aghrab-2021"]="مصر";
-WATCH["nasl-el-aghrab-2021"]={p:"YouTube — Synergy تامر مرسي",url:"https://www.youtube.com/watch?v=G6WAJLzHR_M",kind:"youtube",yt:"G6WAJLzHR_M",channel:"Synergy تامر مرسي"};
+WATCH["nasl-el-aghrab-2021"]={kind:"youtube",yt:"G6WAJLzHR_M",channel:"Synergy تامر مرسي"};
 COUNTRY_BY_ID["el-ekhteyar-2-2021"]="مصر";
-WATCH["el-ekhteyar-2-2021"]={p:"YouTube — Synergy تامر مرسي",url:"https://www.youtube.com/watch?v=YGWntRXPv9k",kind:"youtube",yt:"YGWntRXPv9k",channel:"Synergy تامر مرسي"};
+WATCH["el-ekhteyar-2-2021"]={kind:"youtube",yt:"YGWntRXPv9k",channel:"Synergy تامر مرسي"};
 COUNTRY_BY_ID["el-qahera-kabul-2021"]="مصر";
-WATCH["el-qahera-kabul-2021"]={p:"YouTube — Synergy تامر مرسي",url:"https://www.youtube.com/watch?v=GGT3Zcgkg6w",kind:"youtube",yt:"GGT3Zcgkg6w",channel:"Synergy تامر مرسي"};
+WATCH["el-qahera-kabul-2021"]={kind:"youtube",yt:"GGT3Zcgkg6w",channel:"Synergy تامر مرسي"};
 COUNTRY_BY_ID["el-prince-2020"]="مصر";
-WATCH["el-prince-2020"]={p:"YouTube — Synergy تامر مرسي",url:"https://www.youtube.com/watch?v=_nfGKfy50z0",kind:"youtube",yt:"_nfGKfy50z0",channel:"Synergy تامر مرسي"};
+WATCH["el-prince-2020"]={kind:"youtube",yt:"_nfGKfy50z0",channel:"Synergy تامر مرسي"};
 COUNTRY_BY_ID["el-ekhteyar-2020"]="مصر";
-WATCH["el-ekhteyar-2020"]={p:"YouTube — Synergy تامر مرسي",url:"https://www.youtube.com/watch?v=xa8dyxdu-lg",kind:"youtube",yt:"xa8dyxdu-lg",channel:"Synergy تامر مرسي"};
+WATCH["el-ekhteyar-2020"]={kind:"youtube",yt:"xa8dyxdu-lg",channel:"Synergy تامر مرسي"};
 COUNTRY_BY_ID["nesr-el-saeed-2018"]="مصر";
-WATCH["nesr-el-saeed-2018"]={p:"YouTube — EL Adl Group - العدل جروب",url:"https://www.youtube.com/watch?v=gXxmv55JAfg",kind:"youtube",yt:"gXxmv55JAfg",channel:"EL Adl Group - العدل جروب"};
+WATCH["nesr-el-saeed-2018"]={kind:"youtube",yt:"gXxmv55JAfg",channel:"EL Adl Group - العدل جروب"};
 COUNTRY_BY_ID["siccin-9-2026"]="تركيا";
-WATCH["siccin-9-2026"]={p:"YouTube — Muhteşem Film",url:"https://www.youtube.com/watch?v=p-B7KNcLdQM",kind:"youtube",yt:"p-B7KNcLdQM",channel:"Muhteşem Film",ccAr:1};
+WATCH["siccin-9-2026"]={kind:"youtube",yt:"p-B7KNcLdQM",channel:"Muhteşem Film",ccAr:1};
 COUNTRY_BY_ID["siccin-7-2024"]="تركيا";
-WATCH["siccin-7-2024"]={p:"YouTube — Muhteşem Film",url:"https://www.youtube.com/watch?v=v41aj59Z5QQ",kind:"youtube",yt:"v41aj59Z5QQ",channel:"Muhteşem Film",ccAr:1};
+WATCH["siccin-7-2024"]={kind:"youtube",yt:"v41aj59Z5QQ",channel:"Muhteşem Film",ccAr:1};
 COUNTRY_BY_ID["ask-tesadufleri-sever-2011"]="تركيا";
-WATCH["ask-tesadufleri-sever-2011"]={p:"YouTube — Böcek Films",url:"https://www.youtube.com/watch?v=qJYljBrFNs0",kind:"youtube",yt:"qJYljBrFNs0",channel:"Böcek Films",ccAr:1};
+WATCH["ask-tesadufleri-sever-2011"]={kind:"youtube",yt:"qJYljBrFNs0",channel:"Böcek Films",ccAr:1};
 COUNTRY_BY_ID["sniper-vengeance-2022"]="الصين";
-WATCH["sniper-vengeance-2022"]={p:"YouTube — YOUKU Arabic",url:"https://www.youtube.com/watch?v=AR0rHIdThBU",kind:"youtube",yt:"AR0rHIdThBU",channel:"YOUKU Arabic"};
+WATCH["sniper-vengeance-2022"]={kind:"youtube",yt:"AR0rHIdThBU",channel:"YOUKU Arabic"};
 COUNTRY_BY_ID["huge-shark-2021"]="الصين";
-WATCH["huge-shark-2021"]={p:"YouTube — YOUKU Arabic",url:"https://www.youtube.com/watch?v=i43CAnk_DuI",kind:"youtube",yt:"i43CAnk_DuI",channel:"YOUKU Arabic"};
+WATCH["huge-shark-2021"]={kind:"youtube",yt:"i43CAnk_DuI",channel:"YOUKU Arabic"};
 COUNTRY_BY_ID["grave-robbers-dragon-2022"]="الصين";
-WATCH["grave-robbers-dragon-2022"]={p:"YouTube — YOUKU Arabic",url:"https://www.youtube.com/watch?v=fMAa4UxccDk",kind:"youtube",yt:"fMAa4UxccDk",channel:"YOUKU Arabic"};
+WATCH["grave-robbers-dragon-2022"]={kind:"youtube",yt:"fMAa4UxccDk",channel:"YOUKU Arabic"};
 COUNTRY_BY_ID["grey-wolf-2023"]="الصين";
-WATCH["grey-wolf-2023"]={p:"YouTube — YOUKU Arabic",url:"https://www.youtube.com/watch?v=SCnHMUgiXfk",kind:"youtube",yt:"SCnHMUgiXfk",channel:"YOUKU Arabic"};
+WATCH["grey-wolf-2023"]={kind:"youtube",yt:"SCnHMUgiXfk",channel:"YOUKU Arabic"};
 COUNTRY_BY_ID["raging-fire-youku-2023"]="الصين";
-WATCH["raging-fire-youku-2023"]={p:"YouTube — YOUKU Arabic",url:"https://www.youtube.com/watch?v=Y4K9TVEluSs",kind:"youtube",yt:"Y4K9TVEluSs",channel:"YOUKU Arabic"};
+WATCH["raging-fire-youku-2023"]={kind:"youtube",yt:"Y4K9TVEluSs",channel:"YOUKU Arabic"};
 COUNTRY_BY_ID["fat-buddies-2018"]="الصين";
-WATCH["fat-buddies-2018"]={p:"YouTube — Huashi TV - مسلسلات صينية بالعربية",url:"https://www.youtube.com/watch?v=ynUFvsIMx1U",kind:"youtube",yt:"ynUFvsIMx1U",channel:"Huashi TV - مسلسلات صينية بالعربية"};
+WATCH["fat-buddies-2018"]={kind:"youtube",yt:"ynUFvsIMx1U",channel:"Huashi TV - مسلسلات صينية بالعربية"};
 COUNTRY_BY_ID["over-again-2019"]="الصين";
-WATCH["over-again-2019"]={p:"YouTube — Huashi TV - مسلسلات صينية بالعربية",url:"https://www.youtube.com/watch?v=txvmo3bcUG0",kind:"youtube",yt:"txvmo3bcUG0",channel:"Huashi TV - مسلسلات صينية بالعربية"};
+WATCH["over-again-2019"]={kind:"youtube",yt:"txvmo3bcUG0",channel:"Huashi TV - مسلسلات صينية بالعربية"};
 COUNTRY_BY_ID["science-sensibility-2017"]="الصين";
-WATCH["science-sensibility-2017"]={p:"YouTube — Huashi TV - مسلسلات صينية بالعربية",url:"https://www.youtube.com/watch?v=eztKSfT_-7w",kind:"youtube",yt:"eztKSfT_-7w",channel:"Huashi TV - مسلسلات صينية بالعربية"};
+WATCH["science-sensibility-2017"]={kind:"youtube",yt:"eztKSfT_-7w",channel:"Huashi TV - مسلسلات صينية بالعربية"};
 COUNTRY_BY_ID["tango-charlie-2005"]="الهند";
-WATCH["tango-charlie-2005"]={p:"YouTube — Shemaroo Bollywood Arabic Dubbed",url:"https://www.youtube.com/watch?v=3YhiZcVUg2g",kind:"youtube",yt:"3YhiZcVUg2g",channel:"Shemaroo Bollywood Arabic Dubbed"};
+WATCH["tango-charlie-2005"]={kind:"youtube",yt:"3YhiZcVUg2g",channel:"Shemaroo Bollywood Arabic Dubbed"};
 COUNTRY_BY_ID["dil-ka-rishta-2003"]="الهند";
-WATCH["dil-ka-rishta-2003"]={p:"YouTube — Shemaroo Bollywood Arabic Dubbed",url:"https://www.youtube.com/watch?v=r1Tp1HRs46c",kind:"youtube",yt:"r1Tp1HRs46c",channel:"Shemaroo Bollywood Arabic Dubbed"};
+WATCH["dil-ka-rishta-2003"]={kind:"youtube",yt:"r1Tp1HRs46c",channel:"Shemaroo Bollywood Arabic Dubbed"};
 COUNTRY_BY_ID["jab-pyaar-kisise-1998"]="الهند";
-WATCH["jab-pyaar-kisise-1998"]={p:"YouTube — Shemaroo Bollywood Arabic Dubbed",url:"https://www.youtube.com/watch?v=-ypcpD61CJM",kind:"youtube",yt:"-ypcpD61CJM",channel:"Shemaroo Bollywood Arabic Dubbed"};
+WATCH["jab-pyaar-kisise-1998"]={kind:"youtube",yt:"-ypcpD61CJM",channel:"Shemaroo Bollywood Arabic Dubbed"};
 COUNTRY_BY_ID["judwaa-1997"]="الهند";
-WATCH["judwaa-1997"]={p:"YouTube — Shemaroo Bollywood Arabic Dubbed",url:"https://www.youtube.com/watch?v=aHewj1OXnFk",kind:"youtube",yt:"aHewj1OXnFk",channel:"Shemaroo Bollywood Arabic Dubbed"};
+WATCH["judwaa-1997"]={kind:"youtube",yt:"aHewj1OXnFk",channel:"Shemaroo Bollywood Arabic Dubbed"};
 COUNTRY_BY_ID["nanhe-jaisalmer-2007"]="الهند";
-WATCH["nanhe-jaisalmer-2007"]={p:"YouTube — Eros Universe Bollywood Arabic",url:"https://www.youtube.com/watch?v=04ivRWTDv1I",kind:"youtube",yt:"04ivRWTDv1I",channel:"Eros Universe Bollywood Arabic"};
+WATCH["nanhe-jaisalmer-2007"]={kind:"youtube",yt:"04ivRWTDv1I",channel:"Eros Universe Bollywood Arabic"};
 COUNTRY_BY_ID["on-the-road-to-berlin-2015"]="روسيا";
-WATCH["on-the-road-to-berlin-2015"]={p:"YouTube — Mosfilm",url:"https://www.youtube.com/watch?v=Pkjl55XvUQo",kind:"youtube",yt:"Pkjl55XvUQo",channel:"Mosfilm",ccFrom:"en"};
+WATCH["on-the-road-to-berlin-2015"]={kind:"youtube",yt:"Pkjl55XvUQo",channel:"Mosfilm",ccFrom:"en"};
 COUNTRY_BY_ID["viy-1967"]="روسيا";
-WATCH["viy-1967"]={p:"YouTube — Mosfilm",url:"https://www.youtube.com/watch?v=4YmQn6q36HQ",kind:"youtube",yt:"4YmQn6q36HQ",channel:"Mosfilm",ccFrom:"ru"};
+WATCH["viy-1967"]={kind:"youtube",yt:"4YmQn6q36HQ",channel:"Mosfilm",ccFrom:"ru"};
 COUNTRY_BY_ID["white-sun-desert-1970"]="روسيا";
-WATCH["white-sun-desert-1970"]={p:"YouTube — Mosfilm",url:"https://www.youtube.com/watch?v=Auj_u7wEyw8",kind:"youtube",yt:"Auj_u7wEyw8",channel:"Mosfilm",ccFrom:"ru"};
+WATCH["white-sun-desert-1970"]={kind:"youtube",yt:"Auj_u7wEyw8",channel:"Mosfilm",ccFrom:"ru"};
 DATA.forEach(function(m){ byId[m.id]=m; m.country = COUNTRY_BY_ID[m.id] || "أمريكا"; });
+
+/* دفعة ٢٠ ديسمبر ٢٠٢٦ (الثانية): سينرجي والعدل جروب ويوكو وموسفيلم وKBS والجزيرة الوثائقية وغيرها. كل عنوان اتفحص: كامل، قابل للتشغيل جوه الموقع، عربي أو مدبلج أو بترجمة عربية، وبوستره اتشاف. */
+COUNTRY_EN["المغرب"]="Morocco"; COUNTRY_FLAG["المغرب"]="🇲🇦";
+DATA.push(
+{id:"darsh-2026",ar:"درش",en:"Darsh",year:2026,type:"movie",free:true,len:"ساعتان و٢٩ دقيقة",lenEn:"2h 29m",q:"HD",genres:["دراما", "إثارة"],trend:2.60},
+{id:"el-hashashin-2024",ar:"الحشاشين",en:"El Hashashin (The Assassins)",year:2024,type:"movie",free:true,len:"ساعتان و٢٩ دقيقة",lenEn:"2h 29m",q:"HD",genres:["تاريخي", "أكشن", "دراما"],trend:2.62},
+{id:"el-meallem-2024",ar:"المعلم",en:"El Me'allem (The Teacher)",year:2024,type:"movie",free:true,len:"ساعتان و١٦ دقيقة",lenEn:"2h 16m",q:"HD",genres:["دراما", "أكشن"],trend:2.64},
+{id:"el-kebeer-awi-8-2024",ar:"الكبير أوي ٨",en:"El Kebeer Awi 8",year:2024,type:"movie",free:true,len:"ساعتان و٢٩ دقيقة",lenEn:"2h 29m",q:"HD",genres:["كوميديا", "عائلي"],trend:2.66},
+{id:"hagma-mortda-2021",ar:"هجمة مرتدة",en:"Hagma Mortda (Counter Attack)",year:2021,type:"movie",free:true,len:"ساعتان و٥٩ دقيقة",lenEn:"2h 59m",q:"HD",genres:["أكشن", "إثارة"],trend:2.68},
+{id:"fe-baytena-robot-2021",ar:"في بيتنا روبوت",en:"Fe Baytena Robot (A Robot at Home)",year:2021,type:"movie",free:true,len:"ساعتان و٤٤ دقيقة",lenEn:"2h 44m",q:"HD",genres:["كوميديا", "عائلي", "خيال علمي"],trend:2.70},
+{id:"naguib-zahy-zarkash-2021",ar:"نجيب زاهي زركش",en:"Naguib Zahy Zarkash",year:2021,type:"movie",free:true,len:"٣ ساعات و٢٦ دقيقة",lenEn:"3h 26m",q:"HD",genres:["دراما", "كوميديا"],trend:2.72},
+{id:"wade3-amny-2017",ar:"وضع أمني",en:"Wade3 Amny (Security Situation)",year:2017,type:"movie",free:true,len:"٣ ساعات و٣٦ دقيقة",lenEn:"3h 36m",q:"HD",genres:["أكشن", "دراما"],trend:2.74},
+{id:"raya-w-sakina-2005",ar:"ريا وسكينة",en:"Raya and Sakina",year:2005,type:"movie",free:true,len:"٣ ساعات و٢٤ دقيقة",lenEn:"3h 24m",q:"HD",genres:["دراما", "جريمة", "تاريخي"],trend:2.76},
+{id:"uturn-2021",ar:"يوتيرن",en:"U-Turn",year:2021,type:"movie",free:true,len:"ساعة و٢٨ دقيقة",lenEn:"1h 28m",q:"HD",genres:["إثارة", "دراما"],trend:2.78},
+{id:"yehia-we-kenooz-2023",ar:"يحيى وكنوز",en:"Yehia We Kenooz",year:2023,type:"movie",free:true,len:"٣ ساعات و٣٥ دقيقة",lenEn:"3h 35m",q:"HD",genres:["أنيميشن", "عائلي", "مغامرات"],trend:2.80},
+{id:"vezir-parmagi-2016",ar:"إصبع الوزير",en:"Vezir Parmağı (The Vizier's Finger)",year:2016,type:"movie",free:true,len:"ساعة و٤٧ دقيقة",lenEn:"1h 47m",q:"HD",genres:["كوميديا", "تاريخي"],trend:2.82},
+{id:"hayat-surprizlerle-2026",ar:"الحياة مليئة بالمفاجآت",en:"Hayat Sürprizlerle Dolu",year:2026,type:"movie",free:true,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"HD",genres:["دراما", "عائلي"],trend:2.84},
+{id:"kardeslik-adasi-2024",ar:"جزيرة الأخوة",en:"Kardeşlik Adası (Brotherhood Island)",year:2024,type:"movie",free:true,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"HD",genres:["دراما", "عائلي"],trend:2.86},
+{id:"qalb-ghany-2025",ar:"قلب غني",en:"A Rich Heart",year:2025,type:"movie",free:true,len:"ساعة و٢٢ دقيقة",lenEn:"1h 22m",q:"HD",genres:["دراما", "عائلي"],trend:2.88},
+{id:"fatma-2023",ar:"فاطمة",en:"Al Fadimem (Fatma)",year:2023,type:"movie",free:true,len:"ساعة و٢٧ دقيقة",lenEn:"1h 27m",q:"HD",genres:["رومانسي", "دراما"],trend:2.90},
+{id:"sabir-2026",ar:"صَبْر",en:"Sabır (Patience)",year:2026,type:"movie",free:true,len:"ساعة و٣١ دقيقة",lenEn:"1h 31m",q:"HD",genres:["دراما", "عائلي"],trend:2.92},
+{id:"cobanin-ibadeti-2023",ar:"عبادة الراعي",en:"Çobanın İbadeti (The Shepherd's Prayer)",year:2023,type:"movie",free:true,len:"٥٣ دقيقة",lenEn:"53m",q:"HD",genres:["دراما", "عائلي"],trend:2.94},
+{id:"kambakkht-ishq-2009",ar:"كامباخت إشق",en:"Kambakkht Ishq",year:2009,type:"movie",free:true,len:"ساعتان و٩ دقيقة",lenEn:"2h 9m",q:"HD",genres:["كوميديا", "رومانسي", "أكشن"],trend:2.96},
+{id:"rishtey-2002",ar:"ريشتي — العلاقات",en:"Rishtey",year:2002,type:"movie",free:true,len:"ساعتان و٣٨ دقيقة",lenEn:"2h 38m",q:"HD",genres:["دراما", "عائلي"],trend:2.98},
+{id:"hum-hain-rahi-1993",ar:"هم هي راهي بيار كي",en:"Hum Hain Rahi Pyar Ke",year:1993,type:"movie",free:true,len:"ساعتان و٣٥ دقيقة",lenEn:"2h 35m",q:"HD",genres:["كوميديا", "عائلي", "رومانسي"],trend:3.00},
+{id:"kunwara-2000",ar:"كوارا",en:"Kunwara",year:2000,type:"movie",free:true,len:"ساعتان و١٥ دقيقة",lenEn:"2h 15m",q:"HD",genres:["كوميديا", "رومانسي"],trend:3.02},
+{id:"ek-ajnabee-2005",ar:"إيك أجنبي — الغريب",en:"Ek Ajnabee",year:2005,type:"movie",free:true,len:"ساعتان و١٧ دقيقة",lenEn:"2h 17m",q:"HD",genres:["أكشن", "إثارة"],trend:3.04},
+{id:"8x10-tasveer-2009",ar:"٨×١٠ تاسفير",en:"8 x 10 Tasveer",year:2009,type:"movie",free:true,len:"ساعة و٥٩ دقيقة",lenEn:"1h 59m",q:"HD",genres:["إثارة", "غموض"],trend:3.06},
+{id:"kidnap-2008",ar:"كيدناب — الخطف",en:"Kidnap",year:2008,type:"movie",free:true,len:"ساعتان و٨ دقيقة",lenEn:"2h 8m",q:"HD",genres:["أكشن", "إثارة"],trend:3.08},
+{id:"asambhav-2004",ar:"أسامبهاف",en:"Asambhav",year:2004,type:"movie",free:true,len:"ساعتان و٢٢ دقيقة",lenEn:"2h 22m",q:"HD",genres:["أكشن", "إثارة"],trend:3.10},
+{id:"fool-n-final-2007",ar:"فول آند فاينال — سرقة الماسة",en:"Fool N Final",year:2007,type:"movie",free:true,len:"ساعتان و١٧ دقيقة",lenEn:"2h 17m",q:"HD",genres:["كوميديا", "جريمة"],trend:3.12},
+{id:"king-of-snipers-2023",ar:"ملك القناصين",en:"The King of Snipers",year:2023,type:"movie",free:true,len:"ساعة و٣٨ دقيقة",lenEn:"1h 38m",q:"HD",genres:["أكشن", "جريمة"],trend:3.14},
+{id:"im-undercover-2026",ar:"أنا عميل سري",en:"I'm Undercover",year:2026,type:"movie",free:true,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"HD",genres:["أكشن", "جريمة"],trend:3.16},
+{id:"art-of-war-2024",ar:"المحاربون — فن الحرب",en:"Art of War",year:2024,type:"movie",free:true,len:"ساعة و٩ دقيقة",lenEn:"1h 9m",q:"HD",genres:["أكشن", "جريمة"],trend:3.18},
+{id:"blind-hero-2022",ar:"البطل الأعمى",en:"A Blind Hero",year:2022,type:"movie",free:true,len:"ساعة و٢٨ دقيقة",lenEn:"1h 28m",q:"HD",genres:["أكشن", "مغامرات"],trend:3.20},
+{id:"sun-flower-2022",ar:"دوار الشمس",en:"The Sun Flower",year:2022,type:"movie",free:true,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"HD",genres:["أكشن", "دراما"],trend:3.22},
+{id:"yu-chi-gong-2022",ar:"يو تشي غونج",en:"Yu Chi Gong",year:2022,type:"movie",free:true,len:"ساعة و٣٠ دقيقة",lenEn:"1h 30m",q:"HD",genres:["أكشن", "تاريخي"],trend:3.24},
+{id:"swimming-dragon-sword-2022",ar:"سيف التنين",en:"Swimming Dragon Sword",year:2022,type:"movie",free:true,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"HD",genres:["أكشن", "مغامرات"],trend:3.26},
+{id:"be-a-real-hero-2022",ar:"بطل حقيقي",en:"Be A Real Hero",year:2022,type:"movie",free:true,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"HD",genres:["أكشن", "دراما"],trend:3.28},
+{id:"jungle-chase-2024",ar:"مطاردة الأدغال",en:"Jungle Chase",year:2024,type:"movie",free:true,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"HD",genres:["أكشن", "مغامرات"],trend:3.30},
+{id:"shaolin-warriors-2022",ar:"شاولين الجنوبي",en:"Southern Shaolin Warriors",year:2022,type:"movie",free:true,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"HD",genres:["أكشن", "تاريخي"],trend:3.32},
+{id:"crazy-tsunami-2021",ar:"تسونامي مجنون",en:"Crazy Tsunami",year:2021,type:"movie",free:true,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"HD",genres:["مغامرات", "إثارة"],trend:3.34},
+{id:"mimino-1977",ar:"ميمينو",en:"Mimino",year:1977,type:"movie",free:true,len:"ساعة و٣١ دقيقة",lenEn:"1h 31m",q:"HD",genres:["كوميديا", "دراما"],trend:3.36},
+{id:"office-romance-1977",ar:"رومانسية المكتب",en:"Office Romance",year:1977,type:"movie",free:true,len:"ساعتان و٣٧ دقيقة",lenEn:"2h 37m",q:"HD",genres:["كوميديا", "رومانسي"],trend:3.38},
+{id:"kidnapping-caucasian-1967",ar:"اختطاف على الطريقة القوقازية",en:"Kidnapping, Caucasian Style",year:1967,type:"movie",free:true,len:"ساعة و٢٠ دقيقة",lenEn:"1h 20m",q:"HD",genres:["كوميديا"],trend:3.40},
+{id:"diamond-arm-1969",ar:"الذراع الماسية",en:"The Diamond Arm",year:1969,type:"movie",free:true,len:"ساعة و٣٨ دقيقة",lenEn:"1h 38m",q:"HD",genres:["كوميديا", "جريمة"],trend:3.42},
+{id:"ivan-vasilyevich-1973",ar:"إيفان فاسيليفيتش يغير مهنته",en:"Ivan Vasilyevich Changes Occupation",year:1973,type:"movie",free:true,len:"ساعة و٣٢ دقيقة",lenEn:"1h 32m",q:"HD",genres:["كوميديا", "خيال علمي"],trend:3.44},
+{id:"fate-of-a-man-1959",ar:"مصير إنسان",en:"Fate of a Man",year:1959,type:"movie",free:true,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"HD",genres:["حرب", "دراما"],trend:3.46},
+{id:"summer-dream-2016",ar:"حلم الصيف",en:"Summer Dream",year:2016,type:"movie",free:true,len:"ساعة و١٠ دقيقة",lenEn:"1h 10m",q:"HD",genres:["دراما", "رومانسي"],trend:3.48},
+{id:"if-we-were-a-season-2017",ar:"لو كنا فصلاً",en:"If We Were a Season",year:2017,type:"movie",free:true,len:"ساعة و٧ دقيقة",lenEn:"1h 7m",q:"HD",genres:["دراما", "رومانسي"],trend:3.50},
+{id:"miss-kim-mystery-2018",ar:"لغز الآنسة كيم",en:"Miss Kim's Mystery",year:2018,type:"movie",free:true,len:"ساعة و٤ دقيقة",lenEn:"1h 4m",q:"HD",genres:["غموض", "كوميديا"],trend:3.52},
+{id:"tuna-and-dolphin-2018",ar:"التونة والدلفين",en:"The Tuna and the Dolphin",year:2018,type:"movie",free:true,len:"ساعة و٥ دقيقة",lenEn:"1h 5m",q:"HD",genres:["دراما", "عائلي"],trend:3.54},
+{id:"tale-of-bookworm-2014",ar:"حكاية عاشق الكتب",en:"The Tale of the Bookworm",year:2014,type:"movie",free:true,len:"ساعة و٦ دقيقة",lenEn:"1h 6m",q:"HD",genres:["تاريخي", "رومانسي", "كوميديا"],trend:3.56},
+{id:"24-hours-to-live-2017",ar:"٢٤ ساعة للعيش",en:"24 Hours to Live",year:2017,type:"movie",free:true,len:"ساعة و٣٢ دقيقة",lenEn:"1h 32m",q:"HD",genres:["أكشن", "إثارة"],trend:3.58},
+{id:"martin-eden-2024",ar:"مارتن إيدن",en:"Jack London's Martin Eden",year:2024,type:"movie",free:true,len:"ساعة و٤٤ دقيقة",lenEn:"1h 44m",q:"HD",genres:["دراما"],trend:3.60},
+{id:"the-rocket-2020",ar:"الصاروخ",en:"The Rocket",year:2020,type:"movie",free:true,len:"ساعة و٢٧ دقيقة",lenEn:"1h 27m",q:"HD",genres:["دراما", "عائلي"],trend:3.62},
+{id:"mistaken-2023",ar:"خطأ",en:"Mistaken",year:2023,type:"movie",free:true,len:"ساعة و٢٤ دقيقة",lenEn:"1h 24m",q:"HD",genres:["دراما", "إثارة"],trend:3.64},
+{id:"chefchaouen-2017",ar:"شفشاون — المدينة الزرقاء",en:"Chefchaouen, the Blue City",year:2017,type:"movie",free:true,len:"٥٠ دقيقة",lenEn:"50m",q:"HD",genres:["وثائقي"],trend:3.66},
+{id:"heart-of-fes-2020",ar:"قلب مدينة فاس",en:"The Heart of Fes",year:2020,type:"movie",free:true,len:"٥٤ دقيقة",lenEn:"54m",q:"HD",genres:["وثائقي", "تاريخي"],trend:3.68},
+{id:"meteor-hunters-2021",ar:"الباحثون عن النيازك",en:"The Meteor Hunters",year:2021,type:"movie",free:true,len:"٥٢ دقيقة",lenEn:"52m",q:"HD",genres:["وثائقي"],trend:3.70},
+{id:"atlas-villages-2017",ar:"قرى جبال الأطلس",en:"Villages of the Atlas",year:2017,type:"movie",free:true,len:"٤٨ دقيقة",lenEn:"48m",q:"HD",genres:["وثائقي"],trend:3.72}
+);
+COUNTRY_BY_ID["darsh-2026"]="مصر";
+WATCH["darsh-2026"]={kind:"youtube",yt:"VOsADKEN78Y",channel:"Synergy تامر مرسي"};
+COUNTRY_BY_ID["el-hashashin-2024"]="مصر";
+WATCH["el-hashashin-2024"]={kind:"youtube",yt:"d-OANU2_34I",channel:"Synergy تامر مرسي"};
+COUNTRY_BY_ID["el-meallem-2024"]="مصر";
+WATCH["el-meallem-2024"]={kind:"youtube",yt:"PBfcp_a1OE4",channel:"Synergy تامر مرسي"};
+COUNTRY_BY_ID["el-kebeer-awi-8-2024"]="مصر";
+WATCH["el-kebeer-awi-8-2024"]={kind:"youtube",yt:"hxMj5dLs3ZQ",channel:"Synergy تامر مرسي"};
+COUNTRY_BY_ID["hagma-mortda-2021"]="مصر";
+WATCH["hagma-mortda-2021"]={kind:"youtube",yt:"LzbwtloDRpU",channel:"Synergy تامر مرسي"};
+COUNTRY_BY_ID["fe-baytena-robot-2021"]="مصر";
+WATCH["fe-baytena-robot-2021"]={kind:"youtube",yt:"FcDiIZZj3ak",channel:"Synergy تامر مرسي"};
+COUNTRY_BY_ID["naguib-zahy-zarkash-2021"]="مصر";
+WATCH["naguib-zahy-zarkash-2021"]={kind:"youtube",yt:"ohJpWCv5SBo",channel:"Synergy تامر مرسي"};
+COUNTRY_BY_ID["wade3-amny-2017"]="مصر";
+WATCH["wade3-amny-2017"]={kind:"youtube",yt:"K6jeQloHzVc",channel:"Synergy تامر مرسي"};
+COUNTRY_BY_ID["raya-w-sakina-2005"]="مصر";
+WATCH["raya-w-sakina-2005"]={kind:"youtube",yt:"W84tA6Fhs44",channel:"EL Adl Group - العدل جروب"};
+COUNTRY_BY_ID["uturn-2021"]="مصر";
+WATCH["uturn-2021"]={kind:"youtube",yt:"S3WPhAh0nkA",channel:"EL Adl Group - العدل جروب"};
+COUNTRY_BY_ID["yehia-we-kenooz-2023"]="مصر";
+WATCH["yehia-we-kenooz-2023"]={kind:"youtube",yt:"osPSFQwDguY",channel:"مغامرات يحيى وكنوز"};
+COUNTRY_BY_ID["vezir-parmagi-2016"]="تركيا";
+WATCH["vezir-parmagi-2016"]={kind:"youtube",yt:"PPw78atnqJY",channel:"Boyut Film",ccAr:1};
+COUNTRY_BY_ID["hayat-surprizlerle-2026"]="تركيا";
+WATCH["hayat-surprizlerle-2026"]={kind:"youtube",yt:"CUz6GoSIDps",channel:"أفلام تركية مدبلجة للعربية - Turkish Movies"};
+COUNTRY_BY_ID["kardeslik-adasi-2024"]="تركيا";
+WATCH["kardeslik-adasi-2024"]={kind:"youtube",yt:"oDI3adAxnmw",channel:"أفلام تركية مدبلجة للعربية - Turkish Movies"};
+COUNTRY_BY_ID["qalb-ghany-2025"]="تركيا";
+WATCH["qalb-ghany-2025"]={kind:"youtube",yt:"Mb3fMaPkshs",channel:"أفلام تركية مدبلجة للعربية - Turkish Movies"};
+COUNTRY_BY_ID["fatma-2023"]="تركيا";
+WATCH["fatma-2023"]={kind:"youtube",yt:"ZFYB1JH-a-U",channel:"أفلام تركية مدبلجة للعربية - Turkish Movies"};
+COUNTRY_BY_ID["sabir-2026"]="تركيا";
+WATCH["sabir-2026"]={kind:"youtube",yt:"5lteyJvU2Do",channel:"أفلام تركية مدبلجة للعربية - Turkish Movies"};
+COUNTRY_BY_ID["cobanin-ibadeti-2023"]="تركيا";
+WATCH["cobanin-ibadeti-2023"]={kind:"youtube",yt:"7IEEVT_RDs8",channel:"أفلام تركية مدبلجة للعربية - Turkish Movies"};
+COUNTRY_BY_ID["kambakkht-ishq-2009"]="الهند";
+WATCH["kambakkht-ishq-2009"]={kind:"youtube",yt:"24QMG6NWwZg",channel:"Eros Universe Bollywood Arabic"};
+COUNTRY_BY_ID["rishtey-2002"]="الهند";
+WATCH["rishtey-2002"]={kind:"youtube",yt:"gbzTp-SupLA",channel:"Shemaroo Bollywood Arabic Dubbed"};
+COUNTRY_BY_ID["hum-hain-rahi-1993"]="الهند";
+WATCH["hum-hain-rahi-1993"]={kind:"youtube",yt:"IqUQp3AzCN4",channel:"Shemaroo Bollywood Arabic Dubbed"};
+COUNTRY_BY_ID["kunwara-2000"]="الهند";
+WATCH["kunwara-2000"]={kind:"youtube",yt:"HCulDLRAVv0",channel:"Shemaroo Bollywood Arabic Dubbed"};
+COUNTRY_BY_ID["ek-ajnabee-2005"]="الهند";
+WATCH["ek-ajnabee-2005"]={kind:"youtube",yt:"eJz6MMeXZ0s",channel:"Shemaroo Bollywood Arabic Dubbed"};
+COUNTRY_BY_ID["8x10-tasveer-2009"]="الهند";
+WATCH["8x10-tasveer-2009"]={kind:"youtube",yt:"uy08xAU8Tz4",channel:"Shemaroo Bollywood Arabic Dubbed"};
+COUNTRY_BY_ID["kidnap-2008"]="الهند";
+WATCH["kidnap-2008"]={kind:"youtube",yt:"0NzGKtuPgKI",channel:"Shemaroo Bollywood Arabic Dubbed"};
+COUNTRY_BY_ID["asambhav-2004"]="الهند";
+WATCH["asambhav-2004"]={kind:"youtube",yt:"38GqMHKmMRo",channel:"Shemaroo Bollywood Arabic Dubbed"};
+COUNTRY_BY_ID["fool-n-final-2007"]="الهند";
+WATCH["fool-n-final-2007"]={kind:"youtube",yt:"FfWfcxyeo9M",channel:"Shemaroo Bollywood Arabic Dubbed"};
+COUNTRY_BY_ID["king-of-snipers-2023"]="الصين";
+WATCH["king-of-snipers-2023"]={kind:"youtube",yt:"41K0CY60C6w",channel:"YOUKU Arabic"};
+COUNTRY_BY_ID["im-undercover-2026"]="الصين";
+WATCH["im-undercover-2026"]={kind:"youtube",yt:"8j9XQFIwr3Q",channel:"YOUKU Arabic"};
+COUNTRY_BY_ID["art-of-war-2024"]="الصين";
+WATCH["art-of-war-2024"]={kind:"youtube",yt:"5j-4R3dv6fI",channel:"YOUKU Arabic"};
+COUNTRY_BY_ID["blind-hero-2022"]="الصين";
+WATCH["blind-hero-2022"]={kind:"youtube",yt:"1zRvzdftCVY",channel:"China Movies Official Channel"};
+COUNTRY_BY_ID["sun-flower-2022"]="الصين";
+WATCH["sun-flower-2022"]={kind:"youtube",yt:"noTKKVjM4sc",channel:"China Movies Official Channel"};
+COUNTRY_BY_ID["yu-chi-gong-2022"]="الصين";
+WATCH["yu-chi-gong-2022"]={kind:"youtube",yt:"ASp_SZj4WCQ",channel:"China Movies Official Channel"};
+COUNTRY_BY_ID["swimming-dragon-sword-2022"]="الصين";
+WATCH["swimming-dragon-sword-2022"]={kind:"youtube",yt:"PGpq9WxT6Y0",channel:"China Movies Official Channel"};
+COUNTRY_BY_ID["be-a-real-hero-2022"]="الصين";
+WATCH["be-a-real-hero-2022"]={kind:"youtube",yt:"9J09hg-Vrqk",channel:"China Movies Official Channel"};
+COUNTRY_BY_ID["jungle-chase-2024"]="الصين";
+WATCH["jungle-chase-2024"]={kind:"youtube",yt:"wAHAr8IknEQ",channel:"YOUKU Arabic"};
+COUNTRY_BY_ID["shaolin-warriors-2022"]="الصين";
+WATCH["shaolin-warriors-2022"]={kind:"youtube",yt:"Ntuh1avsrN0",channel:"YOUKU Arabic"};
+COUNTRY_BY_ID["crazy-tsunami-2021"]="الصين";
+WATCH["crazy-tsunami-2021"]={kind:"youtube",yt:"2K34yCgWvxU",channel:"YOUKU Arabic"};
+COUNTRY_BY_ID["mimino-1977"]="روسيا";
+WATCH["mimino-1977"]={kind:"youtube",yt:"GgFLr2bjUNM",channel:"Mosfilm",ccFrom:"ru"};
+COUNTRY_BY_ID["office-romance-1977"]="روسيا";
+WATCH["office-romance-1977"]={kind:"youtube",yt:"mi4gQMDgB_g",channel:"Mosfilm",ccFrom:"ru"};
+COUNTRY_BY_ID["kidnapping-caucasian-1967"]="روسيا";
+WATCH["kidnapping-caucasian-1967"]={kind:"youtube",yt:"8KYUSLtXJyo",channel:"Mosfilm",ccFrom:"ru"};
+COUNTRY_BY_ID["diamond-arm-1969"]="روسيا";
+WATCH["diamond-arm-1969"]={kind:"youtube",yt:"MkHiu9fD820",channel:"Mosfilm",ccFrom:"ru"};
+COUNTRY_BY_ID["ivan-vasilyevich-1973"]="روسيا";
+WATCH["ivan-vasilyevich-1973"]={kind:"youtube",yt:"l7eIIIPBNUc",channel:"Mosfilm",ccFrom:"ru"};
+COUNTRY_BY_ID["fate-of-a-man-1959"]="روسيا";
+WATCH["fate-of-a-man-1959"]={kind:"youtube",yt:"O7xGW8UvBKQ",channel:"Mosfilm",ccFrom:"ru"};
+COUNTRY_BY_ID["summer-dream-2016"]="كوريا الجنوبية";
+WATCH["summer-dream-2016"]={kind:"youtube",yt:"uX8Ez500P9w",channel:"KBS WORLD TV",ccFrom:"ko"};
+COUNTRY_BY_ID["if-we-were-a-season-2017"]="كوريا الجنوبية";
+WATCH["if-we-were-a-season-2017"]={kind:"youtube",yt:"vZ7EMIH0oHw",channel:"KBS WORLD TV",ccFrom:"ko"};
+COUNTRY_BY_ID["miss-kim-mystery-2018"]="كوريا الجنوبية";
+WATCH["miss-kim-mystery-2018"]={kind:"youtube",yt:"Kc0uDCglq8k",channel:"KBS WORLD TV",ccFrom:"ko"};
+COUNTRY_BY_ID["tuna-and-dolphin-2018"]="كوريا الجنوبية";
+WATCH["tuna-and-dolphin-2018"]={kind:"youtube",yt:"65WYszK8A78",channel:"KBS WORLD TV",ccFrom:"ko"};
+COUNTRY_BY_ID["tale-of-bookworm-2014"]="كوريا الجنوبية";
+WATCH["tale-of-bookworm-2014"]={kind:"youtube",yt:"V75gRjjgw_A",channel:"KBS WORLD TV",ccFrom:"ko"};
+COUNTRY_BY_ID["24-hours-to-live-2017"]="أمريكا";
+WATCH["24-hours-to-live-2017"]={kind:"youtube",yt:"684bGz5sgLg",channel:"MovieSphere - Action Full Movies",ccAr:1};
+COUNTRY_BY_ID["martin-eden-2024"]="أمريكا";
+WATCH["martin-eden-2024"]={kind:"youtube",yt:"T0ssIG_tLvE",channel:"Indie Rights Movies For Free",ccFrom:"en"};
+COUNTRY_BY_ID["the-rocket-2020"]="أمريكا";
+WATCH["the-rocket-2020"]={kind:"youtube",yt:"fDLXW1IVeWg",channel:"Indie Rights Movies For Free",ccFrom:"en"};
+COUNTRY_BY_ID["mistaken-2023"]="أمريكا";
+WATCH["mistaken-2023"]={kind:"youtube",yt:"Z_jpDH5Nx7I",channel:"Movie Central",ccFrom:"en"};
+COUNTRY_BY_ID["chefchaouen-2017"]="المغرب";
+WATCH["chefchaouen-2017"]={kind:"youtube",yt:"l5uddkAfi9U",channel:"Al Jazeera Documentary الجزيرة الوثائقية"};
+COUNTRY_BY_ID["heart-of-fes-2020"]="المغرب";
+WATCH["heart-of-fes-2020"]={kind:"youtube",yt:"hspvJATMy30",channel:"Al Jazeera Documentary الجزيرة الوثائقية"};
+COUNTRY_BY_ID["meteor-hunters-2021"]="المغرب";
+WATCH["meteor-hunters-2021"]={kind:"youtube",yt:"cBEs9BujDcc",channel:"Al Jazeera Documentary الجزيرة الوثائقية"};
+COUNTRY_BY_ID["atlas-villages-2017"]="المغرب";
+WATCH["atlas-villages-2017"]={kind:"youtube",yt:"CYur_XPEDq4",channel:"Al Jazeera Documentary الجزيرة الوثائقية"};
+DATA.forEach(function(m){ byId[m.id]=m; m.country = COUNTRY_BY_ID[m.id] || "أمريكا"; });
+/* روابط يوتيوب بتتبني هنا بدل ما تتكرر في كل عنوان: كتالوج أخف */
+Object.keys(WATCH).forEach(function(k){ var w=WATCH[k]; if(w.yt){ if(!w.url) w.url="https://www.youtube.com/watch?v="+w.yt; if(!w.p) w.p="YouTube — "+(w.channel||""); } });
+
+/* خريطة البوسترات للنسخة المنشورة: الصور الفردية مش بتتنشر، فالبوستر بييجي من القطعة */
+Object.assign(POSTER_CHUNK,{"his-girl-friday":45,"the-general":79,"sherlock-jr":81,"house-haunted-hill":45,"my-man-godfrey":71,"carnival-of-souls":55,"the-hitch-hiker":58,"nosferatu":83,"detour":45,"wing-it":84,"charge":84,"sprite-fright":85,"coffee-run":85,"spring":85,"agent-327":85,"caminandes-3":87,"glass-half":87,"cosmos-laundromat":87,"caminandes-2":87,"tears-of-steel":45,"sintel":88,"big-buck-bunny":88,"elephants-dream":88,"caminandes-1":88,"fast-and-furious-1954":58,"suddenly-1954":58,"kansas-city-confidential":59,"royal-wedding":61,"only-the-valiant":61,"impact-1949":62,"doa-1949":62,"my-favorite-brunette":63,"the-stranger":65,"dressed-to-kill-1946":65,"sherlock-secret-weapon":66,"jungle-book-1942":66,"penny-serenade":67,"meet-john-doe":67,"santa-fe-trail":69,"little-princess":69,"gullivers-travels":89,"flying-deuces":69,"star-is-born-1937":70,"nothing-sacred":70,"as-you-like-it-1936":73,"secret-agent-1936":73,"the-ghoul-1933":74,"abraham-lincoln-1930":75,"iron-mask-1929":77,"phantom-opera-1925":80,"battleship-potemkin":80,"lost-world-1925":80,"caligari":83,"moonbound-2":46,"viridian":46,"moonbound-1":49,"kartini":49,"hacking-at-leaves":51,"quantum-resistance":51,"beyond-the-veil":51,"hereafter":51,"the-sniper":51,"singularity":84,"samam":46,"europa-concept":46,"our-future":46,"hope-heartland":49,"hypnagogia":49,"little-black-submarines":50,"transpassing":50,"out-of-egypt":50,"home-washoe":50,"mutual-aid-fire-2026":47,"charade-1963":45,"mutual-aid-earth-2026":47,"mutual-aid-water-2026":47,"mutual-aid-air-2026":47,"cosmic-dawn-2025":49,"limestone-surveyors-2024":53,"untitled-2025":49,"play-by-ear":53,"captain-kidd-1945":66,"creature-haunted-sea":55,"the-bat-1959":57,"the-chase-1946":65,"star-packer-1934":73,"days-of-youth-1929":77,"laurel-hardy-murder-case":75,"princess-iron-fan-1941":89,"righteous-men-2026":47,"the-rake-2024":50,"road-to-bali-1952":59,"jalachhayam-2010":54,"jack-and-the-beanstalk-1952":59,"little-shop-of-horrors-1960":55,"the-terror-1963":55,"salt-of-the-earth-1954":58,"the-inspector-general-1949":62,"africa-screams-1949":62,"topper-returns-1941":67,"woman-on-the-run-1950":61,"till-the-clouds-roll-by-1946":65,"things-to-come-1936":71,"momotaro-umi-no-shinpei-1945":88,"momotaro-no-umiwashi-1943":89,"santa-claus-conquers-the-martians-1964":54,"pendatang-2023":53,"color-of-space-2022":53,"because-of-him-2021":53,"apollo-13-home-safe-2020":54,"sol-levante-2020":85,"morevna-episode-3":85,"pepper-carrot-potion-contest-2017":87,"munimji-1955":57,"devdas-1936":71,"amar-jyoti-1936":71,"heart-of-turkey-1934":73,"dancing-girl-of-izu-1933":74,"all-quiet-western-front-1930":74,"planetary-defenders-2026":46,"iraq-1951":59,"internets-own-boy-2014":54,"star-wreck-2005":54,"achhut-kanya-1936":71,"kumo-to-tulip-1943":89,"kde-documentary-2026":47,"comet-3i-atlas-2025":50,"most-dangerous-game-1932":74,"steamboat-bill-jr-1928":77,"the-freshman-1925":80,"safety-last-1923":82,"the-kid-1921":83,"girl-shy-1924":82,"do-bigha-zameen-1953":58,"albela-1951":61,"andaz-1949":62,"mother-india-1957":57,"mr-mrs-55-1955":57,"mirza-ghalib-1954":57,"crossroads-1937":70,"song-at-midnight-1937":70,"haji-agha-1933":74,"man-with-movie-camera-1929":77,"little-tadpoles-1960":88,"benkei-ushiwaka-1939":89,"flying-ace-1926":79,"morevna-episode-4":87,"norakuro-1934":89,"anhonee-1952":59,"sikandar-1941":67,"lady-vanishes-1938":69,"cyrano-de-bergerac-1950":61,"quicksand-1950":62,"last-man-on-earth-1964":54,"teenagers-from-outer-space-1959":57,"gold-rush-1925":80,"navigator-1924":82,"city-girl-1930":75,"animal-crackers-1930":75,"mother-1926":79,"color-of-space-ep2":51,"color-of-space-ep1":53,"pepper-carrot-ep4-2022":84,"pepper-carrot-ep3-2022":84,"barsoum-1923":82,"alibaba-1937":70,"raja-harishchandra-1913":84,"our-hospitality-1923":82,"seven-chances-1925":80,"thief-of-bagdad-1924":81,"robin-hood-1922":83,"peter-pan-1924":81,"mark-of-zorro-1920":83,"dr-jekyll-mr-hyde-1920":83,"angel-and-the-badman-1947":63,"white-zombie-1932":74,"kismet-1943":66,"sabotage-1936":71,"young-and-innocent-1937":70,"jamaica-inn-1939":69,"the-red-house-1947":63,"he-walked-by-night-1948":63,"second-chorus-1940":67,"abilene-town-1946":65,"scarlet-pimpernel-1934":73,"fog-island-1945":66,"strange-illusion-1945":66,"pot-o-gold-1941":67,"utopia-1951":61,"sunrise-1927":78,"the-circus-1928":45,"the-cameraman-1928":77,"blackmail-1929":75,"berlin-symphony-1927":78,"fathers-little-dividend-1951":59,"martha-ivers-1946":63,"the-southerner-1945":65,"the-bigamist-1953":58,"waltzes-from-vienna-1934":73,"dishonored-lady-1947":63,"bucket-of-blood-1959":55,"killer-shrews-1959":55,"alexander-nevsky-1938":69,"the-divorcee-1930":75,"go-west-1925":81,"the-kid-brother-1927":78,"speedy-1928":78,"the-lodger-1927":79,"faust-1926":79,"college-1927":79,"the-pilgrim-1923":82,"the-big-parade-1925":81,"ben-hur-1925":81,"the-cocoanuts-1929":77,"the-crowd-1928":78,"the-wind-1928":78,"passion-joan-of-arc-1928":52,"the-goddess-1934":60,"i-was-born-but-1932":56,"the-last-laugh-1924":64,"the-devil-bat-1940":72,"the-vampire-bat-1933":90,"made-for-each-other-1939":86,"eternally-yours-1939":68,"black-dragons-1942":48,"the-death-kiss-1932":76,"metropolis-1927":52,"wings-1927":52,"the-39-steps-1935":72,"topper-1937":90,"street-angel-1928":60,"the-last-command-1928":56,"woman-in-the-moon-1929":56,"murder-1930":64,"the-front-page-1931":64,"farewell-to-arms-1932":72,"show-people-1928":60,"street-angel-1937":90,"robot-monster-1953":86,"plan-9-1959":86,"rich-and-strange-1931":91,"the-skin-game-1931":91,"man-who-knew-too-much-1934":91,"amazing-adventure-1936":91,"thirteenth-guest-1932":91,"monster-walks-1932":91,"the-lucky-texan-1934":92,"randy-rides-alone-1934":92,"murder-by-television-1935":92,"mr-wong-detective-1938":92,"face-at-the-window-1939":92,"phantom-of-chinatown-1940":92,"king-of-the-zombies-1941":93,"the-mad-monster-1942":93,"the-black-raven-1943":93,"dead-men-walk-1943":93,"woman-in-green-1945":93,"terror-by-night-1946":93,"scared-to-death-1947":94,"phantom-from-space-1953":94,"killers-from-space-1954":94,"the-screaming-skull-1958":94,"giant-gila-monster-1959":94,"life-with-father-1947":95,"at-war-with-the-army-1950":95,"the-last-time-i-saw-paris-1954":95,"one-eyed-jacks-1961":95,"cause-for-alarm-1951":95,"dick-tracy-meets-gruesome-1947":95,"the-man-who-cheated-himself-1950":96,"of-human-bondage-1934":96,"doomed-to-die-1940":96,"the-corpse-vanishes-1942":96,"invisible-ghost-1941":96,"bowery-at-midnight-1942":96,"unknown-world-1951":97,"great-st-louis-bank-robbery-1959":98,"spies-1928":98,"aelita-1924":98,"the-golem-1920":98,"tormented-1960":98,"attack-of-the-giant-leeches-1959":98,"amazing-transparent-man-1960":99,"brain-from-planet-arous-1957":99,"mystery-of-mr-wong-1939":99,"dick-tracy-vs-cueball-1946":99,"spooks-run-wild-1941":99,"kid-dynamite-1943":99,"city-of-the-dead-1960":100,"angel-on-my-shoulder-1946":100,"behave-yourself-1951":100,"phantom-ship-1936":100,"in-which-we-serve-1942":100,"transatlantic-tunnel-1935":100,"nancy-drew-reporter-1939":101,"jackie-robinson-story-1950":101,"first-spaceship-on-venus-1960":101,"assignment-outer-space-1960":101,"oliver-twist-1933":101,"boys-of-the-city-1940":101,"my-dear-secretary-1948":102,"horror-express-1972":103,"eegah-1962":103,"phantom-planet-1961":103,"wasp-woman-1959":103,"jail-bait-1954":103,"please-murder-me-1956":103,"inner-sanctum-1948":104,"dick-tracy-detective-1945":104,"scarlet-clue-1945":104,"tarzans-revenge-1938":104,"mr-robinson-crusoe-1932":104,"evil-brain-outer-space-1964":104,"the-sadist-1963":105,"mr-wong-chinatown-1939":106,"fatal-hour-1940":106,"monster-maker-1944":106,"lady-confesses-1945":106,"voodoo-man-1944":106,"dick-tracy-dilemma-1947":106,"that-gang-of-mine-1940":107,"flying-wild-1941":107,"bowery-blitzkrieg-1941":107,"smart-alecks-1942":107,"million-dollar-kid-1944":107,"pride-of-bowery-1940":108,"west-of-divide-1934":108,"texas-terror-1935":108,"kennel-murder-case-1933":108,"mysterious-mr-wong-1934":108,"shadow-strikes-1937":108,"international-crime-1938":109,"lets-get-tough-1942":109,"neath-brooklyn-bridge-1942":109,"mr-wise-guy-1942":109,"clancy-street-boys-1943":109,"ape-man-1943":109,"rocketship-x-m-1950":110,"tere-naam-2003":152,"rockstar-2011":152,"housefull-2010":152,"drona-2008":152,"sunday-2008":153,"chalo-dilli-2011":153,"paathshaala-2010":153,"golmaal-returns-2008":153,"blue-2009":153,"white-tiger-2012":154,"banat-el-shams-2015":155,"tarzan-green-goddess-1938":111,"private-snuffy-smith-1942":111,"girl-o-my-dreams-1934":111,"the-gorilla-1939":111,"rogues-tavern-1936":111,"bluebeard-1944":111,"incredible-petrified-world-1957":112,"indestructible-man-1956":112,"hi-de-ho-1947":112,"ghost-walks-1934":112,"eye-creatures-1965":112,"gammera-invincible-1966":112,"planet-outlaws-1953":113,"amazing-mr-x-1948":114,"green-glove-1952":114,"hercules-against-moon-men-1964":114,"yongary-1967":114,"zontar-thing-from-venus-1966":114,"snow-creature-1954":114,"bloodlust-1961":115,"five-minutes-to-live-1961":115,"lady-in-death-house-1944":115,"parole-inc-1948":115,"convicts-code-1939":115,"two-dollar-bettor-1951":115,"destroy-all-planets-1968":116,"ala-gothety-2013":152,"innahom-yasreqoun-1994":152,"el-halfout-1984":152,"meen-feena-el-haramy-1987":152,"gharib-fi-bayti-1982":152,"el-shaqqa-men-haqq-1985":152,"mister-karate-1993":152,"ahlam-hind-1988":152,"chakravyuh-2012":152,"desi-boyz-2011":152,"go-goa-gone-2013":152,"banjo-2016":152,"table-no-21-2013":152,"dishkiyaoon-2014":152,"lateef-2015":152,"phobia-2016":153,"mukkabaaz-2017":153,"highway-2014":153,"khata-meetha-2010":153,"cok-ask-2024":153,"lohusa-2024":153,"oregon-2023":153,"arif-v-216-2018":153,"ali-baba-2015":153,"mucize-2015":153,"mucize-2-2019":153,"ay-lav-yu-2010":153,"ask-bu-mu-2018":153,"bizi-hatirla-2018":153,"bizans-oyunlari-2016":154,"kim-daha-mutlu-2022":154,"kizim-icin-2013":154,"assault-operation":154,"sniper-youk":154,"crime-list":154,"lethal-sword":154,"flying-arrow":154,"stalker-1979":154,"solaris-1972":154,"gentlemen-of-fortune-1971":154,"the-star-2002":154,"sahra-iran":154,"apple-and-salma":154,"eighth-sky":154,"harga-2020":154,"milky-way-1936":117,"hercules-unchained-1959":117,"attack-of-the-monsters-1969":117,"memphis-belle-1944":117,"king-solomons-mines-1937":117,"rock-rock-rock-1956":117,"bride-of-the-gorilla-1951":118,"sign-of-four-1932":118,"little-lord-fauntleroy-1936":118,"two-weeks-to-live-1943":118,"we-dive-at-dawn-1943":118,"kansas-pacific-1953":118,"brain-that-wouldnt-die-1962":119,"ki-and-ka-2016":37,"tevar-2015":37,"u-me-aur-hum-2008":37,"gandhi-my-father-2007":37,"khalig-neama-2007":37,"bhagam-bhag-2006":37,"knight-named-death-2004":38,"aankhen-2002":38,"soldier-1998":38,"pyar-kiya-toh-darna-kya-1998":38,"raja-hindustani-1996":38,"hello-brother-1999":38,"131-ashghal-1993":39,"shams-el-zanaty-1991":39,"mosagal-khatar-1991":39,"arees-fil-yanasib-1989":39,"come-and-see-1985":39,"amar-akbar-anthony-1977":39,"deewaar-1975":40,"mirror-1975":40,"sabah-el-kheir-ya-zawgaty-1969":40,"sayedat-el-qasr-1958":40,"cranes-are-flying-1957":40,"abu-halmous-1947":40,"ten-commandments-1923":120,"black-pirate-1926":120,"grandmas-boy-1922":120,"night-counting-years-1969":120,"scrooge-1935":120,"study-in-scarlet-1933":120,"little-men-1940":121,"our-town-1940":121,"great-commandment-1939":121,"hercules-babylon-1964":121,"attack-from-space-1964":121,"the-hoodlum-1951":121,"my-pal-trigger-1946":122,"the-second-woman-1950":123,"the-ghost-train-1941":123,"dick-tracy-1945":123,"night-tide-1961":123,"revenge-of-the-zombies-1943":123,"beast-from-haunted-cave-1959":123,"cat-women-of-the-moon-1953":124,"missile-to-the-moon-1958":124,"valley-of-the-zombies-1946":124,"a-shriek-in-the-night-1933":124,"this-is-the-army-1943":124,"house-of-secrets-1936":124,"war-comes-to-america-1945":125,"babes-in-toyland-1934":126,"blue-steel-1934":126,"too-late-for-tears-1949":126,"the-bat-whispers-1930":126,"q-planes-1939":126,"the-spy-in-black-1939":126,"went-the-day-well-1942":127,"the-count-of-monte-cristo-1934":127,"the-man-in-the-iron-mask-1939":127,"ghosts-on-the-loose-1943":127,"the-trail-beyond-1934":127,"juggernaut-1936":127,"condemned-to-live-1935":128,"miss-london-ltd-1943":129,"non-stop-new-york-1937":129,"murder-baskervilles-1937":129,"cosmos-war-planets-1977":129,"wizard-of-oz-1925":129,"under-california-stars-1948":129,"private-buckaroo-1942":130,"the-quiet-one-1948":130,"cheers-miss-bishop-1941":130,"the-brain-eaters-1958":130,"nanook-of-the-north-1922":130,"destiny-1921":130,"paris-qui-dort-1925":131,"its-a-wonderful-life-1946":132,"bicycle-thieves-1948":132,"gospel-matthew-1964":132,"m-1931":132,"vampyr-1932":132,"phantom-carriage-1921":132,"master-of-house-1925":133,"hunchback-notre-dame-1923":133,"three-musketeers-1921":133,"hot-water-1924":133,"tokyo-chorus-1931":133,"yahya-el-hob-1938":133,"anbar-1948":134,"sahib-el-maqam-2020":135,"saba-el-baramba-2019":135,"khayal-maata-2019":135,"bani-adam-2018":135,"raghda-motawahisha-2018":135,"el-khalia-2017":135,"bank-el-haz-2017":136,"el-kenz-2017":136,"gawab-eateqal-2017":136,"horoub-edterary-2017":136,"kheir-we-baraka-2017":136,"abu-shanab-2016":136,"shadd-agzaa-2015":137,"el-harb-el-alamia-el-talta-2014":137,"casablanca-2019":138,"tattah-2013":138,"teta-raheeba-2012":138,"el-anesa-mami-2012":138,"x-large-2011":138,"asal-aswad-2010":138,"omar-w-salma-2-2009":139,"karkar-2007":139,"andaleeb-el-dokki-2007":139,"keda-reda-2007":139,"golmaal-again-2017":139,"khiladi-786-2012":139,"khatta-meetha-2010":140,"jab-we-met-2007":140,"welcome-2007":140,"dhamaal-2007":140,"mohamed-hussein-2019":141,"oqdet-el-khawaga-2018":141,"men-30-sana-2016":141,"hayaty-mbahdala-2015":141,"tom-we-jimmy-2013":141,"housefull-3-2016":141,"dishoom-2016":142,"housefull-2-2012":142,"de-dana-dan-2009":142,"zarf-tarek-2006":143,"ya-ana-ya-khalty-2005":143,"zaki-shan-2005":143,"saye-bahr-2004":143,"mujhse-shaadi-karogi-2004":143,"elly-baly-balk-2003":143,"ewa-weshak-2003":144,"kallim-mama-2003":144,"mafia-2002":144,"el-limby-2002":144,"devdas-2002":144,"hum-kisise-kum-nahin-2002":144,"aboud-ala-el-hodoud-1999":145,"tesbah-ala-kheir-2017":146,"gulizar-2018":149,"heyy-babyy-2007":147,"hamaty-bethebny-2014":146,"men-dahr-ragel-2015":147,"phir-hera-pheri-2006":148,"anjaana-anjaani-2010":147,"maraty-w-zawgaty-2014":146,"el-thaman-2016":146,"teri-meri-kahaani-2012":147,"road-to-berlin-2015":150,"jaan-e-mann-2006":149,"khakee-2004":148,"sayed-el-atefy-2005":146,"had-samea-haga-2009":146,"ezbet-adam-2009":147,"deewane-huye-pagal-2005":149,"ask-yolu-2006":149,"vaada-raha-2009":149,"hizli-adimlar-2004":150,"abla-tamtam-2018":150,"ahwak-2015":150,"taht-el-tarabeza-2016":150,"ocean-14-2016":151,"qosty-biyoujaany-2018":151,"el-ferqa-16-egram-2022":33,"welcome-back-2015":33,"shamitabh-2015":33,"raanjhanaa-2013":33,"golmaal-fun-unlimited-2006":33,"partner-2007":34,"khaly-men-el-kolesterol-2005":34,"gawaz-beqarar-gomhory-2001":34,"el-hob-el-awal-2000":34,"deewana-1992":35,"american-daughter-1995":35,"america-shika-bika-1993":35,"ya-azizi-kolna-losous-1989":35,"karakon-fel-sharea-1986":35,"el-touq-wel-eswera-1986":36,"mamnoua-fi-madrasat-el-banat-1986":36,"el-halafout-1985":36,"talateen-yom-fel-segn-1966":36,"yom-lel-setat-2016":42,"warda-2014":43,"halahal-2020":41,"sniff-2017":42,"coffee-bloom-2015":43,"jamun-2021":41,"anwar-ka-ajab-kissa-2020":41,"r-rajkumar-2013":44,"koyelaanchal-2014":43,"main-aur-mr-riight-2014":43,"ankhon-dekhi-2014":43,"aarakshan-2011":44,"mutluluk-zamani-2017":42,"pek-yakinda-2014":44,"gorumce-2016":42,"karakomik-2-arada-2019":41,"karakomik-kacamak-2019":41,"su-ve-ates-2013":44,"ikinci-sans-2016":42,"cocuklar-sana-emanet-2018":41,"her-sey-asktan-2016":42,"ruzgar-2018":158,"color-of-paradise-1999":158,"god-is-close-2006":158,"bhoot-returns-2012":158,"evim-sensin-2012":158,"sadece-sen-2014":158,"gunesi-gordum-2009":159,"beyaz-melek-2007":159,"bes-minare-2010":159,"hijack-2008":159,"hum-tumhare-hain-sanam-2002":159,"filhaal-2001":159,"ekkees-tareekh-2018":160,"fida-2004":160,"har-dil-jo-pyar-karega-2000":160,"fury-12-hours-2024":160,"snake-2022":161,"mountain-king-2021":161,"the-fighter-china-2022":162,"walking-to-school-2022":162,"oversize-love-2020":162,"i-want-to-go-to-your-world-2022":162,"scent-of-josephs-shirt-1995":162,"aboud-2008":162,"farewell-my-friend-2003":162,"moscow-does-not-believe-in-tears-1980":163,"railway-station-for-two-1982":163,"love-and-doves-1984":163,"ali-klay-2026":163,"ras-el-afaa-2026":163,"el-ghawy-2025":163,"fahd-el-batal-2025":163,"hakim-basha-2025":163,"w-teqabel-habib-2025":164,"haqq-arab-2024":164,"baet-el-refaei-2024":164,"jaafar-el-omda-2023":164,"taht-el-wesaya-2023":164,"el-saffara-2023":164,"1000-hamdellah-2023":164,"el-ekhteyar-3-2022":164,"gizeeret-ghomam-2022":164,"el-kabir-awy-6-2022":164,"el-nemr-2021":164,"nasl-el-aghrab-2021":165,"el-ekhteyar-2-2021":165,"el-qahera-kabul-2021":165,"el-prince-2020":165,"el-ekhteyar-2020":165,"nesr-el-saeed-2018":165,"siccin-9-2026":165,"siccin-7-2024":165,"ask-tesadufleri-sever-2011":165,"sniper-vengeance-2022":166,"huge-shark-2021":166,"grave-robbers-dragon-2022":166,"grey-wolf-2023":166,"raging-fire-youku-2023":167,"fat-buddies-2018":167,"over-again-2019":167,"science-sensibility-2017":167,"tango-charlie-2005":167,"dil-ka-rishta-2003":167,"jab-pyaar-kisise-1998":168,"judwaa-1997":168,"nanhe-jaisalmer-2007":168,"on-the-road-to-berlin-2015":168,"viy-1967":168,"white-sun-desert-1970":168,"darsh-2026":169,"el-hashashin-2024":169,"el-meallem-2024":169,"el-kebeer-awi-8-2024":169,"hagma-mortda-2021":169,"fe-baytena-robot-2021":169,"naguib-zahy-zarkash-2021":170,"wade3-amny-2017":170,"raya-w-sakina-2005":170,"uturn-2021":170,"yehia-we-kenooz-2023":170,"vezir-parmagi-2016":170,"hayat-surprizlerle-2026":171,"kardeslik-adasi-2024":171,"qalb-ghany-2025":171,"fatma-2023":171,"sabir-2026":171,"cobanin-ibadeti-2023":171,"kambakkht-ishq-2009":172,"rishtey-2002":172,"hum-hain-rahi-1993":172,"kunwara-2000":172,"ek-ajnabee-2005":172,"8x10-tasveer-2009":172,"kidnap-2008":173,"asambhav-2004":173,"fool-n-final-2007":173,"king-of-snipers-2023":173,"im-undercover-2026":173,"art-of-war-2024":173,"blind-hero-2022":174,"sun-flower-2022":174,"yu-chi-gong-2022":174,"swimming-dragon-sword-2022":174,"be-a-real-hero-2022":174,"jungle-chase-2024":174,"shaolin-warriors-2022":175,"crazy-tsunami-2021":175,"mimino-1977":175,"office-romance-1977":175,"kidnapping-caucasian-1967":175,"diamond-arm-1969":175,"ivan-vasilyevich-1973":176,"fate-of-a-man-1959":176,"summer-dream-2016":176,"if-we-were-a-season-2017":176,"miss-kim-mystery-2018":176,"tuna-and-dolphin-2018":176,"tale-of-bookworm-2014":177,"24-hours-to-live-2017":177,"martin-eden-2024":177,"the-rocket-2020":177,"mistaken-2023":177,"chefchaouen-2017":177,"heart-of-fes-2020":178,"meteor-hunters-2021":178,"atlas-villages-2017":178});
