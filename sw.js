@@ -2,11 +2,9 @@
    الصفحة والكتالوج: نت الأول بمهلة قصيرة ثم الكاش (تحديث تلقائي مع كل نشر،
    ومن غير ما النت الضعيف يعلّق الفتح). الصور والبوسترات والترجمة: كاش الأول
    وتحديث في الخلفية. غيّر رقم النسخة مع كل نشر كبير. */
-const VERSION = "mano-cinema-v2-2026-12-20";
+const VERSION = "mano-cinema-v3-2026-12-20";
 const CORE = ["/", "/index.html", "/assets/catalog.js", "/assets/overviews.js", "/manifest.json",
-  "/assets/creator.jpg", "/assets/intro-1.jpg", "/assets/intro-2.jpg",
-  "/assets/intro-3.jpg", "/assets/intro-4.jpg", "/assets/intro-5.jpg",
-  "/assets/intro-6.jpg", "/icon-192.png"];
+  "/assets/intro-data.js", "/icon-192.png"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(
