@@ -2,1085 +2,764 @@ POSTER_CHUNK = {"banat-el-shams-2015":155,"ala-gothety-2013":152,"innahom-yasreq
 "babes-in-toyland-1934":126,"blue-steel-1934":126,"too-late-for-tears-1949":126,"the-bat-whispers-1930":126,"q-planes-1939":126,"the-spy-in-black-1939":126,"went-the-day-well-1942":127,"the-count-of-monte-cristo-1934":127,"the-man-in-the-iron-mask-1939":127,"ghosts-on-the-loose-1943":127,"the-trail-beyond-1934":127,"juggernaut-1936":127,"miss-london-ltd-1943":129,"non-stop-new-york-1937":129,"murder-baskervilles-1937":129,"cosmos-war-planets-1977":129,"wizard-of-oz-1925":129,"under-california-stars-1948":129,"private-buckaroo-1942":130,"the-quiet-one-1948":130,"cheers-miss-bishop-1941":130,"the-brain-eaters-1958":130,"nanook-of-the-north-1922":130,"destiny-1921":130,"paris-qui-dort-1925":131,"condemned-to-live-1935":128,"its-a-wonderful-life-1946":132,"bicycle-thieves-1948":132,"gospel-matthew-1964":132,"m-1931":132,"vampyr-1932":132,"phantom-carriage-1921":132,"master-of-house-1925":133,"hunchback-notre-dame-1923":133,"three-musketeers-1921":133,"hot-water-1924":133,"tokyo-chorus-1931":133,"yahya-el-hob-1938":133,"anbar-1948":134,"casablanca-2019":138,"tattah-2013":138,"teta-raheeba-2012":138,"el-anesa-mami-2012":138,"x-large-2011":138,"asal-aswad-2010":138,"omar-w-salma-2-2009":139,"karkar-2007":139,"andaleeb-el-dokki-2007":139,"keda-reda-2007":139,"golmaal-again-2017":139,"khiladi-786-2012":139,"khatta-meetha-2010":140,"blue-2009":140,"golmaal-returns-2008":140,"jab-we-met-2007":140,"welcome-2007":140,"dhamaal-2007":140,"mohamed-hussein-2019":141,"oqdet-el-khawaga-2018":141,"men-30-sana-2016":141,"hayaty-mbahdala-2015":141,"tom-we-jimmy-2013":141,"housefull-3-2016":141,"dishoom-2016":142,"housefull-2-2012":142,"rockstar-2011":142,"paathshaala-2010":142,"de-dana-dan-2009":142,"drona-2008":142,"zarf-tarek-2006":143,"ya-ana-ya-khalty-2005":143,"zaki-shan-2005":143,"saye-bahr-2004":143,"mujhse-shaadi-karogi-2004":143,"elly-baly-balk-2003":143,"ewa-weshak-2003":144,"kallim-mama-2003":144,"mafia-2002":144,"el-limby-2002":144,"devdas-2002":144,"hum-kisise-kum-nahin-2002":144,"aboud-ala-el-hodoud-1999":145,"tesbah-ala-kheir-2017":146,"gulizar-2018":149,"housefull-2010":147,"heyy-babyy-2007":147,"hamaty-bethebny-2014":146,"men-dahr-ragel-2015":147,"phir-hera-pheri-2006":148,"anjaana-anjaani-2010":147,"maraty-w-zawgaty-2014":146,"el-thaman-2016":146,"teri-meri-kahaani-2012":147,"road-to-berlin-2015":150,"jaan-e-mann-2006":149,"sunday-2008":148,"khakee-2004":148,"sayed-el-atefy-2005":146,"had-samea-haga-2009":146,"ezbet-adam-2009":147,"deewane-huye-pagal-2005":149,"ask-yolu-2006":149,"white-tiger-2012":150,"vaada-raha-2009":149,"chalo-dilli-2011":149,"hizli-adimlar-2004":150,"abla-tamtam-2018":150,"ahwak-2015":150,"taht-el-tarabeza-2016":150,"ocean-14-2016":151,"qosty-biyoujaany-2018":151,"el-ferqa-16-egram-2022":33,"welcome-back-2015":33,"shamitabh-2015":33,"raanjhanaa-2013":33,"golmaal-fun-unlimited-2006":33,"partner-2007":34,"tere-naam-2003":34,"khaly-men-el-kolesterol-2005":34,"gawaz-beqarar-gomhory-2001":34,"el-hob-el-awal-2000":34,"deewana-1992":35,"american-daughter-1995":35,"america-shika-bika-1993":35,"ya-azizi-kolna-losous-1989":35,"karakon-fel-sharea-1986":35,"el-touq-wel-eswera-1986":36,"mamnoua-fi-madrasat-el-banat-1986":36,"el-halafout-1985":36,"talateen-yom-fel-segn-1966":36,"ki-and-ka-2016":37,"tevar-2015":37,"u-me-aur-hum-2008":37,"gandhi-my-father-2007":37,"khalig-neama-2007":37,"bhagam-bhag-2006":37,"knight-named-death-2004":38,"aankhen-2002":38,"soldier-1998":38,"pyar-kiya-toh-darna-kya-1998":38,"raja-hindustani-1996":38,"hello-brother-1999":38,"131-ashghal-1993":39,"shams-el-zanaty-1991":39,"mosagal-khatar-1991":39,"arees-fil-yanasib-1989":39,"come-and-see-1985":39,"amar-akbar-anthony-1977":39,"deewaar-1975":40,"mirror-1975":40,"sabah-el-kheir-ya-zawgaty-1969":40,"sayedat-el-qasr-1958":40,"cranes-are-flying-1957":40,"abu-halmous-1947":40};
 var DATA = [];
 DATA.push(
-{id:"his-girl-friday",ar:"فتاته ليوم الجمعة",en:"His Girl Friday",year:1940,rating:7.8,type:"movie",free:true,len:"ساعة و٣٢ دقيقة",lenEn:"1h 32m",q:"HD",genres:["كوميديا","رومانسي"],trend:62,
-ov:"رئيس تحرير ماكر يحاول منع صحفيته النجمة — وطليقته — من ترك الجريدة والزواج،",
-ovEn:"A scheming editor tries to stop his star reporter — and ex-wife"},
-{id:"the-general",ar:"الجنرال",en:"The General",year:1926,rating:8.1,type:"movie",free:true,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"HD",genres:["كوميديا","أكشن","مغامرات"],trend:63,
-ov:"سائق قطار يطارد وحده جيشاً كاملاً لاستعادة قطاره وحبيبته.",
-ovEn:"A train engineer single-handedly chases an army to recover his locomotive and his girl."},
-{id:"sherlock-jr",ar:"شيرلوك الصغير",en:"Sherlock Jr.",year:1924,rating:8.1,type:"movie",free:true,len:"٤٥ دقيقة",lenEn:"45m",q:"HD",genres:["كوميديا"],trend:64,
-ov:"عامل عرض سينمائي يحلم أن يصبح محققاً، فيدخل حرفياً داخل شاشة الفيلم.",
-ovEn:"A cinema projectionist dreams of being a detective and literally walks into the movie screen."},
-{id:"house-haunted-hill",ar:"بيت على التل المسكون",en:"House on Haunted Hill",year:1959,rating:6.8,type:"movie",free:true,len:"ساعة و١٥ دقيقة",lenEn:"1h 15m",q:"HD",genres:["رعب","إثارة"],trend:65,
-ov:"مليونير غريب يعرض عشرة آلاف دولار على خمسة ضيوف إن قضوا ليلة كاملة في بيت مسكون.",
-ovEn:"An eccentric millionaire offers $10,000 to five guests who survive one night in a haunted house."},
-{id:"my-man-godfrey",ar:"رجلي غودفري",en:"My Man Godfrey",year:1936,rating:7.9,type:"movie",free:true,len:"ساعة و٣٥ دقيقة",lenEn:"1h 35m",q:"HD",genres:["كوميديا","رومانسي"],trend:66,
-ov:"فتاة ثرية طائشة توظّف رجلاً مشرداً خادماً في قصر عائلتها، فيقلب حياتهم كلها رأساً على عقب.",
-ovEn:"A scatterbrained heiress hires a homeless man as the family butler, and he turns their whole world…"},
-{id:"carnival-of-souls",ar:"كرنفال الأرواح",en:"Carnival of Souls",year:1962,rating:7.0,type:"movie",free:true,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"HD",genres:["رعب","دراما"],trend:67,
-ov:"عازفة أورغن تنجو من حادث مميت ثم تطاردها وجوه شاحبة ونداء غامض من مدينة ملاهٍ مهجورة.",
-ovEn:"An organist survives a fatal crash, then pale faces and an abandoned carnival begin calling her."},
-{id:"the-hitch-hiker",ar:"المسافر على الطريق",en:"The Hitch-Hiker",year:1953,rating:7.0,type:"movie",free:true,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"HD",genres:["جريمة","إثارة"],trend:68,
-ov:"صديقان في رحلة صيد يقلّان راكباً غامضاً، فيتحول إلى قاتل هارب يسيطر عليهما بالمسدس عبر الصحراء.",
-ovEn:"Two friends on a fishing trip pick up a hitch-hiker who turns out to be an escaped killer holding them…"},
-{id:"nosferatu",ar:"نوسفيراتو",en:"Nosferatu",year:1922,rating:7.8,type:"movie",free:true,len:"ساعة و٣٤ دقيقة",lenEn:"1h 34m",q:"HD",genres:["رعب","فانتازيا"],trend:69,
-ov:"الكونت أورلوك، مصاص الدماء الأصلي، يسافر من ترانسيلفانيا ناشراً الطاعون والرعب.",
-ovEn:"Count Orlok, the original vampire, travels from Transylvania spreading plague and terror."},
-{id:"detour",ar:"المنعطف",en:"Detour",year:1945,rating:7.3,type:"movie",free:true,len:"ساعة و٨ دقائق",lenEn:"1h 8m",q:"HD",genres:["جريمة","دراما","إثارة"],trend:70,
-ov:"عازف بيانو يركب مع غريب فيموت الرجل فجأة، فينتحل هويته ويدخل دوامة قدر لا مفر منها.",
-ovEn:"A pianist hitches a ride, the driver dies suddenly, and he assumes his identity"}
+{id:"his-girl-friday",ar:"فتاته ليوم الجمعة",en:"His Girl Friday",year:1940,rating:7.8,type:"movie",free:true,len:"ساعة و٣٢ دقيقة",lenEn:"1h 32m",q:"HD",genres:["كوميديا","رومانسي"],trend:62
+},
+{id:"the-general",ar:"الجنرال",en:"The General",year:1926,rating:8.1,type:"movie",free:true,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"HD",genres:["كوميديا","أكشن","مغامرات"],trend:63
+},
+{id:"sherlock-jr",ar:"شيرلوك الصغير",en:"Sherlock Jr.",year:1924,rating:8.1,type:"movie",free:true,len:"٤٥ دقيقة",lenEn:"45m",q:"HD",genres:["كوميديا"],trend:64
+},
+{id:"house-haunted-hill",ar:"بيت على التل المسكون",en:"House on Haunted Hill",year:1959,rating:6.8,type:"movie",free:true,len:"ساعة و١٥ دقيقة",lenEn:"1h 15m",q:"HD",genres:["رعب","إثارة"],trend:65
+},
+{id:"my-man-godfrey",ar:"رجلي غودفري",en:"My Man Godfrey",year:1936,rating:7.9,type:"movie",free:true,len:"ساعة و٣٥ دقيقة",lenEn:"1h 35m",q:"HD",genres:["كوميديا","رومانسي"],trend:66
+},
+{id:"carnival-of-souls",ar:"كرنفال الأرواح",en:"Carnival of Souls",year:1962,rating:7.0,type:"movie",free:true,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"HD",genres:["رعب","دراما"],trend:67
+},
+{id:"the-hitch-hiker",ar:"المسافر على الطريق",en:"The Hitch-Hiker",year:1953,rating:7.0,type:"movie",free:true,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"HD",genres:["جريمة","إثارة"],trend:68
+},
+{id:"nosferatu",ar:"نوسفيراتو",en:"Nosferatu",year:1922,rating:7.8,type:"movie",free:true,len:"ساعة و٣٤ دقيقة",lenEn:"1h 34m",q:"HD",genres:["رعب","فانتازيا"],trend:69
+},
+{id:"detour",ar:"المنعطف",en:"Detour",year:1945,rating:7.3,type:"movie",free:true,len:"ساعة و٨ دقائق",lenEn:"1h 8m",q:"HD",genres:["جريمة","دراما","إثارة"],trend:70
+}
 );
 var byId = {};
 DATA.push(
-{id:"wing-it",ar:"طِر بها!",en:"Wing It!",year:2023,rating:null,type:"movie",free:true,short:true,len:"٤ دقائق",lenEn:"4 min",q:"HD",genres:["أنيميشن", "كوميديا"],trend:140,featured:true,ov:"مهندس متوتر بيجيله زيارة غير مرحب بها من كلب… وكلب تاني… في فوضى كوميدية من Blender.",ovEn:"An uptight engineer gets an unwelcome visit from a dog — and then another — in this Blender comedy."},
-{id:"charge",ar:"الشحنة",en:"Charge",year:2022,rating:null,type:"movie",free:true,short:true,len:"٤ دقائق",lenEn:"4 min",q:"HD",genres:["أنيميشن", "خيال علمي"],trend:142,featured:true,ov:"في مستقبل نادر الطاقة، عامل عجوز بيحاول يحمي آخر شحنة كهربا عنده.",ovEn:"In an energy-scarce dystopia, an old worker fights to protect his last charge of power."},
-{id:"sprite-fright",ar:"رعب الجنيات",en:"Sprite Fright",year:2021,rating:null,type:"movie",free:true,short:true,len:"١١ دقيقة",lenEn:"11 min",q:"HD",genres:["أنيميشن", "رعب", "كوميديا"],trend:145,featured:true,ov:"مجموعة مراهقين في الغابة بيقابلوا جنيات صغيرة لطيفة الشكل… ومرعبة جداً.",ovEn:"Teenagers in the forest meet cute little mushroom sprites — who are anything but cute."},
-{id:"coffee-run",ar:"جري القهوة",en:"Coffee Run",year:2020,rating:null,type:"movie",free:true,short:true,len:"٣ دقائق",lenEn:"3 min",q:"HD",genres:["أنيميشن", "رومانسي"],trend:147,featured:true,ov:"بنت بتجري بوقود الكافيين وسط ذكريات علاقتها اللي فاتت الحلوة والمرة.",ovEn:"Fueled by caffeine, a young woman runs through the bittersweet memories of her past relationship."},
-{id:"spring",ar:"الربيع",en:"Spring",year:2019,rating:null,type:"movie",free:true,short:true,len:"٨ دقائق",lenEn:"8 min",q:"HD",genres:["أنيميشن", "فانتازيا"],trend:148,featured:true,ov:"بنت راعية وكلبها بيواجهوا أرواح غامضة في الغابة عشان يكملوا دورة الحياة.",ovEn:"A shepherd girl and her dog face mysterious spirits in the forest to continue the cycle of life."},
-{id:"agent-327",ar:"العميل ٣٢٧: عملية الحلاق",en:"Agent 327: Operation Barbershop",year:2017,rating:null,type:"movie",free:true,short:true,len:"٤ دقائق",lenEn:"4 min",q:"HD",genres:["أنيميشن", "أكشن", "كوميديا"],trend:151,ov:"العميل السري ٣٢٧ بيدخل صالون حلاقة مشبوه في مهمة كوميدية مليانة أكشن.",ovEn:"Secret agent 327 enters a suspicious barbershop on a comic, action-packed mission."},
-{id:"caminandes-3",ar:"كامينانديس ٣: الأصدقاء",en:"Caminandes 3: Llamigos",year:2016,rating:null,type:"movie",free:true,short:true,len:"٣ دقائق",lenEn:"3 min",q:"HD",genres:["أنيميشن", "كوميديا", "عائلي"],trend:152,ov:"كورو اللاما بيتصارع مع أوتي البطريق على آخر حبة توت في شتاء باتاجونيا.",ovEn:"Koro the llama battles Oti the penguin over the last berry in a Patagonian winter."},
-{id:"glass-half",ar:"نصف الكوب",en:"Glass Half",year:2015,rating:null,type:"movie",free:true,short:true,len:"٣ دقائق",lenEn:"3 min",q:"HD",genres:["أنيميشن", "كوميديا"],trend:153,ov:"ناقدين فن هواة بيتخانقوا على كل لوحة في معرض، لحد ما يلاقوا عمل يتفقوا عليه.",ovEn:"Two amateur art critics argue over every piece in a gallery — until they find one they agree on."},
-{id:"cosmos-laundromat",ar:"مغسلة الكون",en:"Cosmos Laundromat",year:2015,rating:null,type:"movie",free:true,short:true,len:"١٢ دقيقة",lenEn:"12 min",q:"HD",genres:["أنيميشن", "خيال علمي", "دراما"],trend:154,ov:"على جزيرة مهجورة، الخروف فرانك بيقابل بائع غريب بيعرض عليه هدية العمر… بس العمر ده ليه حدود.",ovEn:"On a desolate island, sheep Franck meets a quirky salesman offering the gift of a lifetime — with limits."},
-{id:"caminandes-2",ar:"كامينانديس ٢: اللاما الكبيرة",en:"Caminandes 2: Gran Dillama",year:2013,rating:null,type:"movie",free:true,short:true,len:"٢ دقيقة",lenEn:"2 min",q:"HD",genres:["أنيميشن", "كوميديا", "عائلي"],trend:155,ov:"كورو اللاما بيحاول يوصل للأكل على الناحية التانية من الطريق في مغامرة كوميدية صامتة.",ovEn:"Koro the llama tries to reach food across the road in a silent comic adventure."},
-{id:"tears-of-steel",ar:"دموع من الصلب",en:"Tears of Steel",year:2012,rating:null,type:"movie",free:true,short:true,len:"١٢ دقيقة",lenEn:"12 min",q:"HD",genres:["خيال علمي", "أكشن"],trend:158,ov:"بعد ٤٠ سنة من غزو الروبوتات لأمستردام، مجموعة علماء بيحاولوا يغيروا الماضي.",ovEn:"Forty years after robots invaded Amsterdam, scientists try to rewrite the past."},
-{id:"sintel",ar:"سينتل",en:"Sintel",year:2010,rating:null,type:"movie",free:true,short:true,len:"١٥ دقيقة",lenEn:"15 min",q:"HD",genres:["أنيميشن", "فانتازيا", "مغامرات"],trend:160,ov:"بنت شابة بتدور على التنين الصغير اللي كانت صديقته وفقدته، في رحلة مؤثرة عبر الصحاري والجبال.",ovEn:"A young girl searches for the baby dragon she once befriended and lost, across deserts and mountains."},
-{id:"big-buck-bunny",ar:"الأرنب العملاق باك",en:"Big Buck Bunny",year:2008,rating:null,type:"movie",free:true,short:true,len:"١٠ دقائق",lenEn:"10 min",q:"HD",genres:["أنيميشن", "كوميديا", "عائلي"],trend:161,ov:"أرنب عملاق قلبه أكبر منه، لحد ما تلات قوارض يضايقوه في يوم مشمس وحاجة جواه تنفجر.",ovEn:"A giant rabbit with a heart bigger than himself snaps when three rodents harass him."},
-{id:"elephants-dream",ar:"حلم الفيلة",en:"Elephants Dream",year:2006,rating:null,type:"movie",free:true,short:true,len:"١١ دقيقة",lenEn:"11 min",q:"HD",genres:["أنيميشن", "خيال علمي"],trend:162,ov:"أول فيلم مفتوح من Blender: رحلة غريبة جوه آلة لا نهائية غامضة.",ovEn:"The first Blender open movie: a strange journey inside a mysterious infinite machine."},
+{id:"wing-it",ar:"طِر بها!",en:"Wing It!",year:2023,rating:null,type:"movie",free:true,short:true,len:"٤ دقائق",lenEn:"4 min",q:"HD",genres:["أنيميشن", "كوميديا"],trend:140,featured:true},
+{id:"charge",ar:"الشحنة",en:"Charge",year:2022,rating:null,type:"movie",free:true,short:true,len:"٤ دقائق",lenEn:"4 min",q:"HD",genres:["أنيميشن", "خيال علمي"],trend:142,featured:true},
+{id:"sprite-fright",ar:"رعب الجنيات",en:"Sprite Fright",year:2021,rating:null,type:"movie",free:true,short:true,len:"١١ دقيقة",lenEn:"11 min",q:"HD",genres:["أنيميشن", "رعب", "كوميديا"],trend:145,featured:true},
+{id:"coffee-run",ar:"جري القهوة",en:"Coffee Run",year:2020,rating:null,type:"movie",free:true,short:true,len:"٣ دقائق",lenEn:"3 min",q:"HD",genres:["أنيميشن", "رومانسي"],trend:147,featured:true},
+{id:"spring",ar:"الربيع",en:"Spring",year:2019,rating:null,type:"movie",free:true,short:true,len:"٨ دقائق",lenEn:"8 min",q:"HD",genres:["أنيميشن", "فانتازيا"],trend:148,featured:true},
+{id:"agent-327",ar:"العميل ٣٢٧: عملية الحلاق",en:"Agent 327: Operation Barbershop",year:2017,rating:null,type:"movie",free:true,short:true,len:"٤ دقائق",lenEn:"4 min",q:"HD",genres:["أنيميشن", "أكشن", "كوميديا"],trend:151},
+{id:"caminandes-3",ar:"كامينانديس ٣: الأصدقاء",en:"Caminandes 3: Llamigos",year:2016,rating:null,type:"movie",free:true,short:true,len:"٣ دقائق",lenEn:"3 min",q:"HD",genres:["أنيميشن", "كوميديا", "عائلي"],trend:152},
+{id:"glass-half",ar:"نصف الكوب",en:"Glass Half",year:2015,rating:null,type:"movie",free:true,short:true,len:"٣ دقائق",lenEn:"3 min",q:"HD",genres:["أنيميشن", "كوميديا"],trend:153},
+{id:"cosmos-laundromat",ar:"مغسلة الكون",en:"Cosmos Laundromat",year:2015,rating:null,type:"movie",free:true,short:true,len:"١٢ دقيقة",lenEn:"12 min",q:"HD",genres:["أنيميشن", "خيال علمي", "دراما"],trend:154},
+{id:"caminandes-2",ar:"كامينانديس ٢: اللاما الكبيرة",en:"Caminandes 2: Gran Dillama",year:2013,rating:null,type:"movie",free:true,short:true,len:"٢ دقيقة",lenEn:"2 min",q:"HD",genres:["أنيميشن", "كوميديا", "عائلي"],trend:155},
+{id:"tears-of-steel",ar:"دموع من الصلب",en:"Tears of Steel",year:2012,rating:null,type:"movie",free:true,short:true,len:"١٢ دقيقة",lenEn:"12 min",q:"HD",genres:["خيال علمي", "أكشن"],trend:158},
+{id:"sintel",ar:"سينتل",en:"Sintel",year:2010,rating:null,type:"movie",free:true,short:true,len:"١٥ دقيقة",lenEn:"15 min",q:"HD",genres:["أنيميشن", "فانتازيا", "مغامرات"],trend:160},
+{id:"big-buck-bunny",ar:"الأرنب العملاق باك",en:"Big Buck Bunny",year:2008,rating:null,type:"movie",free:true,short:true,len:"١٠ دقائق",lenEn:"10 min",q:"HD",genres:["أنيميشن", "كوميديا", "عائلي"],trend:161},
+{id:"elephants-dream",ar:"حلم الفيلة",en:"Elephants Dream",year:2006,rating:null,type:"movie",free:true,short:true,len:"١١ دقيقة",lenEn:"11 min",q:"HD",genres:["أنيميشن", "خيال علمي"],trend:162},
 );
 DATA.push(
-{id:"caminandes-1",ar:"كامينانديس ١: دراما اللاما",en:"Caminandes 1: Llama Drama",year:2013,rating:null,type:"movie",free:true,short:true,len:"دقيقة ونصف",lenEn:"2 min",q:"HD",genres:["أنيميشن","وثائقي","كوميديا","عائلي"],trend:301,ov:"لاما عنيدة تحاول عبور طريق ريفي، وكل محاولة تتحول إلى مغامرة مضحكة.",ovEn:"A stubborn llama tries to cross a country road and every attempt becomes a funny adventure."},
-{id:"fast-and-furious-1954",ar:"السرعة والغضب (الأصلي ١٩٥٤)",en:"The Fast and the Furious (1954)",year:1954,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٣ دقيقة",lenEn:"1h 13m",q:"HD",genres:["أكشن","جريمة","إثارة"],trend:305,ov:"سائق شاحنة هارب من تهمة قتل يخطف فتاة وسيارتها الرياضية وينطلق في مطاردة على الطرق.",ovEn:"A truck driver fleeing a murder charge kidnaps a woman and her sports car for a road chase."},
-{id:"suddenly-1954",ar:"فجأة",en:"Suddenly",year:1954,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٦ دقيقة",lenEn:"1h 16m",q:"HD",genres:["إثارة","جريمة","دراما"],trend:306,ov:"قاتل محترف يحتل بيتاً يطل على محطة قطار لاغتيال الرئيس، ويحتجز العائلة رهائن.",ovEn:"A professional killer takes over a house overlooking a train station to assassinate the President,…"},
-{id:"kansas-city-confidential",ar:"سرّي كانساس سيتي",en:"Kansas City Confidential",year:1952,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٩ دقيقة",lenEn:"1h 39m",q:"HD",genres:["جريمة","إثارة"],trend:307,ov:"سائق توصيل يُتهم ظلماً في سرقة بنك، فيطارد العصابة الحقيقية ليثبت براءته.",ovEn:"A delivery driver is framed for a bank robbery and hunts the real gang to clear his name."},
-{id:"royal-wedding",ar:"الزفاف الملكي",en:"Royal Wedding",year:1951,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٢ دقيقة",lenEn:"1h 32m",q:"HD",genres:["كوميديا","رومانسي","عائلي"],trend:309,ov:"أخ وأخت راقصان يسافران إلى لندن وقت الزفاف الملكي فيقع كل منهما في الحب.",ovEn:"A brother-and-sister dance act travel to London for the royal wedding and both fall in love."},
-{id:"only-the-valiant",ar:"الشجعان فقط",en:"Only the Valiant",year:1951,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٥ دقيقة",lenEn:"1h 45m",q:"HD",genres:["أكشن","دراما","مغامرات"],trend:310,ov:"ضابط فرسان يقود مجموعة جنود متمردين للدفاع عن حصن مهجور ضد هجوم وشيك. وسترن بطولة غريغوري بيك.",ovEn:"A cavalry officer leads a group of misfit soldiers to defend an abandoned fort against an imminent…"},
-{id:"impact-1949",ar:"الصدمة",en:"Impact",year:1949,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٠ دقيقة",lenEn:"1h 50m",q:"HD",genres:["جريمة","دراما","إثارة"],trend:311,ov:"رجل أعمال ينجو من محاولة قتل دبرتها زوجته وعشيقها، فيختفي ويراقب من بعيد. فيلم نوار مشوق.",ovEn:"A businessman survives a murder plot by his wife and her lover, then disappears and watches from afar."},
-{id:"doa-1949",ar:"ميت عند الوصول",en:"D.O.A.",year:1949,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٣ دقيقة",lenEn:"1h 23m",q:"HD",genres:["جريمة","إثارة"],trend:312,ov:"رجل يكتشف أنه سُمم ببطء ولم يتبق له سوى أيام، فيطارد قاتله بنفسه قبل أن يموت. من أعظم أفلام النوار.",ovEn:"A man discovers he has been slowly poisoned and has only days left, so he hunts his own killer before he…"},
-{id:"my-favorite-brunette",ar:"سمرائي المفضلة",en:"My Favorite Brunette",year:1947,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٧ دقيقة",lenEn:"1h 27m",q:"HD",genres:["كوميديا","جريمة"],trend:313,ov:"مصور ينتحل شخصية محقق خاص فيتورط في قضية خطف خطيرة.",ovEn:"A photographer impersonates a private detective and gets tangled in a dangerous kidnapping case."},
-{id:"the-stranger",ar:"الغريب",en:"The Stranger",year:1946,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣١ دقيقة",lenEn:"1h 31m",q:"HD",genres:["إثارة","دراما","جريمة"],trend:314,ov:"محقق يطارد مجرم حرب نازي متخفياً كمدرس محترم في بلدة صغيرة.",ovEn:"An investigator hunts a Nazi war criminal hiding as a respected teacher in a small town."},
-{id:"dressed-to-kill-1946",ar:"مرتدياً للقتل",en:"Dressed to Kill",year:1946,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٢ دقيقة",lenEn:"1h 12m",q:"HD",genres:["جريمة","إثارة"],trend:315,ov:"شيرلوك هولمز يطارد عصابة سرقت ألواح طباعة أوراق نقدية مخبأة في علب موسيقية. باسل راثبون في أشهر أدواره.",ovEn:"Sherlock Holmes hunts a gang that stole banknote printing plates hidden in music boxes."},
-{id:"sherlock-secret-weapon",ar:"شيرلوك هولمز والسلاح السري",en:"Sherlock Holmes and the Secret Weapon",year:1943,rating:null,type:"movie",free:true,short:false,len:"ساعة و٨ دقائق",lenEn:"1h 8m",q:"HD",genres:["جريمة","إثارة","مغامرات"],trend:317,ov:"هولمز يحمي مخترع قنبلة سرية من عملاء النازي ومن عدوه موريارتي. مغامرة حربية سريعة الإيقاع.",ovEn:"Holmes protects the inventor of a secret bomb from Nazi agents and his enemy Moriarty."},
-{id:"jungle-book-1942",ar:"كتاب الأدغال (١٩٤٢)",en:"Jungle Book (1942)",year:1942,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٥ دقيقة",lenEn:"1h 45m",q:"HD",genres:["مغامرات","عائلي","دراما"],trend:318,ov:"ماوكلي، الفتى الذي ربته الذئاب، يعود إلى البشر فيكتشف كنزاً مدفوناً وطمع الإنسان.",ovEn:"Mowgli, the boy raised by wolves, returns to humans and discovers buried treasure and human greed."},
-{id:"penny-serenade",ar:"أغنية البنس",en:"Penny Serenade",year:1941,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٩ دقيقة",lenEn:"1h 59m",q:"HD",genres:["دراما","رومانسي"],trend:319,ov:"زوجان يستعيدان قصة حبهما وتبنيهما طفلة عبر أسطوانات قديمة. كاري غرانت في ترشيحه الأول للأوسكار.",ovEn:"A couple relive their love story and adopting a child through old records."},
-{id:"meet-john-doe",ar:"قابل جون دو",en:"Meet John Doe",year:1941,rating:null,type:"movie",free:true,short:false,len:"ساعتان ودقيقتان",lenEn:"2h 2m",q:"HD",genres:["دراما","كوميديا"],trend:320,ov:"صحفية تخترع شخصية رجل عادي يهدد بالانتحار احتجاجاً، فتتحول الكذبة إلى حركة شعبية. فرانك كابرا وغاري كوبر.",ovEn:"A reporter invents an ordinary man threatening suicide in protest, and the lie becomes a popular…"},
-{id:"santa-fe-trail",ar:"درب سانتا في",en:"Santa Fe Trail",year:1940,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٠ دقيقة",lenEn:"1h 50m",q:"HD",genres:["أكشن","مغامرات","دراما"],trend:321,ov:"ضباط فرسان شباب يطاردون المناضل جون براون قبل الحرب الأهلية الأمريكية.",ovEn:"Young cavalry officers hunt abolitionist John Brown before the American Civil War."},
-{id:"little-princess",ar:"الأميرة الصغيرة",en:"The Little Princess",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"HD",genres:["دراما","عائلي"],trend:322,ov:"فتاة في مدرسة داخلية تفقد كل شيء حين يُظن أن والدها مات في الحرب، لكنها لا تفقد الأمل.",ovEn:"A boarding-school girl loses everything when her father is presumed dead in the war, but never loses…"},
-{id:"gullivers-travels",ar:"رحلات غاليفر",en:"Gulliver's Travels",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٣ دقيقة",lenEn:"1h 13m",q:"HD",genres:["أنيميشن","مغامرات","عائلي"],trend:323,ov:"غاليفر يصل إلى بلاد الأقزام ليليبوت فيصبح عملاقاً بينهم ويوقف حرباً بين مملكتين.",ovEn:"Gulliver reaches the land of the tiny Lilliputians, becoming a giant among them and stopping a war."},
-{id:"flying-deuces",ar:"الطائران المجنونان",en:"The Flying Deuces",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و٨ دقائق",lenEn:"1h 8m",q:"HD",genres:["كوميديا","مغامرات"],trend:324,ov:"لوريل وهاردي ينضمان إلى الفيلق الأجنبي الفرنسي هرباً من قلب مكسور، فتتوالى الكوارث المضحكة.",ovEn:"Laurel and Hardy join the French Foreign Legion to escape a broken heart, and comic disasters follow."},
-{id:"star-is-born-1937",ar:"وُلد نجم",en:"A Star Is Born",year:1937,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥١ دقيقة",lenEn:"1h 51m",q:"HD",genres:["دراما","رومانسي"],trend:325,ov:"نجم سينمائي مدمن يساعد فتاة صاعدة على الشهرة بينما تنهار حياته. النسخة الأصلية الملونة من القصة الخالدة.",ovEn:"An alcoholic movie star helps a rising young actress to fame while his own life collapses."},
-{id:"nothing-sacred",ar:"لا شيء مقدس",en:"Nothing Sacred",year:1937,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"HD",genres:["كوميديا","رومانسي"],trend:326,ov:"صحفي يصنع نجمة من فتاة يُقال إنها تحتضر، لكنها في الحقيقة سليمة تماماً. كوميديا لاذعة عن صناعة الشهرة.",ovEn:"A reporter makes a star of a girl said to be dying, though she is perfectly healthy."},
-{id:"as-you-like-it-1936",ar:"كما تشاء",en:"As You Like It",year:1936,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٦ دقيقة",lenEn:"1h 36m",q:"HD",genres:["كوميديا","رومانسي","دراما"],trend:327,ov:"روزاليند تتنكر في زي رجل وتهرب إلى الغابة حيث تلتقي حبيبها.",ovEn:"Rosalind disguises herself as a man and flees to the forest where she meets her love."},
-{id:"secret-agent-1936",ar:"العميل السري",en:"Secret Agent",year:1936,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٦ دقيقة",lenEn:"1h 26m",q:"HD",genres:["إثارة","جريمة"],trend:328,ov:"كاتب يُجند جاسوساً في الحرب العالمية الأولى ويُكلف باغتيال عميل عدو في سويسرا.",ovEn:"A writer is recruited as a WWI spy and ordered to assassinate an enemy agent in Switzerland."},
-{id:"the-ghoul-1933",ar:"الغول",en:"The Ghoul",year:1933,rating:null,type:"movie",free:true,short:false,len:"ساعة و٩ دقائق",lenEn:"1h 9m",q:"HD",genres:["رعب","إثارة"],trend:329,ov:"عالم مصريات يعود من الموت للانتقام ممن سرقوا جوهرة مقدسة من قبره. بوريس كارلوف في رعب بريطاني كلاسيكي.",ovEn:"An Egyptologist returns from the dead to avenge the theft of a sacred jewel from his tomb."},
-{id:"abraham-lincoln-1930",ar:"أبراهام لينكولن",en:"Abraham Lincoln",year:1930,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"HD",genres:["دراما"],trend:330,ov:"حياة الرئيس الأمريكي أبراهام لينكولن من شبابه حتى اغتياله. أول فيلم ناطق للمخرج د. و. غريفيث.",ovEn:"The life of President Abraham Lincoln from youth to assassination. D. W."},
-{id:"iron-mask-1929",ar:"القناع الحديدي",en:"The Iron Mask",year:1929,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٢ دقيقة",lenEn:"1h 12m",q:"HD",genres:["مغامرات","أكشن","دراما"],trend:331,ov:"دارتانيان والفرسان الثلاثة يحمون الملك لويس الرابع عشر من توأمه السجين صاحب القناع الحديدي.",ovEn:"D'Artagnan and the Three Musketeers protect King Louis XIV from his imprisoned twin in the iron mask."},
-{id:"phantom-opera-1925",ar:"شبح الأوبرا (١٩٢٥)",en:"The Phantom of the Opera (1925)",year:1925,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٦ دقيقة",lenEn:"1h 46m",q:"HD",genres:["رعب","دراما","رومانسي"],trend:332,ov:"شبح مشوه يسكن أقبية دار أوبرا باريس ويطارد مغنية شابة. لون تشاني في أشهر أدوار الرعب الصامت.",ovEn:"A disfigured phantom haunts the cellars of the Paris Opera and pursues a young singer."},
-{id:"battleship-potemkin",ar:"المدرعة بوتمكين",en:"Battleship Potemkin",year:1925,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٣ دقيقة",lenEn:"1h 13m",q:"HD",genres:["دراما","أكشن"],trend:333,ov:"بحارة المدرعة بوتمكين يتمردون على ضباطهم عام ١٩٠٥.",ovEn:"Sailors of the battleship Potemkin mutiny against their officers in 1905."},
-{id:"lost-world-1925",ar:"العالم المفقود",en:"The Lost World",year:1925,rating:null,type:"movie",free:true,short:false,len:"ساعة و٨ دقائق",lenEn:"1h 8m",q:"HD",genres:["مغامرات","خيال علمي","فانتازيا"],trend:334,ov:"بعثة علمية تكتشف هضبة تعيش عليها ديناصورات حية.",ovEn:"An expedition discovers a plateau where dinosaurs still live."},
-{id:"caligari",ar:"مقصورة الدكتور كاليغاري",en:"The Cabinet of Dr. Caligari",year:1920,rating:null,type:"movie",free:true,short:false,len:"٥١ دقيقة",lenEn:"51m",q:"HD",genres:["رعب","إثارة"],trend:335,ov:"منوم مغناطيسي غامض يستخدم رجلاً نائماً لارتكاب جرائم قتل في بلدة ألمانية.",ovEn:"A mysterious hypnotist uses a sleepwalker to commit murders in a German town."}
+{id:"caminandes-1",ar:"كامينانديس ١: دراما اللاما",en:"Caminandes 1: Llama Drama",year:2013,rating:null,type:"movie",free:true,short:true,len:"دقيقة ونصف",lenEn:"2 min",q:"HD",genres:["أنيميشن","وثائقي","كوميديا","عائلي"],trend:301},
+{id:"fast-and-furious-1954",ar:"السرعة والغضب (الأصلي ١٩٥٤)",en:"The Fast and the Furious (1954)",year:1954,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٣ دقيقة",lenEn:"1h 13m",q:"HD",genres:["أكشن","جريمة","إثارة"],trend:305},
+{id:"suddenly-1954",ar:"فجأة",en:"Suddenly",year:1954,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٦ دقيقة",lenEn:"1h 16m",q:"HD",genres:["إثارة","جريمة","دراما"],trend:306},
+{id:"kansas-city-confidential",ar:"سرّي كانساس سيتي",en:"Kansas City Confidential",year:1952,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٩ دقيقة",lenEn:"1h 39m",q:"HD",genres:["جريمة","إثارة"],trend:307},
+{id:"royal-wedding",ar:"الزفاف الملكي",en:"Royal Wedding",year:1951,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٢ دقيقة",lenEn:"1h 32m",q:"HD",genres:["كوميديا","رومانسي","عائلي"],trend:309},
+{id:"only-the-valiant",ar:"الشجعان فقط",en:"Only the Valiant",year:1951,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٥ دقيقة",lenEn:"1h 45m",q:"HD",genres:["أكشن","دراما","مغامرات"],trend:310},
+{id:"impact-1949",ar:"الصدمة",en:"Impact",year:1949,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٠ دقيقة",lenEn:"1h 50m",q:"HD",genres:["جريمة","دراما","إثارة"],trend:311},
+{id:"doa-1949",ar:"ميت عند الوصول",en:"D.O.A.",year:1949,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٣ دقيقة",lenEn:"1h 23m",q:"HD",genres:["جريمة","إثارة"],trend:312},
+{id:"my-favorite-brunette",ar:"سمرائي المفضلة",en:"My Favorite Brunette",year:1947,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٧ دقيقة",lenEn:"1h 27m",q:"HD",genres:["كوميديا","جريمة"],trend:313},
+{id:"the-stranger",ar:"الغريب",en:"The Stranger",year:1946,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣١ دقيقة",lenEn:"1h 31m",q:"HD",genres:["إثارة","دراما","جريمة"],trend:314},
+{id:"dressed-to-kill-1946",ar:"مرتدياً للقتل",en:"Dressed to Kill",year:1946,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٢ دقيقة",lenEn:"1h 12m",q:"HD",genres:["جريمة","إثارة"],trend:315},
+{id:"sherlock-secret-weapon",ar:"شيرلوك هولمز والسلاح السري",en:"Sherlock Holmes and the Secret Weapon",year:1943,rating:null,type:"movie",free:true,short:false,len:"ساعة و٨ دقائق",lenEn:"1h 8m",q:"HD",genres:["جريمة","إثارة","مغامرات"],trend:317},
+{id:"jungle-book-1942",ar:"كتاب الأدغال (١٩٤٢)",en:"Jungle Book (1942)",year:1942,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٥ دقيقة",lenEn:"1h 45m",q:"HD",genres:["مغامرات","عائلي","دراما"],trend:318},
+{id:"penny-serenade",ar:"أغنية البنس",en:"Penny Serenade",year:1941,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٩ دقيقة",lenEn:"1h 59m",q:"HD",genres:["دراما","رومانسي"],trend:319},
+{id:"meet-john-doe",ar:"قابل جون دو",en:"Meet John Doe",year:1941,rating:null,type:"movie",free:true,short:false,len:"ساعتان ودقيقتان",lenEn:"2h 2m",q:"HD",genres:["دراما","كوميديا"],trend:320},
+{id:"santa-fe-trail",ar:"درب سانتا في",en:"Santa Fe Trail",year:1940,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٠ دقيقة",lenEn:"1h 50m",q:"HD",genres:["أكشن","مغامرات","دراما"],trend:321},
+{id:"little-princess",ar:"الأميرة الصغيرة",en:"The Little Princess",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"HD",genres:["دراما","عائلي"],trend:322},
+{id:"gullivers-travels",ar:"رحلات غاليفر",en:"Gulliver's Travels",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٣ دقيقة",lenEn:"1h 13m",q:"HD",genres:["أنيميشن","مغامرات","عائلي"],trend:323},
+{id:"flying-deuces",ar:"الطائران المجنونان",en:"The Flying Deuces",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و٨ دقائق",lenEn:"1h 8m",q:"HD",genres:["كوميديا","مغامرات"],trend:324},
+{id:"star-is-born-1937",ar:"وُلد نجم",en:"A Star Is Born",year:1937,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥١ دقيقة",lenEn:"1h 51m",q:"HD",genres:["دراما","رومانسي"],trend:325},
+{id:"nothing-sacred",ar:"لا شيء مقدس",en:"Nothing Sacred",year:1937,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"HD",genres:["كوميديا","رومانسي"],trend:326},
+{id:"as-you-like-it-1936",ar:"كما تشاء",en:"As You Like It",year:1936,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٦ دقيقة",lenEn:"1h 36m",q:"HD",genres:["كوميديا","رومانسي","دراما"],trend:327},
+{id:"secret-agent-1936",ar:"العميل السري",en:"Secret Agent",year:1936,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٦ دقيقة",lenEn:"1h 26m",q:"HD",genres:["إثارة","جريمة"],trend:328},
+{id:"the-ghoul-1933",ar:"الغول",en:"The Ghoul",year:1933,rating:null,type:"movie",free:true,short:false,len:"ساعة و٩ دقائق",lenEn:"1h 9m",q:"HD",genres:["رعب","إثارة"],trend:329},
+{id:"abraham-lincoln-1930",ar:"أبراهام لينكولن",en:"Abraham Lincoln",year:1930,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"HD",genres:["دراما"],trend:330},
+{id:"iron-mask-1929",ar:"القناع الحديدي",en:"The Iron Mask",year:1929,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٢ دقيقة",lenEn:"1h 12m",q:"HD",genres:["مغامرات","أكشن","دراما"],trend:331},
+{id:"phantom-opera-1925",ar:"شبح الأوبرا (١٩٢٥)",en:"The Phantom of the Opera (1925)",year:1925,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٦ دقيقة",lenEn:"1h 46m",q:"HD",genres:["رعب","دراما","رومانسي"],trend:332},
+{id:"battleship-potemkin",ar:"المدرعة بوتمكين",en:"Battleship Potemkin",year:1925,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٣ دقيقة",lenEn:"1h 13m",q:"HD",genres:["دراما","أكشن"],trend:333},
+{id:"lost-world-1925",ar:"العالم المفقود",en:"The Lost World",year:1925,rating:null,type:"movie",free:true,short:false,len:"ساعة و٨ دقائق",lenEn:"1h 8m",q:"HD",genres:["مغامرات","خيال علمي","فانتازيا"],trend:334},
+{id:"caligari",ar:"مقصورة الدكتور كاليغاري",en:"The Cabinet of Dr. Caligari",year:1920,rating:null,type:"movie",free:true,short:false,len:"٥١ دقيقة",lenEn:"51m",q:"HD",genres:["رعب","إثارة"],trend:335}
 );
 DATA.push(
-{id:"moonbound-2",ar:"إلى القمر ٢ — من أجل البشرية كلها",en:"Moonbound Ep. 2 — For All Humanity",year:2026,rating:null,type:"movie",free:true,short:true,len:"٣٧ دقيقة",lenEn:"37 min",q:"HD",genres:["وثائقي","مغامرات"],trend:10,
-ov:"وثائقي حقيقي من ناسا يرافق رواد مهمة أرتميس ٢ في انتقالهم من التدريب إلى الاستعداد الكامل للرحلة حول…",
-ovEn:"A real NASA documentary following the Artemis II astronauts as they move from training to full mission…"},
-{id:"viridian",ar:"فيريديان",en:"Viridian",year:2026,rating:null,type:"movie",free:true,short:true,len:"٥ دقائق",lenEn:"5 min",q:"HD",genres:["وثائقي"],trend:11,
-ov:"فيلم وثائقي قصير مصور على الطبيعة عن جمال البيانات الخام في البرية: من أسراب السمك إلى الألواح الشمسية…",
-ovEn:"A short nature documentary about the beauty of raw data in the wild, from schools of fish to solar…"},
-{id:"moonbound-1",ar:"إلى القمر ١ — رسم الطريق",en:"Moonbound Ep. 1 — Charting the Course",year:2025,rating:null,type:"movie",free:true,short:true,len:"٢٢ دقيقة",lenEn:"22 min",q:"HD",genres:["وثائقي","مغامرات"],trend:12,
-ov:"الحلقة الأولى من وثائقي ناسا عن الاستعداد لمهمة أرتميس ٢: الأنظمة والمركبات الجديدة التي ستعيد الإنسان…",
-ovEn:"Episode one of NASA's documentary on preparing for Artemis II: the new systems and spacecraft that will…"},
-{id:"kartini",ar:"كارتيني",en:"Kartini",year:2025,rating:null,type:"movie",free:true,short:true,len:"٤ دقائق",lenEn:"4 min",q:"HD",genres:["دراما","عائلي"],trend:13,
-ov:"فيلم إندونيسي قصير حقيقي عن نضال ر. أ. كارتيني من أجل حق البنات في التعليم في مواجهة العادات القديمة.",
-ovEn:"A short Indonesian live-action film about R.A. Kartini's struggle for girls' right to education against…"},
-{id:"hacking-at-leaves",ar:"هاكينج آت ليفز",en:"Hacking at Leaves",year:2024,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٨ دقيقة",lenEn:"1h 48m",q:"HD",genres:["وثائقي","دراما"],trend:14,featured:true,
-ov:"وثائقي نمساوي طويل حقيقي: صانع أفلام في بدلة صفراء يواجه «العم سام» وهو يحكي عن تاريخ أمريكا وشعب نافاجو…",
-ovEn:"A full-length Austrian documentary: a filmmaker in a yellow hazmat suit is confronted by Uncle Sam while…"},
-{id:"quantum-resistance",ar:"المقاومة الكمّية",en:"Quantum Resistance",year:2024,rating:null,type:"movie",free:true,short:true,len:"١١ دقيقة",lenEn:"11 min",q:"HD",genres:["خيال علمي","أكشن"],trend:15,
-ov:"فيلم خيال علمي كندي قصير حقيقي: البشرية أرسلت رسالة إلى الفضاء فجاء الغزو،",
-ovEn:"A Canadian live-action sci-fi short: humanity sent a message into space and the invasion came; Earth's…"},
-{id:"beyond-the-veil",ar:"ما وراء الستار",en:"Beyond the Veil",year:2024,rating:null,type:"movie",free:true,short:true,len:"١٦ دقيقة",lenEn:"16 min",q:"HD",genres:["دراما","عائلي"],trend:16,
-ov:"دراما هندية قصيرة حقيقية من كولكاتا عن مرور الزمن وأثره على الناس والمكان،",
-ovEn:"A short Indian live-action drama from Kolkata about the passage of time and its effect on people and…"},
-{id:"hereafter",ar:"ما بعد ذلك",en:"Hereafter",year:2024,rating:null,type:"movie",free:true,short:true,len:"٧ دقائق",lenEn:"7 min",q:"HD",genres:["دراما"],trend:17,
-ov:"دراما بريطانية قصيرة حقيقية: فرقة ميتال تستعد لجولة العودة،",
-ovEn:"A short British live-action drama: metal band Xiphoid is about to start its comeback tour, but…"},
-{id:"the-sniper",ar:"القناص",en:"The Sniper",year:2024,rating:null,type:"movie",free:true,short:true,len:"٣ دقائق",lenEn:"3 min",q:"HD",genres:["إثارة","أكشن"],trend:18,
-ov:"فيلم إثارة هولندي قصير حقيقي من أمستردام: قناص يراقب هدفه من بعيد في مهمة صامتة متوترة.",
-ovEn:"A short Dutch live-action thriller from Amsterdam: a sniper watches his target from afar in a tense,…"},
-{id:"singularity",ar:"التفرّد",en:"Singularity",year:2026,rating:null,type:"movie",free:true,short:true,len:"٧ دقائق",lenEn:"7 min",q:"HD",genres:["أنيميشن","مغامرات","فانتازيا"],trend:19,
-ov:"أحدث فيلم أنيميشن مفتوح من استوديو بلندر: مخلوق فضائي صغير يفقد بيته الجليدي في حدث كوني،",
-ovEn:"Blender Studio's newest open movie: a small space critter loses its icy home to a cosmic event and seeks…"}
+{id:"moonbound-2",ar:"إلى القمر ٢ — من أجل البشرية كلها",en:"Moonbound Ep. 2 — For All Humanity",year:2026,rating:null,type:"movie",free:true,short:true,len:"٣٧ دقيقة",lenEn:"37 min",q:"HD",genres:["وثائقي","مغامرات"],trend:10
+},
+{id:"viridian",ar:"فيريديان",en:"Viridian",year:2026,rating:null,type:"movie",free:true,short:true,len:"٥ دقائق",lenEn:"5 min",q:"HD",genres:["وثائقي"],trend:11
+},
+{id:"moonbound-1",ar:"إلى القمر ١ — رسم الطريق",en:"Moonbound Ep. 1 — Charting the Course",year:2025,rating:null,type:"movie",free:true,short:true,len:"٢٢ دقيقة",lenEn:"22 min",q:"HD",genres:["وثائقي","مغامرات"],trend:12
+},
+{id:"kartini",ar:"كارتيني",en:"Kartini",year:2025,rating:null,type:"movie",free:true,short:true,len:"٤ دقائق",lenEn:"4 min",q:"HD",genres:["دراما","عائلي"],trend:13
+},
+{id:"hacking-at-leaves",ar:"هاكينج آت ليفز",en:"Hacking at Leaves",year:2024,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٨ دقيقة",lenEn:"1h 48m",q:"HD",genres:["وثائقي","دراما"],trend:14,featured:true
+},
+{id:"quantum-resistance",ar:"المقاومة الكمّية",en:"Quantum Resistance",year:2024,rating:null,type:"movie",free:true,short:true,len:"١١ دقيقة",lenEn:"11 min",q:"HD",genres:["خيال علمي","أكشن"],trend:15
+},
+{id:"beyond-the-veil",ar:"ما وراء الستار",en:"Beyond the Veil",year:2024,rating:null,type:"movie",free:true,short:true,len:"١٦ دقيقة",lenEn:"16 min",q:"HD",genres:["دراما","عائلي"],trend:16
+},
+{id:"hereafter",ar:"ما بعد ذلك",en:"Hereafter",year:2024,rating:null,type:"movie",free:true,short:true,len:"٧ دقائق",lenEn:"7 min",q:"HD",genres:["دراما"],trend:17
+},
+{id:"the-sniper",ar:"القناص",en:"The Sniper",year:2024,rating:null,type:"movie",free:true,short:true,len:"٣ دقائق",lenEn:"3 min",q:"HD",genres:["إثارة","أكشن"],trend:18
+},
+{id:"singularity",ar:"التفرّد",en:"Singularity",year:2026,rating:null,type:"movie",free:true,short:true,len:"٧ دقائق",lenEn:"7 min",q:"HD",genres:["أنيميشن","مغامرات","فانتازيا"],trend:19
+}
 );
 DATA.push(
-{id:"samam",ar:"سامام (متساوون)",en:"Samam (Equal)",year:2026,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٧ دقيقة",lenEn:"1h 57m",q:"HD",genres:["دراما","عائلي"],trend:1,
-ov:"فيلم هندي تاميلي مستقل حديث أطلقه صنّاعه مجاناً للعالم: مغنية صاعدة ومهندس برمجيات وبنتهما الصغيرة في…",
-ovEn:"A new independent Tamil feature released free by its makers: an emerging singer, a software engineer and…"},
-{id:"europa-concept",ar:"مفهوم أوروبا — رحلة ناسا إلى قمر المشتري",en:"The Europa Concept",year:2026,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣ دقائق",lenEn:"1h 3m",q:"HD",genres:["وثائقي","مغامرات"],trend:2,
-ov:"وثائقي ناسا الكامل عن مركبة Europa Clipper في طريقها إلى قمر المشتري أوروبا لاكتشاف إن كان محيطه المخفي…",
-ovEn:"NASA's full documentary on the Europa Clipper spacecraft heading to Jupiter's moon Europa to learn…"},
-{id:"our-future",ar:"مستقبلنا — كوكب يصلح للحياة",en:"Our Future: Making Impact for a Livable Planet",year:2026,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"HD",genres:["وثائقي","عائلي"],trend:3,
-ov:"وثائقي أمريكي طويل صوّره فريق من أجيال مختلفة في منطقة خليج سان فرانسيسكو: عائلات ومدرّسة وصاحب مطعم…",
-ovEn:"An American feature documentary filmed in the San Francisco Bay Area by an intergenerational team:…"},
-{id:"hope-heartland",ar:"أمل في قلب أمريكا",en:"Hope in the Heartland",year:2025,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٩ دقيقة",lenEn:"1h 39m",q:"HD",genres:["وثائقي","دراما"],trend:4,
-ov:"وثائقي أمريكي حائز على جائزة إيمي إقليمية عن مدينة ويتشيتا في كانساس وهي تواجه التشرد: قصص ناس حقيقية…",
-ovEn:"A Regional Emmy-winning American documentary about Wichita, Kansas facing homelessness: real people's…"},
-{id:"hypnagogia",ar:"هيبناغوجيا — بين النوم والحلم",en:"Hypnagogia",year:2025,rating:null,type:"movie",free:true,short:false,len:"٤٢ دقيقة",lenEn:"42 min",q:"HD",genres:["إثارة","خيال علمي","دراما"],trend:5,
-ov:"فيلم إثارة مستقل بالأبيض والأسود: جندي يستكشف أحلامه، ورجل يمشي وهو نائم باحثاً عن حبه،",
-ovEn:"An independent black-and-white thriller: a commando exploring his dreams, a sleepwalker searching for…"},
-{id:"little-black-submarines",ar:"الغواصات السوداء الصغيرة",en:"Little Black Submarines",year:2024,rating:null,type:"movie",free:true,short:false,len:"ساعتان ودقيقتان",lenEn:"2h 2m",q:"HD",genres:["دراما"],trend:6,
-ov:"فيلم درامي مستقل طويل من صناعة شعبية حرة: شباب وعلاقات وموسيقى وتلال مفتوحة،",
-ovEn:"An independent folk-made feature drama: young people, relationships, music and open hills in a quiet…"},
-{id:"transpassing",ar:"العبور — بيت الأشباح الهادئ",en:"Transpassing",year:2024,rating:null,type:"movie",free:true,short:false,len:"٥٩ دقيقة",lenEn:"59 min",q:"HD",genres:["رعب","دراما","إثارة"],trend:7,
-ov:"فيلم رعب درامي مستقل: روحان صغيرتان عالقتان في مكان غامض بين عالمين،",
-ovEn:"An independent horror drama: two young souls trapped in a mysterious liminal space, as quiet curiosity…"},
-{id:"out-of-egypt",ar:"الخروج من مصر — رحلة على خطى التاريخ",en:"Out of Egypt",year:2024,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٧ دقيقة",lenEn:"1h 47m",q:"HD",genres:["وثائقي","مغامرات"],trend:8,
-ov:"وثائقي أمريكي طويل مصوّر في مصر والأردن: فريق يسافر عبر النيل ومعبد الكرنك في الأقصر ويصعد جبل سيناء…",
-ovEn:"An American feature documentary filmed in Egypt and Jordan: a team sails the Nile, explores Karnak…"},
-{id:"home-washoe",ar:"البيت — إعادة بناء الأمل",en:"Home: Rebuilding Hope for Washoe's Homeless",year:2024,rating:null,type:"movie",free:true,short:false,len:"ساعة",lenEn:"1h",q:"HD",genres:["وثائقي","دراما"],trend:9,
-ov:"وثائقي أمريكي من مقاطعة واشو في نيفادا عن ناس بلا مأوى والمجتمع اللي بيقف جنبهم عشان يبنوا حياة جديدة،",
-ovEn:"An American documentary from Washoe County, Nevada about people experiencing homelessness and the…"}
+{id:"samam",ar:"سامام (متساوون)",en:"Samam (Equal)",year:2026,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٧ دقيقة",lenEn:"1h 57m",q:"HD",genres:["دراما","عائلي"],trend:1
+},
+{id:"europa-concept",ar:"مفهوم أوروبا — رحلة ناسا إلى قمر المشتري",en:"The Europa Concept",year:2026,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣ دقائق",lenEn:"1h 3m",q:"HD",genres:["وثائقي","مغامرات"],trend:2
+},
+{id:"our-future",ar:"مستقبلنا — كوكب يصلح للحياة",en:"Our Future: Making Impact for a Livable Planet",year:2026,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"HD",genres:["وثائقي","عائلي"],trend:3
+},
+{id:"hope-heartland",ar:"أمل في قلب أمريكا",en:"Hope in the Heartland",year:2025,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٩ دقيقة",lenEn:"1h 39m",q:"HD",genres:["وثائقي","دراما"],trend:4
+},
+{id:"hypnagogia",ar:"هيبناغوجيا — بين النوم والحلم",en:"Hypnagogia",year:2025,rating:null,type:"movie",free:true,short:false,len:"٤٢ دقيقة",lenEn:"42 min",q:"HD",genres:["إثارة","خيال علمي","دراما"],trend:5
+},
+{id:"little-black-submarines",ar:"الغواصات السوداء الصغيرة",en:"Little Black Submarines",year:2024,rating:null,type:"movie",free:true,short:false,len:"ساعتان ودقيقتان",lenEn:"2h 2m",q:"HD",genres:["دراما"],trend:6
+},
+{id:"transpassing",ar:"العبور — بيت الأشباح الهادئ",en:"Transpassing",year:2024,rating:null,type:"movie",free:true,short:false,len:"٥٩ دقيقة",lenEn:"59 min",q:"HD",genres:["رعب","دراما","إثارة"],trend:7
+},
+{id:"out-of-egypt",ar:"الخروج من مصر — رحلة على خطى التاريخ",en:"Out of Egypt",year:2024,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٧ دقيقة",lenEn:"1h 47m",q:"HD",genres:["وثائقي","مغامرات"],trend:8
+},
+{id:"home-washoe",ar:"البيت — إعادة بناء الأمل",en:"Home: Rebuilding Hope for Washoe's Homeless",year:2024,rating:null,type:"movie",free:true,short:false,len:"ساعة",lenEn:"1h",q:"HD",genres:["وثائقي","دراما"],trend:9
+}
 );
 DATA.push(
-{id:"mutual-aid-fire-2026",ar:"عناصر المساعدة المتبادلة: النار",en:"The Elements of Mutual Aid: Fire",year:2026,rating:null,type:"movie",free:true,short:false,len:"٥٤ دقيقة",lenEn:"54 min",q:"HD",genres:["وثائقي"],trend:21,
-ov:"وثائقي حديث حقيقي من ٢٠٢٦، الفصل الأول من سلسلة «عناصر المساعدة المتبادلة»: إزاي الناس بتقف جنب بعض وقت…",
-ovEn:"A real 2026 documentary, chapter one of The Elements of Mutual Aid: how people stand by each other in a…"},
-{id:"charade-1963",ar:"شاراد — لعبة الخداع",en:"Charade",year:1963,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٣ دقيقة",lenEn:"1h 53m",q:"HD",genres:["إثارة","رومانسي","كوميديا"],trend:340,
-ov:"أرملة شابة في باريس تكتشف أن زوجها الراحل سرق ربع مليون دولار،",
-ovEn:"A young widow in Paris learns her late husband stole a quarter of a million dollars, and three criminals…"}
+{id:"mutual-aid-fire-2026",ar:"عناصر المساعدة المتبادلة: النار",en:"The Elements of Mutual Aid: Fire",year:2026,rating:null,type:"movie",free:true,short:false,len:"٥٤ دقيقة",lenEn:"54 min",q:"HD",genres:["وثائقي"],trend:21
+},
+{id:"charade-1963",ar:"شاراد — لعبة الخداع",en:"Charade",year:1963,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٣ دقيقة",lenEn:"1h 53m",q:"HD",genres:["إثارة","رومانسي","كوميديا"],trend:340
+}
 );
 DATA.push(
-{id:"mutual-aid-earth-2026",ar:"عناصر المساعدة المتبادلة: الأرض",en:"The Elements of Mutual Aid: Earth",year:2026,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥ دقائق",lenEn:"1h 5m",q:"HD",genres:["وثائقي"],trend:22,
-ov:"وثائقي حديث حقيقي من ٢٠٢٦، الفصل الثاني من سلسلة «عناصر المساعدة المتبادلة»: إزاي نبني مشاريع مجتمعية…",
-ovEn:"A real 2026 documentary, chapter two of The Elements of Mutual Aid: how to grow community projects with…"},
-{id:"mutual-aid-water-2026",ar:"عناصر المساعدة المتبادلة: الماء",en:"The Elements of Mutual Aid: Water",year:2026,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥ دقائق",lenEn:"1h 5m",q:"HD",genres:["وثائقي"],trend:23,
-ov:"وثائقي حديث حقيقي من ٢٠٢٦، الفصل الثالث من سلسلة «عناصر المساعدة المتبادلة»: كسر السدود اللي بتمنع الناس…",
-ovEn:"A real 2026 documentary, chapter three of The Elements of Mutual Aid: breaking down the dams that keep…"},
-{id:"mutual-aid-air-2026",ar:"عناصر المساعدة المتبادلة: الهواء",en:"The Elements of Mutual Aid: Air",year:2026,rating:null,type:"movie",free:true,short:false,len:"ساعة و٦ دقائق",lenEn:"1h 6m",q:"HD",genres:["وثائقي"],trend:24,
-ov:"وثائقي حديث حقيقي من ٢٠٢٦، الفصل الرابع من سلسلة «عناصر المساعدة المتبادلة»: اتخاذ القرار وإدارة الموارد…",
-ovEn:"A real 2026 documentary, chapter four of The Elements of Mutual Aid: decision-making, managing resources…"},
-{id:"cosmic-dawn-2025",ar:"الفجر الكوني — قصة تلسكوب جيمس ويب",en:"Cosmic Dawn: The Untold Story of the James Webb Space Telescope",year:2025,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٧ دقيقة",lenEn:"1h 37m",q:"HD",genres:["وثائقي", "مغامرات"],trend:25,
-ov:"وثائقي ناسا الحديث عن بناء وإطلاق تلسكوب جيمس ويب الفضائي، أقوى عين للبشرية على الكون،",
-ovEn:"NASA's recent documentary on building and launching the James Webb Space Telescope, humanity's most…"},
-{id:"limestone-surveyors-2024",ar:"مسّاحو الحجر الجيري",en:"The Limestone Surveyors",year:2024,rating:null,type:"movie",free:true,short:false,len:"٥٠ دقيقة",lenEn:"50 min",q:"HD",genres:["خيال علمي", "إثارة"],trend:26,
-ov:"فيلم خيال علمي تجريبي مظلم من ٢٠٢٤: بعد اكتشاف معدن غريب في محجر حجر جيري نائي، فريق مسّاحين يروح يحقق،",
-ovEn:"A dark experimental sci-fi film from 2024: after a strange mineral is found in a remote limestone…"},
-{id:"untitled-2025",ar:"بدون عنوان",en:"untitled",year:2025,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٠ دقائق",lenEn:"1h 10m",q:"HD",genres:["دراما"],trend:27,
-ov:"فيلم تجريبي هادئ من ٢٠٢٥ يرصد أماكن داخلية فارغة على مدار يوم واحد، من أول ضوء الصبح لحد العتمة.",
-ovEn:"A quiet experimental film from 2025 watching empty interior spaces over the course of a single day, from…"},
-{id:"play-by-ear",ar:"العب بالسمع — وثائقي الموسيقى المستقلة",en:"Play by Ear: A D.I.Y. Doc",year:2023,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٨ دقيقة",lenEn:"1h 28m",q:"HD",genres:["وثائقي", "دراما"],trend:28,
-ov:"وثائقي أمريكي حقيقي عن فرق موسيقية مستقلة بتلف على الطرقات ومهرجان تريفورت في بويسي،",
-ovEn:"A real American documentary about independent touring musicians and Boise's Treefort Music Fest, and the…"},
-{id:"captain-kidd-1945",ar:"الكابتن كيد",en:"Captain Kidd",year:1945,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٨ دقيقة",lenEn:"1h 28m",q:"HD",genres:["مغامرات", "أكشن", "دراما"],trend:341,
-ov:"مغامرات القرصان كابتن كيد حول الكنز والخيانة في البحار، مع تشارلز لوتون وراندولف سكوت.",
-ovEn:"The pirate Captain Kidd's adventures of treasure and treachery on the high seas, with Charles Laughton…"},
-{id:"creature-haunted-sea",ar:"وحش البحر المسكون",en:"Creature from the Haunted Sea",year:1961,rating:null,type:"movie",free:true,short:false,len:"ساعة",lenEn:"1h",q:"HD",genres:["رعب", "كوميديا"],trend:342,
-ov:"رجل عصابات يقتل أفراد طاقمه ويلصق التهمة بوحش بحر أسطوري،",
-ovEn:"A gangster kills his own crew and blames a legendary sea creature"},
-{id:"the-bat-1959",ar:"الخفاش",en:"The Bat",year:1959,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٠ دقيقة",lenEn:"1h 20m",q:"HD",genres:["رعب", "إثارة", "جريمة"],trend:343,
-ov:"قاتل مقنّع يلقّب نفسه «الخفاش» يرعب قصراً ريفياً مليئاً بالضيوف، وفينسنت برايس في قلب لغز القتل.",
-ovEn:"A masked killer calling himself The Bat terrorises a country mansion full of guests, with Vincent Price…"},
-{id:"the-chase-1946",ar:"المطاردة",en:"The Chase",year:1946,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"HD",genres:["جريمة", "إثارة", "دراما"],trend:344,
-ov:"جندي عائد من الحرب تطارده الكوابيس يعمل سائقاً عند رجل عصابات ويقع في حب زوجته الأسيرة،",
-ovEn:"A war veteran haunted by nightmares becomes a gangster's chauffeur and falls for his imprisoned wife,…"},
-{id:"star-packer-1934",ar:"حامل النجمة",en:"The Star Packer",year:1934,rating:null,type:"movie",free:true,short:false,len:"٥٥ دقيقة",lenEn:"55 min",q:"HD",genres:["أكشن", "مغامرات"],trend:345,
-ov:"جون واين الشاب في دور مارشال متخفٍّ يطارد عصابة «الظل» التي ترعب بلدة حدودية. وسترن كلاسيكي مبكر.",
-ovEn:"A young John Wayne as an undercover marshal hunting the Shadow gang terrorising a frontier town."},
-{id:"days-of-youth-1929",ar:"أيام الشباب",en:"Days of Youth",year:1929,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٩ دقيقة",lenEn:"1h 39m",q:"HD",genres:["كوميديا", "دراما", "رومانسي"],trend:346,
-ov:"كوميديا يابانية صامتة من ياسوجيرو أوزو عن طالبين صديقين يتنافسان على حب فتاة واحدة في رحلة تزلج.",
-ovEn:"Yasujirō Ozu's Japanese silent comedy about two student friends competing for the same girl on a ski…"},
-{id:"laurel-hardy-murder-case",ar:"لوريل وهاردي: قضية القتل",en:"The Laurel-Hardy Murder Case",year:1930,rating:null,type:"movie",free:true,short:false,len:"٣١ دقيقة",lenEn:"31 min",q:"HD",genres:["كوميديا", "إثارة"],trend:347,
-ov:"لوريل وهاردي يرثان تركة ضخمة بشرط قضاء ليلة في قصر العائلة المسكون،",
-ovEn:"Laurel and Hardy stand to inherit a fortune if they spend the night in the family mansion"},
-{id:"princess-iron-fan-1941",ar:"الأميرة ذات المروحة الحديدية",en:"Princess Iron Fan",year:1941,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٣ دقيقة",lenEn:"1h 13m",q:"HD",genres:["أنيميشن", "مغامرات", "عائلي", "فانتازيا"],trend:348,
-ov:"أول فيلم أنيميشن صيني طويل: الملك القرد ورفاقه في رحلة إلى الغرب يحتاجون مروحة الأميرة الحديدية لإطفاء…",
-ovEn:"China's first feature-length animated film: the Monkey King and his friends on the Journey to the West…"}
+{id:"mutual-aid-earth-2026",ar:"عناصر المساعدة المتبادلة: الأرض",en:"The Elements of Mutual Aid: Earth",year:2026,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥ دقائق",lenEn:"1h 5m",q:"HD",genres:["وثائقي"],trend:22
+},
+{id:"mutual-aid-water-2026",ar:"عناصر المساعدة المتبادلة: الماء",en:"The Elements of Mutual Aid: Water",year:2026,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥ دقائق",lenEn:"1h 5m",q:"HD",genres:["وثائقي"],trend:23
+},
+{id:"mutual-aid-air-2026",ar:"عناصر المساعدة المتبادلة: الهواء",en:"The Elements of Mutual Aid: Air",year:2026,rating:null,type:"movie",free:true,short:false,len:"ساعة و٦ دقائق",lenEn:"1h 6m",q:"HD",genres:["وثائقي"],trend:24
+},
+{id:"cosmic-dawn-2025",ar:"الفجر الكوني — قصة تلسكوب جيمس ويب",en:"Cosmic Dawn: The Untold Story of the James Webb Space Telescope",year:2025,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٧ دقيقة",lenEn:"1h 37m",q:"HD",genres:["وثائقي", "مغامرات"],trend:25
+},
+{id:"limestone-surveyors-2024",ar:"مسّاحو الحجر الجيري",en:"The Limestone Surveyors",year:2024,rating:null,type:"movie",free:true,short:false,len:"٥٠ دقيقة",lenEn:"50 min",q:"HD",genres:["خيال علمي", "إثارة"],trend:26
+},
+{id:"untitled-2025",ar:"بدون عنوان",en:"untitled",year:2025,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٠ دقائق",lenEn:"1h 10m",q:"HD",genres:["دراما"],trend:27
+},
+{id:"play-by-ear",ar:"العب بالسمع — وثائقي الموسيقى المستقلة",en:"Play by Ear: A D.I.Y. Doc",year:2023,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٨ دقيقة",lenEn:"1h 28m",q:"HD",genres:["وثائقي", "دراما"],trend:28
+},
+{id:"captain-kidd-1945",ar:"الكابتن كيد",en:"Captain Kidd",year:1945,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٨ دقيقة",lenEn:"1h 28m",q:"HD",genres:["مغامرات", "أكشن", "دراما"],trend:341
+},
+{id:"creature-haunted-sea",ar:"وحش البحر المسكون",en:"Creature from the Haunted Sea",year:1961,rating:null,type:"movie",free:true,short:false,len:"ساعة",lenEn:"1h",q:"HD",genres:["رعب", "كوميديا"],trend:342
+},
+{id:"the-bat-1959",ar:"الخفاش",en:"The Bat",year:1959,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٠ دقيقة",lenEn:"1h 20m",q:"HD",genres:["رعب", "إثارة", "جريمة"],trend:343
+},
+{id:"the-chase-1946",ar:"المطاردة",en:"The Chase",year:1946,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"HD",genres:["جريمة", "إثارة", "دراما"],trend:344
+},
+{id:"star-packer-1934",ar:"حامل النجمة",en:"The Star Packer",year:1934,rating:null,type:"movie",free:true,short:false,len:"٥٥ دقيقة",lenEn:"55 min",q:"HD",genres:["أكشن", "مغامرات"],trend:345
+},
+{id:"days-of-youth-1929",ar:"أيام الشباب",en:"Days of Youth",year:1929,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٩ دقيقة",lenEn:"1h 39m",q:"HD",genres:["كوميديا", "دراما", "رومانسي"],trend:346
+},
+{id:"laurel-hardy-murder-case",ar:"لوريل وهاردي: قضية القتل",en:"The Laurel-Hardy Murder Case",year:1930,rating:null,type:"movie",free:true,short:false,len:"٣١ دقيقة",lenEn:"31 min",q:"HD",genres:["كوميديا", "إثارة"],trend:347
+},
+{id:"princess-iron-fan-1941",ar:"الأميرة ذات المروحة الحديدية",en:"Princess Iron Fan",year:1941,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٣ دقيقة",lenEn:"1h 13m",q:"HD",genres:["أنيميشن", "مغامرات", "عائلي", "فانتازيا"],trend:348
+}
 );
 DATA.push(
-{id:"righteous-men-2026",ar:"في أرض الرجال الصالحين",en:"In the Land of Righteous Men",year:2026,rating:null,type:"movie",free:true,short:false,len:"٣٦ دقيقة",lenEn:"36m",q:"HD",genres:["وثائقي"],trend:21,
-ov:"وثائقي برازيلي حديث حقيقي من ٢٠٢٦ بالأبيض والأسود،",
-ovEn:"A real 2026 Brazilian documentary in black and white, a tribute to the invisible workers of Brazilian…"}
+{id:"righteous-men-2026",ar:"في أرض الرجال الصالحين",en:"In the Land of Righteous Men",year:2026,rating:null,type:"movie",free:true,short:false,len:"٣٦ دقيقة",lenEn:"36m",q:"HD",genres:["وثائقي"],trend:21
+}
 );
 DATA.push(
-{id:"the-rake-2024",ar:"الرايك",en:"The Rake",year:2024,rating:null,type:"movie",free:true,short:false,len:"٤٧ دقيقة",lenEn:"47 min",q:"HD",genres:["رعب","إثارة"],trend:8,
-ov:"فيلم رعب حديث مستقل أطلقه صنّاعه مجاناً برخصة المشاع الإبداعي: أربعة مراهقين يخيّمون في معسكر كشافة…",
-ovEn:"A new independent horror feature released free by its makers under a Creative Commons licence: four…"},
-{id:"road-to-bali-1952",ar:"الطريق إلى بالي",en:"Road to Bali",year:1952,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣١ دقيقة",lenEn:"1h 31m",q:"HD",genres:["كوميديا","مغامرات","رومانسي"],trend:110,
-ov:"بينغ كروسبي وبوب هوب في مغامرتهما الملوّنة الوحيدة من سلسلة «الطريق إلى»: صديقان يهربان إلى جزيرة بالي…",
-ovEn:"Bing Crosby and Bob Hope in their only colour 'Road' adventure: two friends flee to Bali and land in…"},
-{id:"jalachhayam-2010",ar:"جالاشايام — أول فيلم هندي بكاميرا موبايل",en:"Jalachhayam",year:2010,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٠ دقيقة",lenEn:"1h 30m",q:"HD",genres:["دراما","عائلي"],trend:100,
-ov:"فيلم هندي مالايالامي كامل صُوّر بكاميرا هاتف محمول وأطلقه مخرجه مجاناً برخصة المشاع الإبداعي: دراما…",
-ovEn:"A full Malayalam feature shot on a mobile-phone camera and released free by its director under a…"},
-{id:"jack-and-the-beanstalk-1952",ar:"جاك وحبة الفاصولياء",en:"Jack and the Beanstalk",year:1952,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٢ دقيقة",lenEn:"1h 22m",q:"HD",genres:["كوميديا","عائلي","فانتازيا","مغامرات"],trend:120,
-ov:"أبوت وكوستيلو في الحكاية الخيالية الشهيرة: جاك يبيع البقرة بحبات فاصولياء سحرية ويصعد إلى قلعة العملاق…",
-ovEn:"Abbott and Costello in the famous fairy tale: Jack trades the cow for magic beans and climbs to the…"},
-{id:"little-shop-of-horrors-1960",ar:"محل الرعب الصغير",en:"The Little Shop of Horrors",year:1960,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٢ دقيقة",lenEn:"1h 12m",q:"HD",genres:["كوميديا","رعب"],trend:130,
-ov:"كوميديا روجر كورمان السوداء الأسطورية: نبتة غريبة تتكلم وتطلب الطعام بصوت عالٍ،",
-ovEn:"Roger Corman's legendary black comedy: a strange plant talks and loudly demands to be fed, and its…"},
-{id:"the-terror-1963",ar:"الرعب — قلعة البارون",en:"The Terror",year:1963,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"HD",genres:["رعب","إثارة"],trend:140,
-ov:"ضابط فرنسي شاب يتبع امرأة غامضة إلى قلعة بارون منعزل على البحر، فيكتشف سراً مدفوناً منذ عشرين عاماً.",
-ovEn:"A young French officer follows a mysterious woman to a secluded baron's seaside castle and uncovers a…"},
-{id:"salt-of-the-earth-1954",ar:"ملح الأرض",en:"Salt of the Earth",year:1954,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٢ دقيقة",lenEn:"1h 32m",q:"HD",genres:["دراما"],trend:95,
-ov:"عمال مناجم مكسيكيون-أمريكيون يضربون من أجل الكرامة والمساواة،",
-ovEn:"Mexican-American miners strike for dignity and equality, and their wives lead the fight when the men are…"},
-{id:"the-inspector-general-1949",ar:"المفتش العام",en:"The Inspector General",year:1949,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٢ دقيقة",lenEn:"1h 42m",q:"SD",genres:["كوميديا","رومانسي"],trend:115,
-ov:"داني كاي في كوميديا موسيقية عن مسرحية غوغول: محتال متجول يُخطأ فيظنه أهل بلدة فاسدة مفتشاً حكومياً…",
-ovEn:"Danny Kaye in the musical comedy from Gogol's play: a travelling fraudster is mistaken by a corrupt town…"},
-{id:"africa-screams-1949",ar:"صراخ أفريقيا",en:"Africa Screams",year:1949,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"HD",genres:["كوميديا","مغامرات"],trend:125,
-ov:"أبوت وكوستيلو في رحلة سفاري مجنونة بحثاً عن ألماس مخفي في قلب أفريقيا،",
-ovEn:"Abbott and Costello on a madcap safari hunting hidden diamonds in the heart of Africa, among lions, a…"},
-{id:"topper-returns-1941",ar:"عودة توبر",en:"Topper Returns",year:1941,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٨ دقيقة",lenEn:"1h 28m",q:"HD",genres:["كوميديا","إثارة"],trend:135,
-ov:"شبح فتاة جميلة قُتلت في قصر غامض يطلب مساعدة المصرفي توبر لكشف قاتلها قبل أن يقتل مرة أخرى.",
-ovEn:"The ghost of a beautiful girl murdered in a mysterious mansion enlists banker Topper to unmask her…"},
-{id:"woman-on-the-run-1950",ar:"امرأة هاربة",en:"Woman on the Run",year:1950,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"HD",genres:["جريمة","إثارة","دراما"],trend:105,
-ov:"زوجة تبحث عن زوجها الهارب بعد أن شاهد جريمة قتل، والشرطة والقاتل يطاردانه معاً في شوارع سان فرانسيسكو.",
-ovEn:"A wife searches for her husband, on the run after witnessing a murder, while police and killer hunt him…"},
-{id:"till-the-clouds-roll-by-1946",ar:"حتى تنقشع الغيوم",en:"Till the Clouds Roll By",year:1946,rating:null,type:"movie",free:true,short:false,len:"ساعتان و١٥ دقيقة",lenEn:"2h 15m",q:"HD",genres:["دراما","رومانسي","عائلي"],trend:145,
-ov:"قصة حياة الملحن جيروم كيرن في استعراض موسيقي ضخم من MGM: فرانك سيناترا وجودي غارلاند ولينا هورن يغنون…",
-ovEn:"The life of composer Jerome Kern in a lavish MGM musical: Frank Sinatra, Judy Garland and Lena Horne…"},
-{id:"things-to-come-1936",ar:"أشياء قادمة — مستقبل البشرية",en:"Things to Come",year:1936,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٥ دقيقة",lenEn:"1h 35m",q:"HD",genres:["خيال علمي","دراما"],trend:155,
-ov:"رؤية هـ. ج. ويلز للمستقبل: حرب عالمية تدمر الحضارة، ثم أجيال تبني عالماً جديداً وتصل إلى القمر.",
-ovEn:"H. G. Wells' vision of the future: a world war destroys civilisation, then generations rebuild and reach…"},
-{id:"momotaro-umi-no-shinpei-1945",ar:"موموتارو — محاربو البحر الإلهيون",en:"Momotaro: Sacred Sailors",year:1945,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"HD",genres:["أنيميشن","مغامرات","عائلي"],trend:150,
-ov:"أنمي ياباني تاريخي: أول فيلم أنمي طويل في اليابان، عن موموتارو ورفاقه الحيوانات في مهمة بحرية.",
-ovEn:"Historic Japanese anime: Japan's first feature-length animated film, about Momotaro and his animal…"},
-{id:"momotaro-no-umiwashi-1943",ar:"موموتارو — نسور البحر",en:"Momotaro's Sea Eagles",year:1943,rating:null,type:"movie",free:true,short:false,len:"٣٧ دقيقة",lenEn:"37 min",q:"HD",genres:["أنيميشن","مغامرات","عائلي"],trend:160,
-ov:"أنمي ياباني مبكر من مخرج أول أنمي طويل: موموتارو يقود سرباً من الحيوانات في مهمة جوية فوق البحر.",
-ovEn:"Early Japanese anime from the director of the first anime feature: Momotaro leads a squadron of animals…"},
-{id:"santa-claus-conquers-the-martians-1964",ar:"بابا نويل يغزو المريخ",en:"Santa Claus Conquers the Martians",year:1964,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢١ دقيقة",lenEn:"1h 21m",q:"HD",genres:["عائلي","كوميديا","خيال علمي"],trend:118,
-ov:"المريخيون يخطفون بابا نويل ليصنع الفرح لأطفالهم، وطفلان من الأرض يطاردانهم لإنقاذ عيد الميلاد.",
-ovEn:"Martians kidnap Santa Claus to bring joy to their children, and two Earth kids chase them to save…"}
+{id:"the-rake-2024",ar:"الرايك",en:"The Rake",year:2024,rating:null,type:"movie",free:true,short:false,len:"٤٧ دقيقة",lenEn:"47 min",q:"HD",genres:["رعب","إثارة"],trend:8
+},
+{id:"road-to-bali-1952",ar:"الطريق إلى بالي",en:"Road to Bali",year:1952,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣١ دقيقة",lenEn:"1h 31m",q:"HD",genres:["كوميديا","مغامرات","رومانسي"],trend:110
+},
+{id:"jalachhayam-2010",ar:"جالاشايام — أول فيلم هندي بكاميرا موبايل",en:"Jalachhayam",year:2010,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٠ دقيقة",lenEn:"1h 30m",q:"HD",genres:["دراما","عائلي"],trend:100
+},
+{id:"jack-and-the-beanstalk-1952",ar:"جاك وحبة الفاصولياء",en:"Jack and the Beanstalk",year:1952,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٢ دقيقة",lenEn:"1h 22m",q:"HD",genres:["كوميديا","عائلي","فانتازيا","مغامرات"],trend:120
+},
+{id:"little-shop-of-horrors-1960",ar:"محل الرعب الصغير",en:"The Little Shop of Horrors",year:1960,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٢ دقيقة",lenEn:"1h 12m",q:"HD",genres:["كوميديا","رعب"],trend:130
+},
+{id:"the-terror-1963",ar:"الرعب — قلعة البارون",en:"The Terror",year:1963,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"HD",genres:["رعب","إثارة"],trend:140
+},
+{id:"salt-of-the-earth-1954",ar:"ملح الأرض",en:"Salt of the Earth",year:1954,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٢ دقيقة",lenEn:"1h 32m",q:"HD",genres:["دراما"],trend:95
+},
+{id:"the-inspector-general-1949",ar:"المفتش العام",en:"The Inspector General",year:1949,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٢ دقيقة",lenEn:"1h 42m",q:"SD",genres:["كوميديا","رومانسي"],trend:115
+},
+{id:"africa-screams-1949",ar:"صراخ أفريقيا",en:"Africa Screams",year:1949,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"HD",genres:["كوميديا","مغامرات"],trend:125
+},
+{id:"topper-returns-1941",ar:"عودة توبر",en:"Topper Returns",year:1941,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٨ دقيقة",lenEn:"1h 28m",q:"HD",genres:["كوميديا","إثارة"],trend:135
+},
+{id:"woman-on-the-run-1950",ar:"امرأة هاربة",en:"Woman on the Run",year:1950,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"HD",genres:["جريمة","إثارة","دراما"],trend:105
+},
+{id:"till-the-clouds-roll-by-1946",ar:"حتى تنقشع الغيوم",en:"Till the Clouds Roll By",year:1946,rating:null,type:"movie",free:true,short:false,len:"ساعتان و١٥ دقيقة",lenEn:"2h 15m",q:"HD",genres:["دراما","رومانسي","عائلي"],trend:145
+},
+{id:"things-to-come-1936",ar:"أشياء قادمة — مستقبل البشرية",en:"Things to Come",year:1936,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٥ دقيقة",lenEn:"1h 35m",q:"HD",genres:["خيال علمي","دراما"],trend:155
+},
+{id:"momotaro-umi-no-shinpei-1945",ar:"موموتارو — محاربو البحر الإلهيون",en:"Momotaro: Sacred Sailors",year:1945,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"HD",genres:["أنيميشن","مغامرات","عائلي"],trend:150
+},
+{id:"momotaro-no-umiwashi-1943",ar:"موموتارو — نسور البحر",en:"Momotaro's Sea Eagles",year:1943,rating:null,type:"movie",free:true,short:false,len:"٣٧ دقيقة",lenEn:"37 min",q:"HD",genres:["أنيميشن","مغامرات","عائلي"],trend:160
+},
+{id:"santa-claus-conquers-the-martians-1964",ar:"بابا نويل يغزو المريخ",en:"Santa Claus Conquers the Martians",year:1964,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢١ دقيقة",lenEn:"1h 21m",q:"HD",genres:["عائلي","كوميديا","خيال علمي"],trend:118
+}
 );
 DATA.push(
-{id:"pendatang-2023",ar:"الوافدون",en:"Pendatang",year:2023,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٨ دقيقة",lenEn:"1h 38m",q:"HD",genres:["إثارة", "دراما"],trend:6,
-ov:"فيلم ماليزي حديث ممول جماهيرياً وأطلقه صنّاعه مجاناً: في ماليزيا مستقبلية ممنوع فيها اختلاط الأعراق،",
-ovEn:"A crowdfunded Malaysian feature released free by its makers: in a dystopian Malaysia where races are…"},
-{id:"color-of-space-2022",ar:"لون الفضاء — رواد ناسا",en:"The Color of Space",year:2022,rating:null,type:"movie",free:true,short:false,len:"٥٠ دقيقة",lenEn:"50 min",q:"HD",genres:["وثائقي"],trend:14,
-ov:"وثائقي حديث من ناسا يحكي قصص سبعة رواد فضاء سود من رواد الوكالة الحاليين والسابقين،",
-ovEn:"A recent NASA documentary telling the stories of seven current and former Black NASA astronauts and…"},
-{id:"because-of-him-2021",ar:"بسببه — فيلم مصري قصير",en:"Because of Him",year:2021,rating:null,type:"movie",free:true,short:true,len:"٦ دقائق",lenEn:"6 min",q:"HD",genres:["دراما"],trend:16,
-ov:"فيلم مصري قصير حديث: عمر، شاب عنده ٢٢ سنة، في جلسة علاج نفسي بيحكي صدمته مع والده من رسالة كتبها،",
-ovEn:"A recent Egyptian short film: Omar, 22, in a therapy session recounts his trauma with his father from a…"},
-{id:"apollo-13-home-safe-2020",ar:"أبولو ١٣ — العودة بسلام",en:"Apollo 13: Home Safe",year:2020,rating:null,type:"movie",free:true,short:false,len:"٣٠ دقيقة",lenEn:"30 min",q:"HD",genres:["وثائقي", "مغامرات"],trend:18,
-ov:"وثائقي من ناسا عن مهمة أبولو ١٣ الشهيرة: مقابلات مع رائدي الفضاء جيم لوفيل وفريد هايس ومدير الطيران جين…",
-ovEn:"A NASA documentary on the famous Apollo 13 mission: interviews with astronauts Jim Lovell and Fred Haise…"},
-{id:"sol-levante-2020",ar:"سول ليفانتي — أنمي",en:"Sol Levante",year:2020,rating:null,type:"movie",free:true,short:true,len:"٤ دقائق",lenEn:"4 min",q:"HD",genres:["أنيميشن", "فانتازيا", "مغامرات"],trend:165,
-ov:"أنمي ياباني حديث من استوديو Production I.G: محاربة شابة ورفيقها يبحثان عن مكان مقدس يحقق الأمنيات،",
-ovEn:"A recent Japanese anime from Production I.G: a young warrior and her familiar search for the sacred…"},
-{id:"morevna-episode-3",ar:"موريفنا — الحلقة ٣: تحت الأرض",en:"Morevna Episode 3: Underground",year:2020,rating:null,type:"movie",free:true,short:true,len:"١٠ دقائق",lenEn:"10 min",q:"HD",genres:["أنيميشن", "خيال علمي", "أكشن"],trend:166,
-ov:"أنمي حديث مفتوح المصدر برخصة المشاع الإبداعي، إعادة حكي مستقبلية لحكاية روسية شعبية عن الملكة ماريا…",
-ovEn:"A modern open-source anime under a Creative Commons licence: a futuristic retelling of the Russian folk…"},
-{id:"pepper-carrot-potion-contest-2017",ar:"بيبر وكاروت — مسابقة الجرعات",en:"Pepper & Carrot: The Potion Contest",year:2017,rating:null,type:"movie",free:true,short:true,len:"٨ دقائق",lenEn:"8 min",q:"HD",genres:["أنيميشن", "كوميديا", "عائلي", "فانتازيا"],trend:167,
-ov:"أنيميشن عائلي لطيف: الساحرة الصغيرة بيبر وقطها كاروت يدخلان مسابقة جرعات سحرية ضد ساحرات أخريات،",
-ovEn:"A sweet family animation: young witch Pepper and her cat Carrot enter a potion contest against other…"},
-{id:"munimji-1955",ar:"مونيمجي — المحاسب",en:"Munimji",year:1955,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣٥ دقيقة",lenEn:"2h 35m",q:"HD",genres:["رومانسي", "دراما", "كوميديا"],trend:92,
-ov:"فيلم هندي كلاسيكي من بطولة ديف أناند: روبا تعود من الخارج لتتزوج خطيبها، فتقع في حب راج الغامض،",
-ovEn:"A classic Indian film starring Dev Anand: Roopa returns from abroad to marry her fiancé, falls for the…"},
-{id:"devdas-1936",ar:"ديفداس",en:"Devdas",year:1936,rating:null,type:"movie",free:true,short:false,len:"ساعتان و١١ دقيقة",lenEn:"2h 11m",q:"HD",genres:["دراما", "رومانسي"],trend:96,
-ov:"أشهر قصة حب في السينما الهندية في نسختها الكلاسيكية الأولى: ديفداس يخسر حبيبة عمره بارو بسبب العادات…",
-ovEn:"Indian cinema's most famous love story in its first classic version: Devdas loses his childhood love…"},
-{id:"amar-jyoti-1936",ar:"أمار جيوتي — ملكة القراصنة",en:"Amar Jyoti",year:1936,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣٠ دقيقة",lenEn:"2h 30m",q:"HD",genres:["مغامرات", "دراما"],trend:98,
-ov:"فيلم هندي كلاسيكي نادر ببطلة قرصانة: الملكة سوداميني تتحول إلى قائدة قراصنة تنتقم ممن ظلموها وحرموها من…",
-ovEn:"A rare classic Indian film with a pirate-queen heroine: Queen Saudamini becomes a pirate leader avenging…"},
-{id:"heart-of-turkey-1934",ar:"أنقرة — قلب تركيا",en:"Ankara — Heart of Turkey",year:1934,rating:null,type:"movie",free:true,short:false,len:"٥٨ دقيقة",lenEn:"58 min",q:"HD",genres:["وثائقي"],trend:170,
-ov:"وثائقي تركي تاريخي نادر صُوّر بدعوة من الحكومة التركية في الذكرى العاشرة للجمهورية: رحلة وفد إلى أنقرة…",
-ovEn:"A rare historic Turkish documentary filmed at the Turkish government's invitation for the Republic's…"},
-{id:"dancing-girl-of-izu-1933",ar:"راقصة إيزو",en:"The Dancing Girl of Izu",year:1933,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"HD",genres:["دراما", "رومانسي"],trend:172,
-ov:"فيلم ياباني كلاسيكي صامت عن قصة كاواباتا الشهيرة: طالب شاب يرافق فرقة راقصين متجولين في جبال إيزو ويقع…",
-ovEn:"A classic silent Japanese film from Kawabata's famous story: a young student joins a troupe of…"},
-{id:"all-quiet-western-front-1930",ar:"كل شيء هادئ على الجبهة الغربية",en:"All Quiet on the Western Front",year:1930,rating:null,type:"movie",free:true,short:false,len:"ساعتان و١٣ دقيقة",lenEn:"2h 13m",q:"HD",genres:["دراما", "أكشن"],trend:88,
-ov:"من أعظم أفلام الحرب في التاريخ وحائز الأوسكار: طلاب ألمان شباب يتحمسون للتطوع في الحرب العالمية الأولى،",
-ovEn:"One of the greatest war films ever made and an Oscar winner: young German students eagerly volunteer for…"}
+{id:"pendatang-2023",ar:"الوافدون",en:"Pendatang",year:2023,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٨ دقيقة",lenEn:"1h 38m",q:"HD",genres:["إثارة", "دراما"],trend:6
+},
+{id:"color-of-space-2022",ar:"لون الفضاء — رواد ناسا",en:"The Color of Space",year:2022,rating:null,type:"movie",free:true,short:false,len:"٥٠ دقيقة",lenEn:"50 min",q:"HD",genres:["وثائقي"],trend:14
+},
+{id:"because-of-him-2021",ar:"بسببه — فيلم مصري قصير",en:"Because of Him",year:2021,rating:null,type:"movie",free:true,short:true,len:"٦ دقائق",lenEn:"6 min",q:"HD",genres:["دراما"],trend:16
+},
+{id:"apollo-13-home-safe-2020",ar:"أبولو ١٣ — العودة بسلام",en:"Apollo 13: Home Safe",year:2020,rating:null,type:"movie",free:true,short:false,len:"٣٠ دقيقة",lenEn:"30 min",q:"HD",genres:["وثائقي", "مغامرات"],trend:18
+},
+{id:"sol-levante-2020",ar:"سول ليفانتي — أنمي",en:"Sol Levante",year:2020,rating:null,type:"movie",free:true,short:true,len:"٤ دقائق",lenEn:"4 min",q:"HD",genres:["أنيميشن", "فانتازيا", "مغامرات"],trend:165
+},
+{id:"morevna-episode-3",ar:"موريفنا — الحلقة ٣: تحت الأرض",en:"Morevna Episode 3: Underground",year:2020,rating:null,type:"movie",free:true,short:true,len:"١٠ دقائق",lenEn:"10 min",q:"HD",genres:["أنيميشن", "خيال علمي", "أكشن"],trend:166
+},
+{id:"pepper-carrot-potion-contest-2017",ar:"بيبر وكاروت — مسابقة الجرعات",en:"Pepper & Carrot: The Potion Contest",year:2017,rating:null,type:"movie",free:true,short:true,len:"٨ دقائق",lenEn:"8 min",q:"HD",genres:["أنيميشن", "كوميديا", "عائلي", "فانتازيا"],trend:167
+},
+{id:"munimji-1955",ar:"مونيمجي — المحاسب",en:"Munimji",year:1955,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣٥ دقيقة",lenEn:"2h 35m",q:"HD",genres:["رومانسي", "دراما", "كوميديا"],trend:92
+},
+{id:"devdas-1936",ar:"ديفداس",en:"Devdas",year:1936,rating:null,type:"movie",free:true,short:false,len:"ساعتان و١١ دقيقة",lenEn:"2h 11m",q:"HD",genres:["دراما", "رومانسي"],trend:96
+},
+{id:"amar-jyoti-1936",ar:"أمار جيوتي — ملكة القراصنة",en:"Amar Jyoti",year:1936,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣٠ دقيقة",lenEn:"2h 30m",q:"HD",genres:["مغامرات", "دراما"],trend:98
+},
+{id:"heart-of-turkey-1934",ar:"أنقرة — قلب تركيا",en:"Ankara — Heart of Turkey",year:1934,rating:null,type:"movie",free:true,short:false,len:"٥٨ دقيقة",lenEn:"58 min",q:"HD",genres:["وثائقي"],trend:170
+},
+{id:"dancing-girl-of-izu-1933",ar:"راقصة إيزو",en:"The Dancing Girl of Izu",year:1933,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"HD",genres:["دراما", "رومانسي"],trend:172
+},
+{id:"all-quiet-western-front-1930",ar:"كل شيء هادئ على الجبهة الغربية",en:"All Quiet on the Western Front",year:1930,rating:null,type:"movie",free:true,short:false,len:"ساعتان و١٣ دقيقة",lenEn:"2h 13m",q:"HD",genres:["دراما", "أكشن"],trend:88
+}
 );
 DATA.push(
-{id:"planetary-defenders-2026",ar:"المدافعون عن الكوكب — ده مش تدريب",en:"Planetary Defenders: This Is Not an Exercise",year:2026,rating:null,type:"movie",free:true,short:true,len:"٢٠ دقيقة",lenEn:"20 min",q:"HD",genres:["وثائقي", "مغامرات"],trend:9.5,
-ov:"وثائقي ناسا الحديث عن كويكب اكتُشف فجأة وكان ممكن يهدد الأرض،",
-ovEn:"NASA's new documentary: a newly discovered asteroid posed a potential risk to Earth, and the global…"},
-{id:"iraq-1951",ar:"العراق سنة ١٩٥١",en:"Iraq (1951)",year:1951,rating:null,type:"movie",free:true,short:false,len:"٣٤ دقيقة",lenEn:"34 min",q:"SD",genres:["وثائقي"],trend:29.5,
-ov:"وثائقي ملك عام من سنة ١٩٥١ بيصوّر العراق زمان: الطبيعة والزراعة والصيد وحفريات أثرية،",
-ovEn:"A 1951 public-domain documentary showing Iraq of that era: landscape, farming, hunting and an…"},
-{id:"internets-own-boy-2014",ar:"فتى الإنترنت — قصة آرون سوارتز",en:"The Internet's Own Boy: The Story of Aaron Swartz",year:2014,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٥ دقيقة",lenEn:"1h 45m",q:"HD",genres:["وثائقي", "دراما"],trend:39.5,
-ov:"وثائقي مؤثر أطلقه صنّاعه مجاناً برخصة المشاع الإبداعي عن آرون سوارتز،",
-ovEn:"A moving documentary released free by its makers under Creative Commons about Aaron Swartz, the young…"},
-{id:"star-wreck-2005",ar:"حطام النجوم — محاكاة ساخرة لستار تريك",en:"Star Wreck: In the Pirkinning",year:2005,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٤ دقيقة",lenEn:"1h 44m",q:"SD",genres:["خيال علمي", "كوميديا", "أكشن"],trend:44.5,
-ov:"أشهر فيلم معجبين في العالم: محاكاة فنلندية ساخرة لستار تريك وبابل ٥،",
-ovEn:"The world's most famous fan film: a Finnish parody of Star Trek and Babylon 5, made on a tiny budget…"},
-{id:"achhut-kanya-1936",ar:"الفتاة المنبوذة",en:"Achhut Kanya",year:1936,rating:null,type:"movie",free:true,short:false,len:"ساعتين و١٦ دقيقة",lenEn:"2h 16m",q:"SD",genres:["دراما", "رومانسي"],trend:97.5,
-ov:"كلاسيكية هندية خالدة من سنة ١٩٣٦: بنت من طبقة «المنبوذين» وشاب براهمي يقعوا في الحب،",
-ovEn:"A timeless 1936 Indian classic: an \"untouchable\" girl and a Brahmin boy fall in love, but the strict…"},
-{id:"kumo-to-tulip-1943",ar:"العنكبوت والتوليب — أنمي قديم",en:"Kumo to Tulip (The Spider and the Tulip)",year:1943,rating:null,type:"movie",free:true,short:true,len:"١٥ دقيقة",lenEn:"15 min",q:"SD",genres:["أنيميشن", "عائلي", "دراما"],trend:171.5,
-ov:"أنمي ياباني ملك عام من سنة ١٩٤٣، من روائع كينزو ماساوكا: عنكبوت شرير يغوي خنفساء صغيرة ويوقعها في شبكته،",
-ovEn:"A 1943 public-domain Japanese anime by pioneer Kenzo Masaoka: a villainous spider lures a little ladybug…"}
+{id:"planetary-defenders-2026",ar:"المدافعون عن الكوكب — ده مش تدريب",en:"Planetary Defenders: This Is Not an Exercise",year:2026,rating:null,type:"movie",free:true,short:true,len:"٢٠ دقيقة",lenEn:"20 min",q:"HD",genres:["وثائقي", "مغامرات"],trend:9.5
+},
+{id:"iraq-1951",ar:"العراق سنة ١٩٥١",en:"Iraq (1951)",year:1951,rating:null,type:"movie",free:true,short:false,len:"٣٤ دقيقة",lenEn:"34 min",q:"SD",genres:["وثائقي"],trend:29.5
+},
+{id:"internets-own-boy-2014",ar:"فتى الإنترنت — قصة آرون سوارتز",en:"The Internet's Own Boy: The Story of Aaron Swartz",year:2014,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٥ دقيقة",lenEn:"1h 45m",q:"HD",genres:["وثائقي", "دراما"],trend:39.5
+},
+{id:"star-wreck-2005",ar:"حطام النجوم — محاكاة ساخرة لستار تريك",en:"Star Wreck: In the Pirkinning",year:2005,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٤ دقيقة",lenEn:"1h 44m",q:"SD",genres:["خيال علمي", "كوميديا", "أكشن"],trend:44.5
+},
+{id:"achhut-kanya-1936",ar:"الفتاة المنبوذة",en:"Achhut Kanya",year:1936,rating:null,type:"movie",free:true,short:false,len:"ساعتين و١٦ دقيقة",lenEn:"2h 16m",q:"SD",genres:["دراما", "رومانسي"],trend:97.5
+},
+{id:"kumo-to-tulip-1943",ar:"العنكبوت والتوليب — أنمي قديم",en:"Kumo to Tulip (The Spider and the Tulip)",year:1943,rating:null,type:"movie",free:true,short:true,len:"١٥ دقيقة",lenEn:"15 min",q:"SD",genres:["أنيميشن", "عائلي", "دراما"],trend:171.5
+}
 );
 DATA.push(
-{id:"kde-documentary-2026",ar:"KDE — قصة المستضعفين في البرمجيات الحرة",en:"KDE: The Documentary — The Story of Free Software Underdogs",year:2026,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"HD",genres:["وثائقي"],trend:350.5,
-ov:"وثائقي حديث من سنة ٢٠٢٦ برخصة المشاع الإبداعي عن مجتمع KDE،",
-ovEn:"A 2026 Creative Commons documentary about the KDE community, the pioneers who built a free and open…"},
-{id:"comet-3i-atlas-2025",ar:"المذنّب بين النجوم 3I/ATLAS — صور ناسا",en:"NASA Shares Interstellar Comet 3I/ATLAS Images",year:2025,rating:null,type:"movie",free:true,short:false,len:"ساعة",lenEn:"1h",q:"HD",genres:["وثائقي", "خيال علمي"],trend:351.5,
-ov:"بث رسمي من ناسا سنة ٢٠٢٥ يعرض فيه علماء الوكالة أحدث صور المذنّب بين النجوم 3I/ATLAS،",
-ovEn:"An official 2025 NASA broadcast where agency scientists present the newest images of interstellar comet…"},
-{id:"most-dangerous-game-1932",ar:"أخطر لعبة",en:"The Most Dangerous Game",year:1932,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣ دقائق",lenEn:"1h 3m",q:"SD",genres:["رعب", "إثارة", "مغامرات"],trend:352.5,
-ov:"كلاسيكية رعب ملك عام من سنة ١٩٣٢: صيّاد مشهور تنكسر سفينته ويوصل جزيرة نائية،",
-ovEn:"A 1932 public-domain horror classic: a famous hunter is shipwrecked on a remote island, where a…"},
-{id:"steamboat-bill-jr-1928",ar:"ستيمبوت بيل الصغير",en:"Steamboat Bill, Jr.",year:1928,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٠ دقائق",lenEn:"1h 10m",q:"SD",genres:["كوميديا", "رومانسي"],trend:353.5,
-ov:"من أروع كوميديات باستر كيتون الصامتة وملك عام: شاب رقيق يرجع لبلد أبوه قبطان الباخرة النهرية،",
-ovEn:"One of Buster Keaton's finest silent comedies, in the public domain: a gentle young man returns to his…"},
-{id:"the-freshman-1925",ar:"الطالب الجديد",en:"The Freshman",year:1925,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٥ دقيقة",lenEn:"1h 15m",q:"SD",genres:["كوميديا", "عائلي"],trend:354.5,
-ov:"أنجح أفلام هارولد لويد الصامتة وملك عام: طالب جامعي جديد نفسه يبقى مشهور،",
-ovEn:"Harold Lloyd's most successful silent film, in the public domain: a college freshman desperate to be…"},
-{id:"safety-last-1923",ar:"السلامة أخيراً!",en:"Safety Last!",year:1923,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٣ دقيقة",lenEn:"1h 13m",q:"SD",genres:["كوميديا", "رومانسي"],trend:355.5,
-ov:"الكوميديا الصامتة الأشهر في التاريخ وملك عام: هارولد لويد يتشعلق في عقارب ساعة ضخمة على واجهة ناطحة سحاب…",
-ovEn:"The most famous silent comedy ever made, in the public domain: Harold Lloyd dangles from the hands of a…"},
-{id:"the-kid-1921",ar:"الطفل — تشارلي تشابلن",en:"The Kid",year:1921,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٠ دقائق",lenEn:"1h 10m",q:"SD",genres:["كوميديا", "دراما", "عائلي"],trend:356.5,
-ov:"أول فيلم طويل لتشارلي تشابلن وملك عام، ومن أعظم أفلام السينما الصامتة: الصعلوك يلاقي طفل رضيع متروك…",
-ovEn:"Charlie Chaplin's first feature film, in the public domain and one of the greatest silent films: the…"},
-{id:"girl-shy-1924",ar:"الخجول من البنات",en:"Girl Shy",year:1924,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"SD",genres:["كوميديا", "رومانسي"],trend:357.5,
-ov:"كوميديا رومانسية صامتة لهارولد لويد وملك عام: شاب خجول جداً من البنات بيكتب كتاب عن إزاي تتعامل معاهم…",
-ovEn:"A Harold Lloyd silent romantic comedy in the public domain: a young man painfully shy around women…"},
-{id:"do-bigha-zameen-1953",ar:"فدانان من الأرض",en:"Do Bigha Zamin",year:1953,rating:null,type:"movie",free:true,short:false,len:"ساعتان",lenEn:"2h",q:"SD",genres:["دراما", "عائلي"],trend:358.5,
-ov:"تحفة هندية خالدة من سنة ١٩٥٣ للمخرج بيمال روي وملك عام: فلاح فقير مهدد يخسر أرضه الصغيرة لصالح مالك غني،",
-ovEn:"Bimal Roy's timeless 1953 Indian masterpiece, in the public domain: a poor farmer about to lose his…"},
-{id:"albela-1951",ar:"ألبيلا — الكوميديا الغنائية",en:"Albela",year:1951,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣١ دقيقة",lenEn:"2h 31m",q:"SD",genres:["كوميديا", "رومانسي", "عائلي"],trend:359.5,
-ov:"كوميديا غنائية هندية كلاسيكية من سنة ١٩٥١ وملك عام،",
-ovEn:"A classic 1951 Hindi musical comedy in the public domain, one of the year's biggest box-office hits with…"},
-{id:"andaz-1949",ar:"أنداز",en:"Andaz",year:1949,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢٧ دقيقة",lenEn:"2h 27m",q:"HD",genres:["دراما", "رومانسي"],trend:58,
-ov:"مثلث حب هندي كلاسيكي بين نرجس وراج كابور وديليب كومار.",
-ovEn:"Classic Hindi love triangle with Nargis, Raj Kapoor and Dilip Kumar."},
-{id:"mother-india-1957",ar:"أم الهند",en:"Mother India",year:1957,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٤٧ دقيقة",lenEn:"2h 47m",q:"HD",genres:["دراما"],trend:66,
-ov:"ملحمة هندية خالدة عن أم فلاحة تصارع الفقر والظلم.",
-ovEn:"Timeless Indian epic of a peasant mother fighting poverty and injustice."},
-{id:"mr-mrs-55-1955",ar:"السيد والسيدة ٥٥",en:"Mr. & Mrs. '55",year:1955,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣٢ دقيقة",lenEn:"2h 32m",q:"HD",genres:["كوميديا", "رومانسي"],trend:52,
-ov:"كوميديا رومانسية هندية لغورو دوت ومدهوبالا.",
-ovEn:"Hindi romantic comedy with Guru Dutt and Madhubala."},
-{id:"mirza-ghalib-1954",ar:"ميرزا غالب",en:"Mirza Ghalib",year:1954,rating:null,type:"movie",free:true,short:false,len:"ساعتان و١٩ دقيقة",lenEn:"2h 19m",q:"HD",genres:["دراما", "رومانسي"],trend:48,
-ov:"سيرة الشاعر الأردي العظيم ميرزا غالب وأغانيه الخالدة.",
-ovEn:"Life of the great Urdu poet Mirza Ghalib and his timeless songs."},
-{id:"crossroads-1937",ar:"مفترق الطرق",en:"Crossroads (1937)",year:1937,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٣ دقيقة",lenEn:"1h 43m",q:"HD",genres:["دراما", "كوميديا"],trend:44,
-ov:"كلاسيكية صينية عن شباب شنغهاي بين الحب والبطالة.",
-ovEn:"Chinese classic of Shanghai youth between love and unemployment."},
-{id:"song-at-midnight-1937",ar:"أغنية منتصف الليل",en:"Song at Midnight",year:1937,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٨ دقيقة",lenEn:"1h 58m",q:"HD",genres:["رعب", "دراما"],trend:46,
-ov:"رعب موسيقي صيني مستوحى من شبح الأوبرا.",
-ovEn:"Chinese musical horror inspired by The Phantom of the Opera."},
-{id:"haji-agha-1933",ar:"حاجي آغا — ممثل السينما",en:"Haji Agha, the Cinema Actor",year:1933,rating:null,type:"movie",free:true,short:false,len:"ساعة و٩ دقائق",lenEn:"1h 9m",q:"HD",genres:["كوميديا"],trend:40,
-ov:"أول فيلم إيراني ناطق، كوميديا عن رجل محافظ والسينما.",
-ovEn:"First Iranian talkie: a conservative man meets cinema."},
-{id:"man-with-movie-camera-1929",ar:"رجل مع كاميرا سينما",en:"Man with a Movie Camera",year:1929,rating:null,type:"movie",free:true,short:false,len:"ساعة و٧ دقائق",lenEn:"1h 7m",q:"HD",genres:["وثائقي"],trend:64,
-ov:"أعظم فيلم صامت تجريبي، مترجم عربي.",
-ovEn:"The greatest silent experimental film, Arabic subtitles on."},
-{id:"little-tadpoles-1960",ar:"الشراغيف تبحث عن أمها",en:"Little Tadpoles Looking for Mama",year:1960,rating:null,type:"movie",free:true,short:true,len:"١٥ دقيقة",lenEn:"15 min",q:"HD",genres:["أنيميشن", "عائلي"],trend:42,
-ov:"أنيميشن صيني مرسوم بالحبر عن شراغيف تبحث عن أمها.",
-ovEn:"Chinese ink-painting animation: tadpoles search for their mother."},
-{id:"benkei-ushiwaka-1939",ar:"بينكي وأوشيواكا — أنمي قديم",en:"Benkei tai Ushiwaka",year:1939,rating:null,type:"movie",free:true,short:true,len:"١٣ دقيقة",lenEn:"13 min",q:"HD",genres:["أنيميشن", "مغامرات"],trend:41,
-ov:"أنمي ياباني قديم عن البطل بينكي والفتى أوشيواكا.",
-ovEn:"Old Japanese anime of the hero Benkei and young Ushiwaka."},
-{id:"flying-ace-1926",ar:"الطيار البارع",en:"The Flying Ace",year:1926,rating:null,type:"movie",free:true,short:false,len:"ساعة و٦ دقائق",lenEn:"1h 6m",q:"HD",genres:["مغامرات", "إثارة"],trend:43,
-ov:"مغامرة صامتة نادرة من سينما السود في أمريكا.",
-ovEn:"Rare silent adventure from early Black American cinema."}
+{id:"kde-documentary-2026",ar:"KDE — قصة المستضعفين في البرمجيات الحرة",en:"KDE: The Documentary — The Story of Free Software Underdogs",year:2026,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"HD",genres:["وثائقي"],trend:350.5
+},
+{id:"comet-3i-atlas-2025",ar:"المذنّب بين النجوم 3I/ATLAS — صور ناسا",en:"NASA Shares Interstellar Comet 3I/ATLAS Images",year:2025,rating:null,type:"movie",free:true,short:false,len:"ساعة",lenEn:"1h",q:"HD",genres:["وثائقي", "خيال علمي"],trend:351.5
+},
+{id:"most-dangerous-game-1932",ar:"أخطر لعبة",en:"The Most Dangerous Game",year:1932,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣ دقائق",lenEn:"1h 3m",q:"SD",genres:["رعب", "إثارة", "مغامرات"],trend:352.5
+},
+{id:"steamboat-bill-jr-1928",ar:"ستيمبوت بيل الصغير",en:"Steamboat Bill, Jr.",year:1928,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٠ دقائق",lenEn:"1h 10m",q:"SD",genres:["كوميديا", "رومانسي"],trend:353.5
+},
+{id:"the-freshman-1925",ar:"الطالب الجديد",en:"The Freshman",year:1925,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٥ دقيقة",lenEn:"1h 15m",q:"SD",genres:["كوميديا", "عائلي"],trend:354.5
+},
+{id:"safety-last-1923",ar:"السلامة أخيراً!",en:"Safety Last!",year:1923,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٣ دقيقة",lenEn:"1h 13m",q:"SD",genres:["كوميديا", "رومانسي"],trend:355.5
+},
+{id:"the-kid-1921",ar:"الطفل — تشارلي تشابلن",en:"The Kid",year:1921,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٠ دقائق",lenEn:"1h 10m",q:"SD",genres:["كوميديا", "دراما", "عائلي"],trend:356.5
+},
+{id:"girl-shy-1924",ar:"الخجول من البنات",en:"Girl Shy",year:1924,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"SD",genres:["كوميديا", "رومانسي"],trend:357.5
+},
+{id:"do-bigha-zameen-1953",ar:"فدانان من الأرض",en:"Do Bigha Zamin",year:1953,rating:null,type:"movie",free:true,short:false,len:"ساعتان",lenEn:"2h",q:"SD",genres:["دراما", "عائلي"],trend:358.5
+},
+{id:"albela-1951",ar:"ألبيلا — الكوميديا الغنائية",en:"Albela",year:1951,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣١ دقيقة",lenEn:"2h 31m",q:"SD",genres:["كوميديا", "رومانسي", "عائلي"],trend:359.5
+},
+{id:"andaz-1949",ar:"أنداز",en:"Andaz",year:1949,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢٧ دقيقة",lenEn:"2h 27m",q:"HD",genres:["دراما", "رومانسي"],trend:58
+},
+{id:"mother-india-1957",ar:"أم الهند",en:"Mother India",year:1957,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٤٧ دقيقة",lenEn:"2h 47m",q:"HD",genres:["دراما"],trend:66
+},
+{id:"mr-mrs-55-1955",ar:"السيد والسيدة ٥٥",en:"Mr. & Mrs. '55",year:1955,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣٢ دقيقة",lenEn:"2h 32m",q:"HD",genres:["كوميديا", "رومانسي"],trend:52
+},
+{id:"mirza-ghalib-1954",ar:"ميرزا غالب",en:"Mirza Ghalib",year:1954,rating:null,type:"movie",free:true,short:false,len:"ساعتان و١٩ دقيقة",lenEn:"2h 19m",q:"HD",genres:["دراما", "رومانسي"],trend:48
+},
+{id:"crossroads-1937",ar:"مفترق الطرق",en:"Crossroads (1937)",year:1937,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٣ دقيقة",lenEn:"1h 43m",q:"HD",genres:["دراما", "كوميديا"],trend:44
+},
+{id:"song-at-midnight-1937",ar:"أغنية منتصف الليل",en:"Song at Midnight",year:1937,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٨ دقيقة",lenEn:"1h 58m",q:"HD",genres:["رعب", "دراما"],trend:46
+},
+{id:"haji-agha-1933",ar:"حاجي آغا — ممثل السينما",en:"Haji Agha, the Cinema Actor",year:1933,rating:null,type:"movie",free:true,short:false,len:"ساعة و٩ دقائق",lenEn:"1h 9m",q:"HD",genres:["كوميديا"],trend:40
+},
+{id:"man-with-movie-camera-1929",ar:"رجل مع كاميرا سينما",en:"Man with a Movie Camera",year:1929,rating:null,type:"movie",free:true,short:false,len:"ساعة و٧ دقائق",lenEn:"1h 7m",q:"HD",genres:["وثائقي"],trend:64
+},
+{id:"little-tadpoles-1960",ar:"الشراغيف تبحث عن أمها",en:"Little Tadpoles Looking for Mama",year:1960,rating:null,type:"movie",free:true,short:true,len:"١٥ دقيقة",lenEn:"15 min",q:"HD",genres:["أنيميشن", "عائلي"],trend:42
+},
+{id:"benkei-ushiwaka-1939",ar:"بينكي وأوشيواكا — أنمي قديم",en:"Benkei tai Ushiwaka",year:1939,rating:null,type:"movie",free:true,short:true,len:"١٣ دقيقة",lenEn:"13 min",q:"HD",genres:["أنيميشن", "مغامرات"],trend:41
+},
+{id:"flying-ace-1926",ar:"الطيار البارع",en:"The Flying Ace",year:1926,rating:null,type:"movie",free:true,short:false,len:"ساعة و٦ دقائق",lenEn:"1h 6m",q:"HD",genres:["مغامرات", "إثارة"],trend:43
+}
 );
 DATA.push(
-{id:"morevna-episode-4",ar:"موريفنا — الحلقة ٤",en:"Morevna Episode 4",year:2017,rating:null,type:"movie",free:true,short:true,len:"١١ دقيقة",lenEn:"11 min",q:"HD",genres:["أنيميشن", "خيال علمي", "أكشن"],trend:181,
-ov:"أنمي مفتوح المصدر برخصة المشاع الإبداعي، إعادة حكي مستقبلية لحكاية روسية شعبية عن الملكة ماريا موريفنا، مدبلج بالإنجليزية.",
-ovEn:"Open-source Creative Commons anime: a futuristic retelling of the Russian folk tale of Queen Marya Morevna, dubbed in English."},
-{id:"norakuro-1934",ar:"نوراكورو — أنمي قديم",en:"Corporal Norakuro",year:1934,rating:null,type:"movie",free:true,short:true,len:"١١ دقيقة",lenEn:"11 min",q:"SD",genres:["أنيميشن", "كوميديا", "عائلي"],trend:182,
-ov:"أنمي ياباني ملك عام من سنة ١٩٣٤: مغامرات الكلب الجندي نوراكورو الكوميدية.",
-ovEn:"A 1934 public-domain Japanese anime: the comic adventures of Norakuro the soldier dog."},
-{id:"anhonee-1952",ar:"أنهوني",en:"Anhonee",year:1952,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٩ دقيقة",lenEn:"1h 59m",q:"SD",genres:["دراما", "رومانسي"],trend:183,
-ov:"دراما هندية كلاسيكية من بطولة نرجس وراج كابور: رجل يتزوج امرأة تشبه حبيبته الراحلة تماماً، فيطارده الشك والغيرة.",
-ovEn:"Classic Indian drama starring Nargis and Raj Kapoor: a man marries a woman who is the exact double of his late beloved, and doubt and jealousy haunt him."},
-{id:"sikandar-1941",ar:"سيكندر",en:"Sikandar",year:1941,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢٢ دقيقة",lenEn:"2h 22m",q:"SD",genres:["دراما", "مغامرات", "أكشن"],trend:184,
-ov:"ملحمة هندية تاريخية عن الإسكندر الأكبر وغزوه للهند ومواجهته الملك بوروس، من كلاسيكيات سهراب مودي.",
-ovEn:"Indian historical epic about Alexander the Great, his invasion of India and his clash with King Porus, a Sohrab Modi classic."},
-{id:"lady-vanishes-1938",ar:"السيدة تختفي",en:"The Lady Vanishes",year:1938,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٥ دقيقة",lenEn:"1h 35m",q:"SD",genres:["إثارة", "جريمة", "كوميديا"],trend:185,
-ov:"من روائع هيتشكوك: شابة على قطار تؤكد أن سيدة عجوز اختفت، وكل الركاب ينكرون وجودها أصلاً.",
-ovEn:"A Hitchcock classic: a young woman on a train insists an elderly lady has vanished, while every passenger denies she ever existed."},
-{id:"cyrano-de-bergerac-1950",ar:"سيرانو دي برجراك",en:"Cyrano de Bergerac",year:1950,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٣ دقيقة",lenEn:"1h 53m",q:"SD",genres:["دراما", "رومانسي", "مغامرات"],trend:186,
-ov:"المبارز الشاعر صاحب الأنف الطويل يكتب رسائل الحب باسم غيره، في النسخة التي فاز بطلها خوسيه فيرير بالأوسكار.",
-ovEn:"The poet-swordsman with the long nose writes love letters in another man's name, in the version that won José Ferrer the Oscar."},
-{id:"quicksand-1950",ar:"الرمال المتحركة",en:"Quicksand",year:1950,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"SD",genres:["جريمة", "إثارة", "دراما"],trend:187,
-ov:"نوار مشوّق: ميكانيكي شاب يسرق مبلغاً صغيراً من أجل سهرة، فيغوص خطوة بعد خطوة في ورطة أكبر.",
-ovEn:"A gripping noir: a young mechanic steals a small sum for a night out, then sinks step by step into far deeper trouble."},
-{id:"last-man-on-earth-1964",ar:"آخر رجل على الأرض",en:"The Last Man on Earth",year:1964,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٧ دقيقة",lenEn:"1h 27m",q:"SD",genres:["رعب", "خيال علمي", "دراما"],trend:188,
-ov:"فينسنت برايس الناجي الوحيد من وباء حوّل البشر إلى مصاصي دماء، يقضي نهاره في مطاردتهم وليله في تحصين بيته.",
-ovEn:"Vincent Price is the sole survivor of a plague that turned humanity into vampires, hunting them by day and fortifying his home by night."},
-{id:"teenagers-from-outer-space-1959",ar:"مراهقون من الفضاء الخارجي",en:"Teenagers from Outer Space",year:1959,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٦ دقيقة",lenEn:"1h 26m",q:"SD",genres:["خيال علمي", "إثارة"],trend:189,
-ov:"خيال علمي كلاسيكي من الخمسينات: زائر من كوكب آخر يتمرد على رفاقه الغزاة ويحاول تحذير أهل الأرض.",
-ovEn:"Classic 1950s sci-fi: a visitor from another planet rebels against his invader companions and tries to warn Earth."},
-{id:"gold-rush-1925",ar:"حمى الذهب",en:"The Gold Rush",year:1925,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٥ دقيقة",lenEn:"1h 35m",q:"SD",genres:["كوميديا", "مغامرات", "رومانسي"],trend:190,
-ov:"تشابلن الصامت في ألاسكا يبحث عن الذهب، في واحد من أشهر أفلامه على الإطلاق.",
-ovEn:"Chaplin's silent tramp searches for gold in Alaska, in one of his most famous films of all time."},
-{id:"navigator-1924",ar:"الملّاح",en:"The Navigator",year:1924,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥ دقائق",lenEn:"1h 5m",q:"SD",genres:["كوميديا", "مغامرات", "رومانسي"],trend:191,
-ov:"باستر كيتون الصامت يجد نفسه وحبيبته وحدهما على سفينة ضخمة تنجرف في المحيط.",
-ovEn:"Silent Buster Keaton finds himself and his sweetheart alone aboard a huge ship drifting across the ocean."},
-{id:"city-girl-1930",ar:"فتاة المدينة",en:"City Girl",year:1930,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٨ دقيقة",lenEn:"1h 28m",q:"SD",genres:["دراما", "رومانسي"],trend:192,
-ov:"من روائع مورناو الصامتة: فلاح شاب يتزوج نادلة من المدينة ويأخذها إلى مزرعة أبيه القاسي.",
-ovEn:"A Murnau silent masterpiece: a young farmer marries a city waitress and brings her home to his harsh father's farm."},
-{id:"animal-crackers-1930",ar:"بسكويت الحيوانات",en:"Animal Crackers",year:1930,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٨ دقيقة",lenEn:"1h 38m",q:"SD",genres:["كوميديا"],trend:193,
-ov:"الإخوة ماركس في حفلة قصر تختفي فيها لوحة ثمينة، وفوضى كوميدية لا تتوقف.",
-ovEn:"The Marx Brothers at a mansion party where a valuable painting disappears, in non-stop comic chaos."},
-{id:"mother-1926",ar:"الأم",en:"Mother",year:1926,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٧ دقيقة",lenEn:"1h 27m",q:"SD",genres:["دراما"],trend:194,
-ov:"من كلاسيكيات السينما الروسية الصامتة لبويدوفكين، عن رواية غوركي: أم بسيطة تتحول إلى صوت للثورة.",
-ovEn:"A Russian silent classic by Pudovkin, from Gorky's novel: a simple mother becomes a voice of revolution."}
+{id:"morevna-episode-4",ar:"موريفنا — الحلقة ٤",en:"Morevna Episode 4",year:2017,rating:null,type:"movie",free:true,short:true,len:"١١ دقيقة",lenEn:"11 min",q:"HD",genres:["أنيميشن", "خيال علمي", "أكشن"],trend:181
+},
+{id:"norakuro-1934",ar:"نوراكورو — أنمي قديم",en:"Corporal Norakuro",year:1934,rating:null,type:"movie",free:true,short:true,len:"١١ دقيقة",lenEn:"11 min",q:"SD",genres:["أنيميشن", "كوميديا", "عائلي"],trend:182
+},
+{id:"anhonee-1952",ar:"أنهوني",en:"Anhonee",year:1952,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٩ دقيقة",lenEn:"1h 59m",q:"SD",genres:["دراما", "رومانسي"],trend:183
+},
+{id:"sikandar-1941",ar:"سيكندر",en:"Sikandar",year:1941,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢٢ دقيقة",lenEn:"2h 22m",q:"SD",genres:["دراما", "مغامرات", "أكشن"],trend:184
+},
+{id:"lady-vanishes-1938",ar:"السيدة تختفي",en:"The Lady Vanishes",year:1938,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٥ دقيقة",lenEn:"1h 35m",q:"SD",genres:["إثارة", "جريمة", "كوميديا"],trend:185
+},
+{id:"cyrano-de-bergerac-1950",ar:"سيرانو دي برجراك",en:"Cyrano de Bergerac",year:1950,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٣ دقيقة",lenEn:"1h 53m",q:"SD",genres:["دراما", "رومانسي", "مغامرات"],trend:186
+},
+{id:"quicksand-1950",ar:"الرمال المتحركة",en:"Quicksand",year:1950,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"SD",genres:["جريمة", "إثارة", "دراما"],trend:187
+},
+{id:"last-man-on-earth-1964",ar:"آخر رجل على الأرض",en:"The Last Man on Earth",year:1964,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٧ دقيقة",lenEn:"1h 27m",q:"SD",genres:["رعب", "خيال علمي", "دراما"],trend:188
+},
+{id:"teenagers-from-outer-space-1959",ar:"مراهقون من الفضاء الخارجي",en:"Teenagers from Outer Space",year:1959,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٦ دقيقة",lenEn:"1h 26m",q:"SD",genres:["خيال علمي", "إثارة"],trend:189
+},
+{id:"gold-rush-1925",ar:"حمى الذهب",en:"The Gold Rush",year:1925,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٥ دقيقة",lenEn:"1h 35m",q:"SD",genres:["كوميديا", "مغامرات", "رومانسي"],trend:190
+},
+{id:"navigator-1924",ar:"الملّاح",en:"The Navigator",year:1924,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥ دقائق",lenEn:"1h 5m",q:"SD",genres:["كوميديا", "مغامرات", "رومانسي"],trend:191
+},
+{id:"city-girl-1930",ar:"فتاة المدينة",en:"City Girl",year:1930,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٨ دقيقة",lenEn:"1h 28m",q:"SD",genres:["دراما", "رومانسي"],trend:192
+},
+{id:"animal-crackers-1930",ar:"بسكويت الحيوانات",en:"Animal Crackers",year:1930,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٨ دقيقة",lenEn:"1h 38m",q:"SD",genres:["كوميديا"],trend:193
+},
+{id:"mother-1926",ar:"الأم",en:"Mother",year:1926,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٧ دقيقة",lenEn:"1h 27m",q:"SD",genres:["دراما"],trend:194
+}
 );
 DATA.push(
-{id:"color-of-space-ep2",ar:"لون الفضاء ٢ — فيكتور غلوفر",en:"The Color of Space Ep. 2 — Victor Glover",year:2024,rating:null,type:"movie",free:true,short:true,len:"٢٧ دقيقة",lenEn:"27 min",q:"HD",genres:["وثائقي"],trend:13.5,
-ov:"الحلقة الثانية من سلسلة ناسا الوثائقية: فيكتور غلوفر، أول رائد فضاء أسود يسافر حول القمر في مهمة أرتميس ٢، وقصته الملهمة لجيل جديد.",
-ovEn:"Episode two of NASA's documentary series: Victor Glover, the first Black astronaut to travel around the Moon on Artemis II, and his inspiring journey."},
-{id:"color-of-space-ep1",ar:"لون الفضاء ١ — تشارلي بولدن",en:"The Color of Space Ep. 1 — Charlie Bolden",year:2023,rating:null,type:"movie",free:true,short:true,len:"٢٠ دقيقة",lenEn:"20 min",q:"HD",genres:["وثائقي"],trend:13.6,
-ov:"الحلقة الأولى من سلسلة ناسا الوثائقية: تشارلي بولدن، من جنوب أمريكا في زمن الفصل العنصري إلى لواء في المارينز وطيار مكوك فضاء أربع مرات وأول مدير أسود لناسا.",
-ovEn:"Episode one of NASA's documentary series: Charlie Bolden, from the segregated South to Marine major general, four-time shuttle pilot and NASA's first Black administrator."}
+{id:"color-of-space-ep2",ar:"لون الفضاء ٢ — فيكتور غلوفر",en:"The Color of Space Ep. 2 — Victor Glover",year:2024,rating:null,type:"movie",free:true,short:true,len:"٢٧ دقيقة",lenEn:"27 min",q:"HD",genres:["وثائقي"],trend:13.5
+},
+{id:"color-of-space-ep1",ar:"لون الفضاء ١ — تشارلي بولدن",en:"The Color of Space Ep. 1 — Charlie Bolden",year:2023,rating:null,type:"movie",free:true,short:true,len:"٢٠ دقيقة",lenEn:"20 min",q:"HD",genres:["وثائقي"],trend:13.6
+}
 );
 DATA.push(
-{id:"pepper-carrot-ep4-2022",ar:"بيبر وكاروت ٤: ضربة عبقرية",en:"Pepper & Carrot Ep. 4: Stroke of Genius",year:2022,rating:null,type:"movie",free:true,short:true,len:"٤ دقائق",lenEn:"4 min",q:"HD",genres:["أنيميشن","كوميديا","عائلي"],trend:30,
-ov:"الحلقة الرابعة من أنمي بيبر وكاروت المفتوح: الساحرة الصغيرة وقطها في مغامرة ليلية لطيفة عن فكرة عبقرية تخطر فجأة.",
-ovEn:"Episode four of the open Pepper & Carrot anime: the little witch and her cat in a sweet night adventure about a sudden stroke of genius."},
-{id:"pepper-carrot-ep3-2022",ar:"بيبر وكاروت ٣: المكونات السرية",en:"Pepper & Carrot Ep. 3: The Secret Ingredients",year:2022,rating:null,type:"movie",free:true,short:true,len:"٤ دقائق",lenEn:"4 min",q:"HD",genres:["أنيميشن","كوميديا","عائلي"],trend:31,
-ov:"بيبر تروح السوق وتسمع عن مسابقة الجرعات السحرية، فتبدأ رحلة البحث عن المكونات السرية مع قطها كاروت.",
-ovEn:"Pepper goes to the market, learns about the Potion Contest, and searches for the secret ingredients with her cat Carrot."},
-{id:"barsoum-1923",ar:"برسوم يبحث عن وظيفة",en:"Barsoum Looking for a Job",year:1923,rating:null,type:"movie",free:true,short:true,len:"١٥ دقيقة",lenEn:"15 min",q:"SD",genres:["كوميديا"],trend:32,
-ov:"من أوائل الأفلام المصرية الصامتة لمحمد بيومي: برسوم يدور على شغل في شوارع القاهرة في مغامرة كوميدية قصيرة من سنة ١٩٢٣.",
-ovEn:"One of the first Egyptian silent films, by Muhammad Bayyumi: Barsoum looks for work in the streets of Cairo in a short 1923 comedy."},
-{id:"alibaba-1937",ar:"علي بابا (١٩٣٧)",en:"Alibaba (1937)",year:1937,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٤ دقيقة",lenEn:"1h 54m",q:"SD",genres:["مغامرات","فانتازيا","عائلي"],trend:35,
-ov:"نسخة هندية بنغالية موسيقية من حكاية علي بابا والأربعين حرامي من ألف ليلة وليلة، من كلاسيكيات السينما الهندية الأولى.",
-ovEn:"A Bengali Indian musical version of Ali Baba and the Forty Thieves from the Arabian Nights, an early Indian cinema classic."},
-{id:"raja-harishchandra-1913",ar:"الملك هاريششاندرا",en:"Raja Harishchandra",year:1913,rating:null,type:"movie",free:true,short:false,len:"٣٢ دقيقة",lenEn:"32 min",q:"SD",genres:["دراما","فانتازيا"],trend:36,
-ov:"أول فيلم روائي هندي في التاريخ، صامت من سنة ١٩١٣، عن الملك هاريششاندرا الذي يضحي بكل شيء من أجل الصدق.",
-ovEn:"India's first feature film, silent from 1913, about King Harishchandra, who sacrifices everything for truth."},
-{id:"our-hospitality-1923",ar:"ضيافتنا",en:"Our Hospitality",year:1923,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"SD",genres:["كوميديا","مغامرات","رومانسي"],trend:37,
-ov:"باستر كيتون يرث بيتاً في الجنوب فيقع في حب ابنة العائلة المعادية لعائلته منذ أجيال، والضيافة تحميه ما دام داخل البيت.",
-ovEn:"Buster Keaton inherits a Southern house and falls for the daughter of his family's generations-old enemies; hospitality protects him indoors."},
-{id:"seven-chances-1925",ar:"سبع فرص",en:"Seven Chances",year:1925,rating:null,type:"movie",free:true,short:false,len:"٥٧ دقيقة",lenEn:"57 min",q:"SD",genres:["كوميديا","رومانسي"],trend:38,
-ov:"باستر كيتون لازم يتجوز قبل الساعة سبعة عشان يرث ثروة، فتطارده مئات العرائس في أشهر مشاهد الكوميديا الصامتة.",
-ovEn:"Buster Keaton must marry by seven o'clock to inherit a fortune, and hundreds of brides chase him in silent comedy's most famous pursuit."}
+{id:"pepper-carrot-ep4-2022",ar:"بيبر وكاروت ٤: ضربة عبقرية",en:"Pepper & Carrot Ep. 4: Stroke of Genius",year:2022,rating:null,type:"movie",free:true,short:true,len:"٤ دقائق",lenEn:"4 min",q:"HD",genres:["أنيميشن","كوميديا","عائلي"],trend:30
+},
+{id:"pepper-carrot-ep3-2022",ar:"بيبر وكاروت ٣: المكونات السرية",en:"Pepper & Carrot Ep. 3: The Secret Ingredients",year:2022,rating:null,type:"movie",free:true,short:true,len:"٤ دقائق",lenEn:"4 min",q:"HD",genres:["أنيميشن","كوميديا","عائلي"],trend:31
+},
+{id:"barsoum-1923",ar:"برسوم يبحث عن وظيفة",en:"Barsoum Looking for a Job",year:1923,rating:null,type:"movie",free:true,short:true,len:"١٥ دقيقة",lenEn:"15 min",q:"SD",genres:["كوميديا"],trend:32
+},
+{id:"alibaba-1937",ar:"علي بابا (١٩٣٧)",en:"Alibaba (1937)",year:1937,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٤ دقيقة",lenEn:"1h 54m",q:"SD",genres:["مغامرات","فانتازيا","عائلي"],trend:35
+},
+{id:"raja-harishchandra-1913",ar:"الملك هاريششاندرا",en:"Raja Harishchandra",year:1913,rating:null,type:"movie",free:true,short:false,len:"٣٢ دقيقة",lenEn:"32 min",q:"SD",genres:["دراما","فانتازيا"],trend:36
+},
+{id:"our-hospitality-1923",ar:"ضيافتنا",en:"Our Hospitality",year:1923,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"SD",genres:["كوميديا","مغامرات","رومانسي"],trend:37
+},
+{id:"seven-chances-1925",ar:"سبع فرص",en:"Seven Chances",year:1925,rating:null,type:"movie",free:true,short:false,len:"٥٧ دقيقة",lenEn:"57 min",q:"SD",genres:["كوميديا","رومانسي"],trend:38
+}
 );
 DATA.push(
-{id:"thief-of-bagdad-1924",ar:"لص بغداد",en:"The Thief of Bagdad",year:1924,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢٠ دقيقة",lenEn:"2h 20m",q:"SD",genres:["مغامرات","فانتازيا","رومانسي"],trend:39,
-ov:"لص بغداد الجريء يقع في حب الأميرة، فيخوض رحلة سحرية عبر البحار والوحوش والكنوز ليثبت أنه يستحقها.",
-ovEn:"Bagdad's daring thief falls for the princess and journeys through magic, monsters and treasure to prove himself worthy."},
-{id:"robin-hood-1922",ar:"روبن هود",en:"Robin Hood",year:1922,rating:null,type:"movie",free:true,short:false,len:"ساعتان و١٣ دقيقة",lenEn:"2h 13m",q:"SD",genres:["مغامرات","أكشن","رومانسي"],trend:40,
-ov:"دوغلاس فيربانكس في أضخم نسخة صامتة من أسطورة روبن هود: قلاع وسيوف وإنقاذ ليدي ماريان من الأمير جون.",
-ovEn:"Douglas Fairbanks in the grand silent Robin Hood: castles, swordplay and the rescue of Lady Marian from Prince John."},
-{id:"peter-pan-1924",ar:"بيتر بان",en:"Peter Pan",year:1924,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٠ دقيقة",lenEn:"1h 40m",q:"SD",genres:["عائلي","فانتازيا","مغامرات"],trend:41,
-ov:"أول نسخة سينمائية من بيتر بان: ويندي وإخوتها يطيرون مع بيتر إلى أرض الأحلام لمواجهة الكابتن هوك.",
-ovEn:"The first screen Peter Pan: Wendy and her brothers fly with Peter to Neverland to face Captain Hook."},
-{id:"mark-of-zorro-1920",ar:"علامة زورو",en:"The Mark of Zorro",year:1920,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"SD",genres:["أكشن","مغامرات","رومانسي"],trend:42,
-ov:"دون دييغو الهادئ يخفي سراً: هو زورو المقنّع الذي يرسم علامته بالسيف دفاعاً عن المظلومين.",
-ovEn:"Mild Don Diego hides a secret: he is the masked Zorro, carving his mark with his sword for the oppressed."},
-{id:"dr-jekyll-mr-hyde-1920",ar:"دكتور جيكل ومستر هايد",en:"Dr. Jekyll and Mr. Hyde",year:1920,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٢ دقيقة",lenEn:"1h 22m",q:"SD",genres:["رعب","دراما"],trend:43,
-ov:"جون باريمور في النسخة الصامتة الشهيرة: طبيب طيب يجرّب عقاراً يطلق جانبه الشرير إلى الشوارع.",
-ovEn:"John Barrymore in the famous silent version: a kind doctor's potion unleashes his evil side on the streets."},
-{id:"angel-and-the-badman-1947",ar:"الملاك والرجل الشرير",en:"Angel and the Badman",year:1947,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٠ دقيقة",lenEn:"1h 40m",q:"SD",genres:["أكشن","رومانسي","دراما"],trend:44,
-ov:"جون واين مسلح جريح تنقذه عائلة مسالمة، فيقع في حب ابنتهم ويتردد بين الانتقام وحياة جديدة.",
-ovEn:"John Wayne is a wounded gunman rescued by a peaceful family; he falls for their daughter and wavers between revenge and a new life."},
-{id:"white-zombie-1932",ar:"الزومبي الأبيض",en:"White Zombie",year:1932,rating:null,type:"movie",free:true,short:false,len:"ساعة و٧ دقائق",lenEn:"1h 7m",q:"SD",genres:["رعب","رومانسي"],trend:45,
-ov:"بيلا لوغوسي ساحر في هايتي يحوّل الناس إلى زومبي، ويستهدف عروساً شابة في أول أفلام الزومبي الناطقة.",
-ovEn:"Bela Lugosi is a Haitian sorcerer who makes zombies of men and sets his sights on a young bride in the first talking zombie film."},
-{id:"kismet-1943",ar:"قسمت — النصيب",en:"Kismet",year:1943,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٨ دقيقة",lenEn:"1h 58m",q:"SD",genres:["دراما","رومانسي"],trend:46,
-ov:"من أنجح أفلام الهند الكلاسيكية: لص وسيم يخفي هويته ويقع في حب مغنية، بينما يطارده ماضيه.",
-ovEn:"One of classic Indian cinema's biggest hits: a charming thief hides his identity and falls for a singer as his past closes in."}
+{id:"thief-of-bagdad-1924",ar:"لص بغداد",en:"The Thief of Bagdad",year:1924,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢٠ دقيقة",lenEn:"2h 20m",q:"SD",genres:["مغامرات","فانتازيا","رومانسي"],trend:39
+},
+{id:"robin-hood-1922",ar:"روبن هود",en:"Robin Hood",year:1922,rating:null,type:"movie",free:true,short:false,len:"ساعتان و١٣ دقيقة",lenEn:"2h 13m",q:"SD",genres:["مغامرات","أكشن","رومانسي"],trend:40
+},
+{id:"peter-pan-1924",ar:"بيتر بان",en:"Peter Pan",year:1924,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٠ دقيقة",lenEn:"1h 40m",q:"SD",genres:["عائلي","فانتازيا","مغامرات"],trend:41
+},
+{id:"mark-of-zorro-1920",ar:"علامة زورو",en:"The Mark of Zorro",year:1920,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"SD",genres:["أكشن","مغامرات","رومانسي"],trend:42
+},
+{id:"dr-jekyll-mr-hyde-1920",ar:"دكتور جيكل ومستر هايد",en:"Dr. Jekyll and Mr. Hyde",year:1920,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٢ دقيقة",lenEn:"1h 22m",q:"SD",genres:["رعب","دراما"],trend:43
+},
+{id:"angel-and-the-badman-1947",ar:"الملاك والرجل الشرير",en:"Angel and the Badman",year:1947,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٠ دقيقة",lenEn:"1h 40m",q:"SD",genres:["أكشن","رومانسي","دراما"],trend:44
+},
+{id:"white-zombie-1932",ar:"الزومبي الأبيض",en:"White Zombie",year:1932,rating:null,type:"movie",free:true,short:false,len:"ساعة و٧ دقائق",lenEn:"1h 7m",q:"SD",genres:["رعب","رومانسي"],trend:45
+},
+{id:"kismet-1943",ar:"قسمت — النصيب",en:"Kismet",year:1943,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٨ دقيقة",lenEn:"1h 58m",q:"SD",genres:["دراما","رومانسي"],trend:46
+}
 );
 DATA.push(
-{id:"sabotage-1936",ar:"التخريب — هيتشكوك",en:"Sabotage",year:1936,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٦ دقيقة",lenEn:"1h 16m",q:"SD",genres:["إثارة", "جريمة"],trend:47,
-ov:"صاحب سينما في لندن يخفي سراً خطيراً، وزوجته تبدأ تشك فيه بينما الشرطة تراقبه خطوة بخطوة. من أوائل أفلام هيتشكوك.",
-ovEn:"A London cinema owner hides a dangerous secret; his wife begins to suspect him while the police watch his every move. Early Hitchcock."},
-{id:"young-and-innocent-1937",ar:"شاب وبريء — هيتشكوك",en:"Young and Innocent",year:1937,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٢ دقيقة",lenEn:"1h 22m",q:"SD",genres:["إثارة", "رومانسي"],trend:48,
-ov:"شاب يُتهم بجريمة لم يرتكبها فيهرب، وتساعده ابنة قائد الشرطة في البحث عن القاتل الحقيقي. هيتشكوك في أخف حالاته.",
-ovEn:"A young man accused of a murder he did not commit goes on the run, helped by the chief constable's daughter. Hitchcock at his lightest."},
-{id:"jamaica-inn-1939",ar:"نزل جامايكا — هيتشكوك",en:"Jamaica Inn",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٩ دقيقة",lenEn:"1h 39m",q:"SD",genres:["مغامرات", "إثارة"],trend:49,
-ov:"فتاة تصل إلى نزل عمها على ساحل كورنوال فتكتشف عصابة تحطّم السفن وتنهبها، وتقرر مواجهتهم. آخر أفلام هيتشكوك البريطانية.",
-ovEn:"A young woman arrives at her uncle's Cornish inn and discovers a gang of shipwreckers, then decides to stand against them. Hitchcock's last British film."},
-{id:"the-red-house-1947",ar:"البيت الأحمر",en:"The Red House",year:1947,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٠ دقيقة",lenEn:"1h 40m",q:"SD",genres:["إثارة", "دراما"],trend:50,
-ov:"إدوارد جي. روبنسون في دور مزارع يخفي سراً مرعباً عن بيت أحمر مهجور في الغابة، وابنته بالتبني مصممة تعرف الحقيقة.",
-ovEn:"Edward G. Robinson as a farmer hiding a terrifying secret about an abandoned red house in the woods, while his adopted daughter is determined to learn the truth."},
-{id:"he-walked-by-night-1948",ar:"كان يمشي ليلاً",en:"He Walked by Night",year:1948,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"SD",genres:["جريمة", "إثارة"],trend:51,
-ov:"قاتل ذكي يفلت من شرطة لوس أنجلوس مرة بعد مرة مستخدماً المجاري والراديو، في مطاردة واقعية ألهمت مسلسلات الشرطة بعدها.",
-ovEn:"A clever killer keeps slipping away from the Los Angeles police using sewers and radio, in a realistic manhunt that inspired later police series."},
-{id:"second-chorus-1940",ar:"الكورس الثاني — فريد أستير",en:"Second Chorus",year:1940,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٤ دقيقة",lenEn:"1h 24m",q:"SD",genres:["كوميديا", "رومانسي"],trend:52,
-ov:"فريد أستير وبورجيس ميريديث عازفا ترومبيت يتنافسان على قلب مديرة أعمالهما وعلى مكان في فرقة شهيرة. كوميديا موسيقية خفيفة.",
-ovEn:"Fred Astaire and Burgess Meredith play rival trumpet players competing for their manager's heart and a place in a famous band. A light musical comedy."},
-{id:"abilene-town-1946",ar:"بلدة أبيلين",en:"Abilene Town",year:1946,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"SD",genres:["أكشن", "مغامرات"],trend:53,
-ov:"راندولف سكوت شريف بلدة حدودية يحاول منع حرب بين رعاة البقر والمزارعين الجدد قبل ما تولع البلدة كلها. ويسترن كلاسيكي.",
-ovEn:"Randolph Scott is a frontier marshal trying to stop a war between cattlemen and new homesteaders before the whole town burns. A classic western."},
-{id:"scarlet-pimpernel-1934",ar:"زهرة العهد القرمزية",en:"The Scarlet Pimpernel",year:1934,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"SD",genres:["مغامرات", "رومانسي"],trend:54,
-ov:"نبيل إنجليزي يبدو تافهاً في النهار، لكنه في السر ينقذ الأبرياء من مقصلة الثورة الفرنسية متنكراً كل مرة في هيئة جديدة.",
-ovEn:"An English nobleman who seems frivolous by day secretly rescues innocents from the French Revolution's guillotine, in a new disguise every time."},
-{id:"fog-island-1945",ar:"جزيرة الضباب",en:"Fog Island",year:1945,rating:null,type:"movie",free:true,short:false,len:"ساعة و٩ دقائق",lenEn:"1h 9m",q:"SD",genres:["إثارة", "جريمة"],trend:55,
-ov:"رجل أعمال سابق يدعو شركاءه الخونة إلى جزيرته الضبابية بحجة كنز مخفي، وكل واحد فيهم عنده سبب يخاف من الباقيين.",
-ovEn:"A former businessman invites his treacherous partners to his foggy island with talk of hidden treasure, and each of them has reason to fear the others."},
-{id:"strange-illusion-1945",ar:"وهم غريب",en:"Strange Illusion",year:1945,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"SD",genres:["إثارة", "دراما"],trend:56,
-ov:"طالب يحلم حلماً مزعجاً عن خطيب أمه الجديد، فيبدأ يحقق بنفسه ويكتشف أن الحلم كان تحذيراً حقيقياً.",
-ovEn:"A student has a disturbing dream about his mother's new fiancé, investigates on his own, and finds the dream was a real warning."},
-{id:"pot-o-gold-1941",ar:"وعاء الذهب — جيمس ستيوارت",en:"Pot o' Gold",year:1941,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٦ دقيقة",lenEn:"1h 26m",q:"SD",genres:["كوميديا", "رومانسي"],trend:57,
-ov:"جيمس ستيوارت شاب يعزف الهارمونيكا يقع بين عمه صاحب المصنع وفرقة موسيقية تسكن بجواره، في كوميديا غنائية مبهجة.",
-ovEn:"James Stewart plays a harmonica-playing young man caught between his factory-owner uncle and the band living next door, in a cheerful musical comedy."},
-{id:"utopia-1951",ar:"يوتوبيا — لوريل وهاردي",en:"Utopia",year:1951,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢٢ دقيقة",lenEn:"2h 22m",q:"SD",genres:["كوميديا", "مغامرات"],trend:58,
-ov:"آخر أفلام لوريل وهاردي: يرثان جزيرة ويعلنانها دولة مستقلة بلا ضرائب ولا قوانين، فتتحول الجزيرة الهادئة إلى فوضى عالمية مضحكة.",
-ovEn:"Laurel and Hardy's final film: they inherit an island and declare it an independent country with no taxes and no laws, turning it into hilarious worldwide chaos."}
+{id:"sabotage-1936",ar:"التخريب — هيتشكوك",en:"Sabotage",year:1936,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٦ دقيقة",lenEn:"1h 16m",q:"SD",genres:["إثارة", "جريمة"],trend:47
+},
+{id:"young-and-innocent-1937",ar:"شاب وبريء — هيتشكوك",en:"Young and Innocent",year:1937,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٢ دقيقة",lenEn:"1h 22m",q:"SD",genres:["إثارة", "رومانسي"],trend:48
+},
+{id:"jamaica-inn-1939",ar:"نزل جامايكا — هيتشكوك",en:"Jamaica Inn",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٩ دقيقة",lenEn:"1h 39m",q:"SD",genres:["مغامرات", "إثارة"],trend:49
+},
+{id:"the-red-house-1947",ar:"البيت الأحمر",en:"The Red House",year:1947,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٠ دقيقة",lenEn:"1h 40m",q:"SD",genres:["إثارة", "دراما"],trend:50
+},
+{id:"he-walked-by-night-1948",ar:"كان يمشي ليلاً",en:"He Walked by Night",year:1948,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"SD",genres:["جريمة", "إثارة"],trend:51
+},
+{id:"second-chorus-1940",ar:"الكورس الثاني — فريد أستير",en:"Second Chorus",year:1940,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٤ دقيقة",lenEn:"1h 24m",q:"SD",genres:["كوميديا", "رومانسي"],trend:52
+},
+{id:"abilene-town-1946",ar:"بلدة أبيلين",en:"Abilene Town",year:1946,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"SD",genres:["أكشن", "مغامرات"],trend:53
+},
+{id:"scarlet-pimpernel-1934",ar:"زهرة العهد القرمزية",en:"The Scarlet Pimpernel",year:1934,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"SD",genres:["مغامرات", "رومانسي"],trend:54
+},
+{id:"fog-island-1945",ar:"جزيرة الضباب",en:"Fog Island",year:1945,rating:null,type:"movie",free:true,short:false,len:"ساعة و٩ دقائق",lenEn:"1h 9m",q:"SD",genres:["إثارة", "جريمة"],trend:55
+},
+{id:"strange-illusion-1945",ar:"وهم غريب",en:"Strange Illusion",year:1945,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"SD",genres:["إثارة", "دراما"],trend:56
+},
+{id:"pot-o-gold-1941",ar:"وعاء الذهب — جيمس ستيوارت",en:"Pot o' Gold",year:1941,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٦ دقيقة",lenEn:"1h 26m",q:"SD",genres:["كوميديا", "رومانسي"],trend:57
+},
+{id:"utopia-1951",ar:"يوتوبيا — لوريل وهاردي",en:"Utopia",year:1951,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢٢ دقيقة",lenEn:"2h 22m",q:"SD",genres:["كوميديا", "مغامرات"],trend:58
+}
 );
 DATA.push(
-{id:"sunrise-1927",ar:"شروق الشمس — مورناو",en:"Sunrise: A Song of Two Humans",year:1927,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٤ دقيقة",lenEn:"1h 34m",q:"SD",genres:["دراما", "رومانسي"],trend:40,
-ov:"فلاح يقع تحت تأثير امرأة من المدينة ويخطط لشيء فظيع، ثم يستيقظ ضميره في رحلة يوم واحد تغيّر حياته وزواجه. من أعظم أفلام السينما الصامتة.",
-ovEn:"A farmer falls under a city woman's spell and plans something terrible, then his conscience wakes in one day that changes his life and marriage. A silent-cinema masterpiece."},
-{id:"the-circus-1928",ar:"السيرك — تشارلي تشابلن",en:"The Circus",year:1928,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٢ دقيقة",lenEn:"1h 12m",q:"HD",genres:["كوميديا", "عائلي"],trend:41,
-ov:"المتشرد يدخل سيركاً بالصدفة فيصبح نجمه الكوميدي من غير ما يقصد، ويقع في حب لاعبة الخيل.",
-ovEn:"The Tramp wanders into a circus and accidentally becomes its comic star, while falling for the bareback rider."},
-{id:"the-cameraman-1928",ar:"المصوّر — باستر كيتون",en:"The Cameraman",year:1928,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٠ دقائق",lenEn:"1h 10m",q:"SD",genres:["كوميديا", "رومانسي"],trend:42,
-ov:"مصوّر صور بسيط يحاول يشتغل مصوّر أخبار عشان يقرّب من البنت اللي بيحبها، فتتحول كل محاولة لكارثة مضحكة.",
-ovEn:"A humble tintype photographer tries to become a newsreel cameraman to get close to the girl he loves, and every attempt turns into a hilarious disaster."},
-{id:"blackmail-1929",ar:"الابتزاز — هيتشكوك",en:"Blackmail",year:1929,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"SD",genres:["إثارة", "جريمة"],trend:43,
-ov:"بنت تقتل رجلاً حاول الاعتداء عليها، وشاهد يبتزها، بينما خطيبها المحقق يطارد القاتل. أول فيلم ناطق بريطاني لهيتشكوك.",
-ovEn:"A young woman kills a man who tried to assault her, a witness blackmails her, and her detective fiancé hunts the killer. Hitchcock's first British talkie."},
-{id:"berlin-symphony-1927",ar:"برلين: سيمفونية مدينة عظيمة",en:"Berlin: Symphony of a Great City",year:1927,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["وثائقي"],trend:44,
-ov:"يوم كامل في برلين من الفجر لليل: القطارات والشوارع والمصانع والناس، في قصيدة بصرية صامتة عن المدينة الحديثة.",
-ovEn:"One full day in Berlin from dawn to night: trains, streets, factories and people, in a silent visual poem about the modern city."},
-{id:"fathers-little-dividend-1951",ar:"حفيدة الأب — إليزابيث تايلور",en:"Father's Little Dividend",year:1951,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢١ دقيقة",lenEn:"1h 21m",q:"SD",genres:["كوميديا", "عائلي"],trend:45,
-ov:"جد جديد يجد نفسه في قلب فوضى عائلية لطيفة بعد ولادة أول حفيدة، بين نصائح الأهل وتدخل الجميع. بطولة سبنسر تريسي وإليزابيث تايلور.",
-ovEn:"A new grandfather lands in the middle of sweet family chaos after his first grandchild is born. Starring Spencer Tracy and Elizabeth Taylor."},
-{id:"martha-ivers-1946",ar:"الحب الغريب لمارثا آيفرز",en:"The Strange Love of Martha Ivers",year:1946,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٦ دقيقة",lenEn:"1h 56m",q:"SD",genres:["إثارة", "جريمة", "دراما"],trend:46,
-ov:"سر قديم يربط ثلاثة أشخاص منذ الطفولة، وعودة أحدهم إلى البلدة تهدد بكشف ما حدث في تلك الليلة. بطولة باربرا ستانويك وكيرك دوغلاس في أول أفلامه.",
-ovEn:"An old secret binds three people since childhood, and one's return to town threatens to expose that night. Barbara Stanwyck and Kirk Douglas in his film debut."},
-{id:"the-southerner-1945",ar:"الجنوبي — جان رينوار",en:"The Southerner",year:1945,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٢ دقيقة",lenEn:"1h 32m",q:"SD",genres:["دراما", "عائلي"],trend:47,
-ov:"مزارع فقير يأخذ أسرته ويبدأ من الصفر في أرض قاسية، يواجه الفيضان والجوع والجيران دفاعاً عن حلمه.",
-ovEn:"A poor farmer takes his family to start from zero on harsh land, facing flood, hunger and neighbours to defend his dream."},
-{id:"the-bigamist-1953",ar:"الرجل ذو الزوجتين",en:"The Bigamist",year:1953,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"SD",genres:["دراما", "جريمة"],trend:48,
-ov:"رجل يعيش حياتين مع زوجتين في مدينتين، حتى تبدأ الحقيقتان في الاقتراب من بعضهما. من إخراج وبطولة إيدا لوبينو.",
-ovEn:"A man lives two lives with two wives in two cities, until both truths start closing in. Directed by and starring Ida Lupino."},
-{id:"waltzes-from-vienna-1934",ar:"فالس من فيينا — هيتشكوك",en:"Waltzes from Vienna",year:1934,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٧ دقيقة",lenEn:"1h 17m",q:"SD",genres:["كوميديا", "رومانسي"],trend:49,
-ov:"في فيينا القديمة يتنافس أب وابنه على تأليف أجمل فالس، وبين الموسيقى والحب تدور كوميديا خفيفة لهيتشكوك الشاب.",
-ovEn:"In old Vienna a father and son compete to compose the loveliest waltz, in a light musical comedy from the young Hitchcock."},
-{id:"dishonored-lady-1947",ar:"السيدة المتهمة — هيدي لامار",en:"Dishonored Lady",year:1947,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٤ دقيقة",lenEn:"1h 24m",q:"SD",genres:["إثارة", "جريمة"],trend:50,
-ov:"محررة مجلة ناجحة تجد نفسها متهمة بجريمة قتل، فتبحث بنفسها عن القاتل الحقيقي قبل أن يضيع كل شيء.",
-ovEn:"A successful magazine editor finds herself accused of murder and hunts the real killer herself before everything is lost."},
-{id:"bucket-of-blood-1959",ar:"دلو الدم",en:"A Bucket of Blood",year:1959,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥ دقائق",lenEn:"1h 5m",q:"SD",genres:["رعب", "كوميديا"],trend:51,
-ov:"نادل بسيط في مقهى فنانين يصبح فجأة نحاتاً مشهوراً، لكن تماثيله الواقعية تخفي سراً مرعباً.",
-ovEn:"A simple waiter in a beatnik café suddenly becomes a famous sculptor, but his lifelike statues hide a horrifying secret."},
-{id:"killer-shrews-1959",ar:"الزبابات القاتلة",en:"The Killer Shrews",year:1959,rating:null,type:"movie",free:true,short:false,len:"ساعة و٩ دقائق",lenEn:"1h 9m",q:"SD",genres:["رعب", "خيال علمي"],trend:52,
-ov:"عاصفة تحبس مجموعة في جزيرة مع حيوانات صغيرة تحولت إلى وحوش جائعة، والهروب يصبح سباقاً مع الليل.",
-ovEn:"A storm traps a group on an island with small animals turned into hungry monsters, and escape becomes a race against the night."},
-{id:"alexander-nevsky-1938",ar:"ألكسندر نيفسكي",en:"Alexander Nevsky",year:1938,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٨ دقيقة",lenEn:"1h 48m",q:"SD",genres:["أكشن", "دراما", "مغامرات"],trend:53,
-ov:"الأمير ألكسندر يجمع الروس لمواجهة الفرسان الغزاة في معركة جليدية ملحمية، بموسيقى بروكوفييف الشهيرة.",
-ovEn:"Prince Alexander rallies the Russians against invading knights in an epic battle on the ice, with Prokofiev's famous score."}
+{id:"sunrise-1927",ar:"شروق الشمس — مورناو",en:"Sunrise: A Song of Two Humans",year:1927,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٤ دقيقة",lenEn:"1h 34m",q:"SD",genres:["دراما", "رومانسي"],trend:40
+},
+{id:"the-circus-1928",ar:"السيرك — تشارلي تشابلن",en:"The Circus",year:1928,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٢ دقيقة",lenEn:"1h 12m",q:"HD",genres:["كوميديا", "عائلي"],trend:41
+},
+{id:"the-cameraman-1928",ar:"المصوّر — باستر كيتون",en:"The Cameraman",year:1928,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٠ دقائق",lenEn:"1h 10m",q:"SD",genres:["كوميديا", "رومانسي"],trend:42
+},
+{id:"blackmail-1929",ar:"الابتزاز — هيتشكوك",en:"Blackmail",year:1929,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"SD",genres:["إثارة", "جريمة"],trend:43
+},
+{id:"berlin-symphony-1927",ar:"برلين: سيمفونية مدينة عظيمة",en:"Berlin: Symphony of a Great City",year:1927,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["وثائقي"],trend:44
+},
+{id:"fathers-little-dividend-1951",ar:"حفيدة الأب — إليزابيث تايلور",en:"Father's Little Dividend",year:1951,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢١ دقيقة",lenEn:"1h 21m",q:"SD",genres:["كوميديا", "عائلي"],trend:45
+},
+{id:"martha-ivers-1946",ar:"الحب الغريب لمارثا آيفرز",en:"The Strange Love of Martha Ivers",year:1946,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٦ دقيقة",lenEn:"1h 56m",q:"SD",genres:["إثارة", "جريمة", "دراما"],trend:46
+},
+{id:"the-southerner-1945",ar:"الجنوبي — جان رينوار",en:"The Southerner",year:1945,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٢ دقيقة",lenEn:"1h 32m",q:"SD",genres:["دراما", "عائلي"],trend:47
+},
+{id:"the-bigamist-1953",ar:"الرجل ذو الزوجتين",en:"The Bigamist",year:1953,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"SD",genres:["دراما", "جريمة"],trend:48
+},
+{id:"waltzes-from-vienna-1934",ar:"فالس من فيينا — هيتشكوك",en:"Waltzes from Vienna",year:1934,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٧ دقيقة",lenEn:"1h 17m",q:"SD",genres:["كوميديا", "رومانسي"],trend:49
+},
+{id:"dishonored-lady-1947",ar:"السيدة المتهمة — هيدي لامار",en:"Dishonored Lady",year:1947,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٤ دقيقة",lenEn:"1h 24m",q:"SD",genres:["إثارة", "جريمة"],trend:50
+},
+{id:"bucket-of-blood-1959",ar:"دلو الدم",en:"A Bucket of Blood",year:1959,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥ دقائق",lenEn:"1h 5m",q:"SD",genres:["رعب", "كوميديا"],trend:51
+},
+{id:"killer-shrews-1959",ar:"الزبابات القاتلة",en:"The Killer Shrews",year:1959,rating:null,type:"movie",free:true,short:false,len:"ساعة و٩ دقائق",lenEn:"1h 9m",q:"SD",genres:["رعب", "خيال علمي"],trend:52
+},
+{id:"alexander-nevsky-1938",ar:"ألكسندر نيفسكي",en:"Alexander Nevsky",year:1938,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٨ دقيقة",lenEn:"1h 48m",q:"SD",genres:["أكشن", "دراما", "مغامرات"],trend:53
+}
 );
 DATA.push(
-{id:"the-divorcee-1930",ar:"المطلقة — نورما شيرر",en:"The Divorcee",year:1930,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٢ دقيقة",lenEn:"1h 22m",q:"HD",genres:["دراما","رومانسي"],trend:360,
-ov:"زوجة تكتشف خيانة زوجها فتقرر أن تعامله بالمثل، ثم تدرك ثمن الانتقام والحب معاً. نورما شيرر فازت بالأوسكار عن الدور.",
-ovEn:"A wife discovers her husband's infidelity and decides to repay him in kind, then learns the price of revenge and love. Norma Shearer won the Oscar for the role."},
-{id:"go-west-1925",ar:"اذهب غرباً — باستر كيتون",en:"Go West",year:1925,rating:null,type:"movie",free:true,short:false,len:"ساعة و٨ دقائق",lenEn:"1h 8m",q:"HD",genres:["كوميديا","مغامرات"],trend:361,
-ov:"باستر كيتون شاب مفلس يسافر غرباً يعمل راعي بقر، ويرتبط ببقرة تنقذه وينقذها في رحلة قطيع مجنونة إلى المدينة.",
-ovEn:"Buster Keaton plays a broke drifter who heads west, becomes a cowhand, and bonds with a cow he must save on a wild cattle drive to the city."},
-{id:"the-kid-brother-1927",ar:"الأخ الصغير — هارولد لويد",en:"The Kid Brother",year:1927,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٢ دقيقة",lenEn:"1h 22m",q:"HD",genres:["كوميديا","رومانسي"],trend:362,
-ov:"هارولد لويد الابن الأصغر الخجول لعمدة بلدة، يحاول إثبات نفسه أمام أبيه وإخوته الأقوياء وقلب الفتاة التي يحبها.",
-ovEn:"Harold Lloyd is the shy youngest son of a small-town sheriff, out to prove himself to his father, his burly brothers, and the girl he loves."},
-{id:"speedy-1928",ar:"سبيدي — هارولد لويد",en:"Speedy",year:1928,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٦ دقيقة",lenEn:"1h 26m",q:"HD",genres:["كوميديا","رومانسي"],trend:363,
-ov:"هارولد لويد شاب نيويوركي لا يحتفظ بوظيفة، يقود معركة لإنقاذ آخر ترام تجرّه الخيول في المدينة من شركة جشعة.",
-ovEn:"Harold Lloyd is a New York young man who cannot keep a job, leading the fight to save the city's last horse-drawn streetcar from a greedy company."},
-{id:"the-lodger-1927",ar:"النزيل — هيتشكوك",en:"The Lodger: A Story of the London Fog",year:1927,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣١ دقيقة",lenEn:"1h 31m",q:"HD",genres:["إثارة","جريمة"],trend:364,
-ov:"أول أفلام هيتشكوك التشويقية: قاتل يطارد الشقراوات في ضباب لندن، وعائلة تشك أن نزيلها الغامض هو القاتل.",
-ovEn:"Hitchcock's first thriller: a killer stalks blonde women in the London fog, and a family suspects their mysterious lodger is the murderer."},
-{id:"faust-1926",ar:"فاوست — مورناو",en:"Faust",year:1926,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٦ دقيقة",lenEn:"1h 46m",q:"HD",genres:["فانتازيا","دراما","رعب"],trend:365,
-ov:"العالِم العجوز فاوست يبيع روحه لميفيستو مقابل الشباب والمعرفة، في ملحمة مورناو البصرية عن الخير والشر والحب.",
-ovEn:"The aged scholar Faust sells his soul to Mephisto for youth and knowledge in Murnau's visual epic of good, evil and love."},
-{id:"college-1927",ar:"الجامعة — باستر كيتون",en:"College",year:1927,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥ دقائق",lenEn:"1h 5m",q:"HD",genres:["كوميديا","رومانسي"],trend:366,
-ov:"باستر كيتون طالب متفوق يكره الرياضة، يدخل الجامعة ويحاول أن يصبح بطلاً رياضياً ليفوز بقلب حبيبته، ويفشل ببراعة مضحكة.",
-ovEn:"Buster Keaton is a bookish student who hates sports, goes to college and tries to become an athlete to win his girl, failing hilariously."},
-{id:"the-pilgrim-1923",ar:"الحاج — تشارلي تشابلن",en:"The Pilgrim",year:1923,rating:null,type:"movie",free:true,short:false,len:"٤٧ دقيقة",lenEn:"47m",q:"HD",genres:["كوميديا"],trend:367,
-ov:"تشابلن سجين هارب يتنكر في زي قسيس فيصل بلدة حدودية تستقبله راعياً لكنيستها، فيحاول الهرب والبقاء في آن واحد.",
-ovEn:"Chaplin is an escaped convict disguised as a parson who arrives in a border town expecting its new minister, torn between fleeing and staying."},
-{id:"the-big-parade-1925",ar:"العرض الكبير — ملحمة الحرب",en:"The Big Parade",year:1925,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣١ دقيقة",lenEn:"2h 31m",q:"HD",genres:["دراما","رومانسي","أكشن"],trend:368,
-ov:"شاب أمريكي مدلل يتطوع في الحرب العالمية الأولى، يحب فتاة فرنسية، ثم يذوق ويلات الخنادق في أعظم أفلام الحرب الصامتة.",
-ovEn:"A pampered American volunteers for the First World War, falls for a French girl, then faces the trenches in the greatest silent war film."},
-{id:"ben-hur-1925",ar:"بن هور — ملحمة المسيح",en:"Ben-Hur: A Tale of the Christ",year:1925,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢١ دقيقة",lenEn:"2h 21m",q:"HD",genres:["مغامرات","دراما","أكشن"],trend:369,
-ov:"الأمير يهوذا بن هور يُخان ويُستعبد، ثم يعود منتقماً في سباق العجلات الحربية الأسطوري، في أضخم إنتاجات عصر السينما الصامتة.",
-ovEn:"Prince Judah Ben-Hur is betrayed and enslaved, then returns for vengeance in the legendary chariot race, in the silent era's grandest production."},
-{id:"the-cocoanuts-1929",ar:"جوز الهند — الإخوة ماركس",en:"The Cocoanuts",year:1929,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"HD",genres:["كوميديا"],trend:370,
-ov:"أول أفلام الإخوة ماركس: فندق مفلس في فلوريدا، سرقة عقد، وغروشو وهاربو وشيكو يقلبون كل شيء رأساً على عقب.",
-ovEn:"The Marx Brothers' first film: a broke Florida hotel, a stolen necklace, and Groucho, Harpo and Chico turning everything upside down."},
-{id:"the-crowd-1928",ar:"الزحام — كينج فيدور",en:"The Crowd",year:1928,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"HD",genres:["دراما","رومانسي"],trend:371,
-ov:"شاب عادي يحلم بالنجاح في نيويورك، يتزوج ويكافح ضد الفقر والفقد، في تحفة كينج فيدور عن الإنسان العادي وسط الزحام.",
-ovEn:"An ordinary young man dreams of success in New York, marries and struggles against poverty and loss in King Vidor's masterpiece about the everyman."},
-{id:"the-wind-1928",ar:"الريح — ليليان غيش",en:"The Wind",year:1928,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٥ دقيقة",lenEn:"1h 15m",q:"HD",genres:["دراما","رومانسي"],trend:372,
-ov:"فتاة رقيقة تنتقل إلى براري تكساس حيث الريح لا تتوقف، وزواج قسري وعاصفة تدفعها إلى حافة الجنون. ليليان غيش في أعظم أدوارها.",
-ovEn:"A gentle girl moves to the Texas prairie where the wind never stops; a forced marriage and a storm push her to the edge. Lillian Gish at her greatest."}
+{id:"the-divorcee-1930",ar:"المطلقة — نورما شيرر",en:"The Divorcee",year:1930,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٢ دقيقة",lenEn:"1h 22m",q:"HD",genres:["دراما","رومانسي"],trend:360
+},
+{id:"go-west-1925",ar:"اذهب غرباً — باستر كيتون",en:"Go West",year:1925,rating:null,type:"movie",free:true,short:false,len:"ساعة و٨ دقائق",lenEn:"1h 8m",q:"HD",genres:["كوميديا","مغامرات"],trend:361
+},
+{id:"the-kid-brother-1927",ar:"الأخ الصغير — هارولد لويد",en:"The Kid Brother",year:1927,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٢ دقيقة",lenEn:"1h 22m",q:"HD",genres:["كوميديا","رومانسي"],trend:362
+},
+{id:"speedy-1928",ar:"سبيدي — هارولد لويد",en:"Speedy",year:1928,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٦ دقيقة",lenEn:"1h 26m",q:"HD",genres:["كوميديا","رومانسي"],trend:363
+},
+{id:"the-lodger-1927",ar:"النزيل — هيتشكوك",en:"The Lodger: A Story of the London Fog",year:1927,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣١ دقيقة",lenEn:"1h 31m",q:"HD",genres:["إثارة","جريمة"],trend:364
+},
+{id:"faust-1926",ar:"فاوست — مورناو",en:"Faust",year:1926,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٦ دقيقة",lenEn:"1h 46m",q:"HD",genres:["فانتازيا","دراما","رعب"],trend:365
+},
+{id:"college-1927",ar:"الجامعة — باستر كيتون",en:"College",year:1927,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥ دقائق",lenEn:"1h 5m",q:"HD",genres:["كوميديا","رومانسي"],trend:366
+},
+{id:"the-pilgrim-1923",ar:"الحاج — تشارلي تشابلن",en:"The Pilgrim",year:1923,rating:null,type:"movie",free:true,short:false,len:"٤٧ دقيقة",lenEn:"47m",q:"HD",genres:["كوميديا"],trend:367
+},
+{id:"the-big-parade-1925",ar:"العرض الكبير — ملحمة الحرب",en:"The Big Parade",year:1925,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣١ دقيقة",lenEn:"2h 31m",q:"HD",genres:["دراما","رومانسي","أكشن"],trend:368
+},
+{id:"ben-hur-1925",ar:"بن هور — ملحمة المسيح",en:"Ben-Hur: A Tale of the Christ",year:1925,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢١ دقيقة",lenEn:"2h 21m",q:"HD",genres:["مغامرات","دراما","أكشن"],trend:369
+},
+{id:"the-cocoanuts-1929",ar:"جوز الهند — الإخوة ماركس",en:"The Cocoanuts",year:1929,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"HD",genres:["كوميديا"],trend:370
+},
+{id:"the-crowd-1928",ar:"الزحام — كينج فيدور",en:"The Crowd",year:1928,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"HD",genres:["دراما","رومانسي"],trend:371
+},
+{id:"the-wind-1928",ar:"الريح — ليليان غيش",en:"The Wind",year:1928,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٥ دقيقة",lenEn:"1h 15m",q:"HD",genres:["دراما","رومانسي"],trend:372
+}
 );
 DATA.push(
-{id:"passion-joan-of-arc-1928",ar:"آلام جان دارك — دراير",en:"The Passion of Joan of Arc",year:1928,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٢ دقيقة",lenEn:"1h 22m",q:"HD",genres:["دراما"],trend:373,
-ov:"محاكمة جان دارك أمام قضاة الكنيسة في لقطات قريبة لا تُنسى لوجه رينيه فالكونيتي، في أعظم أفلام السينما الصامتة عند كثير من النقاد. مترجم عربياً.",
-ovEn:"Joan of Arc's trial before the church judges, in unforgettable close-ups of Renée Falconetti — for many critics the greatest silent film ever made. Arabic subtitles."},
-{id:"the-goddess-1934",ar:"الإلهة — روان لينغيو",en:"The Goddess",year:1934,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٣ دقيقة",lenEn:"1h 13m",q:"HD",genres:["دراما"],trend:374,
-ov:"أم وحيدة في شنغهاي تخفي سر عملها الليلي لتربّي ابنها وتعلّمه، حتى يهدد قوّادٌ بفضحها. تحفة السينما الصينية الصامتة وروان لينغيو في أشهر أدوارها.",
-ovEn:"A single mother in Shanghai hides her night work to raise and school her son, until a pimp threatens to expose her. A masterpiece of Chinese silent cinema, with Ruan Lingyu in her most famous role."},
-{id:"i-was-born-but-1932",ar:"وُلدتُ لكن… — أوزو",en:"I Was Born, But...",year:1932,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣١ دقيقة",lenEn:"1h 31m",q:"HD",genres:["كوميديا","دراما","عائلي"],trend:375,
-ov:"أخوان صغيران يكتشفان أن والدهما الموظف البسيط يتذلل لمديره، فيضربان عن الطعام احتجاجاً. كوميديا ياسوجيرو أوزو الصامتة المحبوبة عن الطفولة والكرامة.",
-ovEn:"Two little brothers discover their clerk father grovels before his boss, and go on hunger strike in protest. Yasujiro Ozu's beloved silent comedy about childhood and dignity."},
-{id:"the-last-laugh-1924",ar:"الضحكة الأخيرة — مورناو",en:"The Last Laugh",year:1924,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٨ دقيقة",lenEn:"1h 28m",q:"HD",genres:["دراما"],trend:376,
-ov:"بوّاب فندق فخم يفقد وظيفته وزيّه المهيب فينهار عالمه، في فيلم مورناو الصامت الذي غيّر لغة الكاميرا إلى الأبد، وبأقل قدر من العناوين المكتوبة.",
-ovEn:"A grand hotel doorman loses his job and his splendid uniform, and his world collapses, in Murnau's silent film that changed camera language forever, with almost no intertitles."},
-{id:"the-devil-bat-1940",ar:"خفاش الشيطان — بيلا لوغوسي",en:"The Devil Bat",year:1940,rating:null,type:"movie",free:true,short:false,len:"ساعة و٨ دقائق",lenEn:"1h 8m",q:"HD",genres:["رعب","إثارة"],trend:377,
-ov:"عالِم مجنون يربّي خفافيش عملاقة ويدرّبها على مهاجمة من يضع عطره الخاص. بيلا لوغوسي في كلاسيكية رعب من الملك العام، مترجمة عربياً.",
-ovEn:"A mad scientist breeds giant bats trained to attack anyone wearing his special lotion. Bela Lugosi in a public-domain horror classic, with Arabic subtitles."},
-{id:"the-vampire-bat-1933",ar:"الخفاش مصاص الدماء",en:"The Vampire Bat",year:1933,rating:null,type:"movie",free:true,short:false,len:"ساعة واحدة",lenEn:"1h",q:"HD",genres:["رعب","إثارة"],trend:378,
-ov:"قرية ألمانية صغيرة ترتجف من جرائم قتل غامضة يتهم الأهالي فيها مصاص دماء، بينما الحقيقة أبشع. ليونيل أتويل وفاي راي في رعب كلاسيكي مترجم عربياً.",
-ovEn:"A small German village trembles at mysterious murders blamed on a vampire, while the truth is uglier. Lionel Atwill and Fay Wray in a classic horror, with Arabic subtitles."},
-{id:"made-for-each-other-1939",ar:"خُلقا لبعضهما — جيمس ستيوارت",en:"Made for Each Other",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٠ دقيقة",lenEn:"1h 30m",q:"HD",genres:["رومانسي","دراما","كوميديا"],trend:379,
-ov:"زوجان شابان يواجهان ضيق الحال وحماة متسلطة ومرض طفلهما الرضيع، في دراما رومانسية مؤثرة لجيمس ستيوارت وكارول لومبارد، مترجمة عربياً.",
-ovEn:"A young couple face money troubles, a domineering mother-in-law and their baby's illness, in a moving romantic drama with James Stewart and Carole Lombard. Arabic subtitles."},
-{id:"eternally-yours-1939",ar:"لك إلى الأبد",en:"Eternally Yours",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣١ دقيقة",lenEn:"1h 31m",q:"HD",genres:["كوميديا","رومانسي"],trend:380,
-ov:"ساحر استعراضي يرفض الاستقرار وبدء أسرة، فتتركه زوجته، فيطاردها حول العالم ليثبت أنه تغيّر. كوميديا رومانسية للوريتا يونغ وديفيد نيفن، مترجمة عربياً.",
-ovEn:"A stage magician refuses to settle down and start a family, so his wife leaves him — and he chases her around the world to prove he has changed. A romantic comedy with Loretta Young and David Niven. Arabic subtitles."},
-{id:"black-dragons-1942",ar:"التنانين السوداء — لوغوسي",en:"Black Dragons",year:1942,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"HD",genres:["إثارة","جريمة"],trend:381,
-ov:"جرّاح نازي يبدّل وجوه جواسيس يابانيين ليخترقوا أمريكا، ثم تنقلب المؤامرة قتلاً غامضاً. بيلا لوغوسي في إثارة حربية من الملك العام، مترجمة عربياً.",
-ovEn:"A Nazi surgeon changes the faces of Japanese spies to infiltrate America, then the plot turns to mysterious murder. Bela Lugosi in a public-domain wartime thriller, with Arabic subtitles."},
-{id:"the-death-kiss-1932",ar:"قبلة الموت",en:"The Death Kiss",year:1932,rating:null,type:"movie",free:true,short:false,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"HD",genres:["جريمة","إثارة"],trend:382,
-ov:"ممثل يُقتل أثناء تصوير مشهد قبلة في الاستوديو، وكاتب السيناريو يحقق بنفسه ليثبت براءة حبيبته. لغز جريمة كلاسيكي مع بيلا لوغوسي، مترجم عربياً.",
-ovEn:"An actor is murdered while filming a kiss scene at the studio, and the screenwriter investigates himself to clear his sweetheart. A classic murder mystery with Bela Lugosi, with Arabic subtitles."}
+{id:"passion-joan-of-arc-1928",ar:"آلام جان دارك — دراير",en:"The Passion of Joan of Arc",year:1928,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٢ دقيقة",lenEn:"1h 22m",q:"HD",genres:["دراما"],trend:373
+},
+{id:"the-goddess-1934",ar:"الإلهة — روان لينغيو",en:"The Goddess",year:1934,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٣ دقيقة",lenEn:"1h 13m",q:"HD",genres:["دراما"],trend:374
+},
+{id:"i-was-born-but-1932",ar:"وُلدتُ لكن… — أوزو",en:"I Was Born, But...",year:1932,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣١ دقيقة",lenEn:"1h 31m",q:"HD",genres:["كوميديا","دراما","عائلي"],trend:375
+},
+{id:"the-last-laugh-1924",ar:"الضحكة الأخيرة — مورناو",en:"The Last Laugh",year:1924,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٨ دقيقة",lenEn:"1h 28m",q:"HD",genres:["دراما"],trend:376
+},
+{id:"the-devil-bat-1940",ar:"خفاش الشيطان — بيلا لوغوسي",en:"The Devil Bat",year:1940,rating:null,type:"movie",free:true,short:false,len:"ساعة و٨ دقائق",lenEn:"1h 8m",q:"HD",genres:["رعب","إثارة"],trend:377
+},
+{id:"the-vampire-bat-1933",ar:"الخفاش مصاص الدماء",en:"The Vampire Bat",year:1933,rating:null,type:"movie",free:true,short:false,len:"ساعة واحدة",lenEn:"1h",q:"HD",genres:["رعب","إثارة"],trend:378
+},
+{id:"made-for-each-other-1939",ar:"خُلقا لبعضهما — جيمس ستيوارت",en:"Made for Each Other",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٠ دقيقة",lenEn:"1h 30m",q:"HD",genres:["رومانسي","دراما","كوميديا"],trend:379
+},
+{id:"eternally-yours-1939",ar:"لك إلى الأبد",en:"Eternally Yours",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣١ دقيقة",lenEn:"1h 31m",q:"HD",genres:["كوميديا","رومانسي"],trend:380
+},
+{id:"black-dragons-1942",ar:"التنانين السوداء — لوغوسي",en:"Black Dragons",year:1942,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"HD",genres:["إثارة","جريمة"],trend:381
+},
+{id:"the-death-kiss-1932",ar:"قبلة الموت",en:"The Death Kiss",year:1932,rating:null,type:"movie",free:true,short:false,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"HD",genres:["جريمة","إثارة"],trend:382
+}
 );
 DATA.push(
-{id:"metropolis-1927",ar:"متروبوليس — مدينة المستقبل",en:"Metropolis",year:1927,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣٠ دقيقة",lenEn:"2h 30m",q:"HD",genres:["خيال علمي", "دراما"],trend:383,
-ov:"تحفة فريتز لانج الصامتة: مدينة مستقبلية عملاقة مقسومة بين أغنياء فوق الأرض وعمال تحتها، وابن حاكم المدينة يكتشف الحقيقة ويقع في حب فتاة من العمال. فيلم صامت بموسيقى، من أشهر أفلام الخيال العلمي في التاريخ.",
-ovEn:"Fritz Lang's silent masterpiece: a giant future city split between rich rulers above ground and workers below, and the ruler's son who discovers the truth. A silent film with music, one of the most famous sci-fi films ever made."},
-{id:"wings-1927",ar:"أجنحة — أول أوسكار في التاريخ",en:"Wings",year:1927,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢٤ دقيقة",lenEn:"2h 24m",q:"HD",genres:["أكشن", "دراما", "رومانسي"],trend:384,
-ov:"أول فيلم يفوز بجائزة الأوسكار لأفضل فيلم: صديقان يتنافسان على حب فتاة واحدة، ثم تجمعهما الحرب العالمية الأولى كطيارين مقاتلين. فيلم صامت بمشاهد طيران حقيقية مذهلة وكلارا بو نجمة هوليوود الأولى.",
-ovEn:"The first film ever to win the Academy Award for Best Picture: two friends rival for the same girl, then fly together as fighter pilots in WWI. A silent film with astonishing real aerial scenes, starring Clara Bow."},
-{id:"the-39-steps-1935",ar:"الدرجات الـ٣٩ — هيتشكوك",en:"The 39 Steps",year:1935,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٣ دقيقة",lenEn:"1h 23m",q:"HD",genres:["إثارة", "مغامرات"],trend:385,
-ov:"رجل عادي في لندن يجد نفسه مطارداً من الشرطة ومنظمة تجسس غامضة بعد مقتل امرأة في شقته، فيهرب إلى اسكتلندا بحثاً عن الحقيقة. من أشهر أفلام هيتشكوك البريطانية وأمتعها.",
-ovEn:"An ordinary Londoner finds himself hunted by both the police and a mysterious spy ring after a woman is murdered in his flat, and flees to Scotland to clear his name. One of Hitchcock's most famous and entertaining British films."},
-{id:"topper-1937",ar:"توبر — الأشباح المرحة",en:"Topper",year:1937,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٧ دقيقة",lenEn:"1h 37m",q:"HD",genres:["كوميديا", "فانتازيا", "رومانسي"],trend:386,
-ov:"زوجان مرحان يموتان في حادثة فيعودان كشبحين لا يراهما إلا صديقهما المصرفي الجاد توبر، فيقلبان حياته المملة رأساً على عقب. كوميديا خفيفة مع كاري جرانت وكونستانس بينيت.",
-ovEn:"A fun-loving couple die in an accident and return as ghosts only their serious banker friend Topper can see, turning his dull life upside down. A light comedy with Cary Grant and Constance Bennett."},
-{id:"street-angel-1928",ar:"ملاك الشارع (١٩٢٨)",en:"Street Angel",year:1928,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"HD",genres:["دراما", "رومانسي"],trend:387,
-ov:"في نابولي، فتاة فقيرة تضحي بنفسها لإنقاذ أمها المريضة، ثم تحب رساماً لا يعرف ماضيها. فيلم صامت مؤثر من إخراج فرانك بورزاجي وبطولة جانيت جاينور، أول فائزة بأوسكار أفضل ممثلة.",
-ovEn:"In Naples, a poor girl sacrifices herself to save her sick mother, then falls for a painter who does not know her past. A moving silent film by Frank Borzage, starring Janet Gaynor, the first Best Actress Oscar winner."},
-{id:"the-last-command-1928",ar:"الأمر الأخير",en:"The Last Command",year:1928,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"HD",genres:["دراما"],trend:388,
-ov:"جنرال روسي قوي يهرب من الثورة ويصبح كومبارساً فقيراً في هوليوود، ثم يجد نفسه يمثل دور جنرال من جديد. أداء عظيم من إميل يانينجز فاز عنه بالأوسكار، وفيلم صامت من إخراج جوزيف فون ستيرنبرج.",
-ovEn:"A powerful Russian general flees the revolution and becomes a poor extra in Hollywood, then finds himself playing a general once more. Emil Jannings won the Oscar for this silent film by Josef von Sternberg."},
-{id:"woman-in-the-moon-1929",ar:"امرأة على القمر",en:"Woman in the Moon",year:1929,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٤٦ دقيقة",lenEn:"2h 46m",q:"HD",genres:["خيال علمي", "مغامرات"],trend:389,
-ov:"أول فيلم يصور رحلة إلى القمر بصاروخ واقعي: عالم ومغامرون يسافرون بحثاً عن الذهب على سطح القمر. فيلم صامت لفريتز لانج تنبأ بشكل مذهل برحلات الفضاء الحقيقية بعد أربعين سنة.",
-ovEn:"The first film to show a realistic rocket trip to the Moon: a scientist and adventurers travel in search of gold on its surface. Fritz Lang's silent film eerily predicted real spaceflight forty years later."},
-{id:"murder-1930",ar:"جريمة قتل! — هيتشكوك",en:"Murder!",year:1930,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٢ دقيقة",lenEn:"1h 42m",q:"HD",genres:["جريمة", "إثارة"],trend:390,
-ov:"ممثلة شابة تُتهم بقتل زميلتها وتُحكم بالإعدام، وعضو في هيئة المحلفين يشك في براءتها فيبدأ التحقيق بنفسه. فيلم جريمة مبكر لهيتشكوك، مع ترجمة إنجليزية اختيارية من زر CC.",
-ovEn:"A young actress is convicted of murdering her colleague and sentenced to hang, but one juror doubts her guilt and investigates himself. An early Hitchcock crime film, with optional English subtitles from the CC button."},
-{id:"the-front-page-1931",ar:"الصفحة الأولى",en:"The Front Page",year:1931,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٠ دقيقة",lenEn:"1h 40m",q:"SD",genres:["كوميديا", "جريمة"],trend:391,
-ov:"صحفي نجم يريد ترك الجريدة والزواج، ورئيس تحريره الماكر يفعل المستحيل لإبقائه، خاصة مع هروب سجين محكوم بالإعدام. كوميديا صحفية سريعة الإيقاع أصل فيلم «فتاته ليوم الجمعة».",
-ovEn:"A star reporter wants to quit the paper and get married, but his scheming editor will do anything to keep him — especially with a condemned prisoner on the loose. The fast-talking newspaper comedy later remade as His Girl Friday."},
-{id:"farewell-to-arms-1932",ar:"وداعاً للسلاح",en:"A Farewell to Arms",year:1932,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"SD",genres:["دراما", "رومانسي"],trend:392,
-ov:"في الحرب العالمية الأولى بإيطاليا، ضابط أمريكي وممرضة إنجليزية يقعان في الحب وسط الدمار ويحاولان الهرب من الحرب. عن رواية إرنست همنجواي، وبطولة جاري كوبر وهيلين هايز.",
-ovEn:"In WWI Italy, an American officer and an English nurse fall in love amid the destruction and try to escape the war. From Ernest Hemingway's novel, starring Gary Cooper and Helen Hayes."},
-{id:"show-people-1928",ar:"أهل السينما — كوميديا هوليوود",en:"Show People",year:1928,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"HD",genres:["كوميديا", "رومانسي"],trend:393,
-ov:"فتاة طموحة تصل هوليوود لتصبح نجمة دراما، فتجد نفسها نجمة كوميديا رغماً عنها. فيلم صامت ضاحك من داخل كواليس هوليوود القديمة، تظهر فيه وجوه مشهورة كثيرة بشخصياتها الحقيقية.",
-ovEn:"An ambitious girl arrives in Hollywood to become a drama star and becomes a comedy star instead. A funny silent film inside old Hollywood, with many famous faces appearing as themselves."},
-{id:"street-angel-1937",ar:"ملاك الشارع — الفيلم الصيني الغنائي",en:"Street Angel (Malu Tianshi)",year:1937,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٠ دقيقة",lenEn:"1h 30m",q:"SD",genres:["دراما", "رومانسي"],trend:394,
-ov:"في شنغهاي القديمة، مغنية شابة فقيرة تحب عازفاً جوالاً ويحاولان معاً الهرب من ظلم المدينة. من أعظم الأفلام الصينية القديمة وأشهر أغانيه ما زالت تُغنى حتى اليوم. الفيلم بالصينية.",
-ovEn:"In old Shanghai, a poor young singer loves a street musician and together they try to escape the city's cruelty. One of the greatest classic Chinese films, whose songs are still sung today. In Chinese."},
-{id:"robot-monster-1953",ar:"وحش الروبوت",en:"Robot Monster",year:1953,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣ دقائق",lenEn:"1h 3m",q:"HD",genres:["خيال علمي", "رعب"],trend:395,
-ov:"وحش فضائي بجسم غوريلا وخوذة غوص يقضي على البشرية تقريباً ويطارد آخر عائلة ناجية. فيلم خيال علمي رخيص الإنتاج صار أسطورة عند محبي أفلام الدرجة الثانية.",
-ovEn:"An alien monster with a gorilla body and a diving helmet wipes out almost all humanity and hunts the last surviving family. A cheap sci-fi film that became a legend among B-movie fans."},
-{id:"plan-9-1959",ar:"الخطة ٩ من الفضاء الخارجي",en:"Plan 9 from Outer Space",year:1959,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"HD",genres:["خيال علمي", "رعب"],trend:396,
-ov:"فضائيون يعيدون الموتى إلى الحياة لغزو الأرض، فيتصدى لهم طيار وشرطي. أشهر فيلم للمخرج إد وود، ويُلقب مازحاً بأسوأ فيلم في التاريخ، لكنه ممتع جداً لمحبي الغرائب.",
-ovEn:"Aliens raise the dead to conquer Earth, and a pilot and a policeman fight back. Ed Wood's most famous film, jokingly called the worst movie ever made — and great fun for lovers of the bizarre."}
+{id:"metropolis-1927",ar:"متروبوليس — مدينة المستقبل",en:"Metropolis",year:1927,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣٠ دقيقة",lenEn:"2h 30m",q:"HD",genres:["خيال علمي", "دراما"],trend:383
+},
+{id:"wings-1927",ar:"أجنحة — أول أوسكار في التاريخ",en:"Wings",year:1927,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢٤ دقيقة",lenEn:"2h 24m",q:"HD",genres:["أكشن", "دراما", "رومانسي"],trend:384
+},
+{id:"the-39-steps-1935",ar:"الدرجات الـ٣٩ — هيتشكوك",en:"The 39 Steps",year:1935,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٣ دقيقة",lenEn:"1h 23m",q:"HD",genres:["إثارة", "مغامرات"],trend:385
+},
+{id:"topper-1937",ar:"توبر — الأشباح المرحة",en:"Topper",year:1937,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٧ دقيقة",lenEn:"1h 37m",q:"HD",genres:["كوميديا", "فانتازيا", "رومانسي"],trend:386
+},
+{id:"street-angel-1928",ar:"ملاك الشارع (١٩٢٨)",en:"Street Angel",year:1928,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"HD",genres:["دراما", "رومانسي"],trend:387
+},
+{id:"the-last-command-1928",ar:"الأمر الأخير",en:"The Last Command",year:1928,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"HD",genres:["دراما"],trend:388
+},
+{id:"woman-in-the-moon-1929",ar:"امرأة على القمر",en:"Woman in the Moon",year:1929,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٤٦ دقيقة",lenEn:"2h 46m",q:"HD",genres:["خيال علمي", "مغامرات"],trend:389
+},
+{id:"murder-1930",ar:"جريمة قتل! — هيتشكوك",en:"Murder!",year:1930,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٢ دقيقة",lenEn:"1h 42m",q:"HD",genres:["جريمة", "إثارة"],trend:390
+},
+{id:"the-front-page-1931",ar:"الصفحة الأولى",en:"The Front Page",year:1931,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٠ دقيقة",lenEn:"1h 40m",q:"SD",genres:["كوميديا", "جريمة"],trend:391
+},
+{id:"farewell-to-arms-1932",ar:"وداعاً للسلاح",en:"A Farewell to Arms",year:1932,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"SD",genres:["دراما", "رومانسي"],trend:392
+},
+{id:"show-people-1928",ar:"أهل السينما — كوميديا هوليوود",en:"Show People",year:1928,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"HD",genres:["كوميديا", "رومانسي"],trend:393
+},
+{id:"street-angel-1937",ar:"ملاك الشارع — الفيلم الصيني الغنائي",en:"Street Angel (Malu Tianshi)",year:1937,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٠ دقيقة",lenEn:"1h 30m",q:"SD",genres:["دراما", "رومانسي"],trend:394
+},
+{id:"robot-monster-1953",ar:"وحش الروبوت",en:"Robot Monster",year:1953,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣ دقائق",lenEn:"1h 3m",q:"HD",genres:["خيال علمي", "رعب"],trend:395
+},
+{id:"plan-9-1959",ar:"الخطة ٩ من الفضاء الخارجي",en:"Plan 9 from Outer Space",year:1959,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"HD",genres:["خيال علمي", "رعب"],trend:396
+}
 );
 DATA.push(
-{id:"rich-and-strange-1931",ar:"غني وغريب — هيتشكوك",en:"Rich and Strange",year:1931,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٣ دقيقة",lenEn:"1h 23m",q:"SD",genres:["دراما", "رومانسي", "كوميديا"],trend:397,
-ov:"زوجان من لندن يرثان مبلغاً كبيراً فجأة، فيسافران حول العالم بحثاً عن الإثارة، لكن الثراء المفاجئ يختبر حبهما في كل ميناء. من أوائل أفلام ألفريد هيتشكوك الناطقة.",
-ovEn:"A London couple suddenly inherit a fortune and sail around the world looking for excitement, but sudden wealth tests their love in every port. An early Hitchcock talkie."},
-{id:"the-skin-game-1931",ar:"لعبة الجلد — هيتشكوك",en:"The Skin Game",year:1931,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"SD",genres:["دراما", "إثارة"],trend:398,
-ov:"عائلتان متنافستان في الريف الإنجليزي تتصارعان على قطعة أرض، ويتحول النزاع إلى حرب ابتزاز وفضائح لا يربح فيها أحد. دراما مبكرة لهيتشكوك عن مسرحية جون غالزورثي.",
-ovEn:"Two rival families in rural England fight over a piece of land, and the dispute turns into a war of blackmail and scandal that nobody wins. Early Hitchcock, from Galsworthy's play."},
-{id:"man-who-knew-too-much-1934",ar:"الرجل الذي عرف أكثر من اللازم — هيتشكوك",en:"The Man Who Knew Too Much",year:1934,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٦ دقيقة",lenEn:"1h 16m",q:"HD",genres:["إثارة", "جريمة"],trend:399,
-ov:"زوجان بريطانيان في عطلة بسويسرا يعرفان سراً خطيراً عن مؤامرة اغتيال، فيُختطف طفلهما لإسكاتهما. النسخة الأصلية الأولى لهيتشكوك، مع بيتر لوري في دور الشرير.",
-ovEn:"A British couple on holiday in Switzerland learn a dangerous secret about an assassination plot, and their child is kidnapped to silence them. Hitchcock's original version, with Peter Lorre as the villain."},
-{id:"amazing-adventure-1936",ar:"المغامرة المذهلة — كاري غرانت",en:"The Amazing Adventure",year:1936,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢ دقيقة",lenEn:"1h 2m",q:"SD",genres:["دراما", "رومانسي", "كوميديا"],trend:400,
-ov:"مليونير شاب ملّ من حياة الرفاهية، فيراهن أنه يستطيع العيش سنة كاملة بجنيه واحد في الأسبوع كعامل بسيط. كاري غرانت في فيلم بريطاني نادر من بداياته.",
-ovEn:"A bored young millionaire bets he can live for a year on a pound a week as an ordinary working man. A rare early British film with Cary Grant."},
-{id:"thirteenth-guest-1932",ar:"الضيف الثالث عشر",en:"The Thirteenth Guest",year:1932,rating:null,type:"movie",free:true,short:false,len:"ساعة و٩ دقيقة",lenEn:"1h 9m",q:"SD",genres:["جريمة", "إثارة"],trend:401,
-ov:"بعد ثلاث عشرة سنة من عشاء غامض، يعود الضيوف إلى البيت نفسه فيموتون واحداً تلو الآخر. لغز قتل كلاسيكي مع جينجر روجرز في بداياتها.",
-ovEn:"Thirteen years after a mysterious dinner, the guests return to the same house and die one by one. A classic murder mystery with a young Ginger Rogers."},
-{id:"monster-walks-1932",ar:"الوحش يمشي",en:"The Monster Walks",year:1932,rating:null,type:"movie",free:true,short:false,len:"٥٩ دقيقة",lenEn:"59m",q:"SD",genres:["رعب", "جريمة"],trend:402,
-ov:"في قصر مظلم بعد وفاة صاحبه، يطارد وحش غامض الورثة واحداً تلو الآخر. رعب قديم من زمن القصور المسكونة والأسرار العائلية.",
-ovEn:"In a dark mansion after its owner's death, a mysterious monster stalks the heirs one by one. Old-school horror of haunted houses and family secrets."},
-{id:"the-lucky-texan-1934",ar:"التكساسي المحظوظ — جون واين",en:"The Lucky Texan",year:1934,rating:null,type:"movie",free:true,short:false,len:"٥٤ دقيقة",lenEn:"54m",q:"SD",genres:["أكشن", "مغامرات"],trend:403,
-ov:"جون واين الشاب يدافع عن منجم ذهب شريكه العجوز ضد عصابة تريد سرقته، في مطاردات وخناقات على الطريقة الغربية القديمة.",
-ovEn:"A young John Wayne defends his old partner's gold mine against a gang out to steal it, with chases and fistfights in the old western style."},
-{id:"randy-rides-alone-1934",ar:"راندي يركب وحده — جون واين",en:"Randy Rides Alone",year:1934,rating:null,type:"movie",free:true,short:false,len:"٥٢ دقيقة",lenEn:"52m",q:"SD",genres:["أكشن", "مغامرات"],trend:404,
-ov:"يُتهم راندي ظلماً بسرقة وقتل، فيهرب ليثبت براءته ويكشف العصابة الحقيقية. جون واين في واحد من أوائل أفلامه الغربية.",
-ovEn:"Framed for robbery and murder, Randy escapes to prove his innocence and expose the real gang. John Wayne in one of his earliest westerns."},
-{id:"murder-by-television-1935",ar:"القتل عبر التلفزيون",en:"Murder by Television",year:1935,rating:null,type:"movie",free:true,short:false,len:"٥٤ دقيقة",lenEn:"54m",q:"SD",genres:["جريمة", "خيال علمي"],trend:405,
-ov:"مخترع تلفزيون يُقتل أثناء بث مباشر، وكل من كان يشاهد يصبح مشتبهاً به. لغز قتل من عام ١٩٣٥ تنبأ بعصر التلفزيون قبل انتشاره، مع بيلا لوغوسي.",
-ovEn:"A television inventor is murdered during a live broadcast, and everyone watching becomes a suspect. A 1935 murder mystery that foresaw the TV age, with Bela Lugosi."},
-{id:"mr-wong-detective-1938",ar:"المحقق مستر وونغ — بوريس كارلوف",en:"Mr. Wong, Detective",year:1938,rating:null,type:"movie",free:true,short:false,len:"ساعة و٨ دقيقة",lenEn:"1h 8m",q:"SD",genres:["جريمة", "إثارة"],trend:406,
-ov:"المحقق الصيني الأمريكي مستر وونغ يحقق في سلسلة وفيات غامضة داخل شركة كيماويات. بوريس كارلوف في دور المحقق الهادئ الذي لا يفوته شيء.",
-ovEn:"Chinese-American detective Mr. Wong investigates a series of mysterious deaths inside a chemical company. Boris Karloff as the calm detective who misses nothing."},
-{id:"face-at-the-window-1939",ar:"الوجه عند النافذة",en:"The Face at the Window",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥ دقيقة",lenEn:"1h 5m",q:"SD",genres:["رعب", "جريمة"],trend:407,
-ov:"في باريس القديمة، وجه مرعب يظهر عند النوافذ قبل كل جريمة، والشرطة عاجزة عن تفسيره. رعب بريطاني كلاسيكي مع تود سلوتر، ملك الميلودراما.",
-ovEn:"In old Paris, a terrifying face appears at windows before every crime, and the police cannot explain it. Classic British horror with Tod Slaughter, king of melodrama."},
-{id:"phantom-of-chinatown-1940",ar:"شبح الحي الصيني",en:"Phantom of Chinatown",year:1940,rating:null,type:"movie",free:true,short:false,len:"ساعة و١ دقيقة",lenEn:"1h 1m",q:"SD",genres:["جريمة", "مغامرات"],trend:408,
-ov:"المحقق جيمي وونغ يطارد قاتلاً يختبئ في أزقة الحي الصيني بعد مقتل عالم آثار عاد من منغوليا بسر خطير.",
-ovEn:"Detective Jimmy Wong hunts a killer hiding in Chinatown's alleys after an archaeologist returns from Mongolia with a dangerous secret and is murdered."},
-{id:"king-of-the-zombies-1941",ar:"ملك الزومبي",en:"King of the Zombies",year:1941,rating:null,type:"movie",free:true,short:false,len:"ساعة و٧ دقيقة",lenEn:"1h 7m",q:"SD",genres:["رعب", "كوميديا"],trend:409,
-ov:"طائرة تتحطم على جزيرة غامضة، فيجد الناجون قصراً تحكمه طقوس الفودو والموتى الأحياء. رعب خفيف الظل من كلاسيكيات الأربعينيات.",
-ovEn:"A plane crashes on a mysterious island, and the survivors find a mansion ruled by voodoo rituals and the living dead. Light-hearted 1940s horror."},
-{id:"the-mad-monster-1942",ar:"الوحش المجنون",en:"The Mad Monster",year:1942,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٧ دقيقة",lenEn:"1h 17m",q:"SD",genres:["رعب", "خيال علمي"],trend:410,
-ov:"عالم مجنون يحقن خادمه البسيط بمصل الذئاب فيتحول إلى وحش يقتل أعداءه. رعب كلاسيكي مع جورج زوكو في دور العالم الشرير.",
-ovEn:"A mad scientist injects his simple servant with wolf serum, turning him into a monster that kills his enemies. Classic horror with George Zucco as the evil scientist."},
-{id:"the-black-raven-1943",ar:"الغراب الأسود",en:"The Black Raven",year:1943,rating:null,type:"movie",free:true,short:false,len:"ساعة و١ دقيقة",lenEn:"1h 1m",q:"SD",genres:["جريمة", "إثارة"],trend:411,
-ov:"في نزل منعزل أثناء عاصفة، يُقتل نزيل غامض وكل من في المكان يخفي سراً. لغز قتل على طريقة أغاثا كريستي مع جورج زوكو.",
-ovEn:"At an isolated inn during a storm, a mysterious guest is murdered and everyone there hides a secret. An Agatha Christie-style whodunit with George Zucco."},
-{id:"dead-men-walk-1943",ar:"الموتى يمشون",en:"Dead Men Walk",year:1943,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣ دقيقة",lenEn:"1h 3m",q:"SD",genres:["رعب"],trend:412,
-ov:"طبيب يقتل أخاه التوأم الشرير، لكن الأخ يعود من القبر مصاص دماء ينتقم منه ومن ابنته. جورج زوكو في دورين متقابلين.",
-ovEn:"A doctor kills his evil twin brother, but the brother returns from the grave as a vampire to take revenge on him and his daughter. George Zucco in a double role."},
-{id:"woman-in-green-1945",ar:"المرأة ذات الأخضر — شرلوك هولمز",en:"Sherlock Holmes and the Woman in Green",year:1945,rating:null,type:"movie",free:true,short:false,len:"ساعة و٧ دقيقة",lenEn:"1h 7m",q:"SD",genres:["جريمة", "إثارة"],trend:413,
-ov:"شرلوك هولمز يواجه عدوه اللدود موريارتي في قضية جرائم غامضة وامرأة منوّمة مغناطيسياً. بازيل راثبون ونايجل بروس في أشهر أدوارهما.",
-ovEn:"Sherlock Holmes faces his arch-enemy Moriarty in a case of mysterious murders and a hypnotised woman. Basil Rathbone and Nigel Bruce in their most famous roles."},
-{id:"terror-by-night-1946",ar:"رعب في الليل — شرلوك هولمز",en:"Terror by Night",year:1946,rating:null,type:"movie",free:true,short:false,len:"٥٨ دقيقة",lenEn:"58m",q:"SD",genres:["جريمة", "إثارة"],trend:414,
-ov:"على قطار ليلي متجه إلى اسكتلندا، تُسرق ماسة نادرة ويُقتل أحد الركاب، وشرلوك هولمز يحقق بين الركاب قبل وصول القطار.",
-ovEn:"On a night train to Scotland, a rare diamond is stolen and a passenger murdered, and Sherlock Holmes investigates among the passengers before the train arrives."},
-{id:"scared-to-death-1947",ar:"خائف حتى الموت — بالألوان",en:"Scared to Death",year:1947,rating:null,type:"movie",free:true,short:false,len:"ساعة و٧ دقيقة",lenEn:"1h 7m",q:"HD",genres:["رعب", "جريمة"],trend:415,
-ov:"امرأة ميتة تروي بنفسها كيف ماتت، في قصر مليء بالأسرار وبيلا لوغوسي غامض يطارد الجميع. فيلم لوغوسي الوحيد بالألوان.",
-ovEn:"A dead woman narrates how she died, in a mansion full of secrets with a mysterious Bela Lugosi haunting everyone. Lugosi's only colour film."},
-{id:"phantom-from-space-1953",ar:"شبح من الفضاء",en:"Phantom from Space",year:1953,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٢ دقيقة",lenEn:"1h 12m",q:"SD",genres:["خيال علمي", "إثارة"],trend:416,
-ov:"كائن فضائي غير مرئي يهبط على الأرض، والجيش والعلماء يطاردونه قبل أن يموت بعيداً عن وطنه. خيال علمي من الخمسينيات بروح إنسانية.",
-ovEn:"An invisible alien lands on Earth, and soldiers and scientists hunt him before he dies far from home. 1950s sci-fi with a human heart."},
-{id:"killers-from-space-1954",ar:"قتلة من الفضاء",en:"Killers from Space",year:1954,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"SD",genres:["خيال علمي", "إثارة"],trend:417,
-ov:"عالم ذرة يعود من حادث طائرة بقلب جديد وذاكرة مفقودة، ويكتشف أن فضائيين يستعدون لغزو الأرض. بيتر غريفز قبل مهمة مستحيلة.",
-ovEn:"An atomic scientist returns from a plane crash with a new heart and lost memory, and discovers aliens preparing to invade Earth. Peter Graves before Mission: Impossible."},
-{id:"the-screaming-skull-1958",ar:"الجمجمة الصارخة",en:"The Screaming Skull",year:1958,rating:null,type:"movie",free:true,short:false,len:"ساعة و٧ دقيقة",lenEn:"1h 7m",q:"SD",genres:["رعب"],trend:418,
-ov:"عروس جديدة تنتقل إلى قصر زوجها الأرمل، فتطاردها جمجمة غامضة وروح الزوجة الأولى. رعب قوطي من الخمسينيات.",
-ovEn:"A new bride moves into her widower husband's mansion and is haunted by a mysterious skull and the first wife's spirit. 1950s gothic horror."},
-{id:"giant-gila-monster-1959",ar:"وحش جيلا العملاق",en:"The Giant Gila Monster",year:1959,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"HD",genres:["خيال علمي", "رعب"],trend:419,
-ov:"سحلية عملاقة ترعب بلدة صغيرة في تكساس، والشباب وحدهم يصدقون الخطر. من أشهر أفلام الوحوش العملاقة في الخمسينيات.",
-ovEn:"A giant lizard terrorises a small Texas town, and only the teenagers believe the danger. One of the most famous 1950s giant-monster films."}
+{id:"rich-and-strange-1931",ar:"غني وغريب — هيتشكوك",en:"Rich and Strange",year:1931,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٣ دقيقة",lenEn:"1h 23m",q:"SD",genres:["دراما", "رومانسي", "كوميديا"],trend:397
+},
+{id:"the-skin-game-1931",ar:"لعبة الجلد — هيتشكوك",en:"The Skin Game",year:1931,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"SD",genres:["دراما", "إثارة"],trend:398
+},
+{id:"man-who-knew-too-much-1934",ar:"الرجل الذي عرف أكثر من اللازم — هيتشكوك",en:"The Man Who Knew Too Much",year:1934,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٦ دقيقة",lenEn:"1h 16m",q:"HD",genres:["إثارة", "جريمة"],trend:399
+},
+{id:"amazing-adventure-1936",ar:"المغامرة المذهلة — كاري غرانت",en:"The Amazing Adventure",year:1936,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢ دقيقة",lenEn:"1h 2m",q:"SD",genres:["دراما", "رومانسي", "كوميديا"],trend:400
+},
+{id:"thirteenth-guest-1932",ar:"الضيف الثالث عشر",en:"The Thirteenth Guest",year:1932,rating:null,type:"movie",free:true,short:false,len:"ساعة و٩ دقيقة",lenEn:"1h 9m",q:"SD",genres:["جريمة", "إثارة"],trend:401
+},
+{id:"monster-walks-1932",ar:"الوحش يمشي",en:"The Monster Walks",year:1932,rating:null,type:"movie",free:true,short:false,len:"٥٩ دقيقة",lenEn:"59m",q:"SD",genres:["رعب", "جريمة"],trend:402
+},
+{id:"the-lucky-texan-1934",ar:"التكساسي المحظوظ — جون واين",en:"The Lucky Texan",year:1934,rating:null,type:"movie",free:true,short:false,len:"٥٤ دقيقة",lenEn:"54m",q:"SD",genres:["أكشن", "مغامرات"],trend:403
+},
+{id:"randy-rides-alone-1934",ar:"راندي يركب وحده — جون واين",en:"Randy Rides Alone",year:1934,rating:null,type:"movie",free:true,short:false,len:"٥٢ دقيقة",lenEn:"52m",q:"SD",genres:["أكشن", "مغامرات"],trend:404
+},
+{id:"murder-by-television-1935",ar:"القتل عبر التلفزيون",en:"Murder by Television",year:1935,rating:null,type:"movie",free:true,short:false,len:"٥٤ دقيقة",lenEn:"54m",q:"SD",genres:["جريمة", "خيال علمي"],trend:405
+},
+{id:"mr-wong-detective-1938",ar:"المحقق مستر وونغ — بوريس كارلوف",en:"Mr. Wong, Detective",year:1938,rating:null,type:"movie",free:true,short:false,len:"ساعة و٨ دقيقة",lenEn:"1h 8m",q:"SD",genres:["جريمة", "إثارة"],trend:406
+},
+{id:"face-at-the-window-1939",ar:"الوجه عند النافذة",en:"The Face at the Window",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥ دقيقة",lenEn:"1h 5m",q:"SD",genres:["رعب", "جريمة"],trend:407
+},
+{id:"phantom-of-chinatown-1940",ar:"شبح الحي الصيني",en:"Phantom of Chinatown",year:1940,rating:null,type:"movie",free:true,short:false,len:"ساعة و١ دقيقة",lenEn:"1h 1m",q:"SD",genres:["جريمة", "مغامرات"],trend:408
+},
+{id:"king-of-the-zombies-1941",ar:"ملك الزومبي",en:"King of the Zombies",year:1941,rating:null,type:"movie",free:true,short:false,len:"ساعة و٧ دقيقة",lenEn:"1h 7m",q:"SD",genres:["رعب", "كوميديا"],trend:409
+},
+{id:"the-mad-monster-1942",ar:"الوحش المجنون",en:"The Mad Monster",year:1942,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٧ دقيقة",lenEn:"1h 17m",q:"SD",genres:["رعب", "خيال علمي"],trend:410
+},
+{id:"the-black-raven-1943",ar:"الغراب الأسود",en:"The Black Raven",year:1943,rating:null,type:"movie",free:true,short:false,len:"ساعة و١ دقيقة",lenEn:"1h 1m",q:"SD",genres:["جريمة", "إثارة"],trend:411
+},
+{id:"dead-men-walk-1943",ar:"الموتى يمشون",en:"Dead Men Walk",year:1943,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣ دقيقة",lenEn:"1h 3m",q:"SD",genres:["رعب"],trend:412
+},
+{id:"woman-in-green-1945",ar:"المرأة ذات الأخضر — شرلوك هولمز",en:"Sherlock Holmes and the Woman in Green",year:1945,rating:null,type:"movie",free:true,short:false,len:"ساعة و٧ دقيقة",lenEn:"1h 7m",q:"SD",genres:["جريمة", "إثارة"],trend:413
+},
+{id:"terror-by-night-1946",ar:"رعب في الليل — شرلوك هولمز",en:"Terror by Night",year:1946,rating:null,type:"movie",free:true,short:false,len:"٥٨ دقيقة",lenEn:"58m",q:"SD",genres:["جريمة", "إثارة"],trend:414
+},
+{id:"scared-to-death-1947",ar:"خائف حتى الموت — بالألوان",en:"Scared to Death",year:1947,rating:null,type:"movie",free:true,short:false,len:"ساعة و٧ دقيقة",lenEn:"1h 7m",q:"HD",genres:["رعب", "جريمة"],trend:415
+},
+{id:"phantom-from-space-1953",ar:"شبح من الفضاء",en:"Phantom from Space",year:1953,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٢ دقيقة",lenEn:"1h 12m",q:"SD",genres:["خيال علمي", "إثارة"],trend:416
+},
+{id:"killers-from-space-1954",ar:"قتلة من الفضاء",en:"Killers from Space",year:1954,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"SD",genres:["خيال علمي", "إثارة"],trend:417
+},
+{id:"the-screaming-skull-1958",ar:"الجمجمة الصارخة",en:"The Screaming Skull",year:1958,rating:null,type:"movie",free:true,short:false,len:"ساعة و٧ دقيقة",lenEn:"1h 7m",q:"SD",genres:["رعب"],trend:418
+},
+{id:"giant-gila-monster-1959",ar:"وحش جيلا العملاق",en:"The Giant Gila Monster",year:1959,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"HD",genres:["خيال علمي", "رعب"],trend:419
+}
 );
 DATA.push(
-{id:"life-with-father-1947",ar:"الحياة مع الأب",en:"Life with Father",year:1947,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٨ دقيقة",lenEn:"1h 58m",q:"HD",genres:["كوميديا", "عائلي"],trend:420,
-ov:"أب صارم في نيويورك القرن التاسع عشر يحكم بيته بقوانين لا تُكسر، وزوجته الهادئة تدير كل شيء من ورائه بحب وذكاء. كوميديا عائلية بالألوان مع ويليام باول وآيرين دان وإليزابيث تايلور صغيرة.",
-ovEn:"A strict father in 1880s New York rules his home by unbreakable rules, while his gentle wife runs everything behind his back with love and wit. A Technicolor family comedy with William Powell, Irene Dunne and a young Elizabeth Taylor."},
-{id:"at-war-with-the-army-1950",ar:"في حرب مع الجيش",en:"At War with the Army",year:1950,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٢ دقيقة",lenEn:"1h 32m",q:"SD",genres:["كوميديا", "عائلي"],trend:421,
-ov:"دين مارتن وجيري لويس في أول بطولة لهما: صديقان في معسكر الجيش، واحد مغنّي واثق والثاني جندي أخرق يوقع نفسه في المصائب. كوميديا عسكرية مليئة بالأغاني والضحك.",
-ovEn:"Dean Martin and Jerry Lewis in their first starring film: two friends in an army camp, one a confident singer and the other a clumsy soldier who keeps landing in trouble. A military comedy full of songs and laughs."},
-{id:"the-last-time-i-saw-paris-1954",ar:"آخر مرة رأيت باريس",en:"The Last Time I Saw Paris",year:1954,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٦ دقيقة",lenEn:"1h 56m",q:"SD",genres:["رومانسي", "دراما"],trend:422,
-ov:"كاتب أمريكي يعود إلى باريس بعد الحرب فيتذكر حبه الكبير لفتاة مرحة غيّرت حياته. رومانسية بالألوان مع إليزابيث تايلور وفان جونسون، من قصة لسكوت فيتزجيرالد.",
-ovEn:"An American writer returns to post-war Paris and remembers his great love for a joyful girl who changed his life. A Technicolor romance with Elizabeth Taylor and Van Johnson, from a story by F. Scott Fitzgerald."},
-{id:"one-eyed-jacks-1961",ar:"الولد الأعور — مارلون براندو",en:"One-Eyed Jacks",year:1961,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢١ دقيقة",lenEn:"2h 21m",q:"HD",genres:["مغامرات", "دراما", "أكشن"],trend:423,
-ov:"خارج عن القانون يخرج من السجن ليجد شريكه القديم صار مأمور البلدة، فيخطط للانتقام على مهل. ويسترن ملحمي بالألوان من إخراج وبطولة مارلون براندو.",
-ovEn:"An outlaw leaves prison to find his old partner is now the town sheriff, and plans his revenge slowly. An epic Technicolor western directed by and starring Marlon Brando."},
-{id:"cause-for-alarm-1951",ar:"سبب للإنذار",en:"Cause for Alarm!",year:1951,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"SD",genres:["إثارة", "دراما"],trend:424,
-ov:"زوج مريض بالشك يكتب رسالة تتهم زوجته البريئة بمحاولة قتله، ويموت قبل أن تصل الرسالة إلى المدعي العام، فتبدأ مطاردة مرعبة لاستعادتها. إثارة نفسية مع لوريتا يونغ.",
-ovEn:"A suspicious, bedridden husband writes a letter accusing his innocent wife of trying to kill him, then dies before it reaches the district attorney — starting a desperate race to retrieve it. A psychological thriller with Loretta Young."},
-{id:"dick-tracy-meets-gruesome-1947",ar:"ديك تريسي يواجه غروسوم",en:"Dick Tracy Meets Gruesome",year:1947,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥ دقيقة",lenEn:"1h 5m",q:"SD",genres:["جريمة", "أكشن"],trend:425,
-ov:"المحقق ديك تريسي يطارد مجرماً مرعباً يستخدم غازاً يشلّ الحركة لسرقة البنوك. جريمة من القصص المصورة مع بوريس كارلوف في دور الشرير غروسوم.",
-ovEn:"Detective Dick Tracy hunts a terrifying criminal who uses a paralysing gas to rob banks. A comic-strip crime film with Boris Karloff as the villain Gruesome."},
-{id:"the-man-who-cheated-himself-1950",ar:"الرجل الذي خدع نفسه",en:"The Man Who Cheated Himself",year:1950,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٠ دقيقة",lenEn:"1h 20m",q:"SD",genres:["جريمة", "دراما", "إثارة"],trend:426,
-ov:"محقق شرطة في سان فرانسيسكو يخفي دليلاً لحماية المرأة التي يحبها، فيجد نفسه يحقق في جريمة هو طرف فيها. فيلم نوار مشوّق مع لي جيه كوب.",
-ovEn:"A San Francisco police detective hides evidence to protect the woman he loves, then finds himself investigating a crime he is part of. A gripping film noir with Lee J. Cobb."},
-{id:"of-human-bondage-1934",ar:"من عبودية الإنسان — بيت ديفيس",en:"Of Human Bondage",year:1934,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٣ دقيقة",lenEn:"1h 23m",q:"SD",genres:["دراما", "رومانسي"],trend:427,
-ov:"طالب طب حساس يقع في حب نادلة قاسية القلب تدمّر حياته مرة بعد مرة، ولا يستطيع التحرر منها. الدراما التي صنعت نجومية بيت ديفيس، عن رواية سومرست موم.",
-ovEn:"A sensitive medical student falls for a cold-hearted waitress who ruins his life again and again, yet he cannot break free. The drama that made Bette Davis a star, from Somerset Maugham's novel."},
-{id:"doomed-to-die-1940",ar:"محكوم عليه بالموت — مستر وونغ",en:"Doomed to Die",year:1940,rating:null,type:"movie",free:true,short:false,len:"ساعة و٧ دقيقة",lenEn:"1h 7m",q:"SD",genres:["جريمة", "إثارة"],trend:428,
-ov:"المحقق الصيني مستر وونغ يحقق في مقتل رجل أعمال على سفينة، وكل الشهود يخفون شيئاً. لغز بوليسي مع بوريس كارلوف.",
-ovEn:"Chinese detective Mr. Wong investigates the murder of a shipping magnate, and every witness is hiding something. A murder mystery with Boris Karloff."},
-{id:"the-corpse-vanishes-1942",ar:"الجثة تختفي",en:"The Corpse Vanishes",year:1942,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣ دقيقة",lenEn:"1h 3m",q:"SD",genres:["رعب", "جريمة"],trend:429,
-ov:"عرائس يمتن في يوم زفافهن وتختفي جثثهن، وصحفية شجاعة تتبع الخيط إلى قصر عالم مجنون. رعب كلاسيكي مع بيلا لوغوسي.",
-ovEn:"Brides die on their wedding day and their bodies vanish, and a brave reporter follows the trail to a mad scientist's mansion. Classic horror with Bela Lugosi."},
-{id:"invisible-ghost-1941",ar:"الشبح الخفي",en:"Invisible Ghost",year:1941,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥ دقيقة",lenEn:"1h 5m",q:"SD",genres:["رعب", "إثارة"],trend:430,
-ov:"رجل طيب يتحول دون أن يدري إلى قاتل كلما رأى زوجته التي يظنها ميتة. رعب نفسي غامض مع بيلا لوغوسي في دور مزدوج الروح.",
-ovEn:"A kind man unknowingly becomes a killer whenever he sees the wife he believes dead. Mysterious psychological horror with Bela Lugosi."},
-{id:"bowery-at-midnight-1942",ar:"باوري في منتصف الليل",en:"Bowery at Midnight",year:1942,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢ دقيقة",lenEn:"1h 2m",q:"SD",genres:["رعب", "جريمة"],trend:431,
-ov:"أستاذ جامعي محترم نهاراً يدير عصابة إجرامية ليلاً من مطبخ خيري في حي باوري. رعب وجريمة مع بيلا لوغوسي في حياة مزدوجة.",
-ovEn:"A respectable professor by day runs a criminal gang by night from a soup kitchen in the Bowery. Horror and crime with Bela Lugosi living a double life."},
-{id:"unknown-world-1951",ar:"العالم المجهول",en:"Unknown World",year:1951,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"SD",genres:["خيال علمي", "مغامرات"],trend:432,
-ov:"علماء يحفرون بمركبة عملاقة نحو مركز الأرض بحثاً عن ملاذ من حرب ذرية قادمة، فيكتشفون عالماً غريباً تحت أقدامنا. خيال علمي من الخمسينيات بروح المغامرة.",
-ovEn:"Scientists drill toward the centre of the Earth in a giant vehicle, seeking refuge from a coming atomic war, and discover a strange world beneath our feet. 1950s science fiction with a spirit of adventure."}
+{id:"life-with-father-1947",ar:"الحياة مع الأب",en:"Life with Father",year:1947,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٨ دقيقة",lenEn:"1h 58m",q:"HD",genres:["كوميديا", "عائلي"],trend:420
+},
+{id:"at-war-with-the-army-1950",ar:"في حرب مع الجيش",en:"At War with the Army",year:1950,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٢ دقيقة",lenEn:"1h 32m",q:"SD",genres:["كوميديا", "عائلي"],trend:421
+},
+{id:"the-last-time-i-saw-paris-1954",ar:"آخر مرة رأيت باريس",en:"The Last Time I Saw Paris",year:1954,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٦ دقيقة",lenEn:"1h 56m",q:"SD",genres:["رومانسي", "دراما"],trend:422
+},
+{id:"one-eyed-jacks-1961",ar:"الولد الأعور — مارلون براندو",en:"One-Eyed Jacks",year:1961,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢١ دقيقة",lenEn:"2h 21m",q:"HD",genres:["مغامرات", "دراما", "أكشن"],trend:423
+},
+{id:"cause-for-alarm-1951",ar:"سبب للإنذار",en:"Cause for Alarm!",year:1951,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"SD",genres:["إثارة", "دراما"],trend:424
+},
+{id:"dick-tracy-meets-gruesome-1947",ar:"ديك تريسي يواجه غروسوم",en:"Dick Tracy Meets Gruesome",year:1947,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥ دقيقة",lenEn:"1h 5m",q:"SD",genres:["جريمة", "أكشن"],trend:425
+},
+{id:"the-man-who-cheated-himself-1950",ar:"الرجل الذي خدع نفسه",en:"The Man Who Cheated Himself",year:1950,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٠ دقيقة",lenEn:"1h 20m",q:"SD",genres:["جريمة", "دراما", "إثارة"],trend:426
+},
+{id:"of-human-bondage-1934",ar:"من عبودية الإنسان — بيت ديفيس",en:"Of Human Bondage",year:1934,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٣ دقيقة",lenEn:"1h 23m",q:"SD",genres:["دراما", "رومانسي"],trend:427
+},
+{id:"doomed-to-die-1940",ar:"محكوم عليه بالموت — مستر وونغ",en:"Doomed to Die",year:1940,rating:null,type:"movie",free:true,short:false,len:"ساعة و٧ دقيقة",lenEn:"1h 7m",q:"SD",genres:["جريمة", "إثارة"],trend:428
+},
+{id:"the-corpse-vanishes-1942",ar:"الجثة تختفي",en:"The Corpse Vanishes",year:1942,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣ دقيقة",lenEn:"1h 3m",q:"SD",genres:["رعب", "جريمة"],trend:429
+},
+{id:"invisible-ghost-1941",ar:"الشبح الخفي",en:"Invisible Ghost",year:1941,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥ دقيقة",lenEn:"1h 5m",q:"SD",genres:["رعب", "إثارة"],trend:430
+},
+{id:"bowery-at-midnight-1942",ar:"باوري في منتصف الليل",en:"Bowery at Midnight",year:1942,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢ دقيقة",lenEn:"1h 2m",q:"SD",genres:["رعب", "جريمة"],trend:431
+},
+{id:"unknown-world-1951",ar:"العالم المجهول",en:"Unknown World",year:1951,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"SD",genres:["خيال علمي", "مغامرات"],trend:432
+}
 );
 DATA.push(
-{id:"great-st-louis-bank-robbery-1959",ar:"سرقة بنك سانت لويس الكبرى",en:"The Great St. Louis Bank Robbery",year:1959,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"SD",genres:["جريمة", "دراما", "إثارة"],trend:433,
-ov:"شاب يائس ينضم إلى عصابة تخطط لسرقة بنك في سانت لويس، لكن الخطة تنهار من الداخل قبل التنفيذ. ستيف ماكوين في دور مبكر، والقصة مبنية على سرقة حقيقية.",
-ovEn:"A desperate young man joins a gang planning to rob a St. Louis bank, but the plan collapses from inside before it starts. A young Steve McQueen in a story based on a real robbery."},
-{id:"spies-1928",ar:"الجواسيس — فريتز لانغ",en:"Spies",year:1928,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣٠ دقيقة",lenEn:"2h 30m",q:"SD",genres:["إثارة", "جريمة", "مغامرات"],trend:435,
-ov:"عميل سري يطارد شبكة تجسس عالمية يقودها مصرفي غامض يسرق أسرار الدول. فريتز لانغ في فيلم تجسس صامت ملحمي ألهم أفلام جيمس بوند.",
-ovEn:"A secret agent hunts a worldwide spy ring led by a mysterious banker stealing state secrets. Fritz Lang's epic silent spy film that inspired James Bond."},
-{id:"aelita-1924",ar:"أيليتا: ملكة المريخ",en:"Aelita: Queen of Mars",year:1924,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢١ دقيقة",lenEn:"1h 21m",q:"SD",genres:["خيال علمي", "مغامرات", "دراما"],trend:436,
-ov:"مهندس روسي يبني سفينة فضاء ويسافر إلى المريخ حيث تحكم الملكة أيليتا شعباً مضطهداً. أول فيلم خيال علمي سوفيتي، بتصاميم مستقبلية مذهلة.",
-ovEn:"A Russian engineer builds a spaceship and travels to Mars, where Queen Aelita rules an oppressed people. The first Soviet science-fiction film, with stunning futuristic designs."},
-{id:"the-golem-1920",ar:"الغولم",en:"The Golem",year:1920,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٦ دقيقة",lenEn:"1h 16m",q:"SD",genres:["رعب", "فانتازيا", "دراما"],trend:437,
-ov:"حاخام في براغ القرن السادس عشر يصنع رجلاً من الطين ليحمي شعبه، لكن المخلوق يخرج عن السيطرة. أسطورة الرعب الألمانية التي ألهمت فرانكنشتاين.",
-ovEn:"A rabbi in 16th-century Prague creates a man of clay to protect his people, but the creature slips out of control. The German horror legend that inspired Frankenstein."},
-{id:"tormented-1960",ar:"المعذَّب",en:"Tormented",year:1960,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٦ دقيقة",lenEn:"1h 16m",q:"SD",genres:["رعب", "إثارة", "دراما"],trend:438,
-ov:"عازف جاز يستعد لزواجه الجديد، لكن شبح حبيبته السابقة التي ماتت بسببه يطارده في كل مكان. رعب نفسي من بيرت غوردون.",
-ovEn:"A jazz pianist prepares for his new marriage, but the ghost of the former lover who died because of him haunts his every step. Psychological horror from Bert I. Gordon."},
-{id:"attack-of-the-giant-leeches-1959",ar:"هجوم العلق العملاق",en:"Attack of the Giant Leeches",year:1959,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["رعب", "خيال علمي"],trend:439,
-ov:"صيادون يختفون في مستنقعات فلوريدا، وحارس صيد يكتشف أن علقاً عملاقاً جائعاً للدماء يسكن المياه. رعب روجر كورمان الكلاسيكي.",
-ovEn:"Poachers vanish in the Florida swamps, and a game warden discovers giant blood-hungry leeches living in the water. Classic Roger Corman horror."},
-{id:"amazing-transparent-man-1960",ar:"الرجل الشفاف المذهل",en:"The Amazing Transparent Man",year:1960,rating:null,type:"movie",free:true,short:false,len:"٥٧ دقيقة",lenEn:"57m",q:"SD",genres:["خيال علمي", "جريمة", "إثارة"],trend:440,
-ov:"عالم مجنون يجعل سجيناً هارباً غير مرئي ليرتكب سرقات لصالحه، لكن الرجل الشفاف له خططه الخاصة. إدغار أولمر في آخر أفلامه.",
-ovEn:"A mad scientist makes an escaped convict invisible to commit robberies for him, but the transparent man has plans of his own. Edgar G. Ulmer's final film."},
-{id:"brain-from-planet-arous-1957",ar:"العقل من كوكب آروس",en:"The Brain from Planet Arous",year:1957,rating:null,type:"movie",free:true,short:false,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["خيال علمي", "رعب"],trend:441,
-ov:"عقل فضائي شرير يسيطر على جسد عالم ويسعى لغزو الأرض، بينما عقل آخر طيب يحاول إيقافه. خيال علمي من الخمسينيات مع جون آغار.",
-ovEn:"An evil alien brain possesses a scientist's body and plots to conquer Earth, while a second, good brain tries to stop it. 1950s science fiction with John Agar."},
-{id:"mystery-of-mr-wong-1939",ar:"لغز مستر وونغ",en:"The Mystery of Mr. Wong",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٠ دقائق",lenEn:"1h 10m",q:"SD",genres:["جريمة", "إثارة"],trend:442,
-ov:"المحقق الصيني مستر وونغ يحقق في سرقة جوهرة نادرة ومقتل صاحبها، وكل الشهود مشتبه بهم. بوريس كارلوف في أول أفلام مستر وونغ.",
-ovEn:"Chinese detective Mr. Wong investigates the theft of a rare jewel and its owner's murder, with every witness a suspect. Boris Karloff in the first Mr. Wong film."},
-{id:"dick-tracy-vs-cueball-1946",ar:"ديك تريسي ضد كيوبول",en:"Dick Tracy vs. Cueball",year:1946,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["جريمة", "أكشن"],trend:443,
-ov:"المحقق ديك تريسي يطارد قاتلاً ضخماً يسرق الألماس ويترك وراءه جثثاً، في مطاردة عبر المدينة كلها.",
-ovEn:"Detective Dick Tracy hunts a hulking killer who steals diamonds and leaves bodies behind, in a chase across the whole city."},
-{id:"spooks-run-wild-1941",ar:"الأشباح تنطلق",en:"Spooks Run Wild",year:1941,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤ دقائق",lenEn:"1h 4m",q:"SD",genres:["كوميديا", "رعب", "عائلي"],trend:444,
-ov:"أولاد الحي الشرقي يقضون إجازتهم في معسكر قرب بيت مخيف يسكنه رجل غامض. كوميديا رعب عائلية مع بيلا لوغوسي.",
-ovEn:"The East Side Kids spend their vacation at a camp near a spooky house owned by a mysterious man. Family horror comedy with Bela Lugosi."},
-{id:"kid-dynamite-1943",ar:"الطفل الديناميت",en:"Kid Dynamite",year:1943,rating:null,type:"movie",free:true,short:false,len:"ساعة و٦ دقائق",lenEn:"1h 6m",q:"SD",genres:["كوميديا", "دراما", "عائلي"],trend:445,
-ov:"ملاكم شاب من أولاد الحي الشرقي يقع في مشاكل مع عصابة، وأصدقاؤه يقفون بجانبه في الحلبة وخارجها.",
-ovEn:"A young East Side Kids boxer falls into trouble with a gang, and his friends stand by him in and out of the ring."}
+{id:"great-st-louis-bank-robbery-1959",ar:"سرقة بنك سانت لويس الكبرى",en:"The Great St. Louis Bank Robbery",year:1959,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"SD",genres:["جريمة", "دراما", "إثارة"],trend:433
+},
+{id:"spies-1928",ar:"الجواسيس — فريتز لانغ",en:"Spies",year:1928,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣٠ دقيقة",lenEn:"2h 30m",q:"SD",genres:["إثارة", "جريمة", "مغامرات"],trend:435
+},
+{id:"aelita-1924",ar:"أيليتا: ملكة المريخ",en:"Aelita: Queen of Mars",year:1924,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢١ دقيقة",lenEn:"1h 21m",q:"SD",genres:["خيال علمي", "مغامرات", "دراما"],trend:436
+},
+{id:"the-golem-1920",ar:"الغولم",en:"The Golem",year:1920,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٦ دقيقة",lenEn:"1h 16m",q:"SD",genres:["رعب", "فانتازيا", "دراما"],trend:437
+},
+{id:"tormented-1960",ar:"المعذَّب",en:"Tormented",year:1960,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٦ دقيقة",lenEn:"1h 16m",q:"SD",genres:["رعب", "إثارة", "دراما"],trend:438
+},
+{id:"attack-of-the-giant-leeches-1959",ar:"هجوم العلق العملاق",en:"Attack of the Giant Leeches",year:1959,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["رعب", "خيال علمي"],trend:439
+},
+{id:"amazing-transparent-man-1960",ar:"الرجل الشفاف المذهل",en:"The Amazing Transparent Man",year:1960,rating:null,type:"movie",free:true,short:false,len:"٥٧ دقيقة",lenEn:"57m",q:"SD",genres:["خيال علمي", "جريمة", "إثارة"],trend:440
+},
+{id:"brain-from-planet-arous-1957",ar:"العقل من كوكب آروس",en:"The Brain from Planet Arous",year:1957,rating:null,type:"movie",free:true,short:false,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["خيال علمي", "رعب"],trend:441
+},
+{id:"mystery-of-mr-wong-1939",ar:"لغز مستر وونغ",en:"The Mystery of Mr. Wong",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٠ دقائق",lenEn:"1h 10m",q:"SD",genres:["جريمة", "إثارة"],trend:442
+},
+{id:"dick-tracy-vs-cueball-1946",ar:"ديك تريسي ضد كيوبول",en:"Dick Tracy vs. Cueball",year:1946,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["جريمة", "أكشن"],trend:443
+},
+{id:"spooks-run-wild-1941",ar:"الأشباح تنطلق",en:"Spooks Run Wild",year:1941,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤ دقائق",lenEn:"1h 4m",q:"SD",genres:["كوميديا", "رعب", "عائلي"],trend:444
+},
+{id:"kid-dynamite-1943",ar:"الطفل الديناميت",en:"Kid Dynamite",year:1943,rating:null,type:"movie",free:true,short:false,len:"ساعة و٦ دقائق",lenEn:"1h 6m",q:"SD",genres:["كوميديا", "دراما", "عائلي"],trend:445
+}
 );
 DATA.push(
-{id:"city-of-the-dead-1960",ar:"مدينة الموتى — فندق الرعب",en:"The City of the Dead (Horror Hotel)",year:1960,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٦ دقيقة",lenEn:"1h 16m",q:"SD",genres:["رعب", "إثارة"],trend:446,
-ov:"طالبة تسافر إلى قرية نائية لبحث السحر والشعوذة، فتكتشف أن أهلها يعيشون تحت لعنة ساحرة أُحرقت قبل ٣٠٠ سنة. رعب بريطاني كلاسيكي مع كريستوفر لي.",
-ovEn:"A student travels to a remote village to research witchcraft and discovers its people live under the curse of a witch burned 300 years ago. Classic British horror with Christopher Lee."},
-{id:"angel-on-my-shoulder-1946",ar:"ملاك على كتفي",en:"Angel on My Shoulder",year:1946,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"SD",genres:["كوميديا", "فانتازيا", "دراما"],trend:447,
-ov:"رجل عصابات يُقتل فيرسله الشيطان عائداً إلى الأرض في جسد قاضٍ نزيه ليفسده، لكن الخطة تنقلب رأساً على عقب. بول موني وكلود رينز في كوميديا خيالية محبوبة.",
-ovEn:"A murdered gangster is sent back to Earth by the Devil in the body of an honest judge to corrupt him, but the plan backfires. Paul Muni and Claude Rains in a beloved fantasy comedy."},
-{id:"behave-yourself-1951",ar:"تصرّف كويس!",en:"Behave Yourself!",year:1951,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٠ دقيقة",lenEn:"1h 20m",q:"SD",genres:["كوميديا", "جريمة"],trend:448,
-ov:"زوجان شابان يتبنيان كلباً ضائعاً، فيكتشفان أن العصابات تطارده لأنه مفتاح جريمة قتل. كوميديا خفيفة مع فارلي غرانغر وشيلي وينترز والكلب آرتشي.",
-ovEn:"A young couple adopts a stray dog, only to find gangsters hunting it because it is the key to a murder. Light comedy with Farley Granger, Shelley Winters and Archie the dog."},
-{id:"phantom-ship-1936",ar:"السفينة الشبح",en:"The Phantom Ship",year:1936,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقة",lenEn:"1h 1m",q:"SD",genres:["إثارة", "دراما", "جريمة"],trend:449,
-ov:"سفينة ماري سيليست وُجدت تائهة في البحر بلا طاقم، وناجٍ وحيد يروي ما حدث في الرحلة المشؤومة. غموض بريطاني مع بيلا لوغوسي مبني على لغز بحري حقيقي.",
-ovEn:"The Mary Celeste was found drifting with no crew aboard, and one survivor tells what happened on the doomed voyage. British mystery with Bela Lugosi, based on a real sea enigma."},
-{id:"in-which-we-serve-1942",ar:"في خدمة الوطن",en:"In Which We Serve",year:1942,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٩ دقيقة",lenEn:"1h 49m",q:"SD",genres:["دراما", "أكشن"],trend:450,
-ov:"مدمّرة بريطانية تغرق في الحرب العالمية الثانية، والناجون يتذكرون حياتهم على متنها وعائلاتهم في الوطن. تحفة نويل كاوارد وديفيد لين عن الشجاعة والتضحية.",
-ovEn:"A British destroyer is sunk in World War II, and the survivors remember their life aboard her and their families at home. Noël Coward and David Lean's classic of courage and sacrifice."},
-{id:"transatlantic-tunnel-1935",ar:"نفق عبر الأطلسي",en:"Transatlantic Tunnel",year:1935,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"SD",genres:["خيال علمي", "دراما", "مغامرات"],trend:451,
-ov:"مهندس جريء يبني نفقاً تحت المحيط الأطلسي يربط بريطانيا بأمريكا، وسط مخاطر ومؤامرات تخريب. خيال علمي بريطاني سبق عصره مع ريتشارد ديكس.",
-ovEn:"A daring engineer builds a tunnel under the Atlantic linking Britain and America, amid danger and sabotage plots. Ahead-of-its-time British sci-fi with Richard Dix."},
-{id:"nancy-drew-reporter-1939",ar:"نانسي درو الصحفية",en:"Nancy Drew... Reporter",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و٨ دقائق",lenEn:"1h 8m",q:"SD",genres:["جريمة", "كوميديا", "عائلي"],trend:452,
-ov:"نانسي تفوز بمسابقة صحفية وتبدأ التحقيق في قضية قتل لُفّقت لفتاة بريئة، فتسبق الشرطة بخطوة دائماً. غموض عائلي ممتع مع بونيتا غرانفيل.",
-ovEn:"Nancy wins a newspaper contest and investigates a murder framed on an innocent girl, always one step ahead of the police. Fun family mystery with Bonita Granville."},
-{id:"jackie-robinson-story-1950",ar:"قصة جاكي روبنسون",en:"The Jackie Robinson Story",year:1950,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٧ دقيقة",lenEn:"1h 17m",q:"SD",genres:["دراما", "عائلي"],trend:453,
-ov:"جاكي روبنسون يمثل قصته الحقيقية بنفسه: أول لاعب أسود في دوري البيسبول الأمريكي الكبير، ورحلته ضد التمييز حتى المجد مع بروكلين دودجرز.",
-ovEn:"Jackie Robinson plays himself in his true story: the first Black player in Major League Baseball and his journey against discrimination to glory with the Brooklyn Dodgers."},
-{id:"first-spaceship-on-venus-1960",ar:"أول سفينة فضاء إلى الزهرة",en:"First Spaceship on Venus",year:1960,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"SD",genres:["خيال علمي", "مغامرات"],trend:454,
-ov:"طاقم دولي يسافر إلى كوكب الزهرة فيجد آثار حضارة متقدمة دمّرت نفسها. خيال علمي ألماني-بولندي مبني على رواية ستانيسواف ليم، بألوان ومؤثرات مبهرة لعصره.",
-ovEn:"An international crew travels to Venus and finds the remains of an advanced civilisation that destroyed itself. German-Polish sci-fi from Stanisław Lem's novel, with striking colour and effects for its era."},
-{id:"assignment-outer-space-1960",ar:"مهمة في الفضاء الخارجي",en:"Assignment Outer Space",year:1960,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٣ دقيقة",lenEn:"1h 13m",q:"SD",genres:["خيال علمي", "مغامرات", "إثارة"],trend:455,
-ov:"صحفي يُرسل إلى محطة فضائية فيجد سفينة هاربة بمولّد فوتوني تهدد الأرض كلها. خيال علمي إيطالي من مخرج أنطونيو مارغيريتي.",
-ovEn:"A reporter sent to a space station finds a runaway spaceship with a photon generator threatening all Earth. Italian sci-fi from director Antonio Margheriti."},
-{id:"oliver-twist-1933",ar:"أوليفر تويست",en:"Oliver Twist",year:1933,rating:null,type:"movie",free:true,short:false,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["دراما", "عائلي"],trend:456,
-ov:"اليتيم أوليفر يهرب من دار الأيتام إلى شوارع لندن فيقع في يد العصابة وفاغن، باحثاً عن بيت وحياة كريمة. أول نسخة ناطقة من رواية تشارلز ديكنز الخالدة.",
-ovEn:"Orphan Oliver escapes the workhouse to the streets of London and falls in with Fagin's gang, searching for a home and a decent life. The first sound version of Dickens' timeless novel."},
-{id:"boys-of-the-city-1940",ar:"أولاد المدينة",en:"Boys of the City",year:1940,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["كوميديا", "رعب", "عائلي"],trend:457,
-ov:"أولاد الحي الشرقي في معسكر صيفي يكتشفون بيتاً مسكوناً وجريمة قتل غامضة، فيحققون بأنفسهم. كوميديا رعب عائلية مع ليو غورسي.",
-ovEn:"The East Side Kids at summer camp discover a haunted house and a mysterious murder, and investigate it themselves. Family horror comedy with Leo Gorcey."},
-{id:"my-dear-secretary-1948",ar:"سكرتيرتي العزيزة",en:"My Dear Secretary",year:1948,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٤ دقيقة",lenEn:"1h 34m",q:"SD",genres:["كوميديا", "رومانسي"],trend:458,
-ov:"روائي مشهور يوظّف سكرتيرة طموحة تحلم أن تصبح كاتبة، فتقلب حياته وعمله رأساً على عقب. كوميديا رومانسية مع كيرك دوغلاس ولارين داي.",
-ovEn:"A famous novelist hires an ambitious secretary who dreams of becoming a writer, and she turns his life and work upside down. Romantic comedy with Kirk Douglas and Laraine Day."}
+{id:"city-of-the-dead-1960",ar:"مدينة الموتى — فندق الرعب",en:"The City of the Dead (Horror Hotel)",year:1960,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٦ دقيقة",lenEn:"1h 16m",q:"SD",genres:["رعب", "إثارة"],trend:446
+},
+{id:"angel-on-my-shoulder-1946",ar:"ملاك على كتفي",en:"Angel on My Shoulder",year:1946,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"SD",genres:["كوميديا", "فانتازيا", "دراما"],trend:447
+},
+{id:"behave-yourself-1951",ar:"تصرّف كويس!",en:"Behave Yourself!",year:1951,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٠ دقيقة",lenEn:"1h 20m",q:"SD",genres:["كوميديا", "جريمة"],trend:448
+},
+{id:"phantom-ship-1936",ar:"السفينة الشبح",en:"The Phantom Ship",year:1936,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقة",lenEn:"1h 1m",q:"SD",genres:["إثارة", "دراما", "جريمة"],trend:449
+},
+{id:"in-which-we-serve-1942",ar:"في خدمة الوطن",en:"In Which We Serve",year:1942,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٩ دقيقة",lenEn:"1h 49m",q:"SD",genres:["دراما", "أكشن"],trend:450
+},
+{id:"transatlantic-tunnel-1935",ar:"نفق عبر الأطلسي",en:"Transatlantic Tunnel",year:1935,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"SD",genres:["خيال علمي", "دراما", "مغامرات"],trend:451
+},
+{id:"nancy-drew-reporter-1939",ar:"نانسي درو الصحفية",en:"Nancy Drew... Reporter",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و٨ دقائق",lenEn:"1h 8m",q:"SD",genres:["جريمة", "كوميديا", "عائلي"],trend:452
+},
+{id:"jackie-robinson-story-1950",ar:"قصة جاكي روبنسون",en:"The Jackie Robinson Story",year:1950,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٧ دقيقة",lenEn:"1h 17m",q:"SD",genres:["دراما", "عائلي"],trend:453
+},
+{id:"first-spaceship-on-venus-1960",ar:"أول سفينة فضاء إلى الزهرة",en:"First Spaceship on Venus",year:1960,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"SD",genres:["خيال علمي", "مغامرات"],trend:454
+},
+{id:"assignment-outer-space-1960",ar:"مهمة في الفضاء الخارجي",en:"Assignment Outer Space",year:1960,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٣ دقيقة",lenEn:"1h 13m",q:"SD",genres:["خيال علمي", "مغامرات", "إثارة"],trend:455
+},
+{id:"oliver-twist-1933",ar:"أوليفر تويست",en:"Oliver Twist",year:1933,rating:null,type:"movie",free:true,short:false,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["دراما", "عائلي"],trend:456
+},
+{id:"boys-of-the-city-1940",ar:"أولاد المدينة",en:"Boys of the City",year:1940,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["كوميديا", "رعب", "عائلي"],trend:457
+},
+{id:"my-dear-secretary-1948",ar:"سكرتيرتي العزيزة",en:"My Dear Secretary",year:1948,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٤ دقيقة",lenEn:"1h 34m",q:"SD",genres:["كوميديا", "رومانسي"],trend:458
+}
 );
 DATA.push(
-{id:"horror-express-1972",ar:"قطار الرعب",en:"Horror Express",year:1972,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٨ دقيقة",lenEn:"1h 28m",q:"SD",genres:["رعب", "خيال علمي", "إثارة"],trend:459,
-ov:"في عام ١٩٠٦، قطار يعبر سيبيريا المتجمدة يحمل جثة مخلوق متجمد منذ ملايين السنين، فإذا به يعود إلى الحياة ويبدأ بقتل الركاب واحداً تلو الآخر. كريستوفر لي وبيتر كوشينغ وتيلي سافالاس في رعب كلاسيكي لا يُنسى.",
-ovEn:"In 1906, a train crossing frozen Siberia carries the body of a creature frozen for millions of years — until it comes back to life and starts killing the passengers one by one. Christopher Lee, Peter Cushing and Telly Savalas in an unforgettable horror classic."},
-{id:"eegah-1962",ar:"إيغاه — رجل الكهف",en:"Eegah",year:1962,rating:null,type:"movie",free:true,short:false,len:"ساعة ونصف",lenEn:"1h 30m",q:"SD",genres:["مغامرات", "رعب", "عائلي"],trend:460,
-ov:"فتاة وشاب يكتشفان رجل كهف عملاقاً يعيش في صحراء كاليفورنيا، فيقع العملاق في حب الفتاة ويطاردها حتى المدينة. ريتشارد كيل في دور العملاق في مغامرة عائلية غريبة ومحبوبة.",
-ovEn:"A girl and her boyfriend discover a giant caveman living in the California desert; the giant falls for the girl and follows her into town. Richard Kiel as the giant in a strange, beloved family adventure."},
-{id:"phantom-planet-1961",ar:"الكوكب الشبح",en:"The Phantom Planet",year:1961,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٢ دقيقة",lenEn:"1h 22m",q:"SD",genres:["خيال علمي", "مغامرات"],trend:461,
-ov:"رائد فضاء يهبط على كوكب صغير غامض فيتقلص حجمه ليصبح مثل سكانه الصغار، ويجد نفسه وسط حرب بينهم وبين وحوش النار. خيال علمي كلاسيكي من عصر الفضاء الذهبي.",
-ovEn:"An astronaut lands on a mysterious tiny planet and shrinks to the size of its small inhabitants, caught in their war against the fire monsters. Classic sci-fi from the golden age of space."},
-{id:"wasp-woman-1959",ar:"المرأة الدبور",en:"The Wasp Woman",year:1959,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٣ دقيقة",lenEn:"1h 13m",q:"SD",genres:["رعب", "خيال علمي"],trend:462,
-ov:"صاحبة شركة مستحضرات تجميل تجرّب مصل شباب مصنوعاً من إنزيمات الدبابير، فيعيد لها شبابها نهاراً ويحوّلها ليلاً إلى وحش قاتل. من أشهر أفلام روجر كورمان.",
-ovEn:"A cosmetics queen tries a youth serum made from wasp enzymes: it restores her youth by day and turns her into a killer monster by night. One of Roger Corman's most famous films."},
-{id:"jail-bait-1954",ar:"طُعم السجن",en:"Jail Bait",year:1954,rating:null,type:"movie",free:true,short:false,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["جريمة", "دراما"],trend:463,
-ov:"مجرم خطير يجري عملية تجميل ليغيّر وجهه ويهرب من الشرطة، لكن الخطة تنقلب عليه وعلى الطبيب الذي أجراها. فيلم جريمة من إخراج إدوارد وود وبمشاركة ستيف ريفز.",
-ovEn:"A dangerous criminal has plastic surgery to change his face and escape the police, but the plan backfires on him and on the doctor who performed it. A crime film directed by Edward D. Wood Jr., featuring Steve Reeves."},
-{id:"please-murder-me-1956",ar:"من فضلك اقتلني",en:"Please Murder Me",year:1956,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٥ دقيقة",lenEn:"1h 15m",q:"SD",genres:["جريمة", "إثارة", "دراما"],trend:464,
-ov:"محامٍ لامع يدافع عن امرأة متهمة بقتل زوجها — أعز أصدقائه — ويكسب القضية، ثم يكتشف أن الحقيقة أخطر مما ظن. ريموند بور وأنجيلا لانسبيري في فيلم نوار مشوّق.",
-ovEn:"A brilliant lawyer defends a woman accused of murdering her husband — his best friend — and wins, then discovers the truth is far more dangerous than he thought. Raymond Burr and Angela Lansbury in a gripping film noir."},
-{id:"inner-sanctum-1948",ar:"الحرم الداخلي — لغز القطار",en:"Inner Sanctum",year:1948,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["إثارة", "جريمة", "رعب"],trend:465,
-ov:"رجل يقتل خطيبته بالخطأ في محطة قطار ويختبئ في بلدة صغيرة، فيجد نفسه يسكن مع الصبي الوحيد الذي رآه ليلة الجريمة. لغز نوار مشحون بالتوتر من سلسلة إذاعية شهيرة.",
-ovEn:"A man accidentally kills his fiancée at a train station and hides in a small town, only to find himself rooming with the one boy who saw him that night. A tense noir mystery from the famous radio series."},
-{id:"dick-tracy-detective-1945",ar:"ديك تريسي المحقق",en:"Dick Tracy Detective",year:1945,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقة",lenEn:"1h 1m",q:"SD",genres:["جريمة", "أكشن"],trend:466,
-ov:"المحقق الشهير ديك تريسي يطارد قاتلاً غامضاً يرتكب سلسلة جرائم قتل لا رابط ظاهراً بين ضحاياها. أول أفلام ديك تريسي السينمائية مع مورغان كونواي.",
-ovEn:"Famous detective Dick Tracy hunts a mysterious killer committing a series of murders with no obvious link between the victims. The first Dick Tracy feature film, with Morgan Conway."},
-{id:"scarlet-clue-1945",ar:"الدليل القرمزي — تشارلي تشان",en:"The Scarlet Clue",year:1945,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥ دقائق",lenEn:"1h 5m",q:"SD",genres:["جريمة", "إثارة", "كوميديا"],trend:467,
-ov:"المحقق تشارلي تشان يحقق في شبكة جواسيس تسرق مخططات رادار سرية من مبنى يضم محطة إذاعة ومختبراً للأبحاث. سيدني تولر ومانتان مورلاند في لغز ممتع.",
-ovEn:"Detective Charlie Chan investigates a spy ring stealing secret radar plans from a building housing a radio station and a research lab. Sidney Toler and Mantan Moreland in a fun mystery."},
-{id:"tarzans-revenge-1938",ar:"انتقام طرزان",en:"Tarzan's Revenge",year:1938,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٠ دقائق",lenEn:"1h 10m",q:"SD",genres:["مغامرات", "أكشن", "عائلي"],trend:468,
-ov:"رحلة سفاري في أفريقيا لصيد الحيوانات لحديقة حيوان، وطرزان يراقبهم من الأشجار وينقذ الفتاة إلينور من الأسود ومن أمير يريد خطفها. بطلان أولمبيان: غلين موريس وإلينور هولم.",
-ovEn:"A safari in Africa to capture animals for a zoo, while Tarzan watches from the trees and rescues Eleanor from lions and from a prince who wants to kidnap her. Two Olympic champions: Glenn Morris and Eleanor Holm."},
-{id:"mr-robinson-crusoe-1932",ar:"السيد روبنسون كروزو",en:"Mr. Robinson Crusoe",year:1932,rating:null,type:"movie",free:true,short:false,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["مغامرات", "كوميديا", "عائلي"],trend:469,
-ov:"مليونير يراهن أصدقاءه أنه يستطيع العيش وحده على جزيرة مهجورة بدون أي شيء من الحضارة، فيبني لنفسه مملكة كاملة باختراعات عبقرية. دوغلاس فيربانكس في مغامرة مبهجة.",
-ovEn:"A millionaire bets his friends he can live alone on a desert island with nothing from civilisation, then builds himself a whole kingdom of ingenious inventions. Douglas Fairbanks in a joyful adventure."},
-{id:"evil-brain-outer-space-1964",ar:"العقل الشرير من الفضاء",en:"Evil Brain from Outer Space",year:1964,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"SD",genres:["خيال علمي", "أكشن", "مغامرات"],trend:470,
-ov:"عقل شرير عملاق من الفضاء يرسل وحوشه لنشر الأمراض وغزو الأرض، والبطل الخارق ستارمان وحده القادر على إيقافه. خيال علمي ياباني كلاسيكي مليء بالوحوش والمعارك.",
-ovEn:"A monstrous evil brain from outer space sends its monsters to spread disease and conquer Earth, and only the superhero Starman can stop it. Classic Japanese sci-fi full of monsters and battles."},
-{id:"the-sadist-1963",ar:"السادي",en:"The Sadist",year:1963,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٢ دقيقة",lenEn:"1h 32m",q:"SD",genres:["إثارة", "جريمة", "دراما"],trend:471,
-ov:"شاب مضطرب وصديقته يروّعان ثلاثة معلمين احتجزوهما في ساحة خردة نائية طوال يوم كامل من الرعب. فيلم إثارة مستقل شهير مستوحى من قصة حقيقية، مع آرتش هول الابن.",
-ovEn:"A disturbed young man and his girlfriend terrorise three teachers they hold captive in a remote junkyard through a whole day of horror. A famous independent thriller inspired by a true story, with Arch Hall Jr."}
+{id:"horror-express-1972",ar:"قطار الرعب",en:"Horror Express",year:1972,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٨ دقيقة",lenEn:"1h 28m",q:"SD",genres:["رعب", "خيال علمي", "إثارة"],trend:459
+},
+{id:"eegah-1962",ar:"إيغاه — رجل الكهف",en:"Eegah",year:1962,rating:null,type:"movie",free:true,short:false,len:"ساعة ونصف",lenEn:"1h 30m",q:"SD",genres:["مغامرات", "رعب", "عائلي"],trend:460
+},
+{id:"phantom-planet-1961",ar:"الكوكب الشبح",en:"The Phantom Planet",year:1961,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٢ دقيقة",lenEn:"1h 22m",q:"SD",genres:["خيال علمي", "مغامرات"],trend:461
+},
+{id:"wasp-woman-1959",ar:"المرأة الدبور",en:"The Wasp Woman",year:1959,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٣ دقيقة",lenEn:"1h 13m",q:"SD",genres:["رعب", "خيال علمي"],trend:462
+},
+{id:"jail-bait-1954",ar:"طُعم السجن",en:"Jail Bait",year:1954,rating:null,type:"movie",free:true,short:false,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["جريمة", "دراما"],trend:463
+},
+{id:"please-murder-me-1956",ar:"من فضلك اقتلني",en:"Please Murder Me",year:1956,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٥ دقيقة",lenEn:"1h 15m",q:"SD",genres:["جريمة", "إثارة", "دراما"],trend:464
+},
+{id:"inner-sanctum-1948",ar:"الحرم الداخلي — لغز القطار",en:"Inner Sanctum",year:1948,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["إثارة", "جريمة", "رعب"],trend:465
+},
+{id:"dick-tracy-detective-1945",ar:"ديك تريسي المحقق",en:"Dick Tracy Detective",year:1945,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقة",lenEn:"1h 1m",q:"SD",genres:["جريمة", "أكشن"],trend:466
+},
+{id:"scarlet-clue-1945",ar:"الدليل القرمزي — تشارلي تشان",en:"The Scarlet Clue",year:1945,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥ دقائق",lenEn:"1h 5m",q:"SD",genres:["جريمة", "إثارة", "كوميديا"],trend:467
+},
+{id:"tarzans-revenge-1938",ar:"انتقام طرزان",en:"Tarzan's Revenge",year:1938,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٠ دقائق",lenEn:"1h 10m",q:"SD",genres:["مغامرات", "أكشن", "عائلي"],trend:468
+},
+{id:"mr-robinson-crusoe-1932",ar:"السيد روبنسون كروزو",en:"Mr. Robinson Crusoe",year:1932,rating:null,type:"movie",free:true,short:false,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["مغامرات", "كوميديا", "عائلي"],trend:469
+},
+{id:"evil-brain-outer-space-1964",ar:"العقل الشرير من الفضاء",en:"Evil Brain from Outer Space",year:1964,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"SD",genres:["خيال علمي", "أكشن", "مغامرات"],trend:470
+},
+{id:"the-sadist-1963",ar:"السادي",en:"The Sadist",year:1963,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٢ دقيقة",lenEn:"1h 32m",q:"SD",genres:["إثارة", "جريمة", "دراما"],trend:471
+}
 );
 DATA.push(
-{id:"mr-wong-chinatown-1939",ar:"مستر وونغ في الحي الصيني",en:"Mr. Wong in Chinatown",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["جريمة", "إثارة"],trend:474,
-ov:"أميرة صينية تُقتل بسهم مسموم قبل أن تكشف سراً خطيراً، فيتولى المحقق مستر وونغ القضية وسط عصابات الحي الصيني. بوريس كارلوف في لغز بوليسي كلاسيكي.",
-ovEn:"A Chinese princess is killed by a poisoned dart before she can reveal a dangerous secret, and detective Mr. Wong takes the case amid Chinatown gangs. Boris Karloff in a classic mystery."},
-{id:"fatal-hour-1940",ar:"الساعة القاتلة",en:"The Fatal Hour",year:1940,rating:null,type:"movie",free:true,short:false,len:"ساعة و٦ دقائق",lenEn:"1h 6m",q:"SD",genres:["جريمة", "إثارة"],trend:475,
-ov:"يُقتل صديق مستر وونغ، قائد الشرطة، أثناء تحقيقه في عصابة تهريب، فيقرر المحقق الانتقام وكشف القاتل بنفسه. بوريس كارلوف يعود في مغامرة بوليسية مشوّقة.",
-ovEn:"Mr. Wong's friend, a police captain, is murdered while investigating a smuggling ring, so the detective sets out to avenge him and unmask the killer. Boris Karloff returns in a gripping mystery."},
-{id:"monster-maker-1944",ar:"صانع الوحوش",en:"The Monster Maker",year:1944,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["رعب", "إثارة"],trend:476,
-ov:"عالِم مجنون يحقن ضحاياه بمصل يحوّلهم إلى وحوش مشوّهة، ويبتز أباً وابنته لتحقيق أطماعه. رعب كلاسيكي من عصر أفلام الدرجة الثانية الذهبي.",
-ovEn:"A mad scientist injects his victims with a serum that turns them into deformed monsters, and blackmails a father and his daughter. Classic horror from the golden age of B-movies."},
-{id:"lady-confesses-1945",ar:"السيدة تعترف",en:"The Lady Confesses",year:1945,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤ دقائق",lenEn:"1h 4m",q:"SD",genres:["جريمة", "دراما", "إثارة"],trend:477,
-ov:"قبل زفافه بقليل تظهر زوجة رجل الأولى التي ظنّها ميتة، ثم تُقتل فيصبح هو المشتبه الأول. لغز جريمة أنيق على طريقة الفيلم نوار.",
-ovEn:"Just before his wedding, a man's first wife, long presumed dead, reappears, and when she is murdered he becomes the prime suspect. An elegant film-noir style crime mystery."},
-{id:"voodoo-man-1944",ar:"رجل الفودو",en:"Voodoo Man",year:1944,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["رعب", "إثارة"],trend:478,
-ov:"طبيب مهووس يحاول إعادة زوجته الميتة إلى الحياة بطقوس الفودو، فيخطف فتيات بريئات لتجاربه المرعبة. بيلا لوغوسي وجون كارادين في رعب كلاسيكي.",
-ovEn:"An obsessed doctor tries to bring his dead wife back to life with voodoo rituals, kidnapping innocent girls for his terrifying experiments. Bela Lugosi and John Carradine in a horror classic."},
-{id:"dick-tracy-dilemma-1947",ar:"مأزق ديك تريسي",en:"Dick Tracy's Dilemma",year:1947,rating:null,type:"movie",free:true,short:false,len:"ساعة",lenEn:"1h 0m",q:"SD",genres:["جريمة", "أكشن"],trend:479,
-ov:"المحقق ديك تريسي يطارد عصابة سرقة فراء يقودها مجرم مخيف بخطاف حديدي بدل يده. مغامرة بوليسية سريعة من سلسلة ديك تريسي الشهيرة.",
-ovEn:"Detective Dick Tracy hunts a fur-theft gang led by a fearsome criminal with an iron hook for a hand. A fast-paced adventure from the famous Dick Tracy series."},
-{id:"that-gang-of-mine-1940",ar:"عصابة الحي",en:"That Gang of Mine",year:1940,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقة",lenEn:"1h 1m",q:"SD",genres:["كوميديا", "دراما", "عائلي"],trend:480,
-ov:"أولاد الحي الشرقي يحلمون بامتلاك حصان سباق، فيجمعون المال ويخوضون مغامرة مليئة بالضحك والمقالب. بداية محبوبة لسلسلة أولاد الحي الشرقي.",
-ovEn:"The East Side Kids dream of owning a racehorse, so they raise the money and set off on an adventure full of laughs and pranks. A beloved entry in the East Side Kids series."},
-{id:"flying-wild-1941",ar:"مغامرة الطيران",en:"Flying Wild",year:1941,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقة",lenEn:"1h 1m",q:"SD",genres:["كوميديا", "أكشن", "مغامرات"],trend:481,
-ov:"أولاد الحي الشرقي يعملون قرب مصنع طائرات فيكتشفون عصابة جواسيس تسرق أسرار الطائرات الحربية، ويقررون إيقافهم بأنفسهم. أكشن وكوميديا شبابية.",
-ovEn:"The East Side Kids work near an aircraft factory and uncover a spy ring stealing warplane secrets, deciding to stop them themselves. Youthful action and comedy."},
-{id:"bowery-blitzkrieg-1941",ar:"معركة الباوري",en:"Bowery Blitzkrieg",year:1941,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣ دقائق",lenEn:"1h 3m",q:"SD",genres:["كوميديا", "أكشن", "دراما"],trend:482,
-ov:"موغز يدخل حلبة الملاكمة ليثبت نفسه، لكن عصابات المراهنات تحاول التلاعب بمبارياته. أولاد الحي الشرقي في قصة رياضية حماسية ومضحكة.",
-ovEn:"Muggs steps into the boxing ring to prove himself, but gambling gangs try to fix his fights. The East Side Kids in an exciting, funny sports story."},
-{id:"smart-alecks-1942",ar:"الشباب الأذكياء",en:"Smart Alecks",year:1942,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥ دقائق",lenEn:"1h 5m",q:"SD",genres:["كوميديا", "جريمة", "عائلي"],trend:483,
-ov:"أولاد الحي الشرقي يساعدون لاعب بيسبول شاباً ويواجهون عصابة مجرمين تهدد مستقبله. كوميديا شبابية دافئة من الأربعينيات.",
-ovEn:"The East Side Kids help a young baseball player and face down a gang of criminals threatening his future. A warm-hearted 1940s youth comedy."},
-{id:"million-dollar-kid-1944",ar:"الولد المليونير",en:"Million Dollar Kid",year:1944,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤ دقائق",lenEn:"1h 4m",q:"SD",genres:["كوميديا", "دراما", "عائلي"],trend:484,
-ov:"ولد غني مدلّل ينضم إلى أولاد الحي الشرقي فيتعلّم معنى الصداقة والشجاعة بعيداً عن ثروة أبيه. قصة عائلية لطيفة ومليئة بالمواقف المضحكة.",
-ovEn:"A spoiled rich kid joins the East Side Kids and learns the meaning of friendship and courage far from his father's wealth. A sweet family story full of funny moments."}
+{id:"mr-wong-chinatown-1939",ar:"مستر وونغ في الحي الصيني",en:"Mr. Wong in Chinatown",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["جريمة", "إثارة"],trend:474
+},
+{id:"fatal-hour-1940",ar:"الساعة القاتلة",en:"The Fatal Hour",year:1940,rating:null,type:"movie",free:true,short:false,len:"ساعة و٦ دقائق",lenEn:"1h 6m",q:"SD",genres:["جريمة", "إثارة"],trend:475
+},
+{id:"monster-maker-1944",ar:"صانع الوحوش",en:"The Monster Maker",year:1944,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["رعب", "إثارة"],trend:476
+},
+{id:"lady-confesses-1945",ar:"السيدة تعترف",en:"The Lady Confesses",year:1945,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤ دقائق",lenEn:"1h 4m",q:"SD",genres:["جريمة", "دراما", "إثارة"],trend:477
+},
+{id:"voodoo-man-1944",ar:"رجل الفودو",en:"Voodoo Man",year:1944,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["رعب", "إثارة"],trend:478
+},
+{id:"dick-tracy-dilemma-1947",ar:"مأزق ديك تريسي",en:"Dick Tracy's Dilemma",year:1947,rating:null,type:"movie",free:true,short:false,len:"ساعة",lenEn:"1h 0m",q:"SD",genres:["جريمة", "أكشن"],trend:479
+},
+{id:"that-gang-of-mine-1940",ar:"عصابة الحي",en:"That Gang of Mine",year:1940,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقة",lenEn:"1h 1m",q:"SD",genres:["كوميديا", "دراما", "عائلي"],trend:480
+},
+{id:"flying-wild-1941",ar:"مغامرة الطيران",en:"Flying Wild",year:1941,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقة",lenEn:"1h 1m",q:"SD",genres:["كوميديا", "أكشن", "مغامرات"],trend:481
+},
+{id:"bowery-blitzkrieg-1941",ar:"معركة الباوري",en:"Bowery Blitzkrieg",year:1941,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣ دقائق",lenEn:"1h 3m",q:"SD",genres:["كوميديا", "أكشن", "دراما"],trend:482
+},
+{id:"smart-alecks-1942",ar:"الشباب الأذكياء",en:"Smart Alecks",year:1942,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥ دقائق",lenEn:"1h 5m",q:"SD",genres:["كوميديا", "جريمة", "عائلي"],trend:483
+},
+{id:"million-dollar-kid-1944",ar:"الولد المليونير",en:"Million Dollar Kid",year:1944,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤ دقائق",lenEn:"1h 4m",q:"SD",genres:["كوميديا", "دراما", "عائلي"],trend:484
+}
 );
 DATA.push(
-{id:"pride-of-bowery-1940",ar:"فخر الباوري",en:"Pride of the Bowery",year:1940,rating:null,type:"movie",free:true,short:false,len:"ساعة",lenEn:"1h 0m",q:"SD",genres:["كوميديا", "دراما", "عائلي"],trend:485,
-ov:"أولاد الحي الشرقي يرافقون موغز وهو ينضم إلى معسكر عمل شبابي ليثبت نفسه ويتعلّم الانضباط والصداقة الحقيقية. ليو غورسي وبوبي جوردان في مغامرة شبابية دافئة.",
-ovEn:"The East Side Kids follow Muggs as he joins a youth work camp to prove himself and learn discipline and true friendship. Leo Gorcey and Bobby Jordan in a warm-hearted youth adventure."},
-{id:"west-of-divide-1934",ar:"غرب الممر",en:"West of the Divide",year:1934,rating:null,type:"movie",free:true,short:false,len:"٥٣ دقيقة",lenEn:"53m",q:"SD",genres:["أكشن", "مغامرات", "دراما"],trend:486,
-ov:"راعي بقر شاب يطارد قاتل أبيه عبر بلدات الغرب، فيجد نفسه وسط عصابة تسرق الماشية وتهدّد أهل المنطقة. جون وين الشاب في ويسترن كلاسيكي سريع.",
-ovEn:"A young cowboy hunts his father's killer across western towns and finds himself amid a cattle-rustling gang threatening the locals. A young John Wayne in a fast classic western."},
-{id:"texas-terror-1935",ar:"إرهاب تكساس",en:"Texas Terror",year:1935,rating:null,type:"movie",free:true,short:false,len:"٥٢ دقيقة",lenEn:"52m",q:"SD",genres:["أكشن", "مغامرات", "دراما"],trend:487,
-ov:"شريف يستقيل بعد مقتل صديقه ظناً أنه السبب، ثم يعود لحمل السلاح عندما تعبث عصابة بأرض أرملة شابة. جون وين في ويسترن من بداياته.",
-ovEn:"A sheriff resigns after his friend is killed believing he is to blame, then takes up his gun again when a gang threatens a young widow's land. John Wayne in an early western."},
-{id:"kennel-murder-case-1933",ar:"قضية قتل مربي الكلاب",en:"The Kennel Murder Case",year:1933,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٣ دقيقة",lenEn:"1h 13m",q:"SD",genres:["جريمة", "إثارة"],trend:488,
-ov:"يُوجد مربي كلاب شهير مقتولاً في غرفة مغلقة، فيتولى المحقق فيلو فانس كشف لغز الجريمة المستحيلة. ويليام باول في لغز بوليسي أنيق من الثلاثينيات.",
-ovEn:"A famous dog breeder is found murdered in a locked room, and detective Philo Vance takes on the impossible crime. William Powell in an elegant 1930s mystery."},
-{id:"mysterious-mr-wong-1934",ar:"مستر وونغ الغامض",en:"The Mysterious Mr. Wong",year:1934,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["جريمة", "إثارة"],trend:489,
-ov:"عملات صينية قديمة يقال إن من يجمعها يملك قوة عظيمة، ورجل غامض يقتل في الحي الصيني للوصول إليها. بيلا لوغوسي في لغز غامض مثير.",
-ovEn:"Ancient Chinese coins said to grant great power to whoever collects them all, and a mysterious man killing in Chinatown to obtain them. Bela Lugosi in a gripping mystery."},
-{id:"shadow-strikes-1937",ar:"الظل يضرب",en:"The Shadow Strikes",year:1937,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["جريمة", "إثارة", "أكشن"],trend:490,
-ov:"المحقق المقنّع المعروف باسم الظل يطارد عصابة قتلة تختبئ خلف واجهة محترمة. رود لا روك في أول مغامرات بطل القصص الشهير على الشاشة.",
-ovEn:"The masked detective known as The Shadow hunts a gang of killers hiding behind a respectable front. Rod La Rocque in the famous pulp hero's first screen adventure."},
-{id:"international-crime-1938",ar:"جريمة دولية",en:"International Crime",year:1938,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤ دقائق",lenEn:"1h 4m",q:"SD",genres:["جريمة", "إثارة"],trend:491,
-ov:"الظل يعود متنكراً خلف ميكروفون إذاعي ليكشف عصابة دولية تخطف وتقتل في قلب المدينة. مغامرة بوليسية سريعة من عصر الراديو الذهبي.",
-ovEn:"The Shadow returns behind a radio microphone to expose an international gang kidnapping and killing in the heart of the city. A fast mystery from radio's golden age."},
-{id:"lets-get-tough-1942",ar:"هيا للقتال!",en:"Let's Get Tough!",year:1942,rating:null,type:"movie",free:true,short:false,len:"٥٤ دقيقة",lenEn:"54m",q:"SD",genres:["كوميديا", "أكشن", "مغامرات"],trend:492,
-ov:"أولاد الحي الشرقي يكتشفون خلية جواسيس تعمل لصالح العدو في زمن الحرب، فيقررون مواجهتها بأنفسهم. أكشن وكوميديا وطنية من الأربعينيات.",
-ovEn:"The East Side Kids uncover an enemy spy ring in wartime and decide to face it themselves. Patriotic 1940s action and comedy."},
-{id:"neath-brooklyn-bridge-1942",ar:"تحت جسر بروكلين",en:"'Neath Brooklyn Bridge",year:1942,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقة",lenEn:"1h 1m",q:"SD",genres:["كوميديا", "دراما", "جريمة"],trend:493,
-ov:"يُتّهم أولاد الحي الشرقي بجريمة قتل لم يرتكبوها، فيبحثون عن القاتل الحقيقي لتبرئة أنفسهم وحماية فتاة بريئة. دراما شبابية مشوّقة.",
-ovEn:"The East Side Kids are accused of a murder they did not commit and hunt the real killer to clear themselves and protect an innocent girl. A gripping youth drama."},
-{id:"mr-wise-guy-1942",ar:"السيد الحكيم",en:"Mr. Wise Guy",year:1942,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤ دقائق",lenEn:"1h 4m",q:"SD",genres:["كوميديا", "دراما", "جريمة"],trend:494,
-ov:"أولاد الحي الشرقي يقفون بجانب شاب في ورطة مع عصابة مجرمين، ويخاطرون بأنفسهم لإنقاذه. ليو غورسي وهانتز هول في كوميديا دافئة.",
-ovEn:"The East Side Kids stand by a young man in trouble with a criminal gang and risk themselves to save him. Leo Gorcey and Huntz Hall in a warm comedy."},
-{id:"clancy-street-boys-1943",ar:"أولاد شارع كلانسي",en:"Clancy Street Boys",year:1943,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥ دقائق",lenEn:"1h 5m",q:"SD",genres:["كوميديا", "عائلي"],trend:495,
-ov:"موغز يدّعي أن له عائلة كبيرة ليحصل على ميراث، فيجنّد أولاد الحي لتمثيل دور إخوته وأخواته. كوميديا عائلية مليئة بالمقالب والضحك.",
-ovEn:"Muggs claims to have a big family to collect an inheritance and recruits the neighborhood kids to play his brothers and sisters. A family comedy full of pranks and laughs."},
-{id:"ape-man-1943",ar:"رجل القرد",en:"The Ape Man",year:1943,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤ دقائق",lenEn:"1h 4m",q:"SD",genres:["رعب", "إثارة"],trend:496,
-ov:"عالِم مهووس يحوّل نفسه تدريجياً إلى قرد بتجاربه، فيفقد إنسانيته ويصبح خطراً على من حوله. بيلا لوغوسي في رعب كلاسيكي مخيف.",
-ovEn:"An obsessed scientist gradually turns himself into an ape with his experiments, losing his humanity and becoming a danger to everyone around him. Bela Lugosi in a chilling horror classic."},
-{id:"rocketship-x-m-1950",ar:"سفينة الصواريخ إكس-إم",en:"Rocketship X-M",year:1950,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"HD",genres:["خيال علمي", "مغامرات", "دراما"],trend:497,
-ov:"أول رحلة مأهولة إلى القمر تنحرف عن مسارها وتهبط على المريخ، حيث يكتشف الطاقم حضارة مدمّرة تحذّر الأرض من مصيرها. خيال علمي كلاسيكي ملوّن.",
-ovEn:"The first crewed Moon flight is diverted and lands on Mars, where the crew discovers a destroyed civilization warning Earth of its fate. A classic colour science-fiction film."}
+{id:"pride-of-bowery-1940",ar:"فخر الباوري",en:"Pride of the Bowery",year:1940,rating:null,type:"movie",free:true,short:false,len:"ساعة",lenEn:"1h 0m",q:"SD",genres:["كوميديا", "دراما", "عائلي"],trend:485
+},
+{id:"west-of-divide-1934",ar:"غرب الممر",en:"West of the Divide",year:1934,rating:null,type:"movie",free:true,short:false,len:"٥٣ دقيقة",lenEn:"53m",q:"SD",genres:["أكشن", "مغامرات", "دراما"],trend:486
+},
+{id:"texas-terror-1935",ar:"إرهاب تكساس",en:"Texas Terror",year:1935,rating:null,type:"movie",free:true,short:false,len:"٥٢ دقيقة",lenEn:"52m",q:"SD",genres:["أكشن", "مغامرات", "دراما"],trend:487
+},
+{id:"kennel-murder-case-1933",ar:"قضية قتل مربي الكلاب",en:"The Kennel Murder Case",year:1933,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٣ دقيقة",lenEn:"1h 13m",q:"SD",genres:["جريمة", "إثارة"],trend:488
+},
+{id:"mysterious-mr-wong-1934",ar:"مستر وونغ الغامض",en:"The Mysterious Mr. Wong",year:1934,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["جريمة", "إثارة"],trend:489
+},
+{id:"shadow-strikes-1937",ar:"الظل يضرب",en:"The Shadow Strikes",year:1937,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["جريمة", "إثارة", "أكشن"],trend:490
+},
+{id:"international-crime-1938",ar:"جريمة دولية",en:"International Crime",year:1938,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤ دقائق",lenEn:"1h 4m",q:"SD",genres:["جريمة", "إثارة"],trend:491
+},
+{id:"lets-get-tough-1942",ar:"هيا للقتال!",en:"Let's Get Tough!",year:1942,rating:null,type:"movie",free:true,short:false,len:"٥٤ دقيقة",lenEn:"54m",q:"SD",genres:["كوميديا", "أكشن", "مغامرات"],trend:492
+},
+{id:"neath-brooklyn-bridge-1942",ar:"تحت جسر بروكلين",en:"'Neath Brooklyn Bridge",year:1942,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقة",lenEn:"1h 1m",q:"SD",genres:["كوميديا", "دراما", "جريمة"],trend:493
+},
+{id:"mr-wise-guy-1942",ar:"السيد الحكيم",en:"Mr. Wise Guy",year:1942,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤ دقائق",lenEn:"1h 4m",q:"SD",genres:["كوميديا", "دراما", "جريمة"],trend:494
+},
+{id:"clancy-street-boys-1943",ar:"أولاد شارع كلانسي",en:"Clancy Street Boys",year:1943,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥ دقائق",lenEn:"1h 5m",q:"SD",genres:["كوميديا", "عائلي"],trend:495
+},
+{id:"ape-man-1943",ar:"رجل القرد",en:"The Ape Man",year:1943,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤ دقائق",lenEn:"1h 4m",q:"SD",genres:["رعب", "إثارة"],trend:496
+},
+{id:"rocketship-x-m-1950",ar:"سفينة الصواريخ إكس-إم",en:"Rocketship X-M",year:1950,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"HD",genres:["خيال علمي", "مغامرات", "دراما"],trend:497
+}
 );
 DATA.push(
-{id:"tere-naam-2003",ar:"تيري نام",en:"Tere Naam",year:2003,rating:null,type:"movie",free:true,short:false,len:"2h 11m",lenEn:"2h 11m",q:"HD",genres:["رومانسي", "دراما"],trend:40,featured:false,ov:"رادهي، الشاب المتهور، بيقع في حب بنت هادية وحياته بتتقلب رأساً على عقب. سلمان خان في دراما رومانسية هندية مشهورة مترجمة عربي، والتشغيل عبر قناة Eros الرسمية على يوتيوب.",ovEn:"Radhe, a reckless young man, falls for a quiet girl and his life turns upside down. Salman Khan in a famous Indian romantic drama with Arabic subtitles, via Eros' official YouTube channel."},
-{id:"rockstar-2011",ar:"نجم روك",en:"Rockstar",year:2011,rating:null,type:"movie",free:true,short:false,len:"2h 31m",lenEn:"2h 31m",q:"HD",genres:["دراما", "رومانسي"],trend:40,featured:false,ov:"شاب بيحلم يبقى نجم روك، والحب والألم بيصنعوا أسطورته. رانبير كابور في دراما هندية مشهورة مدبلجة عربي، والتشغيل عبر قناة Eros الرسمية على يوتيوب.",ovEn:"A young man dreams of rock stardom, and love and pain forge his legend. Ranbir Kapoor in a famous Indian drama dubbed in Arabic, via Eros' official YouTube channel."},
-{id:"housefull-2010",ar:"هاوسفول",en:"Housefull",year:2010,rating:null,type:"movie",free:true,short:false,len:"2h 18m",lenEn:"2h 18m",q:"HD",genres:["كوميديا"],trend:40,featured:false,ov:"شاب منحوس في الحب بيكذب كذبة صغيرة فبتكبر لكوميديا أخطاء مجنونة. أكشاي كومار وديبيكا بادوكون في كوميديا هندية مشهورة مترجمة عربي، والتشغيل عبر قناة Eros الرسمية على يوتيوب.",ovEn:"An unlucky-in-love man tells one small lie that snowballs into a mad comedy of errors. Akshay Kumar and Deepika Padukone in a famous Indian comedy with Arabic subtitles, via Eros' official YouTube channel."},
-{id:"drona-2008",ar:"درونا",en:"Drona",year:2008,rating:null,type:"movie",free:true,short:false,len:"2h 18m",lenEn:"2h 18m",q:"HD",genres:["فانتازيا", "مغامرات"],trend:40,featured:false,ov:"شاب بيكتشف إنه وريث محاربين بيحموا سر قديم من شرير خالد. أبهيشيك باتشان وبريانكا تشوبرا في فانتازيا هندية مدبلجة عربي، والتشغيل عبر قناة Eros الرسمية على يوتيوب.",ovEn:"A young man learns he descends from warriors guarding an ancient secret from an immortal villain. Abhishek Bachchan and Priyanka Chopra in an Indian fantasy dubbed in Arabic, via Eros' official YouTube channel."},
-{id:"sunday-2008",ar:"الأحد",en:"Sunday",year:2008,rating:null,type:"movie",free:true,short:false,len:"2h 5m",lenEn:"2h 5m",q:"HD",genres:["كوميديا", "جريمة"],trend:40,featured:false,ov:"بنت بتفقد ذاكرة يوم الأحد وبتكتشف إنها متورطة في جريمة. أجاي ديفجان في كوميديا جريمة هندية مترجمة عربي، والتشغيل عبر قناة Eros الرسمية على يوتيوب.",ovEn:"A woman loses her memory of Sunday and discovers she is tied to a crime. Ajay Devgn in an Indian crime comedy with Arabic subtitles, via Eros' official YouTube channel."},
-{id:"chalo-dilli-2011",ar:"هيا إلى دلهي",en:"Chalo Dilli",year:2011,rating:null,type:"movie",free:true,short:false,len:"1h 50m",lenEn:"1h 50m",q:"HD",genres:["كوميديا", "دراما"],trend:40,featured:false,ov:"سيدة أعمال ورجل بسيط بيضطروا يسافروا سوا لدلهي في رحلة مليانة مفارقات. كوميديا هندية مدبلجة عربي، والتشغيل عبر قناة Eros الرسمية على يوتيوب.",ovEn:"A businesswoman and a simple man are forced to travel together to Delhi in a trip full of mishaps. An Indian comedy dubbed in Arabic, via Eros' official YouTube channel."},
-{id:"paathshaala-2010",ar:"المدرسة",en:"Paathshaala",year:2010,rating:null,type:"movie",free:true,short:false,len:"1h 57m",lenEn:"1h 57m",q:"HD",genres:["دراما", "عائلي"],trend:40,featured:false,ov:"مدرس جديد بيصطدم بإدارة مدرسة بتحول التعليم لتجارة. شاهد كابور في دراما عائلية هندية مدبلجة عربي، والتشغيل عبر قناة Eros الرسمية على يوتيوب.",ovEn:"A new teacher clashes with a school management turning education into business. Shahid Kapoor in an Indian family drama dubbed in Arabic, via Eros' official YouTube channel."},
-{id:"golmaal-returns-2008",ar:"غولمال ريتيرنز",en:"Golmaal Returns",year:2008,rating:null,type:"movie",free:true,short:false,len:"2h 10m",lenEn:"2h 10m",q:"HD",genres:["كوميديا"],trend:40,featured:false,ov:"كذبة صغيرة من زوج بتفتح باب سوء فهم وكوميديا مجنونة. أجاي ديفجان وكارينا كابور في كوميديا هندية مدبلجة عربي، والتشغيل عبر قناة Shemaroo الرسمية على يوتيوب.",ovEn:"A husband's small lie opens the door to misunderstandings and mad comedy. Ajay Devgn and Kareena Kapoor in an Indian comedy dubbed in Arabic, via Shemaroo's official YouTube channel."},
-{id:"blue-2009",ar:"الأزرق",en:"Blue",year:2009,rating:null,type:"movie",free:true,short:false,len:"1h 51m",lenEn:"1h 51m",q:"HD",genres:["أكشن", "مغامرات"],trend:40,featured:false,ov:"غواصين بيدوروا على كنز غرقان وبيواجهوا عصابات البحر. أكشاي كومار وسانجاي دات في أكشن هندي مدبلج عربي، والتشغيل عبر قناة Shemaroo الرسمية على يوتيوب.",ovEn:"Divers hunt a sunken treasure and face sea gangs. Akshay Kumar and Sanjay Dutt in an Indian action film dubbed in Arabic, via Shemaroo's official YouTube channel."},
-{id:"white-tiger-2012",ar:"النمر الأبيض",en:"White Tiger",year:2012,rating:null,type:"movie",free:true,short:false,len:"1h 48m",lenEn:"1h 48m",q:"HD",genres:["حرب", "دراما"],trend:40,featured:false,ov:"سائق دبابة سوفيتي بيطارد دبابة ألمانية غامضة اسمها النمر الأبيض. فيلم حرب روسي مشهور، والتشغيل عبر قناة Mosfilm الرسمية على يوتيوب.",ovEn:"A Soviet tank driver hunts a mysterious German tank called the White Tiger. A famous Russian war film, via Mosfilm's official YouTube channel."}
+{id:"tere-naam-2003",ar:"تيري نام",en:"Tere Naam",year:2003,rating:null,type:"movie",free:true,short:false,len:"2h 11m",lenEn:"2h 11m",q:"HD",genres:["رومانسي", "دراما"],trend:40,featured:false},
+{id:"rockstar-2011",ar:"نجم روك",en:"Rockstar",year:2011,rating:null,type:"movie",free:true,short:false,len:"2h 31m",lenEn:"2h 31m",q:"HD",genres:["دراما", "رومانسي"],trend:40,featured:false},
+{id:"housefull-2010",ar:"هاوسفول",en:"Housefull",year:2010,rating:null,type:"movie",free:true,short:false,len:"2h 18m",lenEn:"2h 18m",q:"HD",genres:["كوميديا"],trend:40,featured:false},
+{id:"drona-2008",ar:"درونا",en:"Drona",year:2008,rating:null,type:"movie",free:true,short:false,len:"2h 18m",lenEn:"2h 18m",q:"HD",genres:["فانتازيا", "مغامرات"],trend:40,featured:false},
+{id:"sunday-2008",ar:"الأحد",en:"Sunday",year:2008,rating:null,type:"movie",free:true,short:false,len:"2h 5m",lenEn:"2h 5m",q:"HD",genres:["كوميديا", "جريمة"],trend:40,featured:false},
+{id:"chalo-dilli-2011",ar:"هيا إلى دلهي",en:"Chalo Dilli",year:2011,rating:null,type:"movie",free:true,short:false,len:"1h 50m",lenEn:"1h 50m",q:"HD",genres:["كوميديا", "دراما"],trend:40,featured:false},
+{id:"paathshaala-2010",ar:"المدرسة",en:"Paathshaala",year:2010,rating:null,type:"movie",free:true,short:false,len:"1h 57m",lenEn:"1h 57m",q:"HD",genres:["دراما", "عائلي"],trend:40,featured:false},
+{id:"golmaal-returns-2008",ar:"غولمال ريتيرنز",en:"Golmaal Returns",year:2008,rating:null,type:"movie",free:true,short:false,len:"2h 10m",lenEn:"2h 10m",q:"HD",genres:["كوميديا"],trend:40,featured:false},
+{id:"blue-2009",ar:"الأزرق",en:"Blue",year:2009,rating:null,type:"movie",free:true,short:false,len:"1h 51m",lenEn:"1h 51m",q:"HD",genres:["أكشن", "مغامرات"],trend:40,featured:false},
+{id:"white-tiger-2012",ar:"النمر الأبيض",en:"White Tiger",year:2012,rating:null,type:"movie",free:true,short:false,len:"1h 48m",lenEn:"1h 48m",q:"HD",genres:["حرب", "دراما"],trend:40,featured:false}
 );
-DATA.push({id:"banat-el-shams-2015",ar:"بنات الشمس",en:"Güneşin Kızları (Daughters of the Sun)",year:2015,rating:null,type:"series",free:true,short:false,len:"مسلسل كامل مدبلج عربي",lenEn:"Full series, Arabic dubbed",q:"HD",genres:["دراما", "رومانسي"],trend:2,featured:true,series:true,
-ov:"مسلسل تركي مدبلج عربي كامل: شمس، معلّمة أدب تركها زوجها مع بناتها الثلاث، بتتجوز رجل الأعمال الثري فاروق وبتنتقل مع بناتها لاسطنبول، فتبدأ أسرار العيلة وحكايات الحب والصراعات. بطولة إيفريم ألاسيا وإمري كيناي وبورجو أوزبيرك وهاندا إرتشيل وتولغا ساريتاش، إخراج سعد الله جيلين. كل الحلقات الكاملة مدبلجة عربي وبتشتغل هنا ورا بعضها، والتشغيل عبر قناة مسلسلات تركية مدبلجة للعربية الرسمية على يوتيوب، وقد تظهر إعلانات يوتيوب.",
-ovEn:"Full Arabic-dubbed Turkish series: Güneş, a literature teacher left by her husband with their three daughters, marries wealthy businessman Faruk and moves with her daughters to Istanbul, where family secrets, love stories and conflicts begin. Starring Evrim Alasya, Emre Kınay, Burcu Özberk, Hande Erçel and Tolga Sarıtaş, directed by Sadullah Celen. All full episodes dubbed in Arabic play here back to back via the official Turkish-dubbed-series YouTube channel; YouTube ads may appear."});
+DATA.push({id:"banat-el-shams-2015",ar:"بنات الشمس",en:"Güneşin Kızları (Daughters of the Sun)",year:2015,rating:null,type:"series",free:true,short:false,len:"٣٩ حلقة كاملة",lenEn:"39 full episodes",q:"HD",genres:["دراما", "رومانسي"],trend:2,featured:true,series:true
+});
 DATA.forEach(function(m){ byId[m.id]=m; });
 DATA.push(
-{id:"tarzan-green-goddess-1938",ar:"طرزان والإلهة الخضراء",en:"Tarzan and the Green Goddess",year:1938,rating:null,type:"movie",free:true,short:false,len:"ساعة و٧ دقائق",lenEn:"1h 7m",q:"SD",genres:["مغامرات", "أكشن", "عائلي"],trend:498,
-ov:"طرزان يحمي تمثال الإلهة الخضراء وكنزها من عصابة لصوص تطاردها في أدغال غواتيمالا. هيرمان بريكس، البطل الأولمبي، في مغامرة طرزان كلاسيكية مليئة بالمطاردات.",
-ovEn:"Tarzan protects the Green Goddess idol and its treasure from a gang of thieves hunting it through the Guatemalan jungle. Olympic champion Herman Brix in a classic Tarzan adventure full of chases."},
-{id:"private-snuffy-smith-1942",ar:"الجندي سنافي سميث",en:"Private Snuffy Smith",year:1942,rating:null,type:"movie",free:true,short:false,len:"ساعة و٦ دقائق",lenEn:"1h 6m",q:"SD",genres:["كوميديا", "عائلي"],trend:499,
-ov:"سنافي سميث، الريفي المشاغب، يُجنَّد في الجيش فيحوّل معسكر التدريب إلى سلسلة مواقف مضحكة مع رقيبه العصبي. كوميديا خفيفة من زمن الحرب العالمية الثانية.",
-ovEn:"Hillbilly troublemaker Snuffy Smith is drafted into the army and turns training camp into a string of funny situations with his short-tempered sergeant. A light comedy from the World War II era."},
-{id:"girl-o-my-dreams-1934",ar:"فتاة أحلامي",en:"Girl o' My Dreams",year:1934,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣ دقائق",lenEn:"1h 3m",q:"SD",genres:["كوميديا", "رومانسي"],trend:500,
-ov:"طالبة جامعية جميلة تقع بين شابين يتنافسان على قلبها في أجواء الحرم الجامعي والرياضة والمقالب. ماري كارلايل ولون تشاني الصغير في كوميديا رومانسية من الثلاثينيات.",
-ovEn:"A pretty college girl is caught between two young men competing for her heart amid campus life, sports and pranks. Mary Carlisle and Lon Chaney Jr. in a 1930s romantic comedy."},
-{id:"the-gorilla-1939",ar:"الغوريلا",en:"The Gorilla",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و٦ دقائق",lenEn:"1h 6m",q:"SD",genres:["كوميديا", "رعب", "جريمة"],trend:501,
-ov:"ثلاثة محققين هواة يُستدعون إلى قصر غامض تهدده غوريلا هاربة ورسائل تهديد بالقتل. الإخوة ريتز وبيلا لوغوسي في كوميديا رعب كلاسيكية.",
-ovEn:"Three amateur detectives are called to a mysterious mansion threatened by an escaped gorilla and murder threats. The Ritz Brothers and Bela Lugosi in a classic horror comedy."},
-{id:"rogues-tavern-1936",ar:"حانة الأوغاد",en:"Rogue's Tavern",year:1936,rating:null,type:"movie",free:true,short:false,len:"ساعة و٩ دقائق",lenEn:"1h 9m",q:"SD",genres:["جريمة", "إثارة", "رعب"],trend:502,
-ov:"عروسان يتوقفان في نزل ريفي منعزل، فتقع جرائم قتل غامضة ويبدأ المحقق في كشف سر النزل وأصحابه. والاس فورد وجوان وودبري في لغز بوليسي مشوّق.",
-ovEn:"Newlyweds stop at a remote country inn where mysterious murders occur, and a detective begins uncovering the inn's secret. Wallace Ford and Joan Woodbury in a gripping mystery."},
-{id:"bluebeard-1944",ar:"ذو اللحية الزرقاء",en:"Bluebeard",year:1944,rating:null,type:"movie",free:true,short:false,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["رعب", "دراما", "جريمة"],trend:503,
-ov:"في باريس القرن التاسع عشر، فنان دمى هادئ يخفي سراً مرعباً بينما تطارده الشرطة بعد سلسلة جرائم غامضة. جون كارادين في أحد أشهر أدواره، من إخراج إدغار أولمر.",
-ovEn:"In 19th-century Paris, a quiet puppeteer hides a terrifying secret while police hunt a mysterious killer. John Carradine in one of his most famous roles, directed by Edgar G. Ulmer."},
-{id:"incredible-petrified-world-1957",ar:"العالم المتحجر المذهل",en:"The Incredible Petrified World",year:1957,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣ دقائق",lenEn:"1h 3m",q:"SD",genres:["خيال علمي", "مغامرات"],trend:504,
-ov:"علماء ينزلون في جرس غوص إلى قاع المحيط فينقطع بهم الحبل، ويكتشفون عالماً متحجراً غريباً تحت الماء. جون كارادين في مغامرة خيال علمي من الخمسينيات.",
-ovEn:"Scientists descend in a diving bell to the ocean floor, lose their cable, and discover a strange petrified world underwater. John Carradine in a 1950s sci-fi adventure."},
-{id:"indestructible-man-1956",ar:"الرجل الذي لا يُدمَّر",en:"Indestructible Man",year:1956,rating:null,type:"movie",free:true,short:false,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["خيال علمي", "رعب", "جريمة"],trend:505,
-ov:"مجرم أُعدم بالكرسي الكهربائي يعود إلى الحياة بتجربة علمية بجسد لا يتأثر بالرصاص، فيطارد شركاءه الذين خانوه. لون تشاني الصغير في فيلم رعب وخيال علمي شهير.",
-ovEn:"A criminal executed in the electric chair is brought back by a scientific experiment with a body bullets cannot harm, and hunts the partners who betrayed him. Lon Chaney Jr. in a famous sci-fi horror film."},
-{id:"hi-de-ho-1947",ar:"هاي دي هو",en:"Hi De Ho",year:1947,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣ دقائق",lenEn:"1h 3m",q:"SD",genres:["كوميديا", "دراما"],trend:506,
-ov:"كاب كالاواي، ملك الجاز، بين حلمه بالنجاح الكبير ومشاكل مديرة أعماله ومنافسيه، مع أجمل أغانيه واستعراضاته. فيلم موسيقي مبهج من الأربعينيات.",
-ovEn:"Jazz king Cab Calloway is torn between his dream of big success, his manager's troubles and his rivals, with his finest songs and show numbers. A joyful 1940s musical."},
-{id:"ghost-walks-1934",ar:"الشبح يمشي",en:"The Ghost Walks",year:1934,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣ دقائق",lenEn:"1h 3m",q:"SD",genres:["جريمة", "إثارة", "كوميديا"],trend:507,
-ov:"كاتب مسرحي يجرّب مسرحية جريمة في بيت يُقال إنه مسكون، فتتحول التجربة إلى جريمة حقيقية. لغز خفيف الظل من الثلاثينيات بطولة جون ميليان وجون كولير.",
-ovEn:"A playwright rehearses a murder play in a supposedly haunted house, and the rehearsal turns into a real crime. A light-hearted 1930s mystery starring John Miljan and June Collyer."},
-{id:"eye-creatures-1965",ar:"مخلوقات العيون",en:"The Eye Creatures",year:1965,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٦ دقيقة",lenEn:"1h 16m",q:"SD",genres:["خيال علمي", "رعب"],trend:508,
-ov:"شابان يريان مخلوقات فضائية غريبة العيون في الغابة، فلا يصدقهما أحد حتى تبدأ المخلوقات في الاقتراب من البلدة. خيال علمي ورعب من الستينيات بطولة جون آشلي.",
-ovEn:"A young couple spots strange eye-covered alien creatures in the woods, and nobody believes them until the creatures close in on town. 1960s sci-fi horror starring John Ashley."},
-{id:"gammera-invincible-1966",ar:"غاميرا الذي لا يُقهر",en:"Gammera the Invincible",year:1966,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"SD",genres:["خيال علمي", "أكشن", "عائلي"],trend:509,
-ov:"سلحفاة عملاقة تستيقظ من جليد القطب بعد انفجار ذري وتهاجم المدن اليابانية، وطفل صغير وحده يؤمن أنها ليست شريرة. أول أفلام غاميرا الشهيرة بنسختها الأمريكية.",
-ovEn:"A giant turtle awakens from Arctic ice after an atomic explosion and attacks Japanese cities, while one small boy believes it is not evil. The first famous Gamera film in its American version."},
-{id:"planet-outlaws-1953",ar:"خارجون على الكوكب",en:"Planet Outlaws",year:1953,rating:null,type:"movie",free:true,short:false,len:"ساعة و٩ دقائق",lenEn:"1h 9m",q:"SD",genres:["خيال علمي", "مغامرات", "أكشن"],trend:510,
-ov:"باك روجرز يستيقظ بعد خمسة قرون ليجد الأرض تحت حكم الطاغية كيلر كين، فينضم للمقاومة في مغامرات فضائية. باستر كراب في كلاسيكية خيال علمي محبوبة.",
-ovEn:"Buck Rogers wakes after five centuries to find Earth ruled by the tyrant Killer Kane, and joins the resistance in space adventures. Buster Crabbe in a beloved sci-fi classic."}
+{id:"tarzan-green-goddess-1938",ar:"طرزان والإلهة الخضراء",en:"Tarzan and the Green Goddess",year:1938,rating:null,type:"movie",free:true,short:false,len:"ساعة و٧ دقائق",lenEn:"1h 7m",q:"SD",genres:["مغامرات", "أكشن", "عائلي"],trend:498
+},
+{id:"private-snuffy-smith-1942",ar:"الجندي سنافي سميث",en:"Private Snuffy Smith",year:1942,rating:null,type:"movie",free:true,short:false,len:"ساعة و٦ دقائق",lenEn:"1h 6m",q:"SD",genres:["كوميديا", "عائلي"],trend:499
+},
+{id:"girl-o-my-dreams-1934",ar:"فتاة أحلامي",en:"Girl o' My Dreams",year:1934,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣ دقائق",lenEn:"1h 3m",q:"SD",genres:["كوميديا", "رومانسي"],trend:500
+},
+{id:"the-gorilla-1939",ar:"الغوريلا",en:"The Gorilla",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و٦ دقائق",lenEn:"1h 6m",q:"SD",genres:["كوميديا", "رعب", "جريمة"],trend:501
+},
+{id:"rogues-tavern-1936",ar:"حانة الأوغاد",en:"Rogue's Tavern",year:1936,rating:null,type:"movie",free:true,short:false,len:"ساعة و٩ دقائق",lenEn:"1h 9m",q:"SD",genres:["جريمة", "إثارة", "رعب"],trend:502
+},
+{id:"bluebeard-1944",ar:"ذو اللحية الزرقاء",en:"Bluebeard",year:1944,rating:null,type:"movie",free:true,short:false,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["رعب", "دراما", "جريمة"],trend:503
+},
+{id:"incredible-petrified-world-1957",ar:"العالم المتحجر المذهل",en:"The Incredible Petrified World",year:1957,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣ دقائق",lenEn:"1h 3m",q:"SD",genres:["خيال علمي", "مغامرات"],trend:504
+},
+{id:"indestructible-man-1956",ar:"الرجل الذي لا يُدمَّر",en:"Indestructible Man",year:1956,rating:null,type:"movie",free:true,short:false,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["خيال علمي", "رعب", "جريمة"],trend:505
+},
+{id:"hi-de-ho-1947",ar:"هاي دي هو",en:"Hi De Ho",year:1947,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣ دقائق",lenEn:"1h 3m",q:"SD",genres:["كوميديا", "دراما"],trend:506
+},
+{id:"ghost-walks-1934",ar:"الشبح يمشي",en:"The Ghost Walks",year:1934,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣ دقائق",lenEn:"1h 3m",q:"SD",genres:["جريمة", "إثارة", "كوميديا"],trend:507
+},
+{id:"eye-creatures-1965",ar:"مخلوقات العيون",en:"The Eye Creatures",year:1965,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٦ دقيقة",lenEn:"1h 16m",q:"SD",genres:["خيال علمي", "رعب"],trend:508
+},
+{id:"gammera-invincible-1966",ar:"غاميرا الذي لا يُقهر",en:"Gammera the Invincible",year:1966,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"SD",genres:["خيال علمي", "أكشن", "عائلي"],trend:509
+},
+{id:"planet-outlaws-1953",ar:"خارجون على الكوكب",en:"Planet Outlaws",year:1953,rating:null,type:"movie",free:true,short:false,len:"ساعة و٩ دقائق",lenEn:"1h 9m",q:"SD",genres:["خيال علمي", "مغامرات", "أكشن"],trend:510
+}
 );
 DATA.push(
-{id:"amazing-mr-x-1948",ar:"السيد إكس المدهش",en:"The Amazing Mr. X",year:1948,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"SD",genres:["إثارة", "فانتازيا", "دراما"],trend:511,
-ov:"أرملة شابة تسمع صوت زوجها الراحل يناديها على الشاطئ، فتلجأ إلى عرّاف غامض يدّعي قراءة الغيب بالكرة البلورية، لكن خطته الحقيقية أخطر مما تبدو. تورهان بي ولين باري في إثارة نفسية كلاسيكية.",
-ovEn:"A young widow hears her late husband's voice calling her on the beach and turns to a mysterious psychic who claims to read fate in a crystal ball, but his real plan is far more dangerous. Turhan Bey and Lynn Bari in a classic psychological thriller."},
-{id:"green-glove-1952",ar:"القفاز الأخضر",en:"The Green Glove",year:1952,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"SD",genres:["مغامرات", "إثارة", "جريمة"],trend:512,
-ov:"جندي أمريكي يعود إلى فرنسا بعد الحرب العالمية الثانية بحثاً عن قفاز أثري مرصّع بالجواهر اختفى في قرية صغيرة، فتطارده عصابة تريد الكنز لنفسها. غلين فورد في مغامرة مشوّقة بين قرى فرنسا.",
-ovEn:"An American soldier returns to France after World War II searching for a jewel-encrusted antique gauntlet that vanished in a small village, while a gang hunts the treasure for itself. Glenn Ford in a gripping adventure through French villages."},
-{id:"hercules-against-moon-men-1964",ar:"هرقل ضد رجال القمر",en:"Hercules Against the Moon Men",year:1964,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٧ دقيقة",lenEn:"1h 27m",q:"SD",genres:["مغامرات", "فانتازيا", "خيال علمي"],trend:513,
-ov:"هرقل يُستدعى لإنقاذ مدينة تخضع لملكة شريرة تحالفت مع مخلوقات قادمة من القمر وتقدّم أهلها قرابين لهم. آلان ستيل في مغامرة إيطالية ملحمية بالسيوف والوحوش.",
-ovEn:"Hercules is summoned to save a city ruled by an evil queen allied with creatures from the Moon, to whom she sacrifices her own people. Alan Steel in an epic Italian adventure of swords and monsters."},
-{id:"yongary-1967",ar:"يونغاري — وحش الأعماق",en:"Yongary, Monster from the Deep",year:1967,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"SD",genres:["خيال علمي", "مغامرات", "عائلي"],trend:514,
-ov:"زلزال قوي يوقظ وحشاً عملاقاً من أعماق الأرض فيتجه نحو سيول مدمّراً كل ما في طريقه، وعالم شاب وطفل صغير يبحثان عن نقطة ضعفه. أشهر أفلام الوحوش الكورية الكلاسيكية.",
-ovEn:"A powerful earthquake awakens a giant monster from deep underground and it heads for Seoul destroying everything in its path, while a young scientist and a small boy search for its weakness. The most famous classic Korean monster film."},
-{id:"zontar-thing-from-venus-1966",ar:"زونتار — مخلوق كوكب الزهرة",en:"Zontar, the Thing from Venus",year:1966,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٠ دقيقة",lenEn:"1h 20m",q:"SD",genres:["خيال علمي", "رعب"],trend:515,
-ov:"عالِم يؤمن أن مخلوقاً من كوكب الزهرة جاء لإنقاذ البشرية، فيساعده على الوصول إلى الأرض، ليكتشف الجميع أن الزائر يريد السيطرة على عقول البشر. جون آغار في خيال علمي كلاسيكي.",
-ovEn:"A scientist believes a creature from Venus has come to save humanity and helps it reach Earth, only for everyone to discover the visitor wants to control human minds. John Agar in a classic science-fiction film."},
-{id:"snow-creature-1954",ar:"مخلوق الثلج",en:"The Snow Creature",year:1954,rating:null,type:"movie",free:true,short:false,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["رعب", "مغامرات"],trend:516,
-ov:"بعثة في جبال الهيمالايا تأسر مخلوقاً غامضاً يشبه الإنسان، وتنقله إلى أمريكا لدراسته، فيهرب في شوارع المدينة وينشر الرعب. من أوائل أفلام وحش اليتي في السينما.",
-ovEn:"An expedition in the Himalayas captures a mysterious man-like creature and brings it to America for study, where it escapes into the city streets and spreads terror. One of the earliest Yeti films in cinema."},
-{id:"bloodlust-1961",ar:"شهوة الدم",en:"Bloodlust!",year:1961,rating:null,type:"movie",free:true,short:false,len:"ساعة و٨ دقائق",lenEn:"1h 8m",q:"SD",genres:["رعب", "مغامرات", "إثارة"],trend:517,
-ov:"أربعة شباب يصلون إلى جزيرة نائية يملكها صياد ثري يطارد البشر بقوسه كرياضة مريضة، فيتحولون إلى فريسة في لعبة قاتلة. رعب كلاسيكي مستوحى من قصة الصيد الأكثر خطورة.",
-ovEn:"Four young people land on a remote island owned by a wealthy hunter who stalks humans with his crossbow as a sick sport, and they become prey in a deadly game. Classic horror inspired by The Most Dangerous Game."},
-{id:"five-minutes-to-live-1961",ar:"خمس دقائق للعيش",en:"Five Minutes to Live",year:1961,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"SD",genres:["جريمة", "إثارة"],trend:518,
-ov:"مجرم يقتحم بيت مدير بنك ويحتجز زوجته رهينة، ويمنحه خمس دقائق فقط لجلب المال وإلا قتلها. جوني كاش في أول أدواره السينمائية في إثارة مشدودة حتى النهاية.",
-ovEn:"A criminal breaks into a bank manager's home, holds his wife hostage, and gives him only five minutes to bring the money or she dies. Johnny Cash in his first film role in a thriller tense to the end."},
-{id:"lady-in-death-house-1944",ar:"سيدة بيت الموت",en:"Lady in the Death House",year:1944,rating:null,type:"movie",free:true,short:false,len:"٥٥ دقيقة",lenEn:"55m",q:"SD",genres:["جريمة", "إثارة", "دراما"],trend:519,
-ov:"شابة تُدان بجريمة قتل لم ترتكبها وتُحكم بالإعدام، وطبيب نفسي وحده يؤمن ببراءتها ويبحث عن القاتل الحقيقي قبل تنفيذ الحكم. جين باركر وليونيل أتويل في لغز جريمة كلاسيكي.",
-ovEn:"A young woman is convicted of a murder she did not commit and sentenced to death, and only a psychologist believes in her innocence and hunts the real killer before the sentence is carried out. Jean Parker and Lionel Atwill in a classic crime mystery."},
-{id:"parole-inc-1948",ar:"شركة الإفراج المشروط",en:"Parole, Inc.",year:1948,rating:null,type:"movie",free:true,short:false,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["جريمة", "إثارة"],trend:520,
-ov:"عميل سري يتسلل إلى شبكة فساد تبيع الإفراج المشروط للمجرمين مقابل المال، ويخاطر بحياته لكشف رؤوسها الكبيرة. فيلم جريمة سريع من عصر الفيلم نوار.",
-ovEn:"An undercover agent infiltrates a corrupt ring selling parole to criminals for money and risks his life to expose its big bosses. A fast crime film from the film-noir era."},
-{id:"convicts-code-1939",ar:"قانون السجين",en:"Convict's Code",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣ دقائق",lenEn:"1h 3m",q:"SD",genres:["جريمة", "دراما"],trend:521,
-ov:"سجين سابق خرج لتوه من السجن بعد أن لفّق له رجل ثري تهمة سرقة، فيجد نفسه يعمل عنده ويبحث عن دليل براءته والانتقام لكرامته. دراما جريمة من الثلاثينيات.",
-ovEn:"An ex-convict just out of prison after a wealthy man framed him for robbery finds himself working for that same man while searching for proof of his innocence and his dignity. A 1930s crime drama."},
-{id:"two-dollar-bettor-1951",ar:"مقامر الدولارين",en:"Two Dollar Bettor",year:1951,rating:null,type:"movie",free:true,short:false,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["دراما", "جريمة"],trend:522,
-ov:"رجل محترم يجرّب حظه في سباقات الخيل فيربح أول مرة، ثم يجرفه إدمان القمار إلى الديون والجريمة وتدمير عائلته. دراما مؤثرة تحذّر من خطر المقامرة.",
-ovEn:"A respectable man tries his luck at the horse races and wins the first time, then gambling addiction drags him into debt, crime and the ruin of his family. A moving drama warning against gambling."},
-{id:"destroy-all-planets-1968",ar:"تدمير كل الكواكب — غاميرا",en:"Destroy All Planets",year:1968,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٠ دقيقة",lenEn:"1h 30m",q:"SD",genres:["خيال علمي", "مغامرات", "عائلي"],trend:523,
-ov:"غزاة من الفضاء يسيطرون على عقل السلحفاة العملاقة غاميرا ويجعلونها تهاجم الأرض، وطفلان شجاعان يساعدانها على التحرر وإنقاذ الكوكب. مغامرة عائلية يابانية محبوبة.",
-ovEn:"Space invaders take control of the giant turtle Gamera's brain and make her attack Earth, and two brave boys help her break free and save the planet. A beloved Japanese family adventure."}
+{id:"amazing-mr-x-1948",ar:"السيد إكس المدهش",en:"The Amazing Mr. X",year:1948,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"SD",genres:["إثارة", "فانتازيا", "دراما"],trend:511
+},
+{id:"green-glove-1952",ar:"القفاز الأخضر",en:"The Green Glove",year:1952,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"SD",genres:["مغامرات", "إثارة", "جريمة"],trend:512
+},
+{id:"hercules-against-moon-men-1964",ar:"هرقل ضد رجال القمر",en:"Hercules Against the Moon Men",year:1964,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٧ دقيقة",lenEn:"1h 27m",q:"SD",genres:["مغامرات", "فانتازيا", "خيال علمي"],trend:513
+},
+{id:"yongary-1967",ar:"يونغاري — وحش الأعماق",en:"Yongary, Monster from the Deep",year:1967,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"SD",genres:["خيال علمي", "مغامرات", "عائلي"],trend:514
+},
+{id:"zontar-thing-from-venus-1966",ar:"زونتار — مخلوق كوكب الزهرة",en:"Zontar, the Thing from Venus",year:1966,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٠ دقيقة",lenEn:"1h 20m",q:"SD",genres:["خيال علمي", "رعب"],trend:515
+},
+{id:"snow-creature-1954",ar:"مخلوق الثلج",en:"The Snow Creature",year:1954,rating:null,type:"movie",free:true,short:false,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["رعب", "مغامرات"],trend:516
+},
+{id:"bloodlust-1961",ar:"شهوة الدم",en:"Bloodlust!",year:1961,rating:null,type:"movie",free:true,short:false,len:"ساعة و٨ دقائق",lenEn:"1h 8m",q:"SD",genres:["رعب", "مغامرات", "إثارة"],trend:517
+},
+{id:"five-minutes-to-live-1961",ar:"خمس دقائق للعيش",en:"Five Minutes to Live",year:1961,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"SD",genres:["جريمة", "إثارة"],trend:518
+},
+{id:"lady-in-death-house-1944",ar:"سيدة بيت الموت",en:"Lady in the Death House",year:1944,rating:null,type:"movie",free:true,short:false,len:"٥٥ دقيقة",lenEn:"55m",q:"SD",genres:["جريمة", "إثارة", "دراما"],trend:519
+},
+{id:"parole-inc-1948",ar:"شركة الإفراج المشروط",en:"Parole, Inc.",year:1948,rating:null,type:"movie",free:true,short:false,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["جريمة", "إثارة"],trend:520
+},
+{id:"convicts-code-1939",ar:"قانون السجين",en:"Convict's Code",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣ دقائق",lenEn:"1h 3m",q:"SD",genres:["جريمة", "دراما"],trend:521
+},
+{id:"two-dollar-bettor-1951",ar:"مقامر الدولارين",en:"Two Dollar Bettor",year:1951,rating:null,type:"movie",free:true,short:false,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["دراما", "جريمة"],trend:522
+},
+{id:"destroy-all-planets-1968",ar:"تدمير كل الكواكب — غاميرا",en:"Destroy All Planets",year:1968,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٠ دقيقة",lenEn:"1h 30m",q:"SD",genres:["خيال علمي", "مغامرات", "عائلي"],trend:523
+}
 );
 DATA.forEach(function(m){ byId[m.id]=m; });
 var LANG = "ar";
@@ -1124,7 +803,7 @@ installOk:"تمام، فهمت",drawerFoot:"كل فيلم في MANO CINEMA مج�
 navFree:"شاهد مجاناً",dFreeSub:"مجانية قانونية وتشتغل هنا على طول — وأفلام يوتيوب الرسمية معلّمة بوضوح وقد تظهر فيها إعلانات يوتيوب",freeHead:'شاهد <span class="accent">مجاناً</span> 🆓',freeSub:"دوس «شاهد الآن» والفيلم يشتغل هنا",freeNote:"أغلب الأفلام مجانية وبدون إعلانات وبتشتغل هنا بدوسة واحدة، واللي عليه «مترجم عربي» ترجمته شغالة في المشغّل. الأفلام المشهورة المصرية والهندية والتركية وغيرها المدبلجة والمترجمة عبر يوتيوب الرسمي معلّمة بوضوح، وقد تظهر فيها إعلانات يوتيوب.",watchNowFree:"شاهد الآن مجاناً",freeFull:"مجاني • بدون إعلانات",ytBadge:"قد تظهر إعلانات",ytPlay:"شاهد الآن",ytAvail:"✓ فيلم مشهور كامل عبر قناة رسمية على يوتيوب — قد تظهر إعلانات يوتيوب أثناء المشاهدة",ytNote:"الفيلم بيشتغل هنا عبر يوتيوب الرسمي من قناة صاحب الحقوق، ويوتيوب ممكن يعرض إعلاناته في الفيلم ده بس. باقي أفلام الموقع بدون إعلانات.",ytSrc:"الفيلم على يوتيوب عند قناته الرسمية",playHere:"الفيلم بيشتغل هنا على طول — بدون إعلانات وبدون اشتراك وبدون حساب. المصدر القانوني:",archiveSrc:"صفحة الفيلم عند مصدره القانوني",freeAvail:"✓ مجاني قانونياً وبدون إعلانات — تم اختبار تشغيله ١٨ ديسمبر ٢٠٢٦",playerLoading:"⏳ جاري تحميل الفيلم… لو النت ضعيف استنى ثواني",playerError:"حصلت مشكلة في تحميل الفيلم. جرّب تاني، أو افتحه من مصدره القانوني:",playerRetry:"🔁 جرّب تاني",fullscreen:"ملء الشاشة",exitFullscreen:"خروج من ملء الشاشة",playerLight:"📱 جودة خفيفة للنت الضعيف",playerHigh:"🎬 جودة أعلى",qualityLbl:"الجودة",qualityAuto:"تلقائي",qualityYtNote:"بنطلب الجودة من يوتيوب، وهو ممكن يغيّرها حسب سرعة النت عندك.",qualitySingle:"الفيلم ده له مصدر واحد بس، فجودته ثابتة.",qualityLightOpt:"خفيفة — للنت الضعيف 📱",qualityHighOpt:"عالية 🎬",qualityNow:"شغالة دلوقتي ✓",shortLbl:"فيلم قصير",fAll:"الكل",fFeatures:"أفلام كاملة",fShorts:"أفلام قصيرة",fNoAds:"بدون إعلانات",showMore:"عرض المزيد",movie:"فيلم",featuredMovie:"فيلم مميز على MANO",subAr:"مترجم عربي",subArDlg:"بالعربية",subNoneAr:"بدون ترجمة عربية",subNoDlg:"بدون حوار",fArSubs:"💬 مترجم عربي بس",enOpt:"فيه ترجمة إنجليزية اختيارية من زر CC في المشغّل",arSubOn:"الترجمة العربية شغالة في المشغّل 💬",countryAll:"🌍 كل الدول",countryLbl:"دولة الفيلم",inCountry:"من",
 detailsBtn:"التفاصيل",
 noAds:"بدون إعلانات",
-searchPh:"ابحث بالعربي أو بالإنجليزي… مثال: نوسفيراتو أو Nosferatu",
+searchPh:"ابحث عن فيلم…",
 tabAll:"الكل",
 sortTrend:"ترتيب MANO",sortRating:"الأعلى تقييماً",sortNew:"الأحدث",sortOld:"الأقدم",sortAZ:"أبجدياً A–Z",
 showing:"عرض",work:"أفلام مجانية",inGenre:"في تصنيف",forSearch:"لبحث",
@@ -1171,7 +850,7 @@ installOk:"Got it",drawerFoot:"Every film on MANO CINEMA is legally free and pla
 navFree:"Watch Free",dFreeSub:"Legal and free, playing right here instantly",freeHead:'Watch <span class="accent">Free</span> 🆓',freeSub:"Live-action films first, animation after — newest and highest-rated first within each group, all legal and free",freeNote:"Most films are free and ad-free and play here in one click. Famous Egyptian films via official YouTube are clearly marked, and YouTube ads may appear on those.",watchNowFree:"Watch now free",freeFull:"Free • No ads",ytBadge:"Ads may appear",ytPlay:"Watch now",ytAvail:"✓ Famous Egyptian film in full via an official YouTube channel — YouTube ads may appear while watching",ytNote:"This film plays here via official YouTube from the rights holder channel, and YouTube may show its own ads on this film only. The rest of the site is ad-free.",ytSrc:"The film on YouTube at its official channel",playHere:"The film plays right here — no ads, no subscription, no account. Legal source:",archiveSrc:"The film page at its legal source",freeAvail:"✓ Legally free, no ads — playback tested 18 Dec 2026",playerLoading:"⏳ Loading the film… on a slow connection give it a few seconds",playerError:"The film failed to load. Try again, or open it at its legal source:",playerRetry:"🔁 Try again",fullscreen:"Full screen",exitFullscreen:"Exit full screen",playerLight:"📱 Light quality for slow connections",playerHigh:"🎬 Higher quality",qualityLbl:"Quality",qualityAuto:"Auto",qualityYtNote:"We request the quality from YouTube, and it may change it based on your connection speed.",qualitySingle:"This film has a single source, so its quality is fixed.",qualityLightOpt:"Light — for slow connections 📱",qualityHighOpt:"High 🎬",qualityNow:"Playing now ✓",shortLbl:"Short film",fAll:"All",fFeatures:"Features",fShorts:"Short films",fNoAds:"No ads",showMore:"Show more",movie:"Movie",featuredMovie:"Featured movie on MANO",subAr:"Arabic subtitles",subArDlg:"In Arabic",subNoneAr:"No Arabic subtitles",subNoDlg:"No dialogue",fArSubs:"💬 Arabic subtitles only",enOpt:"Optional English subtitles from the CC button in the player",arSubOn:"Arabic subtitles on in the player 💬",countryAll:"🌍 All countries",countryLbl:"Film country",inCountry:"from",
 detailsBtn:"Details",
 noAds:"No ads",
-searchPh:"Search in Arabic or English… e.g. Nosferatu",
+searchPh:"Search films…",
 tabAll:"All",
 sortTrend:"MANO order",sortRating:"Highest rated",sortNew:"Newest",sortOld:"Oldest",sortAZ:"A–Z",
 showing:"Showing",work:"Free films",inGenre:"in",forSearch:"for",
@@ -1888,51 +1567,51 @@ var COUNTRY_BY_ID = {"banat-el-shams-2015":"تركيا","ala-gothety-2013":"مص
 ,"casablanca-2019":"مصر","tattah-2013":"مصر","teta-raheeba-2012":"مصر","el-anesa-mami-2012":"مصر","x-large-2011":"مصر","asal-aswad-2010":"مصر","omar-w-salma-2-2009":"مصر","karkar-2007":"مصر","andaleeb-el-dokki-2007":"مصر","keda-reda-2007":"مصر","golmaal-again-2017":"الهند","khiladi-786-2012":"الهند","khatta-meetha-2010":"الهند","blue-2009":"الهند","golmaal-returns-2008":"الهند","jab-we-met-2007":"الهند","welcome-2007":"الهند","dhamaal-2007":"الهند","mohamed-hussein-2019":"مصر","oqdet-el-khawaga-2018":"مصر","men-30-sana-2016":"مصر","hayaty-mbahdala-2015":"مصر","tom-we-jimmy-2013":"مصر","housefull-3-2016":"الهند","dishoom-2016":"الهند","housefull-2-2012":"الهند","rockstar-2011":"الهند","paathshaala-2010":"الهند","de-dana-dan-2009":"الهند","drona-2008":"الهند","zarf-tarek-2006":"مصر","ya-ana-ya-khalty-2005":"مصر","zaki-shan-2005":"مصر","saye-bahr-2004":"مصر","mujhse-shaadi-karogi-2004":"الهند","elly-baly-balk-2003":"مصر","ewa-weshak-2003":"مصر","kallim-mama-2003":"مصر","mafia-2002":"مصر","el-limby-2002":"مصر","devdas-2002":"الهند","hum-kisise-kum-nahin-2002":"الهند","aboud-ala-el-hodoud-1999":"مصر","tesbah-ala-kheir-2017":"مصر","gulizar-2018":"تركيا","housefull-2010":"الهند","heyy-babyy-2007":"الهند","hamaty-bethebny-2014":"مصر","men-dahr-ragel-2015":"مصر","phir-hera-pheri-2006":"الهند","anjaana-anjaani-2010":"الهند","maraty-w-zawgaty-2014":"مصر","el-thaman-2016":"مصر","teri-meri-kahaani-2012":"الهند","road-to-berlin-2015":"روسيا","jaan-e-mann-2006":"الهند","sunday-2008":"الهند","khakee-2004":"الهند","sayed-el-atefy-2005":"مصر","had-samea-haga-2009":"مصر","ezbet-adam-2009":"مصر","deewane-huye-pagal-2005":"الهند","ask-yolu-2006":"تركيا","white-tiger-2012":"روسيا","vaada-raha-2009":"الهند","chalo-dilli-2011":"الهند","hizli-adimlar-2004":"تركيا","abla-tamtam-2018":"مصر","ahwak-2015":"مصر","taht-el-tarabeza-2016":"مصر","ocean-14-2016":"مصر","qosty-biyoujaany-2018":"مصر","el-ferqa-16-egram-2022":"مصر","welcome-back-2015":"الهند","shamitabh-2015":"الهند","raanjhanaa-2013":"الهند","golmaal-fun-unlimited-2006":"الهند","partner-2007":"الهند","tere-naam-2003":"الهند","khaly-men-el-kolesterol-2005":"مصر","gawaz-beqarar-gomhory-2001":"مصر","el-hob-el-awal-2000":"مصر","deewana-1992":"الهند","american-daughter-1995":"روسيا","america-shika-bika-1993":"مصر","ya-azizi-kolna-losous-1989":"مصر","karakon-fel-sharea-1986":"مصر","el-touq-wel-eswera-1986":"مصر","mamnoua-fi-madrasat-el-banat-1986":"مصر","el-halafout-1985":"مصر","talateen-yom-fel-segn-1966":"مصر","ki-and-ka-2016":"الهند","tevar-2015":"الهند","u-me-aur-hum-2008":"الهند","gandhi-my-father-2007":"الهند","khalig-neama-2007":"مصر","bhagam-bhag-2006":"الهند","knight-named-death-2004":"روسيا","aankhen-2002":"الهند","soldier-1998":"الهند","pyar-kiya-toh-darna-kya-1998":"الهند","raja-hindustani-1996":"الهند","hello-brother-1999":"الهند","131-ashghal-1993":"مصر","shams-el-zanaty-1991":"مصر","mosagal-khatar-1991":"مصر","arees-fil-yanasib-1989":"مصر","come-and-see-1985":"روسيا","amar-akbar-anthony-1977":"الهند","deewaar-1975":"الهند","mirror-1975":"روسيا","sabah-el-kheir-ya-zawgaty-1969":"مصر","sayedat-el-qasr-1958":"مصر","cranes-are-flying-1957":"روسيا","abu-halmous-1947":"مصر"}; var COUNTRY_EN = {"أمريكا":"USA","هولندا":"Netherlands","بريطانيا":"United Kingdom","ألمانيا":"Germany","روسيا":"Russia","الهند":"India","إندونيسيا":"Indonesia","النمسا":"Austria","كندا":"Canada","غير معروف":"Unknown","اليابان":"Japan","الصين":"China","البرازيل":"Brazil","ماليزيا":"Malaysia","مصر":"Egypt","فرنسا":"France","تركيا":"Turkey","العراق":"Iraq","فنلندا":"Finland","إيطاليا":"Italy","إسبانيا":"Spain","كوريا الجنوبية":"South Korea","السويد":"Sweden","الدنمارك":"Denmark","إيران":"Iran","تونس":"Tunisia"};
 var COUNTRY_FLAG = {"أمريكا":"🇺🇸","هولندا":"🇳🇱","بريطانيا":"🇬🇧","ألمانيا":"🇩🇪","روسيا":"🇷🇺","الهند":"🇮🇳","إندونيسيا":"🇮🇩","النمسا":"🇦🇹","كندا":"🇨🇦","غير معروف":"🌍","اليابان":"🇯🇵","الصين":"🇨🇳","البرازيل":"🇧🇷","ماليزيا":"🇲🇾","مصر":"🇪🇬","فرنسا":"🇫🇷","تركيا":"🇹🇷","العراق":"🇮🇶","فنلندا":"🇫🇮","إيطاليا":"🇮🇹","إسبانيا":"🇪🇸","كوريا الجنوبية":"🇰🇷","السويد":"🇸🇪","الدنمارك":"🇩🇰","إيران":"🇮🇷","تونس":"🇹🇳"};
 DATA.push(
-{id:"ala-gothety-2013",ar:"على جثتي (غيبوبة رايح جاي)",en:"Over My Dead Body (Ala Gothety)",year:2013,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٢ دقيقة",lenEn:"1h 42m",q:"HD",genres:["كوميديا", "دراما"],trend:11,featured:false,ov:"مهندس ديكور بيتعرض لحادث وبيفقد الوعي، وروحه بتفضل تلف حوالين أهله وصحابه وبتكتشف حقيقتهم. أحمد حلمي وحسن حسني وغادة عادل في كوميديا مصرية مشهورة. ملحوظة: عنوان الفيديو على قناة أحمد حلمي الرسمية مكتوب «غيبوبة رايح جاي» وهو نفس فيلم «على جثتي»، والتشغيل جوه الموقع، وقد تظهر إعلانات.",ovEn:"A decorator falls into a coma and his spirit watches his family and friends, discovering who they really are. Ahmed Helmy, Hassan Hosny and Ghada Adel in a famous Egyptian comedy. Note: the video on Ahmed Helmy's official channel is titled «غيبوبة رايح جاي» and it is the same film, Over My Dead Body. Plays inside the site; ads may appear."},
-{id:"innahom-yasreqoun-1994",ar:"إنهم يسرقون الأرانب",en:"They Steal the Rabbits",year:1994,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٩ دقيقة",lenEn:"1h 39m",q:"HD",genres:["كوميديا"],trend:12,featured:false,ov:"عصابة بتسرق أرانب نادرة من حديقة الحيوان، والتحقيق بيقلب الدنيا في كوميديا مصرية محبوبة بطولة يحيى الفخراني وسمير غانم ولبلبة. التشغيل عبر روتانا كوميدي الرسمية على يوتيوب.",ovEn:"A gang steals rare rabbits from the zoo and the investigation turns everything upside down in a beloved Egyptian comedy with Yehia El-Fakharany, Samir Ghanem and Lebleba, via Rotana Comedy's official YouTube channel."},
-{id:"el-halfout-1984",ar:"الهلفوت",en:"El Halfout",year:1984,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٠ دقيقة",lenEn:"1h 50m",q:"HD",genres:["دراما", "أكشن"],trend:13,featured:false,ov:"عرفه الحلاق الغلبان بيتحول فجأة لفتوة الحي، وبيتورط في صراع مع الكبار. عادل إمام وإلهام شاهين في دراما مصرية مشهورة، والتشغيل عبر قناة ART أفلام الرسمية على يوتيوب.",ovEn:"A poor barber suddenly becomes the neighbourhood strongman and is drawn into a clash with powerful men. Adel Imam and Elham Shahin in a famous Egyptian drama, via ART Aflam's official YouTube channel."},
-{id:"meen-feena-el-haramy-1987",ar:"مين فينا الحرامي",en:"Who Is the Thief Among Us",year:1987,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٢ دقيقة",lenEn:"1h 52m",q:"HD",genres:["كوميديا", "جريمة"],trend:14,featured:false,ov:"حرامي بيخبي مسروقاته عند راجل طيب، فبتتقلب حياته لسلسلة مفارقات. عادل إمام وشريهان في كوميديا مصرية محبوبة، والتشغيل عبر قناة ART أفلام الرسمية على يوتيوب.",ovEn:"A thief hides his loot with an honest man, turning his life into a chain of comic mishaps. Adel Imam and Sherihan in a beloved Egyptian comedy, via ART Aflam's official YouTube channel."},
-{id:"gharib-fi-bayti-1982",ar:"غريب في بيتي",en:"A Stranger in My House",year:1982,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٣ دقيقة",lenEn:"1h 53m",q:"HD",genres:["كوميديا", "رومانسي"],trend:15,featured:false,ov:"لاعب كرة وراقصة بيتشاركوا شقة واحدة غصب عنهم، وبتولع بينهم مواقف كوميدية ورومانسية. نور الشريف وسعاد حسني، والتشغيل عبر قناة ART أفلام الرسمية على يوتيوب.",ovEn:"A footballer and a dancer are forced to share one apartment, sparking comic and romantic clashes. Nour El-Sherif and Soad Hosny, via ART Aflam's official YouTube channel."},
-{id:"el-shaqqa-men-haqq-1985",ar:"الشقة من حق الزوجة",en:"The Apartment Is the Wife's Right",year:1985,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٧ دقيقة",lenEn:"1h 37m",q:"HD",genres:["كوميديا", "دراما"],trend:16,featured:false,ov:"زوجين بيتصارعوا على الشقة بعد الطلاق في كوميديا اجتماعية مصرية مشهورة بطولة محمود عبد العزيز ومعالي زايد. التشغيل عبر قناة ART أفلام الرسمية على يوتيوب.",ovEn:"A divorced couple fight over their apartment in a famous Egyptian social comedy starring Mahmoud Abdel Aziz and Maaly Zayed, via ART Aflam's official YouTube channel."},
-{id:"mister-karate-1993",ar:"مستر كراتيه",en:"Mr. Karate",year:1993,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٢ دقيقة",lenEn:"1h 32m",q:"HD",genres:["أكشن", "دراما"],trend:17,featured:false,ov:"شاب بسيط بيحلم يبقى بطل كاراتيه وبيواجه عصابات الحي. أحمد زكي في فيلم مصري محبوب، والتشغيل عبر قناة ART أفلام الرسمية على يوتيوب.",ovEn:"A simple young man dreams of becoming a karate champion and faces the neighbourhood gangs. Ahmed Zaki in a beloved Egyptian film, via ART Aflam's official YouTube channel."},
-{id:"ahlam-hind-1988",ar:"أحلام هند وكاميليا",en:"Dreams of Hind and Camilia",year:1988,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٤ دقيقة",lenEn:"1h 34m",q:"HD",genres:["دراما"],trend:18,featured:false,ov:"هند وكاميليا، خادمتين بيحلموا بحياة أحسن وسط قسوة المدينة. أحمد زكي ونجلاء فتحي في دراما مصرية مؤثرة، والتشغيل عبر قناة ART أفلام الرسمية على يوتيوب.",ovEn:"Hind and Camilia, two maids dreaming of a better life amid the city's harshness. Ahmed Zaki and Naglaa Fathy in a moving Egyptian drama, via ART Aflam's official YouTube channel."},
-{id:"chakravyuh-2012",ar:"شاكرافيوه",en:"Chakravyuh",year:2012,rating:null,type:"movie",free:true,short:false,len:"ساعتين و١٩ دقيقة",lenEn:"2h 19m",q:"HD",genres:["أكشن", "دراما"],trend:21,featured:false,ov:"ضابط بيتسلل وسط جماعة مسلحة في الغابة وبيكتشف حقائق صادمة. دراما أكشن هندية مترجمة عربي، والتشغيل عبر قناة Eros الرسمية على يوتيوب.",ovEn:"An officer infiltrates an armed group in the forest and uncovers shocking truths. An Indian action drama with Arabic subtitles, via Eros' official YouTube channel."},
-{id:"desi-boyz-2011",ar:"ديسي بويز",en:"Desi Boyz",year:2011,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٤ دقيقة",lenEn:"1h 54m",q:"HD",genres:["كوميديا", "دراما"],trend:22,featured:false,ov:"صاحبين بيخسروا شغلهم في الأزمة وبيضطروا لحلول مجنونة عشان يعيشوا. أكشاي كومار وجون أبراهام في كوميديا هندية مدبلجة عربي، والتشغيل عبر قناة Eros الرسمية على يوتيوب.",ovEn:"Two friends lose their jobs in the recession and resort to crazy solutions to survive. Akshay Kumar and John Abraham in an Indian comedy dubbed in Arabic, via Eros' official YouTube channel."},
-{id:"go-goa-gone-2013",ar:"غو غوا غون",en:"Go Goa Gone",year:2013,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"HD",genres:["كوميديا", "رعب"],trend:23,featured:false,ov:"ثلاثة صحاب في رحلة لغوا بيصحوا يلاقوا جزيرة مليانة زومبي. سيف علي خان في كوميديا رعب هندية مترجمة عربي، والتشغيل عبر قناة Eros الرسمية على يوتيوب.",ovEn:"Three friends on a Goa trip wake up on an island full of zombies. Saif Ali Khan in an Indian horror comedy with Arabic subtitles, via Eros' official YouTube channel."},
-{id:"banjo-2016",ar:"البانجو",en:"Banjo",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعتين و١٠ دقيقة",lenEn:"2h 10m",q:"HD",genres:["دراما", "كوميديا"],trend:24,featured:false,ov:"عازف بانجو من حي شعبي بيحلم يوصل للعالمية مع فرقته. دراما موسيقية هندية مترجمة عربي، والتشغيل عبر قناة Eros الرسمية على يوتيوب.",ovEn:"A banjo player from a working-class neighbourhood dreams of taking his band global. An Indian musical drama with Arabic subtitles, via Eros' official YouTube channel."},
-{id:"table-no-21-2013",ar:"طاولة رقم ٢١",en:"Table No. 21",year:2013,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٩ دقيقة",lenEn:"1h 39m",q:"HD",genres:["إثارة", "دراما"],trend:27,featured:false,ov:"زوجين بيكسبوا رحلة وبيوافقوا على لعبة أسئلة بتتحول لكابوس. إثارة هندية مترجمة عربي، والتشغيل عبر قناة Eros الرسمية على يوتيوب.",ovEn:"A couple win a trip and agree to a question game that turns into a nightmare. An Indian thriller with Arabic subtitles, via Eros' official YouTube channel."},
-{id:"dishkiyaoon-2014",ar:"ديشكياون",en:"Dishkiyaoon",year:2014,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٣ دقيقة",lenEn:"1h 53m",q:"HD",genres:["جريمة", "أكشن"],trend:28,featured:false,ov:"شاب بيحلم يبقى رجل عصابات وبيقرب من زعيم خطير. فيلم جريمة هندي مترجم عربي، والتشغيل عبر قناة Eros الرسمية على يوتيوب.",ovEn:"A young man dreams of becoming a gangster and gets close to a dangerous don. An Indian crime film with Arabic subtitles, via Eros' official YouTube channel."},
-{id:"lateef-2015",ar:"لطيف",en:"Lateef",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥١ دقيقة",lenEn:"1h 51m",q:"HD",genres:["دراما", "جريمة"],trend:29,featured:false,ov:"لطيف بيحاول يعيش بكرامة وسط الفساد والظلم. نواز الدين صديقي في دراما هندية مترجمة عربي، والتشغيل عبر قناة Eros الرسمية على يوتيوب.",ovEn:"Lateef tries to live with dignity amid corruption and injustice. Nawazuddin Siddiqui in an Indian drama with Arabic subtitles, via Eros' official YouTube channel."},
-{id:"phobia-2016",ar:"فوبيا",en:"Phobia",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٢ دقيقة",lenEn:"1h 42m",q:"HD",genres:["إثارة", "دراما"],trend:30,featured:false,ov:"فنانة بتعاني من خوف مرضي من الخروج، وبيتها بيتحول لمصدر رعب. راديكا أبتي في إثارة هندية مترجمة عربي، والتشغيل عبر قناة Eros الرسمية على يوتيوب.",ovEn:"An artist with severe agoraphobia finds her own home turning into a source of terror. Radhika Apte in an Indian thriller with Arabic subtitles, via Eros' official YouTube channel."},
-{id:"mukkabaaz-2017",ar:"الملاكم",en:"Mukkabaaz",year:2017,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٢٩ دقيقة",lenEn:"2h 29m",q:"HD",genres:["دراما", "رومانسي"],trend:31,featured:false,ov:"ملاكم من طبقة مهمشة بيحارب الفساد والحب والمجتمع عشان حلمه. دراما هندية مؤثرة مترجمة عربي، والتشغيل عبر قناة Eros الرسمية على يوتيوب.",ovEn:"A boxer from a marginalised caste fights corruption, love and society for his dream. A moving Indian drama with Arabic subtitles, via Eros' official YouTube channel."},
-{id:"highway-2014",ar:"الطريق السريع",en:"Highway",year:2014,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٧ دقيقة",lenEn:"2h 7m",q:"HD",genres:["دراما", "رومانسي"],trend:35,featured:false,ov:"بنت مخطوفة بتكتشف الحرية لأول مرة على الطريق مع خاطفها. عاليا بهات في دراما هندية مشهورة مدبلجة عربي، والتشغيل عبر قناة Shemaroo الرسمية على يوتيوب.",ovEn:"A kidnapped young woman discovers freedom for the first time on the road with her captor. Alia Bhatt in a famous Indian drama dubbed in Arabic, via Shemaroo's official YouTube channel."},
-{id:"khata-meetha-2010",ar:"حلو وحامض",en:"Khatta Meetha",year:2010,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٣٠ دقيقة",lenEn:"2h 30m",q:"HD",genres:["كوميديا", "دراما"],trend:38,featured:false,ov:"مقاول غلبان بيحاول يعيش وسط الفساد والرشاوي بضحك ووجع. أكشاي كومار في كوميديا هندية مدبلجة عربي، والتشغيل عبر قناة Shemaroo الرسمية على يوتيوب.",ovEn:"A struggling contractor tries to survive corruption and bribes with laughter and pain. Akshay Kumar in an Indian comedy dubbed in Arabic, via Shemaroo's official YouTube channel."},
-{id:"cok-ask-2024",ar:"حب كثير",en:"Çok Aşk (Lots of Love)",year:2024,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٠ دقيقة",lenEn:"1h 40m",q:"HD",genres:["كوميديا", "رومانسي"],trend:39,featured:true,ov:"ممثل كوميدي بيقع في حب بنت وبيحاول يكسب قلبها بمواقف مضحكة. فيلم تركي حديث مترجم عربي، والتشغيل عبر قناة NuLook الرسمية على يوتيوب.",ovEn:"A comedian falls for a young woman and tries to win her heart through funny situations. A modern Turkish film with Arabic subtitles, via NuLook's official YouTube channel."},
-{id:"lohusa-2024",ar:"النفساء",en:"Lohusa",year:2024,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٨ دقيقة",lenEn:"1h 58m",q:"HD",genres:["كوميديا", "دراما"],trend:40,featured:true,ov:"أم جديدة بتواجه تعب الأمومة وزيارات الأهل في كوميديا تركية حديثة بطولة غوبسي أوزاي. التشغيل عبر قناة NuLook الرسمية على يوتيوب.",ovEn:"A new mother faces the exhaustion of motherhood and family visits in a modern Turkish comedy starring Gupse Özay, via NuLook's official YouTube channel."},
-{id:"oregon-2023",ar:"أوريغون",en:"Oregon",year:2023,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"HD",genres:["كوميديا", "دراما"],trend:41,featured:true,ov:"صاحبين بيفتحوا مقهى في بلدة صغيرة وبيصطدموا بأهلها. كوميديا درامية تركية حديثة، والتشغيل عبر قناة NuLook الرسمية على يوتيوب.",ovEn:"Two friends open a café in a small town and clash with its people. A modern Turkish comedy-drama, via NuLook's official YouTube channel."},
-{id:"arif-v-216-2018",ar:"عارف ٢١٦",en:"Arif V 216",year:2018,rating:null,type:"movie",free:true,short:false,len:"ساعتين و١ دقيقة",lenEn:"2h 1m",q:"HD",genres:["كوميديا", "خيال علمي"],trend:42,featured:false,ov:"عارف بيسافر عبر الزمن مع الروبوت ٢١٦ لزمن السينما الذهبي. جيم يلماز في كوميديا تركية مشهورة، والتشغيل عبر قناة NuLook الرسمية على يوتيوب.",ovEn:"Arif travels through time with robot 216 to the golden age of cinema. Cem Yılmaz in a famous Turkish comedy, via NuLook's official YouTube channel."},
-{id:"ali-baba-2015",ar:"علي بابا والأقزام السبعة",en:"Ali Baba ve 7 Cüceler",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٤ دقيقة",lenEn:"1h 54m",q:"HD",genres:["كوميديا", "مغامرات"],trend:43,featured:false,ov:"علي بابا وصحابه الأقزام في مغامرة كوميدية مجنونة. جيم يلماز في فيلم تركي مشهور، والتشغيل عبر قناة NuLook الرسمية على يوتيوب.",ovEn:"Ali Baba and his dwarf friends in a mad comic adventure. Cem Yılmaz in a famous Turkish film, via NuLook's official YouTube channel."},
-{id:"mucize-2015",ar:"المعجزة",en:"Mucize (The Miracle)",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعتين و١١ دقيقة",lenEn:"2h 11m",q:"HD",genres:["دراما"],trend:44,featured:false,ov:"مدرس بيتنقل لقرية جبلية نائية وبيغير حياة أهلها، وخصوصاً عزيز. دراما تركية مؤثرة ومشهورة، والتشغيل عبر قناة Boyut Film الرسمية على يوتيوب.",ovEn:"A teacher moves to a remote mountain village and changes its people's lives, especially Aziz's. A moving, famous Turkish drama, via Boyut Film's official YouTube channel."},
-{id:"mucize-2-2019",ar:"المعجزة ٢: الحب",en:"Mucize 2: Aşk",year:2019,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٣ دقيقة",lenEn:"2h 3m",q:"HD",genres:["دراما", "رومانسي"],trend:45,featured:false,ov:"عزيز بيكمل رحلته مع الحب والحياة بعد أحداث الجزء الأول. دراما تركية مؤثرة، والتشغيل عبر قناة Boyut Film الرسمية على يوتيوب.",ovEn:"Aziz continues his journey with love and life after the first film. A moving Turkish drama, via Boyut Film's official YouTube channel."},
-{id:"ay-lav-yu-2010",ar:"أحبك",en:"Ay Lav Yu",year:2010,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"HD",genres:["كوميديا", "رومانسي"],trend:46,featured:false,ov:"شاب كردي بيقع في حب جندية أمريكية في قريته. كوميديا رومانسية تركية محبوبة، والتشغيل عبر قناة Avşar Film الرسمية على يوتيوب.",ovEn:"A Kurdish young man falls for an American soldier in his village. A beloved Turkish romantic comedy, via Avşar Film's official YouTube channel."},
-{id:"ask-bu-mu-2018",ar:"هل هذا حب؟",en:"Aşk Bu Mu?",year:2018,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٣ دقيقة",lenEn:"1h 43m",q:"HD",genres:["رومانسي", "كوميديا"],trend:47,featured:false,ov:"طالبة وشاب متهور بيقابلوا بعض في رحلة وبتتغير حياتهم. رومانسية كوميدية تركية، والتشغيل عبر قناة Avşar Film الرسمية على يوتيوب.",ovEn:"A student and a reckless young man meet on a journey and their lives change. A Turkish romantic comedy, via Avşar Film's official YouTube channel."},
-{id:"bizi-hatirla-2018",ar:"تذكّرنا",en:"Bizi Hatırla (Remember Us)",year:2018,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٩ دقيقة",lenEn:"1h 59m",q:"HD",genres:["دراما", "عائلي"],trend:48,featured:false,ov:"ابن مشغول بيستقبل أبوه المريض في بيته وبيعيد اكتشاف عيلته. دراما عائلية تركية مؤثرة، والتشغيل عبر قناة Avşar Film الرسمية على يوتيوب.",ovEn:"A busy son takes in his sick father and rediscovers his family. A moving Turkish family drama, via Avşar Film's official YouTube channel."},
-{id:"bizans-oyunlari-2016",ar:"ألعاب بيزنطة",en:"Bizans Oyunları",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"HD",genres:["كوميديا", "مغامرات"],trend:49,featured:false,ov:"مغامرة كوميدية في زمن بيزنطة مليانة مكائد وضحك. فيلم تركي مشهور، والتشغيل عبر قناة Avşar Film الرسمية على يوتيوب.",ovEn:"A comic adventure in Byzantine times full of plots and laughter. A famous Turkish film, via Avşar Film's official YouTube channel."},
-{id:"kim-daha-mutlu-2022",ar:"من الأسعد؟",en:"Kim Daha Mutlu",year:2022,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٥ دقيقة",lenEn:"1h 35m",q:"HD",genres:["كوميديا", "رومانسي"],trend:50,featured:true,ov:"زوجين بيتنافسوا مين الأسعد بعد الانفصال في كوميديا رومانسية تركية حديثة. التشغيل عبر قناة Avşar Film الرسمية على يوتيوب.",ovEn:"A couple compete over who is happier after splitting up in a modern Turkish romantic comedy, via Avşar Film's official YouTube channel."},
-{id:"kizim-icin-2013",ar:"من أجل ابنتي",en:"Kızım İçin",year:2013,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٥ دقيقة",lenEn:"1h 35m",q:"HD",genres:["دراما"],trend:51,featured:false,ov:"أب بيحارب عشان يحمي بنته ويستعيد حياته. دراما تركية مؤثرة، والتشغيل عبر قناة Avşar Film الرسمية على يوتيوب.",ovEn:"A father fights to protect his daughter and reclaim his life. A moving Turkish drama, via Avşar Film's official YouTube channel."},
-{id:"assault-operation",ar:"عملية الاعتداء",en:"Assault Operation",year:2021,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"HD",genres:["أكشن", "جريمة"],trend:52,featured:false,ov:"قوات خاصة صينية بتواجه جماعة إرهابية تسللت للبلاد. فيلم أكشن صيني مترجم عربي، والتشغيل عبر قناة YOUKU Arabic الرسمية على يوتيوب.",ovEn:"Chinese special forces face a terrorist group that infiltrated the country. A Chinese action film with Arabic subtitles, via YOUKU Arabic's official YouTube channel."},
-{id:"sniper-youk",ar:"القناص",en:"Sniper",year:2020,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٦ دقيقة",lenEn:"1h 36m",q:"HD",genres:["أكشن", "حرب"],trend:53,featured:false,ov:"قناصة صينيين بيقاتلوا بشجاعة في حرب المقاومة. فيلم أكشن صيني مترجم عربي، والتشغيل عبر قناة YOUKU Arabic الرسمية على يوتيوب.",ovEn:"Chinese snipers fight bravely in the war of resistance. A Chinese action film with Arabic subtitles, via YOUKU Arabic's official YouTube channel."},
-{id:"crime-list",ar:"قائمة الجريمة",en:"Crime List",year:2023,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"HD",genres:["جريمة", "إثارة"],trend:54,featured:true,ov:"تقنية ذكية بتساعد المحققين يحلوا جرائم معقدة في المستقبل القريب. إثارة صينية مترجمة عربي، والتشغيل عبر قناة YOUKU Arabic الرسمية على يوتيوب.",ovEn:"Smart technology helps detectives solve complex crimes in the near future. A Chinese thriller with Arabic subtitles, via YOUKU Arabic's official YouTube channel."},
-{id:"lethal-sword",ar:"السيف القاتل",en:"Lethal Sword",year:2020,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٢ دقيقة",lenEn:"1h 22m",q:"HD",genres:["أكشن", "مغامرات"],trend:55,featured:false,ov:"سياف ماهر بيحارب الظلم بسيفه القاتل. فيلم أكشن صيني مترجم عربي، والتشغيل عبر القناة الرسمية لأفلام الصين على يوتيوب.",ovEn:"A skilled swordsman fights injustice with his lethal sword. A Chinese action film with Arabic subtitles, via China Movies' official YouTube channel."},
-{id:"flying-arrow",ar:"السهم الطائر",en:"A Flying Arrow",year:2020,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٨ دقيقة",lenEn:"1h 28m",q:"HD",genres:["أكشن", "مغامرات"],trend:56,featured:false,ov:"رامي سهام أسطوري بيدافع عن قريته من الغزاة. فيلم أكشن صيني مترجم عربي، والتشغيل عبر القناة الرسمية لأفلام الصين على يوتيوب.",ovEn:"A legendary archer defends his village from invaders. A Chinese action film with Arabic subtitles, via China Movies' official YouTube channel."},
-{id:"stalker-1979",ar:"المتعقّب",en:"Stalker",year:1979,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٤١ دقيقة",lenEn:"2h 41m",q:"HD",genres:["خيال علمي", "دراما"],trend:58,featured:false,ov:"دليل بيقود كاتب وعالم لمنطقة غامضة تحقق الأمنيات. تحفة تاركوفسكي الخالدة، والتشغيل عبر قناة Mosfilm الرسمية على يوتيوب.",ovEn:"A guide leads a writer and a scientist into a mysterious Zone that grants wishes. Tarkovsky's timeless masterpiece, via Mosfilm's official YouTube channel."},
-{id:"solaris-1972",ar:"سولاريس",en:"Solaris",year:1972,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٤٦ دقيقة",lenEn:"2h 46m",q:"HD",genres:["خيال علمي", "دراما"],trend:59,featured:false,ov:"عالم نفس بيسافر لمحطة فضائية بتدور حوالين كوكب غامض بيقرا الذكريات. تحفة خيال علمي روسية، والتشغيل عبر قناة Mosfilm الرسمية على يوتيوب.",ovEn:"A psychologist travels to a space station orbiting a mysterious planet that reads memories. A Russian sci-fi masterpiece, via Mosfilm's official YouTube channel."},
-{id:"gentlemen-of-fortune-1971",ar:"سادة الحظ",en:"Gentlemen of Fortune",year:1971,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٦ دقيقة",lenEn:"1h 26m",q:"HD",genres:["كوميديا", "جريمة"],trend:60,featured:false,ov:"مدير حضانة شبيه بزعيم عصابة بيتسلل وسط اللصوص. كوميديا روسية محبوبة، والتشغيل عبر قناة Mosfilm الرسمية على يوتيوب.",ovEn:"A kindergarten director who looks like a gang leader infiltrates the thieves. A beloved Russian comedy, via Mosfilm's official YouTube channel."},
-{id:"the-star-2002",ar:"النجمة",en:"The Star (Zvezda)",year:2002,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٧ دقيقة",lenEn:"1h 37m",q:"HD",genres:["حرب", "دراما"],trend:61,featured:false,ov:"فرقة استطلاع سوفيتية في مهمة خطيرة ورا خطوط العدو. فيلم حرب روسي، والتشغيل عبر قناة Mosfilm الرسمية على يوتيوب.",ovEn:"A Soviet reconnaissance unit on a dangerous mission behind enemy lines. A Russian war film, via Mosfilm's official YouTube channel."},
-{id:"sahra-iran",ar:"الصحراء",en:"The Desert",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٧ دقيقة",lenEn:"1h 27m",q:"HD",genres:["دراما"],trend:62,featured:false,ov:"قافلة حجاج بتتوه في الصحرا في قصة حقيقية مؤثرة. فيلم إيراني مترجم عربي، والتشغيل عبر قناة إشراق الرسمية على يوتيوب.",ovEn:"A pilgrims' convoy gets lost in the desert in a moving true story. An Iranian film with Arabic subtitles, via Ishraq's official YouTube channel."},
-{id:"apple-and-salma",ar:"التفاحة وسلمى",en:"The Apple and Salma",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٤ دقيقة",lenEn:"1h 24m",q:"HD",genres:["دراما", "عائلي"],trend:63,featured:false,ov:"طالب علوم دينية بياكل تفاحة وبيقلق على رضا صاحبها فبيبدأ رحلة بحث. فيلم إيراني عائلي مدبلج عربي، والتشغيل عبر قناة إشراق الرسمية على يوتيوب.",ovEn:"A religious student eats an apple and worries about its owner's consent, starting a search. An Iranian family film dubbed in Arabic, via Ishraq's official YouTube channel."},
-{id:"eighth-sky",ar:"السماء الثامنة",en:"The Eighth Sky",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعة و٩ دقيقة",lenEn:"1h 9m",q:"HD",genres:["دراما"],trend:64,featured:false,ov:"أم أذربيجانية بتسافر مع ابنها وبنتها الصماء لزيارة مشهد المقدسة. دراما إيرانية مؤثرة مترجمة عربي، والتشغيل عبر قناة إشراق الرسمية على يوتيوب.",ovEn:"An Azerbaijani mother travels with her son and deaf daughter to holy Mashhad. A moving Iranian drama with Arabic subtitles, via Ishraq's official YouTube channel."},
-{id:"harga-2020",ar:"الحرقة",en:"Harga",year:2020,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٨ دقيقة",lenEn:"1h 38m",q:"HD",genres:["دراما"],trend:65,featured:false,ov:"شباب تونسيين بيحلموا بالهجرة وبيواجهوا البحر والمجهول. دراما تونسية حديثة، والتشغيل عبر قناة Watania Replay الرسمية على يوتيوب.",ovEn:"Young Tunisians dream of emigrating and face the sea and the unknown. A modern Tunisian drama, via Watania Replay's official YouTube channel."}
+{id:"ala-gothety-2013",ar:"على جثتي (غيبوبة رايح جاي)",en:"Over My Dead Body (Ala Gothety)",year:2013,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٢ دقيقة",lenEn:"1h 42m",q:"HD",genres:["كوميديا", "دراما"],trend:11,featured:false},
+{id:"innahom-yasreqoun-1994",ar:"إنهم يسرقون الأرانب",en:"They Steal the Rabbits",year:1994,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٩ دقيقة",lenEn:"1h 39m",q:"HD",genres:["كوميديا"],trend:12,featured:false},
+{id:"el-halfout-1984",ar:"الهلفوت",en:"El Halfout",year:1984,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٠ دقيقة",lenEn:"1h 50m",q:"HD",genres:["دراما", "أكشن"],trend:13,featured:false},
+{id:"meen-feena-el-haramy-1987",ar:"مين فينا الحرامي",en:"Who Is the Thief Among Us",year:1987,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٢ دقيقة",lenEn:"1h 52m",q:"HD",genres:["كوميديا", "جريمة"],trend:14,featured:false},
+{id:"gharib-fi-bayti-1982",ar:"غريب في بيتي",en:"A Stranger in My House",year:1982,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٣ دقيقة",lenEn:"1h 53m",q:"HD",genres:["كوميديا", "رومانسي"],trend:15,featured:false},
+{id:"el-shaqqa-men-haqq-1985",ar:"الشقة من حق الزوجة",en:"The Apartment Is the Wife's Right",year:1985,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٧ دقيقة",lenEn:"1h 37m",q:"HD",genres:["كوميديا", "دراما"],trend:16,featured:false},
+{id:"mister-karate-1993",ar:"مستر كراتيه",en:"Mr. Karate",year:1993,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٢ دقيقة",lenEn:"1h 32m",q:"HD",genres:["أكشن", "دراما"],trend:17,featured:false},
+{id:"ahlam-hind-1988",ar:"أحلام هند وكاميليا",en:"Dreams of Hind and Camilia",year:1988,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٤ دقيقة",lenEn:"1h 34m",q:"HD",genres:["دراما"],trend:18,featured:false},
+{id:"chakravyuh-2012",ar:"شاكرافيوه",en:"Chakravyuh",year:2012,rating:null,type:"movie",free:true,short:false,len:"ساعتين و١٩ دقيقة",lenEn:"2h 19m",q:"HD",genres:["أكشن", "دراما"],trend:21,featured:false},
+{id:"desi-boyz-2011",ar:"ديسي بويز",en:"Desi Boyz",year:2011,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٤ دقيقة",lenEn:"1h 54m",q:"HD",genres:["كوميديا", "دراما"],trend:22,featured:false},
+{id:"go-goa-gone-2013",ar:"غو غوا غون",en:"Go Goa Gone",year:2013,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"HD",genres:["كوميديا", "رعب"],trend:23,featured:false},
+{id:"banjo-2016",ar:"البانجو",en:"Banjo",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعتين و١٠ دقيقة",lenEn:"2h 10m",q:"HD",genres:["دراما", "كوميديا"],trend:24,featured:false},
+{id:"table-no-21-2013",ar:"طاولة رقم ٢١",en:"Table No. 21",year:2013,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٩ دقيقة",lenEn:"1h 39m",q:"HD",genres:["إثارة", "دراما"],trend:27,featured:false},
+{id:"dishkiyaoon-2014",ar:"ديشكياون",en:"Dishkiyaoon",year:2014,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٣ دقيقة",lenEn:"1h 53m",q:"HD",genres:["جريمة", "أكشن"],trend:28,featured:false},
+{id:"lateef-2015",ar:"لطيف",en:"Lateef",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥١ دقيقة",lenEn:"1h 51m",q:"HD",genres:["دراما", "جريمة"],trend:29,featured:false},
+{id:"phobia-2016",ar:"فوبيا",en:"Phobia",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٢ دقيقة",lenEn:"1h 42m",q:"HD",genres:["إثارة", "دراما"],trend:30,featured:false},
+{id:"mukkabaaz-2017",ar:"الملاكم",en:"Mukkabaaz",year:2017,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٢٩ دقيقة",lenEn:"2h 29m",q:"HD",genres:["دراما", "رومانسي"],trend:31,featured:false},
+{id:"highway-2014",ar:"الطريق السريع",en:"Highway",year:2014,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٧ دقيقة",lenEn:"2h 7m",q:"HD",genres:["دراما", "رومانسي"],trend:35,featured:false},
+{id:"khata-meetha-2010",ar:"حلو وحامض",en:"Khatta Meetha",year:2010,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٣٠ دقيقة",lenEn:"2h 30m",q:"HD",genres:["كوميديا", "دراما"],trend:38,featured:false},
+{id:"cok-ask-2024",ar:"حب كثير",en:"Çok Aşk (Lots of Love)",year:2024,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٠ دقيقة",lenEn:"1h 40m",q:"HD",genres:["كوميديا", "رومانسي"],trend:39,featured:true},
+{id:"lohusa-2024",ar:"النفساء",en:"Lohusa",year:2024,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٨ دقيقة",lenEn:"1h 58m",q:"HD",genres:["كوميديا", "دراما"],trend:40,featured:true},
+{id:"oregon-2023",ar:"أوريغون",en:"Oregon",year:2023,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"HD",genres:["كوميديا", "دراما"],trend:41,featured:true},
+{id:"arif-v-216-2018",ar:"عارف ٢١٦",en:"Arif V 216",year:2018,rating:null,type:"movie",free:true,short:false,len:"ساعتين و١ دقيقة",lenEn:"2h 1m",q:"HD",genres:["كوميديا", "خيال علمي"],trend:42,featured:false},
+{id:"ali-baba-2015",ar:"علي بابا والأقزام السبعة",en:"Ali Baba ve 7 Cüceler",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٤ دقيقة",lenEn:"1h 54m",q:"HD",genres:["كوميديا", "مغامرات"],trend:43,featured:false},
+{id:"mucize-2015",ar:"المعجزة",en:"Mucize (The Miracle)",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعتين و١١ دقيقة",lenEn:"2h 11m",q:"HD",genres:["دراما"],trend:44,featured:false},
+{id:"mucize-2-2019",ar:"المعجزة ٢: الحب",en:"Mucize 2: Aşk",year:2019,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٣ دقيقة",lenEn:"2h 3m",q:"HD",genres:["دراما", "رومانسي"],trend:45,featured:false},
+{id:"ay-lav-yu-2010",ar:"أحبك",en:"Ay Lav Yu",year:2010,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"HD",genres:["كوميديا", "رومانسي"],trend:46,featured:false},
+{id:"ask-bu-mu-2018",ar:"هل هذا حب؟",en:"Aşk Bu Mu?",year:2018,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٣ دقيقة",lenEn:"1h 43m",q:"HD",genres:["رومانسي", "كوميديا"],trend:47,featured:false},
+{id:"bizi-hatirla-2018",ar:"تذكّرنا",en:"Bizi Hatırla (Remember Us)",year:2018,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٩ دقيقة",lenEn:"1h 59m",q:"HD",genres:["دراما", "عائلي"],trend:48,featured:false},
+{id:"bizans-oyunlari-2016",ar:"ألعاب بيزنطة",en:"Bizans Oyunları",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"HD",genres:["كوميديا", "مغامرات"],trend:49,featured:false},
+{id:"kim-daha-mutlu-2022",ar:"من الأسعد؟",en:"Kim Daha Mutlu",year:2022,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٥ دقيقة",lenEn:"1h 35m",q:"HD",genres:["كوميديا", "رومانسي"],trend:50,featured:true},
+{id:"kizim-icin-2013",ar:"من أجل ابنتي",en:"Kızım İçin",year:2013,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٥ دقيقة",lenEn:"1h 35m",q:"HD",genres:["دراما"],trend:51,featured:false},
+{id:"assault-operation",ar:"عملية الاعتداء",en:"Assault Operation",year:2021,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"HD",genres:["أكشن", "جريمة"],trend:52,featured:false},
+{id:"sniper-youk",ar:"القناص",en:"Sniper",year:2020,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٦ دقيقة",lenEn:"1h 36m",q:"HD",genres:["أكشن", "حرب"],trend:53,featured:false},
+{id:"crime-list",ar:"قائمة الجريمة",en:"Crime List",year:2023,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"HD",genres:["جريمة", "إثارة"],trend:54,featured:true},
+{id:"lethal-sword",ar:"السيف القاتل",en:"Lethal Sword",year:2020,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٢ دقيقة",lenEn:"1h 22m",q:"HD",genres:["أكشن", "مغامرات"],trend:55,featured:false},
+{id:"flying-arrow",ar:"السهم الطائر",en:"A Flying Arrow",year:2020,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٨ دقيقة",lenEn:"1h 28m",q:"HD",genres:["أكشن", "مغامرات"],trend:56,featured:false},
+{id:"stalker-1979",ar:"المتعقّب",en:"Stalker",year:1979,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٤١ دقيقة",lenEn:"2h 41m",q:"HD",genres:["خيال علمي", "دراما"],trend:58,featured:false},
+{id:"solaris-1972",ar:"سولاريس",en:"Solaris",year:1972,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٤٦ دقيقة",lenEn:"2h 46m",q:"HD",genres:["خيال علمي", "دراما"],trend:59,featured:false},
+{id:"gentlemen-of-fortune-1971",ar:"سادة الحظ",en:"Gentlemen of Fortune",year:1971,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٦ دقيقة",lenEn:"1h 26m",q:"HD",genres:["كوميديا", "جريمة"],trend:60,featured:false},
+{id:"the-star-2002",ar:"النجمة",en:"The Star (Zvezda)",year:2002,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٧ دقيقة",lenEn:"1h 37m",q:"HD",genres:["حرب", "دراما"],trend:61,featured:false},
+{id:"sahra-iran",ar:"الصحراء",en:"The Desert",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٧ دقيقة",lenEn:"1h 27m",q:"HD",genres:["دراما"],trend:62,featured:false},
+{id:"apple-and-salma",ar:"التفاحة وسلمى",en:"The Apple and Salma",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٤ دقيقة",lenEn:"1h 24m",q:"HD",genres:["دراما", "عائلي"],trend:63,featured:false},
+{id:"eighth-sky",ar:"السماء الثامنة",en:"The Eighth Sky",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعة و٩ دقيقة",lenEn:"1h 9m",q:"HD",genres:["دراما"],trend:64,featured:false},
+{id:"harga-2020",ar:"الحرقة",en:"Harga",year:2020,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٨ دقيقة",lenEn:"1h 38m",q:"HD",genres:["دراما"],trend:65,featured:false}
 );
 DATA.forEach(function(m){ m.country = COUNTRY_BY_ID[m.id] || "أمريكا"; });
 function countryLabel(c){ return LANG==="ar" ? c : (COUNTRY_EN[c] || c); }
@@ -1995,685 +1674,466 @@ document.head.appendChild(sc);
 return AR_SUB_LOADING[id];
 }
 DATA.push(
-{id:"milky-way-1936",ar:"طريق التبانة",en:"The Milky Way",year:1936,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٧ دقيقة",lenEn:"1h 27m",q:"SD",genres:["كوميديا", "رومانسي"],trend:524,
-ov:"بائع حليب خجول يلكم بطل العالم في الملاكمة بالصدفة فيتحول بين ليلة وضحاها إلى نجم الحلبة، رغم أنه لا يعرف شيئاً عن الملاكمة. هارولد لويد في واحدة من أظرف كوميدياته الناطقة.",
-ovEn:"A shy milkman accidentally knocks out the world boxing champion and becomes an overnight ring sensation, even though he knows nothing about boxing. Harold Lloyd in one of his funniest talkies."},
-{id:"hercules-unchained-1959",ar:"هرقل المتحرر",en:"Hercules Unchained",year:1959,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٦ دقيقة",lenEn:"1h 36m",q:"SD",genres:["مغامرات", "فانتازيا", "أكشن"],trend:525,
-ov:"هرقل يفقد ذاكرته بعد شرب ماء سحري فيقع في أسر ملكة غامضة، بينما يتنازع أخوه على عرش طيبة. ستيف ريفز في الجزء الثاني من أشهر أفلام هرقل الإيطالية.",
-ovEn:"Hercules loses his memory after drinking magic water and falls into the hands of a mysterious queen, while his brother fights for the throne of Thebes. Steve Reeves in the famous Italian sequel."},
-{id:"attack-of-the-monsters-1969",ar:"هجوم الوحوش — غاميرا",en:"Attack of the Monsters",year:1969,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٠ دقيقة",lenEn:"1h 20m",q:"SD",genres:["خيال علمي", "مغامرات", "عائلي"],trend:526,
-ov:"طفلان يطيران إلى كوكب بعيد فيقعان في قبضة نساء فضائيات يردن أكل عقليهما، ولا ينقذهما إلا السلحفاة العملاقة غاميرا في معركة ضد الوحش غيرون. مغامرة يابانية عائلية ملونة.",
-ovEn:"Two boys fly to a distant planet and fall into the hands of alien women who want to eat their brains, and only the giant turtle Gamera can save them in a battle against the monster Guiron. A colourful Japanese family adventure."},
-{id:"memphis-belle-1944",ar:"ممفيس بيل — قصة قلعة طائرة",en:"The Memphis Belle: A Story of a Flying Fortress",year:1944,rating:null,type:"movie",free:true,short:false,len:"٤٢ دقيقة",lenEn:"42m",q:"SD",genres:["وثائقي"],trend:527,
-ov:"الوثائقي الحقيقي الشهير للمخرج ويليام وايلر عن طاقم القاذفة الأمريكية ممفيس بيل في مهمتها الأخيرة فوق ألمانيا في الحرب العالمية الثانية، مصوراً من داخل الطائرة نفسها.",
-ovEn:"William Wyler's famous real-life documentary about the crew of the American bomber Memphis Belle on its final mission over Germany in World War II, filmed from inside the aircraft itself."},
-{id:"king-solomons-mines-1937",ar:"مناجم الملك سليمان",en:"King Solomon's Mines",year:1937,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٠ دقيقة",lenEn:"1h 20m",q:"SD",genres:["مغامرات", "دراما"],trend:528,
-ov:"رحلة خطيرة في قلب أفريقيا بحثاً عن مناجم الملك سليمان الأسطورية المليئة بالألماس، بقيادة الصياد آلان كواترمين وبصحبة أومبوبا الذي يخفي سراً ملكياً. بول روبسون وسيدريك هاردويك في المغامرة البريطانية الكلاسيكية.",
-ovEn:"A dangerous journey into the heart of Africa in search of King Solomon's legendary diamond mines, led by hunter Allan Quatermain with Umbopa, who hides a royal secret. Paul Robeson and Cedric Hardwicke in the classic British adventure."},
-{id:"rock-rock-rock-1956",ar:"روك روك روك",en:"Rock, Rock, Rock",year:1956,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"SD",genres:["كوميديا", "رومانسي", "عائلي"],trend:529,
-ov:"فتاة مراهقة تحتاج فستاناً جديداً لحفلة المدرسة، وبينما تحاول تدبير ثمنه يغني على الشاشة نجوم الروك أند رول الأوائل: تشاك بيري وفرانكي لايمون وذا بلاترز. فيلم موسيقي من زمن ميلاد الروك.",
-ovEn:"A teenage girl needs a new dress for the school dance, and while she tries to raise the money the first rock and roll stars perform on screen: Chuck Berry, Frankie Lymon and The Platters. A musical from the birth of rock."},
-{id:"bride-of-the-gorilla-1951",ar:"عروس الغوريلا",en:"Bride of the Gorilla",year:1951,rating:null,type:"movie",free:true,short:false,len:"٥٦ دقيقة",lenEn:"56m",q:"SD",genres:["رعب", "دراما"],trend:530,
-ov:"مشرف مزرعة في الغابة يتخلص من صاحبها ليتزوج أرملته، لكن لعنة قديمة تحوله كل ليلة إلى غوريلا تتجول في الأدغال. ريموند بور ولون تشاني الابن في فيلم رعب كلاسيكي.",
-ovEn:"A jungle plantation manager gets rid of its owner to marry his widow, but an ancient curse turns him into a gorilla roaming the jungle every night. Raymond Burr and Lon Chaney Jr. in a classic horror film."},
-{id:"sign-of-four-1932",ar:"علامة الأربعة — شيرلوك هولمز",en:"The Sign of Four",year:1932,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٣ دقيقة",lenEn:"1h 13m",q:"SD",genres:["جريمة", "إثارة"],trend:531,
-ov:"شيرلوك هولمز والدكتور واطسون يطاردان كنزاً مسروقاً من الهند وعصابة الأربعة الذين أقسموا على الانتقام. آرثر وونتنر، أشهر هولمز في السينما البريطانية المبكرة، في قصة كونان دويل الشهيرة.",
-ovEn:"Sherlock Holmes and Dr Watson hunt a treasure stolen from India and the gang of four who swore revenge. Arthur Wontner, the famous early British Holmes, in Conan Doyle's celebrated story."},
-{id:"little-lord-fauntleroy-1936",ar:"اللورد الصغير فونتلروي",en:"Little Lord Fauntleroy",year:1936,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"SD",genres:["دراما", "عائلي"],trend:532,
-ov:"طفل أمريكي فقير يكتشف أنه وريث لقب إنجليزي عريق، فيسافر ليعيش مع جده الإقطاعي القاسي ويذيب قلبه ببراءته. فريدي بارثولوميو في الفيلم العائلي المحبوب عن رواية فرانسيس هودجسون بورنيت.",
-ovEn:"A poor American boy discovers he is heir to a great English title and goes to live with his stern aristocratic grandfather, melting his heart with innocence. Freddie Bartholomew in the beloved family film from Frances Hodgson Burnett's novel."},
-{id:"two-weeks-to-live-1943",ar:"أسبوعان للعيش",en:"Two Weeks to Live",year:1943,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"SD",genres:["كوميديا"],trend:533,
-ov:"لوم وأبنر، الثنائي الريفي الأشهر في الراديو الأمريكي، يصدق أحدهما أن أمامه أسبوعين فقط ليعيشهما فيقرران خوض أخطر المغامرات، من ركوب الصواريخ إلى صيد الأسود. كوميديا عائلية خفيفة.",
-ovEn:"Lum and Abner, America's famous rural radio duo: one believes he has only two weeks to live, so they set out on the wildest adventures, from rocket rides to lion hunting. A light family comedy."},
-{id:"we-dive-at-dawn-1943",ar:"نغوص عند الفجر",en:"We Dive at Dawn",year:1943,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"SD",genres:["دراما", "أكشن"],trend:534,
-ov:"طاقم غواصة بريطانية يُستدعى من إجازته على عجل لمطاردة بارجة ألمانية في بحر البلطيق. جون ميلز في فيلم الحرب البريطاني الشهير من استوديوهات إيلينغ.",
-ovEn:"The crew of a British submarine is recalled from leave in a hurry to hunt a German battleship in the Baltic Sea. John Mills in the famous Ealing Studios war film."},
-{id:"kansas-pacific-1953",ar:"كانساس باسيفيك",en:"Kansas Pacific",year:1953,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٢ دقيقة",lenEn:"1h 12m",q:"SD",genres:["أكشن", "مغامرات"],trend:535,
-ov:"ضابط في جيش الاتحاد يحمي عمال مد خط سكة حديد كانساس باسيفيك من هجمات العصابات قبيل الحرب الأهلية الأمريكية. ستيرلينغ هايدن في فيلم غربي ملون.",
-ovEn:"A Union officer protects the workers building the Kansas Pacific railroad from gang attacks on the eve of the American Civil War. Sterling Hayden in a colour western."},
-{id:"brain-that-wouldnt-die-1962",ar:"المخ الذي رفض الموت",en:"The Brain That Wouldn't Die",year:1962,rating:null,type:"movie",free:true,short:false,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["رعب", "خيال علمي"],trend:536,
-ov:"جراح مجنون يبقي رأس خطيبته حياً بعد حادث سيارة مميت، ثم يخرج باحثاً عن جسد جديد لها. واحد من أشهر أفلام الرعب والخيال العلمي منخفضة التكلفة في الستينيات.",
-ovEn:"A mad surgeon keeps his fiancee's head alive after a fatal car crash, then goes searching for a new body for her. One of the most famous low-budget horror and sci-fi films of the sixties."});
+{id:"milky-way-1936",ar:"طريق التبانة",en:"The Milky Way",year:1936,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٧ دقيقة",lenEn:"1h 27m",q:"SD",genres:["كوميديا", "رومانسي"],trend:524
+},
+{id:"hercules-unchained-1959",ar:"هرقل المتحرر",en:"Hercules Unchained",year:1959,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٦ دقيقة",lenEn:"1h 36m",q:"SD",genres:["مغامرات", "فانتازيا", "أكشن"],trend:525
+},
+{id:"attack-of-the-monsters-1969",ar:"هجوم الوحوش — غاميرا",en:"Attack of the Monsters",year:1969,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٠ دقيقة",lenEn:"1h 20m",q:"SD",genres:["خيال علمي", "مغامرات", "عائلي"],trend:526
+},
+{id:"memphis-belle-1944",ar:"ممفيس بيل — قصة قلعة طائرة",en:"The Memphis Belle: A Story of a Flying Fortress",year:1944,rating:null,type:"movie",free:true,short:false,len:"٤٢ دقيقة",lenEn:"42m",q:"SD",genres:["وثائقي"],trend:527
+},
+{id:"king-solomons-mines-1937",ar:"مناجم الملك سليمان",en:"King Solomon's Mines",year:1937,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٠ دقيقة",lenEn:"1h 20m",q:"SD",genres:["مغامرات", "دراما"],trend:528
+},
+{id:"rock-rock-rock-1956",ar:"روك روك روك",en:"Rock, Rock, Rock",year:1956,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"SD",genres:["كوميديا", "رومانسي", "عائلي"],trend:529
+},
+{id:"bride-of-the-gorilla-1951",ar:"عروس الغوريلا",en:"Bride of the Gorilla",year:1951,rating:null,type:"movie",free:true,short:false,len:"٥٦ دقيقة",lenEn:"56m",q:"SD",genres:["رعب", "دراما"],trend:530
+},
+{id:"sign-of-four-1932",ar:"علامة الأربعة — شيرلوك هولمز",en:"The Sign of Four",year:1932,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٣ دقيقة",lenEn:"1h 13m",q:"SD",genres:["جريمة", "إثارة"],trend:531
+},
+{id:"little-lord-fauntleroy-1936",ar:"اللورد الصغير فونتلروي",en:"Little Lord Fauntleroy",year:1936,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"SD",genres:["دراما", "عائلي"],trend:532
+},
+{id:"two-weeks-to-live-1943",ar:"أسبوعان للعيش",en:"Two Weeks to Live",year:1943,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"SD",genres:["كوميديا"],trend:533
+},
+{id:"we-dive-at-dawn-1943",ar:"نغوص عند الفجر",en:"We Dive at Dawn",year:1943,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"SD",genres:["دراما", "أكشن"],trend:534
+},
+{id:"kansas-pacific-1953",ar:"كانساس باسيفيك",en:"Kansas Pacific",year:1953,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٢ دقيقة",lenEn:"1h 12m",q:"SD",genres:["أكشن", "مغامرات"],trend:535
+},
+{id:"brain-that-wouldnt-die-1962",ar:"المخ الذي رفض الموت",en:"The Brain That Wouldn't Die",year:1962,rating:null,type:"movie",free:true,short:false,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["رعب", "خيال علمي"],trend:536
+});
 DATA.push(
-{id:"ki-and-ka-2016",ar:"كي آند كا",en:"Ki & Ka",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٩ دقيقة",lenEn:"1h 59m",q:"HD",genres:["كوميديا", "رومانسي", "دراما"],trend:602,
-ov:"شاب من عيلة غنية بيحلم يبقى رجل بيت، وبيتجوز سيدة أعمال طموحة، فبيبدّلوا الأدوار التقليدية في جوازهم وسط ضحك ومواقف اجتماعية ذكية. أرجون كابور وكارينا كابور. مترجم عربي، والتشغيل عبر قناة Eros Universe الرسمية على يوتيوب.",
-ovEn:"A rich young man dreams of being a house-husband and marries an ambitious businesswoman; they swap traditional roles in a witty romantic comedy. Arjun Kapoor and Kareena Kapoor. Arabic subtitles, via the official Eros Universe YouTube channel."},
-{id:"tevar-2015",ar:"تيفار",en:"Tevar",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣٠ دقيقة",lenEn:"2h 30m",q:"HD",genres:["أكشن", "رومانسي"],trend:603,
-ov:"شاب من أغرا بيحمي بنت هربانة من سياسي فاسد عايز يتجوزها غصب، فبيتحول لهدف لمطاردة خطيرة في أكشن هندي مشهور. أرجون كابور وسوناكشي سينها ومانوج باجبايي. مترجم عربي، والتشغيل عبر قناة Eros Universe الرسمية على يوتيوب.",
-ovEn:"A young man from Agra protects a girl fleeing a corrupt politician who wants to force her into marriage, becoming the target of a dangerous chase. Arjun Kapoor, Sonakshi Sinha and Manoj Bajpayee. Arabic subtitles, via the official Eros Universe YouTube channel."},
-{id:"u-me-aur-hum-2008",ar:"أنت وأنا ونحن",en:"U Me Aur Hum",year:2008,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣٦ دقيقة",lenEn:"2h 36m",q:"HD",genres:["دراما", "رومانسي"],trend:604,
-ov:"قصة حب تبدأ على سفينة وتصمد قدام اختبار صعب لما الزوجة تصاب بمرض يهدد ذاكرتها، في دراما مؤثرة عن الوفاء. أجاي ديفجان وكاجول. مترجم عربي، والتشغيل عبر قناة Eros Universe الرسمية على يوتيوب.",
-ovEn:"A love story that begins on a cruise faces its hardest test when the wife develops an illness threatening her memory, in a moving drama about devotion. Ajay Devgn and Kajol. Arabic subtitles, via the official Eros Universe YouTube channel."},
-{id:"gandhi-my-father-2007",ar:"غاندي أبي",en:"Gandhi My Father",year:2007,rating:null,type:"movie",free:true,short:false,len:"ساعتان و١٥ دقيقة",lenEn:"2h 15m",q:"HD",genres:["دراما", "تاريخي"],trend:605,
-ov:"العلاقة المؤلمة بين المهاتما غاندي وابنه الأكبر هاريلال، اللي عاش في ظل أب غيّر تاريخ الهند وحاول يلاقي طريقه الخاص. أكشاي خانا وبوميكا تشاولا. مترجم عربي، والتشغيل عبر قناة Eros Universe الرسمية على يوتيوب.",
-ovEn:"The painful bond between Mahatma Gandhi and his eldest son Harilal, who lived in the shadow of a father who changed India's history. Akshaye Khanna and Bhumika Chawla. Arabic subtitles, via the official Eros Universe YouTube channel."},
-{id:"khalig-neama-2007",ar:"خليج نعمة",en:"Khalig Neama (Naama Bay)",year:2007,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٣ دقيقة",lenEn:"1h 43m",q:"HD",genres:["رومانسي", "دراما"],trend:606,
-ov:"مجموعة شباب بيتقابلوا في شرم الشيخ، وكل واحد فيهم شايل حكاية وحلم، فبتتشابك قصص الحب والصداقة على شاطئ خليج نعمة. غادة عادل وأحمد فهمي وباسم ياخور. الحوار عربي، والتشغيل عبر قناة ART أفلام الرسمية على يوتيوب.",
-ovEn:"A group of young people meet in Sharm El Sheikh, each carrying a story and a dream, as love and friendship intertwine on Naama Bay. Ghada Adel, Ahmed Fahmy and Bassem Yakhour. Arabic dialogue, via the official ART Aflam YouTube channel."},
-{id:"bhagam-bhag-2006",ar:"بهاغام بهاغ",en:"Bhagam Bhag",year:2006,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣٣ دقيقة",lenEn:"2h 33m",q:"HD",genres:["كوميديا", "جريمة"],trend:607,
-ov:"فرقة مسرحية مسافرة لندن بتتورط في جريمة قتل ما عملتهاش، فبتبدأ مطاردة كوميدية مجنونة لإثبات براءتها. أكشاي كومار وغوفيندا وباريش راوال. مدبلج بالعربية، والتشغيل عبر قناة Shemaroo الرسمية على يوتيوب.",
-ovEn:"A theatre troupe travelling to London gets framed for a murder it did not commit, sparking a madcap comic chase to prove its innocence. Akshay Kumar, Govinda and Paresh Rawal. Arabic dubbed, via the official Shemaroo YouTube channel."},
-{id:"knight-named-death-2004",ar:"فارس اسمه الموت",en:"A Knight Named Death",year:2004,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٦ دقيقة",lenEn:"1h 46m",q:"HD",genres:["دراما", "تاريخي", "إثارة"],trend:608,
-ov:"في روسيا القيصرية، مجموعة ثوار شباب بيخططوا لاغتيال مسؤول كبير، وبيتصارعوا بين المثل العليا والخوف والحب. فيلم تاريخي من موسفيلم. مترجم عربي، والتشغيل عبر قناة Mosfilm الرسمية على يوتيوب.",
-ovEn:"In tsarist Russia, young revolutionaries plot to assassinate a senior official, torn between ideals, fear and love. A Mosfilm historical drama. Arabic subtitles, via the official Mosfilm YouTube channel."},
-{id:"aankhen-2002",ar:"آنكهي — العيون",en:"Aankhen",year:2002,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣٨ دقيقة",lenEn:"2h 38m",q:"HD",genres:["إثارة", "جريمة", "دراما"],trend:609,
-ov:"مدير بنك غاضب بعد فصله بيخطط لسرقة بنكه بمساعدة ثلاثة مكفوفين درّبهم بنفسه، في إثارة هندية مشهورة ومختلفة. أميتاب باتشان وأكشاي كومار وسوشميتا سين. مدبلج بالعربية، والتشغيل عبر قناة Shemaroo الرسمية على يوتيوب.",
-ovEn:"A furious bank manager, fired from his job, plots to rob his own bank with three blind men he trained himself, in a famous Hindi thriller. Amitabh Bachchan, Akshay Kumar and Sushmita Sen. Arabic dubbed, via the official Shemaroo YouTube channel."},
-{id:"soldier-1998",ar:"سولجار — الجندي",en:"Soldier",year:1998,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣٥ دقيقة",lenEn:"2h 35m",q:"HD",genres:["أكشن", "رومانسي"],trend:610,
-ov:"جندي شاب بيتنكر ويدخل عصابة تجار سلاح عشان ينتقم لأبوه ويكشف الحقيقة، في أكشن هندي من أشهر أفلام التسعينيات. بوبي ديول وبريتي زينتا. مدبلج بالعربية، والتشغيل عبر قناة Shemaroo الرسمية على يوتيوب.",
-ovEn:"A young soldier infiltrates an arms-dealing gang to avenge his father and uncover the truth, in a famous nineties Hindi action film. Bobby Deol and Preity Zinta. Arabic dubbed, via the official Shemaroo YouTube channel."},
-{id:"pyar-kiya-toh-darna-kya-1998",ar:"بيار كيا تو دارنا كيا",en:"Pyaar Kiya To Darna Kya",year:1998,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣٣ دقيقة",lenEn:"2h 33m",q:"HD",genres:["رومانسي", "كوميديا"],trend:611,
-ov:"شاب مرح بيقع في حب طالبة جامعية، لكن أخوها القوي واقف له بالمرصاد، فبيحاول يكسب قلبها ورضا أخوها معاً. سلمان خان وكاجول وأرباز خان. مدبلج بالعربية، والتشغيل عبر قناة Shemaroo الرسمية على يوتيوب.",
-ovEn:"A carefree young man falls for a college student, but her tough brother stands in his way, so he must win both her heart and her brother's approval. Salman Khan, Kajol and Arbaaz Khan. Arabic dubbed, via the official Shemaroo YouTube channel."},
-{id:"raja-hindustani-1996",ar:"راجا هندوستاني",en:"Raja Hindustani",year:1996,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٥٠ دقيقة",lenEn:"2h 50m",q:"HD",genres:["رومانسي", "دراما"],trend:612,
-ov:"سائق تاكسي بسيط من بلدة صغيرة بيحب بنت غنية من المدينة وبيتجوزها، لكن اختلاف الطبقات بيهدد حبهم. عامر خان وكاريشما كابور في واحد من أنجح أفلام بوليوود. مدبلج بالعربية، والتشغيل عبر قناة Shemaroo الرسمية على يوتيوب.",
-ovEn:"A simple taxi driver from a small town falls in love with a rich city girl, but class differences threaten their marriage. Aamir Khan and Karisma Kapoor in one of Bollywood's biggest hits. Arabic dubbed, via the official Shemaroo YouTube channel."},
-{id:"hello-brother-1999",ar:"هالو برازر",en:"Hello Brother",year:1999,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٩ دقائق",lenEn:"2h 9m",q:"HD",genres:["كوميديا", "رومانسي", "أكشن"],trend:613,
-ov:"شاب مرح بيقع في حب طبيبة، وروحه بتفضل تلف حوالين أخوه الشرطي بعد حادث غامض، في كوميديا هندية مشهورة. سلمان خان وراني موكيرجي وأرباز خان. مدبلج بالعربية، والتشغيل عبر قناة Shemaroo الرسمية على يوتيوب.",
-ovEn:"A cheerful young man falls for a doctor, and after a mysterious accident his spirit keeps haunting his policeman brother, in a famous Hindi comedy. Salman Khan, Rani Mukerji and Arbaaz Khan. Arabic dubbed, via the official Shemaroo YouTube channel."},
-{id:"131-ashghal-1993",ar:"١٣١ أشغال",en:"131 Ashghal",year:1993,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٥ دقيقة",lenEn:"1h 55m",q:"HD",genres:["جريمة", "دراما", "إثارة"],trend:614,
-ov:"بائع متجول من بورسعيد بيُتهم ظلماً بقتل صديقه وبيحاول يثبت براءته بمساعدة رفيق سلاحه القديم. نور الشريف وكمال الشناوي وصابرين ونجاح الموجي. الحوار عربي، والتشغيل عبر قناة شركة أفلام النصر الرسمية على يوتيوب.",
-ovEn:"A street vendor from Port Said is unjustly accused of murdering his friend and tries to prove his innocence with his old army companion. Nour El Sherif, Kamal El Shenawy, Sabrien and Nagah El Mougy. Arabic dialogue, via the official El Nasr Film Co. YouTube channel."},
-{id:"shams-el-zanaty-1991",ar:"شمس الزناتي",en:"Shams El Zanaty",year:1991,rating:null,type:"movie",free:true,short:false,len:"ساعتان و١٠ دقائق",lenEn:"2h 10m",q:"HD",genres:["أكشن", "مغامرات"],trend:615,
-ov:"شمس الزناتي ورفاقه بيحموا واحة في الصحراء من عصابة المارشال برعي في معركة أسطورية، من أشهر أفلام الأكشن المصرية. عادل إمام ومحمود حميدة وسوسن بدر. الحوار عربي، والتشغيل عبر قناة ART أفلام الرسمية على يوتيوب.",
-ovEn:"Shams El Zanaty and his companions defend a desert oasis against Marshal Borai's gang in a legendary battle, in one of Egypt's most famous action films. Adel Imam, Mahmoud Hemida and Sawsan Badr. Arabic dialogue, via the official ART Aflam YouTube channel."},
-{id:"mosagal-khatar-1991",ar:"مسجل خطر",en:"Mosagal Khatar (Registered Dangerous)",year:1991,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٩ دقيقة",lenEn:"1h 49m",q:"HD",genres:["أكشن", "دراما"],trend:616,
-ov:"رجل بيخرج من السجن بعد سنين ظلم وبيحاول يبدأ حياة جديدة، لكن الماضي والعصابة اللي ورطته مش سايبينه في حاله. عادل إمام وصلاح قابيل. الحوار عربي، والتشغيل عبر قناة ART أفلام الرسمية على يوتيوب.",
-ovEn:"A man leaves prison after years of injustice and tries to start over, but his past and the gang that framed him will not leave him alone. Adel Imam and Salah Qabil. Arabic dialogue, via the official ART Aflam YouTube channel."},
-{id:"arees-fil-yanasib-1989",ar:"عريس في اليانصيب",en:"Arees Fil Yanasib (A Groom in the Lottery)",year:1989,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٥ دقيقة",lenEn:"1h 45m",q:"HD",genres:["كوميديا", "رومانسي"],trend:617,
-ov:"رجل بسيط بيكسب جائزة كبيرة فجأة، فبتتقلب حياته وبيتحول لمطمع لكل اللي حواليه في كوميديا عائلية محبوبة. سمير غانم ودلال عبد العزيز وحسن مصطفى. الحوار عربي، والتشغيل عبر قناة شركة أفلام النصر الرسمية على يوتيوب.",
-ovEn:"A simple man suddenly wins a big prize, turning his life upside down and making him a target for everyone around him, in a beloved family comedy. Samir Ghanem, Dalal Abdel Aziz and Hassan Mostafa. Arabic dialogue, via the official El Nasr Film Co. YouTube channel."},
-{id:"come-and-see-1985",ar:"تعال وشاهد",en:"Come and See",year:1985,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢٣ دقيقة",lenEn:"2h 23m",q:"HD",genres:["دراما", "حربي"],trend:618,
-ov:"فتى بيلاروسي بينضم للثوار ضد الاحتلال النازي، وبيشوف أهوال الحرب بعينيه في واحد من أعظم أفلام الحرب في تاريخ السينما. إخراج إليم كليموف. مترجم عربي، والتشغيل عبر قناة Mosfilm الرسمية على يوتيوب.",
-ovEn:"A Belarusian boy joins the partisans against the Nazi occupation and witnesses the horrors of war, in one of the greatest war films ever made. Directed by Elem Klimov. Arabic subtitles, via the official Mosfilm YouTube channel."},
-{id:"amar-akbar-anthony-1977",ar:"أمر أكبر أنتوني",en:"Amar Akbar Anthony",year:1977,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٤٧ دقيقة",lenEn:"2h 47m",q:"HD",genres:["كوميديا", "دراما", "أكشن"],trend:619,
-ov:"ثلاثة إخوة بيتفرقوا وهم أطفال وبيكبروا في بيوت وديانات مختلفة، وبعد سنين بتجمعهم الصدفة في ملحمة بوليوودية خالدة. أميتاب باتشان وفينود خانا وريشي كابور. مدبلج بالعربية، والتشغيل عبر قناة Shemaroo الرسمية على يوتيوب.",
-ovEn:"Three brothers separated as children grow up in different homes and faiths, until fate reunites them years later in a timeless Bollywood epic. Amitabh Bachchan, Vinod Khanna and Rishi Kapoor. Arabic dubbed, via the official Shemaroo YouTube channel."},
-{id:"deewaar-1975",ar:"ديوار — الجدار",en:"Deewaar",year:1975,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٤٦ دقيقة",lenEn:"2h 46m",q:"HD",genres:["دراما", "جريمة", "أكشن"],trend:620,
-ov:"أخوان بيكبروا في الفقر، واحد بيبقى ضابط شرطة والتاني زعيم عصابة، فبيتصادموا في صراع أخوي مؤلم. أميتاب باتشان وشاشي كابور في كلاسيكية بوليوود الخالدة. مدبلج بالعربية، والتشغيل عبر قناة Shemaroo الرسمية على يوتيوب.",
-ovEn:"Two brothers raised in poverty grow up on opposite sides of the law — one a police officer, the other a crime boss — in a painful fraternal clash. Amitabh Bachchan and Shashi Kapoor in a timeless Bollywood classic. Arabic dubbed, via the official Shemaroo YouTube channel."},
-{id:"mirror-1975",ar:"المرآة",en:"Mirror",year:1975,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٦ دقيقة",lenEn:"1h 46m",q:"HD",genres:["دراما"],trend:621,
-ov:"رجل يحتضر بيسترجع ذكريات طفولته وأمه والحرب في قصيدة بصرية من أعظم ما قدم أندريه تاركوفسكي. مترجم عربي، والتشغيل عبر قناة Mosfilm الرسمية على يوتيوب.",
-ovEn:"A dying man recalls his childhood, his mother and the war in a visual poem by Andrei Tarkovsky, one of cinema's greatest. Arabic subtitles, via the official Mosfilm YouTube channel."},
-{id:"sabah-el-kheir-ya-zawgaty-1969",ar:"صباح الخير يا زوجتي العزيزة",en:"Sabah El Kheir Ya Zawgaty El Aziza",year:1969,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٥ دقيقة",lenEn:"1h 35m",q:"HD",genres:["كوميديا", "رومانسي"],trend:622,
-ov:"زوجين جداد بيحاولوا يوفقوا بين شغلهم وحياتهم الزوجية وسط مواقف كوميدية من الحياة اليومية. صلاح ذو الفقار ونيللي وتحية كاريوكا. الحوار عربي، والتشغيل عبر قناة شركة أفلام النصر الرسمية على يوتيوب.",
-ovEn:"A newlywed couple try to balance work and married life amid everyday comic situations. Salah Zulfikar, Nelly and Taheyya Kariokka. Arabic dialogue, via the official El Nasr Film Co. YouTube channel."},
-{id:"sayedat-el-qasr-1958",ar:"سيدة القصر",en:"Sayedat El Qasr (Lady of the Palace)",year:1958,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"HD",genres:["رومانسي", "دراما"],trend:623,
-ov:"فتاة فقيرة بتتجوز شاب غني مستهتر وبتحاول تصلح حياته وتكسب احترام أسرته، في رومانسية خالدة. فاتن حمامة وعمر الشريف. الحوار عربي، والتشغيل عبر قناة شركة أفلام النصر الرسمية على يوتيوب.",
-ovEn:"A poor girl marries a reckless rich young man and tries to reform his life and win his family's respect, in a timeless romance. Faten Hamama and Omar Sharif. Arabic dialogue, via the official El Nasr Film Co. YouTube channel."},
-{id:"cranes-are-flying-1957",ar:"عندما تمر طيور الكركي",en:"The Cranes Are Flying",year:1957,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٦ دقيقة",lenEn:"1h 36m",q:"HD",genres:["دراما", "رومانسي", "حربي"],trend:624,
-ov:"حبيبان بتفرقهم الحرب العالمية الثانية، وبتفضل الفتاة تدور على الأمل وسط الفقد، في تحفة سوفيتية فازت بالسعفة الذهبية في كان. مترجم عربي، والتشغيل عبر قناة Mosfilm الرسمية على يوتيوب.",
-ovEn:"Two lovers are separated by the Second World War, and the girl holds on to hope amid loss, in a Soviet masterpiece that won the Palme d'Or at Cannes. Arabic subtitles, via the official Mosfilm YouTube channel."},
-{id:"abu-halmous-1947",ar:"أبو حلموس",en:"Abu Halmous",year:1947,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"HD",genres:["كوميديا"],trend:625,
-ov:"محاسب بسيط بيشتغل في محل مجوهرات وبيتورط في سرقة ومواقف كوميدية لا تنتهي، من كلاسيكيات نجيب الريحاني. نجيب الريحاني وزوزو شكيب. الحوار عربي، والتشغيل عبر قناة ART أفلام الرسمية على يوتيوب.",
-ovEn:"A humble accountant working in a jewellery shop gets tangled in a theft and endless comic situations, in a Naguib El Rihani classic. Naguib El Rihani and Zouzou Shakib. Arabic dialogue, via the official ART Aflam YouTube channel."});
+{id:"ki-and-ka-2016",ar:"كي آند كا",en:"Ki & Ka",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٩ دقيقة",lenEn:"1h 59m",q:"HD",genres:["كوميديا", "رومانسي", "دراما"],trend:602
+},
+{id:"tevar-2015",ar:"تيفار",en:"Tevar",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣٠ دقيقة",lenEn:"2h 30m",q:"HD",genres:["أكشن", "رومانسي"],trend:603
+},
+{id:"u-me-aur-hum-2008",ar:"أنت وأنا ونحن",en:"U Me Aur Hum",year:2008,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣٦ دقيقة",lenEn:"2h 36m",q:"HD",genres:["دراما", "رومانسي"],trend:604
+},
+{id:"gandhi-my-father-2007",ar:"غاندي أبي",en:"Gandhi My Father",year:2007,rating:null,type:"movie",free:true,short:false,len:"ساعتان و١٥ دقيقة",lenEn:"2h 15m",q:"HD",genres:["دراما", "تاريخي"],trend:605
+},
+{id:"khalig-neama-2007",ar:"خليج نعمة",en:"Khalig Neama (Naama Bay)",year:2007,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٣ دقيقة",lenEn:"1h 43m",q:"HD",genres:["رومانسي", "دراما"],trend:606
+},
+{id:"bhagam-bhag-2006",ar:"بهاغام بهاغ",en:"Bhagam Bhag",year:2006,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣٣ دقيقة",lenEn:"2h 33m",q:"HD",genres:["كوميديا", "جريمة"],trend:607
+},
+{id:"knight-named-death-2004",ar:"فارس اسمه الموت",en:"A Knight Named Death",year:2004,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٦ دقيقة",lenEn:"1h 46m",q:"HD",genres:["دراما", "تاريخي", "إثارة"],trend:608
+},
+{id:"aankhen-2002",ar:"آنكهي — العيون",en:"Aankhen",year:2002,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣٨ دقيقة",lenEn:"2h 38m",q:"HD",genres:["إثارة", "جريمة", "دراما"],trend:609
+},
+{id:"soldier-1998",ar:"سولجار — الجندي",en:"Soldier",year:1998,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣٥ دقيقة",lenEn:"2h 35m",q:"HD",genres:["أكشن", "رومانسي"],trend:610
+},
+{id:"pyar-kiya-toh-darna-kya-1998",ar:"بيار كيا تو دارنا كيا",en:"Pyaar Kiya To Darna Kya",year:1998,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣٣ دقيقة",lenEn:"2h 33m",q:"HD",genres:["رومانسي", "كوميديا"],trend:611
+},
+{id:"raja-hindustani-1996",ar:"راجا هندوستاني",en:"Raja Hindustani",year:1996,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٥٠ دقيقة",lenEn:"2h 50m",q:"HD",genres:["رومانسي", "دراما"],trend:612
+},
+{id:"hello-brother-1999",ar:"هالو برازر",en:"Hello Brother",year:1999,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٩ دقائق",lenEn:"2h 9m",q:"HD",genres:["كوميديا", "رومانسي", "أكشن"],trend:613
+},
+{id:"131-ashghal-1993",ar:"١٣١ أشغال",en:"131 Ashghal",year:1993,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٥ دقيقة",lenEn:"1h 55m",q:"HD",genres:["جريمة", "دراما", "إثارة"],trend:614
+},
+{id:"shams-el-zanaty-1991",ar:"شمس الزناتي",en:"Shams El Zanaty",year:1991,rating:null,type:"movie",free:true,short:false,len:"ساعتان و١٠ دقائق",lenEn:"2h 10m",q:"HD",genres:["أكشن", "مغامرات"],trend:615
+},
+{id:"mosagal-khatar-1991",ar:"مسجل خطر",en:"Mosagal Khatar (Registered Dangerous)",year:1991,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٩ دقيقة",lenEn:"1h 49m",q:"HD",genres:["أكشن", "دراما"],trend:616
+},
+{id:"arees-fil-yanasib-1989",ar:"عريس في اليانصيب",en:"Arees Fil Yanasib (A Groom in the Lottery)",year:1989,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٥ دقيقة",lenEn:"1h 45m",q:"HD",genres:["كوميديا", "رومانسي"],trend:617
+},
+{id:"come-and-see-1985",ar:"تعال وشاهد",en:"Come and See",year:1985,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢٣ دقيقة",lenEn:"2h 23m",q:"HD",genres:["دراما", "حرب"],trend:618
+},
+{id:"amar-akbar-anthony-1977",ar:"أمر أكبر أنتوني",en:"Amar Akbar Anthony",year:1977,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٤٧ دقيقة",lenEn:"2h 47m",q:"HD",genres:["كوميديا", "دراما", "أكشن"],trend:619
+},
+{id:"deewaar-1975",ar:"ديوار — الجدار",en:"Deewaar",year:1975,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٤٦ دقيقة",lenEn:"2h 46m",q:"HD",genres:["دراما", "جريمة", "أكشن"],trend:620
+},
+{id:"mirror-1975",ar:"المرآة",en:"Mirror",year:1975,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٦ دقيقة",lenEn:"1h 46m",q:"HD",genres:["دراما"],trend:621
+},
+{id:"sabah-el-kheir-ya-zawgaty-1969",ar:"صباح الخير يا زوجتي العزيزة",en:"Sabah El Kheir Ya Zawgaty El Aziza",year:1969,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٥ دقيقة",lenEn:"1h 35m",q:"HD",genres:["كوميديا", "رومانسي"],trend:622
+},
+{id:"sayedat-el-qasr-1958",ar:"سيدة القصر",en:"Sayedat El Qasr (Lady of the Palace)",year:1958,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"HD",genres:["رومانسي", "دراما"],trend:623
+},
+{id:"cranes-are-flying-1957",ar:"عندما تمر طيور الكركي",en:"The Cranes Are Flying",year:1957,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٦ دقيقة",lenEn:"1h 36m",q:"HD",genres:["دراما", "رومانسي", "حرب"],trend:624
+},
+{id:"abu-halmous-1947",ar:"أبو حلموس",en:"Abu Halmous",year:1947,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"HD",genres:["كوميديا"],trend:625
+});
 DATA.forEach(function(m){ byId[m.id]=m; m.country = COUNTRY_BY_ID[m.id] || "أمريكا"; });
 DATA.push(
-{id:"ten-commandments-1923",ar:"الوصايا العشر",en:"The Ten Commandments",year:1923,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢٥ دقيقة",lenEn:"2h 25m",q:"SD",genres:["دراما", "مغامرات", "عائلي"],trend:537,
-ov:"ملحمة سيسيل بي ديميل الصامتة الأولى عن الوصايا العشر: قصة موسى وخروج بني إسرائيل من مصر، ثم قصة حديثة عن أخوين يختبر إيمانهما بالوصايا. من أعظم ملاحم السينما الصامتة، بمشاهد جماعية ضخمة وتلوين يدوي في بعض المشاهد.",
-ovEn:"Cecil B. DeMille's first silent epic of the Ten Commandments: the story of Moses and the Exodus from Egypt, followed by a modern tale of two brothers whose faith in the commandments is tested. One of the greatest silent epics, with huge crowd scenes and hand-coloured sequences."},
-{id:"black-pirate-1926",ar:"القرصان الأسود",en:"The Black Pirate",year:1926,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٥ دقيقة",lenEn:"1h 35m",q:"SD",genres:["مغامرات", "أكشن", "رومانسي"],trend:538,
-ov:"دوغلاس فيربانكس في مغامرة قراصنة ملونة بتقنية التكنيكولور: شاب ينضم إلى عصابة قراصنة لينتقم لوالده ويحمي أميرة أسيرة، وفيه مشهد الانزلاق الشهير على الشراع بالسيف. من أجمل أفلام المغامرات الصامتة.",
-ovEn:"Douglas Fairbanks in a Technicolor pirate adventure: a young man joins a pirate crew to avenge his father and protect a captive princess, featuring the famous sail-sliding sword stunt. One of the most beautiful silent adventure films."},
-{id:"grandmas-boy-1922",ar:"حفيد الجدة",en:"Grandma's Boy",year:1922,rating:null,type:"movie",free:true,short:false,len:"٥٦ دقيقة",lenEn:"56m",q:"SD",genres:["كوميديا", "رومانسي", "عائلي"],trend:539,
-ov:"هارولد لويد في أول أفلامه الطويلة: شاب خجول جبان تحكي له جدته قصة جده البطل وتعطيه تميمة سحرية، فيتحول إلى أشجع رجل في البلدة ويطارد مجرماً هارباً. كوميديا عائلية دافئة من كلاسيكيات السينما الصامتة.",
-ovEn:"Harold Lloyd in his first feature: a shy cowardly young man hears his grandmother's story of his heroic grandfather and receives a magic charm, becoming the bravest man in town and hunting an escaped criminal. A warm family comedy from the silent classics."},
-{id:"night-counting-years-1969",ar:"المومياء",en:"The Night of Counting the Years",year:1969,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٤ دقيقة",lenEn:"1h 44m",q:"SD",genres:["دراما", "إثارة"],trend:540,
-ov:"تحفة شادي عبد السلام، أشهر فيلم مصري في قوائم السينما العالمية: قبيلة في صعيد مصر تعيش على سرقة مقابر الفراعنة، والابن الأصغر ونيس يتمزق بين طاعة أهله وحماية آثار أجداده. بالعربية، وبترجمة عربية جاهزة على الشاشة.",
-ovEn:"Shadi Abdel Salam's masterpiece, the most celebrated Egyptian film in world cinema lists: a tribe in Upper Egypt lives by robbing pharaonic tombs, and the youngest son, Wanis, is torn between obeying his family and protecting his ancestors' heritage. In Arabic, with ready Arabic subtitles on screen."},
-{id:"scrooge-1935",ar:"سكروج — ترنيمة عيد الميلاد",en:"Scrooge",year:1935,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"SD",genres:["دراما", "عائلي", "فانتازيا"],trend:541,
-ov:"سيمور هيكس في النسخة البريطانية الكلاسيكية من «ترنيمة عيد الميلاد» لتشارلز ديكنز: البخيل سكروج تزوره أشباح الماضي والحاضر والمستقبل في ليلة واحدة فيتغير قلبه تماماً. فيلم عائلي دافئ من أقدم نسخ القصة الناطقة.",
-ovEn:"Seymour Hicks in the classic British version of Charles Dickens' A Christmas Carol: the miser Scrooge is visited by the ghosts of past, present and future in one night, and his heart changes completely. A warm family film and one of the earliest talking versions of the story."},
-{id:"study-in-scarlet-1933",ar:"دراسة في اللون القرمزي",en:"A Study in Scarlet",year:1933,rating:null,type:"movie",free:true,short:false,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["جريمة", "إثارة"],trend:542,
-ov:"ريجينالد أوين في دور شيرلوك هولمز وآنا ماي وونغ في لغز قتل غامض حول جمعية سرية وخاتم زواج وكنز مخفي، عن رواية آرثر كونان دويل الأولى لهولمز. لغز كلاسيكي لعشاق المحقق الأشهر في العالم.",
-ovEn:"Reginald Owen as Sherlock Holmes and Anna May Wong in a murder mystery involving a secret society, a wedding ring and a hidden treasure, from Arthur Conan Doyle's first Holmes novel. A classic mystery for fans of the world's most famous detective."},
-{id:"little-men-1940",ar:"رجال صغار",en:"Little Men",year:1940,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٣ دقيقة",lenEn:"1h 23m",q:"SD",genres:["دراما", "عائلي", "كوميديا"],trend:543,
-ov:"كاي فرانسيس وجاك أوكي في الجزء الثاني من «نساء صغيرات» للويزا ماي ألكوت: جو تدير مدرسة للأولاد في بلومفيلد، ويصل محتال عجوز وابنه الصغير فيقلبان حياة المدرسة رأساً على عقب. دراما عائلية لطيفة.",
-ovEn:"Kay Francis and Jack Oakie in the sequel to Louisa May Alcott's Little Women: Jo runs a school for boys at Plumfield, and an old con man and his young son arrive and turn school life upside down. A gentle family drama."},
-{id:"our-town-1940",ar:"بلدتنا",en:"Our Town",year:1940,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٧ دقيقة",lenEn:"1h 27m",q:"SD",genres:["دراما", "رومانسي"],trend:544,
-ov:"ويليام هولدن ومارثا سكوت في النسخة السينمائية من مسرحية ثورنتون وايلدر الحائزة على بوليتزر: حياة بلدة أمريكية صغيرة وحب جورج وإميلي من الطفولة إلى الزواج وما بعده. من أرقّ الأفلام الأمريكية الكلاسيكية وأشهرها.",
-ovEn:"William Holden and Martha Scott in the film version of Thornton Wilder's Pulitzer Prize play: life in a small American town and the love of George and Emily from childhood to marriage and beyond. One of the most tender and famous American classics."},
-{id:"great-commandment-1939",ar:"الوصية العظمى",en:"The Great Commandment",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٠ دقيقة",lenEn:"1h 20m",q:"SD",genres:["دراما", "عائلي"],trend:545,
-ov:"دراما دينية من زمن المسيح: شاب يهودي غاضب من الاحتلال الروماني يخطط للثورة، ثم يسمع تعاليم المحبة والغفران فيتغير قلبه وينقذ أعداءه. فيلم مؤثر عن التسامح من إنتاج شركة كاتدرال فيلمز.",
-ovEn:"A religious drama from the time of Christ: a young man angry at the Roman occupation plans revolt, then hears the teachings of love and forgiveness, and his heart changes as he saves his enemies. A moving film about tolerance from Cathedral Films."},
-{id:"hercules-babylon-1964",ar:"هرقل وطغاة بابل",en:"Hercules and the Tyrants of Babylon",year:1964,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"SD",genres:["مغامرات", "أكشن", "فانتازيا"],trend:546,
-ov:"روك ستيفنز في دور هرقل في مغامرة إيطالية ملونة: ملكة بابل الشريرة وطغاتها الثلاثة يخطفون ملكة شابة، وهرقل وحده يواجه جيوش بابل وعجلاتها الحربية لإنقاذها. أكشن عضلات كلاسيكي من عصر أفلام هرقل الذهبي.",
-ovEn:"Rock Stevens as Hercules in a colourful Italian adventure: Babylon's wicked queen and her three tyrants kidnap a young queen, and Hercules alone faces Babylon's armies and war chariots to rescue her. Classic muscle action from the golden age of Hercules films."},
-{id:"attack-from-space-1964",ar:"هجوم من الفضاء",en:"Attack from Space",year:1964,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٦ دقيقة",lenEn:"1h 16m",q:"SD",genres:["خيال علمي", "مغامرات", "عائلي"],trend:547,
-ov:"ستارمان، البطل الياباني الخارق، يطير من كوكب الزمرد لإنقاذ الأرض من غزاة فضائيين يريدون تدميرها بصواريخ نووية. مغامرة خيال علمي عائلية ملونة من سلسلة ستارمان الشهيرة في اليابان.",
-ovEn:"Starman, the Japanese superhero, flies from the Emerald Planet to save Earth from alien invaders who want to destroy it with nuclear missiles. A colourful family science-fiction adventure from Japan's famous Starman series."},
-{id:"the-hoodlum-1951",ar:"البلطجي",en:"The Hoodlum",year:1951,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["جريمة", "دراما", "إثارة"],trend:548,
-ov:"لورانس تيرني، أشهر من لعب دور ديلينجر، في فيلم جريمة قاسٍ: مجرم يخرج من السجن بمساعدة أمه الطيبة لكنه يعود إلى طريق الشر ويخطط لسرقة بنك كبيرة. نوار أمريكي من أقسى أفلام الخمسينيات وأشهرها عند عشاق النوار.",
-ovEn:"Lawrence Tierney, famous for playing Dillinger, in a hard crime film: a criminal leaves prison with his kind mother's help but returns to evil and plans a big bank robbery. An American noir among the toughest and most famous of the fifties for noir lovers."},
-{id:"my-pal-trigger-1946",ar:"صديقي تريغر",en:"My Pal Trigger",year:1946,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"SD",genres:["مغامرات", "عائلي", "أكشن"],trend:549,
-ov:"روي روجرز، ملك الكاوبوي، يحكي قصة حصانه الشهير تريغر من ولادته: روي يُتهم ظلماً بقتل حصان سباق، فيهرب ويربي المهر الصغير تريغر حتى يكبر ويساعده على إثبات براءته. فيلم غربي عائلي ملون محبوب.",
-ovEn:"Roy Rogers, King of the Cowboys, tells the story of his famous horse Trigger from birth: Roy is falsely accused of killing a racehorse, escapes and raises the foal Trigger, who grows up to help prove his innocence. A beloved colour family western."});
+{id:"ten-commandments-1923",ar:"الوصايا العشر",en:"The Ten Commandments",year:1923,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢٥ دقيقة",lenEn:"2h 25m",q:"SD",genres:["دراما", "مغامرات", "عائلي"],trend:537
+},
+{id:"black-pirate-1926",ar:"القرصان الأسود",en:"The Black Pirate",year:1926,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٥ دقيقة",lenEn:"1h 35m",q:"SD",genres:["مغامرات", "أكشن", "رومانسي"],trend:538
+},
+{id:"grandmas-boy-1922",ar:"حفيد الجدة",en:"Grandma's Boy",year:1922,rating:null,type:"movie",free:true,short:false,len:"٥٦ دقيقة",lenEn:"56m",q:"SD",genres:["كوميديا", "رومانسي", "عائلي"],trend:539
+},
+{id:"night-counting-years-1969",ar:"المومياء",en:"The Night of Counting the Years",year:1969,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٤ دقيقة",lenEn:"1h 44m",q:"SD",genres:["دراما", "إثارة"],trend:540
+},
+{id:"scrooge-1935",ar:"سكروج — ترنيمة عيد الميلاد",en:"Scrooge",year:1935,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"SD",genres:["دراما", "عائلي", "فانتازيا"],trend:541
+},
+{id:"study-in-scarlet-1933",ar:"دراسة في اللون القرمزي",en:"A Study in Scarlet",year:1933,rating:null,type:"movie",free:true,short:false,len:"ساعة و١١ دقيقة",lenEn:"1h 11m",q:"SD",genres:["جريمة", "إثارة"],trend:542
+},
+{id:"little-men-1940",ar:"رجال صغار",en:"Little Men",year:1940,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٣ دقيقة",lenEn:"1h 23m",q:"SD",genres:["دراما", "عائلي", "كوميديا"],trend:543
+},
+{id:"our-town-1940",ar:"بلدتنا",en:"Our Town",year:1940,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٧ دقيقة",lenEn:"1h 27m",q:"SD",genres:["دراما", "رومانسي"],trend:544
+},
+{id:"great-commandment-1939",ar:"الوصية العظمى",en:"The Great Commandment",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٠ دقيقة",lenEn:"1h 20m",q:"SD",genres:["دراما", "عائلي"],trend:545
+},
+{id:"hercules-babylon-1964",ar:"هرقل وطغاة بابل",en:"Hercules and the Tyrants of Babylon",year:1964,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"SD",genres:["مغامرات", "أكشن", "فانتازيا"],trend:546
+},
+{id:"attack-from-space-1964",ar:"هجوم من الفضاء",en:"Attack from Space",year:1964,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٦ دقيقة",lenEn:"1h 16m",q:"SD",genres:["خيال علمي", "مغامرات", "عائلي"],trend:547
+},
+{id:"the-hoodlum-1951",ar:"البلطجي",en:"The Hoodlum",year:1951,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["جريمة", "دراما", "إثارة"],trend:548
+},
+{id:"my-pal-trigger-1946",ar:"صديقي تريغر",en:"My Pal Trigger",year:1946,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"SD",genres:["مغامرات", "عائلي", "أكشن"],trend:549
+});
 DATA.push(
-{id:"the-second-woman-1950",ar:"المرأة الثانية",en:"The Second Woman",year:1950,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣١ دقيقة",lenEn:"1h 31m",q:"SD",genres:["دراما", "إثارة", "رومانسي"],trend:550,
-ov:"مهندس معماري يعيش في عزلة بعد موت خطيبته في حريق غامض، فتدخل حياته كاتبة شابة تحاول إنقاذه من ذكرياته، بينما تتوالى حوادث غريبة حوله. روبرت يونغ وبيتسي دريك في دراما نفسية مشوّقة.",
-ovEn:"An architect lives in isolation after his fiancée died in a mysterious fire, until a young writer enters his life and tries to save him from his memories while strange accidents keep happening around him. Robert Young and Betsy Drake in a gripping psychological drama."},
-{id:"the-ghost-train-1941",ar:"قطار الأشباح",en:"The Ghost Train",year:1941,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢١ دقيقة",lenEn:"1h 21m",q:"SD",genres:["كوميديا", "رعب", "إثارة"],trend:551,
-ov:"مسافرون يتقطع بهم السبل في محطة قطار نائية في ليلة عاصفة، ويحذّرهم ناظر المحطة من قطار أشباح يقتل كل من يراه. آرثر آسكي في كوميديا رعب بريطانية كلاسيكية محبوبة.",
-ovEn:"Travellers are stranded at a remote railway station on a stormy night, and the stationmaster warns them of a ghost train that kills everyone who sees it. Arthur Askey in a beloved classic British horror comedy."},
-{id:"dick-tracy-1945",ar:"ديك تريسي",en:"Dick Tracy",year:1945,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقة",lenEn:"1h 1m",q:"SD",genres:["جريمة", "أكشن", "إثارة"],trend:552,
-ov:"المحقق الشهير ديك تريسي يطارد قاتلاً متسلسلاً يترك ضحاياه بلا أثر، في سباق مع الزمن قبل جريمته التالية. مورغان كونواي في أول أفلام ديك تريسي السينمائية.",
-ovEn:"Famous detective Dick Tracy hunts a serial killer who leaves his victims without a trace, racing against time before the next murder. Morgan Conway in the first Dick Tracy feature film."},
-{id:"night-tide-1961",ar:"مدّ الليل",en:"Night Tide",year:1961,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٨ دقيقة",lenEn:"1h 28m",q:"SD",genres:["فانتازيا", "رومانسي", "دراما"],trend:553,
-ov:"بحّار شاب يقع في حب فتاة غامضة تعمل في كرنفال على الشاطئ وتؤمن أنها حورية بحر قاتلة. دينيس هوبر في فيلم شاعري غريب عن الحب والأسطورة.",
-ovEn:"A young sailor falls in love with a mysterious girl who works at a seaside carnival and believes she is a deadly mermaid. Dennis Hopper in a strange, poetic film about love and myth."},
-{id:"revenge-of-the-zombies-1943",ar:"انتقام الزومبي",en:"Revenge of the Zombies",year:1943,rating:null,type:"movie",free:true,short:false,len:"٥٩ دقيقة",lenEn:"59m",q:"SD",genres:["رعب", "إثارة"],trend:554,
-ov:"عالم مجنون في مستنقعات لويزيانا يعيد الموتى إلى الحياة ليصنع جيشاً من الزومبي لصالح أعداء بلاده في الحرب. جون كارادين في رعب كلاسيكي من زمن الحرب العالمية الثانية.",
-ovEn:"A mad scientist in the Louisiana swamps brings the dead back to life to build an army of zombies for his country's wartime enemies. John Carradine in a classic World War II-era horror film."},
-{id:"beast-from-haunted-cave-1959",ar:"وحش الكهف المسكون",en:"Beast from Haunted Cave",year:1959,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٢ دقيقة",lenEn:"1h 12m",q:"SD",genres:["رعب", "خيال علمي", "إثارة"],trend:555,
-ov:"لصوص يهربون بغنيمتهم إلى كوخ ثلجي منعزل، فيطاردهم وحش غامض يعيش في كهف قريب ويصطادهم واحداً تلو الآخر. مونتي هيلمان في رعب ثلجي مشوّق.",
-ovEn:"Thieves flee with their loot to an isolated snowbound cabin, where a mysterious beast from a nearby cave hunts them down one by one. Monte Hellman's gripping snowbound horror film."},
-{id:"cat-women-of-the-moon-1953",ar:"نساء القمر القطط",en:"Cat-Women of the Moon",year:1953,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤ دقائق",lenEn:"1h 4m",q:"SD",genres:["خيال علمي", "مغامرات"],trend:556,
-ov:"أول رحلة إلى القمر تكتشف حضارة نسائية تعيش في كهوفه وتخطط لغزو الأرض، فيقع الطاقم في قبضتهن. خيال علمي كلاسيكي من الخمسينيات بكل سحره الغريب.",
-ovEn:"The first voyage to the Moon discovers a civilization of women living in its caves who plan to invade Earth, and the crew falls into their hands. A classic 1950s science-fiction film with all its strange charm."},
-{id:"missile-to-the-moon-1958",ar:"صاروخ إلى القمر",en:"Missile to the Moon",year:1958,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٧ دقيقة",lenEn:"1h 17m",q:"SD",genres:["خيال علمي", "مغامرات"],trend:557,
-ov:"عالم يطلق صاروخه إلى القمر سراً وعلى متنه سجينان هاربان، فيكتشفون حضارة قمرية ووحشاً عملاقاً. مغامرة خيال علمي ملونة من أواخر الخمسينيات.",
-ovEn:"A scientist secretly launches his rocket to the Moon with two escaped convicts aboard, and they discover a lunar civilization and a giant creature. A colourful late-1950s science-fiction adventure."},
-{id:"valley-of-the-zombies-1946",ar:"وادي الزومبي",en:"Valley of the Zombies",year:1946,rating:null,type:"movie",free:true,short:false,len:"٥٥ دقيقة",lenEn:"55m",q:"SD",genres:["رعب", "إثارة", "جريمة"],trend:558,
-ov:"مجرم أُعدم ظلماً يعود من الموت لينتقم ممن تسببوا في إعدامه، والمحققون يطاردون رجلاً لا يموت. رعب جمهوري سريع الإيقاع من الأربعينيات.",
-ovEn:"A criminal executed unjustly returns from the dead to take revenge on those who sent him to his death, while detectives hunt a man who cannot die. A fast-paced 1940s Republic horror film."},
-{id:"a-shriek-in-the-night-1933",ar:"صرخة في الليل",en:"A Shriek in the Night",year:1933,rating:null,type:"movie",free:true,short:false,len:"ساعة و٧ دقائق",lenEn:"1h 7m",q:"SD",genres:["جريمة", "إثارة", "كوميديا"],trend:559,
-ov:"صحفية شابة ومحقق يتنافسان على حل لغز جرائم قتل في مبنى سكني، حيث يسقط الضحايا من النوافذ واحداً تلو الآخر. جينجر روجرز في غموض خفيف من الثلاثينيات.",
-ovEn:"A young reporter and a detective compete to solve a series of murders in an apartment building, where victims fall from the windows one after another. Ginger Rogers in a light 1930s mystery."},
-{id:"this-is-the-army-1943",ar:"هذا هو الجيش",en:"This Is the Army",year:1943,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٤ دقيقة",lenEn:"1h 54m",q:"SD",genres:["كوميديا", "دراما", "عائلي"],trend:560,
-ov:"العرض الموسيقي الشهير لإيرفينغ برلين الذي قدّمه جنود حقيقيون في الحرب العالمية الثانية، بأغانٍ واستعراضات ملونة. رونالد ريغان وجورج ميرفي في كلاسيكية وطنية محبوبة.",
-ovEn:"Irving Berlin's famous musical revue performed by real soldiers during World War II, with songs and colourful production numbers. Ronald Reagan and George Murphy in a beloved patriotic classic."},
-{id:"house-of-secrets-1936",ar:"بيت الأسرار",en:"House of Secrets",year:1936,rating:null,type:"movie",free:true,short:false,len:"ساعة و٨ دقائق",lenEn:"1h 8m",q:"SD",genres:["إثارة", "جريمة"],trend:561,
-ov:"شاب يرث قصراً غامضاً في إنجلترا فيكتشف أن عصابة تبحث فيه عن كنز مخفي، وأن للبيت أسراراً قاتلة. غموض كلاسيكي من رواية سيدني هورلر.",
-ovEn:"A young man inherits a mysterious mansion in England and discovers that a gang is searching it for hidden treasure, and that the house holds deadly secrets. A classic mystery from Sidney Horler's novel."},
-{id:"war-comes-to-america-1945",ar:"الحرب تصل إلى أمريكا",en:"War Comes to America",year:1945,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["وثائقي"],trend:562,
-ov:"الجزء الأخير من سلسلة فرانك كابرا الوثائقية الشهيرة «لماذا نحارب»، يروي كيف دخلت أمريكا الحرب العالمية الثانية بعد بيرل هاربر. وثائقي تاريخي مهم بصور حقيقية نادرة.",
-ovEn:"The final part of Frank Capra's famous Why We Fight documentary series, telling how America entered World War II after Pearl Harbor. An important historical documentary with rare real footage."});
+{id:"the-second-woman-1950",ar:"المرأة الثانية",en:"The Second Woman",year:1950,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣١ دقيقة",lenEn:"1h 31m",q:"SD",genres:["دراما", "إثارة", "رومانسي"],trend:550
+},
+{id:"the-ghost-train-1941",ar:"قطار الأشباح",en:"The Ghost Train",year:1941,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢١ دقيقة",lenEn:"1h 21m",q:"SD",genres:["كوميديا", "رعب", "إثارة"],trend:551
+},
+{id:"dick-tracy-1945",ar:"ديك تريسي",en:"Dick Tracy",year:1945,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقة",lenEn:"1h 1m",q:"SD",genres:["جريمة", "أكشن", "إثارة"],trend:552
+},
+{id:"night-tide-1961",ar:"مدّ الليل",en:"Night Tide",year:1961,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٨ دقيقة",lenEn:"1h 28m",q:"SD",genres:["فانتازيا", "رومانسي", "دراما"],trend:553
+},
+{id:"revenge-of-the-zombies-1943",ar:"انتقام الزومبي",en:"Revenge of the Zombies",year:1943,rating:null,type:"movie",free:true,short:false,len:"٥٩ دقيقة",lenEn:"59m",q:"SD",genres:["رعب", "إثارة"],trend:554
+},
+{id:"beast-from-haunted-cave-1959",ar:"وحش الكهف المسكون",en:"Beast from Haunted Cave",year:1959,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٢ دقيقة",lenEn:"1h 12m",q:"SD",genres:["رعب", "خيال علمي", "إثارة"],trend:555
+},
+{id:"cat-women-of-the-moon-1953",ar:"نساء القمر القطط",en:"Cat-Women of the Moon",year:1953,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤ دقائق",lenEn:"1h 4m",q:"SD",genres:["خيال علمي", "مغامرات"],trend:556
+},
+{id:"missile-to-the-moon-1958",ar:"صاروخ إلى القمر",en:"Missile to the Moon",year:1958,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٧ دقيقة",lenEn:"1h 17m",q:"SD",genres:["خيال علمي", "مغامرات"],trend:557
+},
+{id:"valley-of-the-zombies-1946",ar:"وادي الزومبي",en:"Valley of the Zombies",year:1946,rating:null,type:"movie",free:true,short:false,len:"٥٥ دقيقة",lenEn:"55m",q:"SD",genres:["رعب", "إثارة", "جريمة"],trend:558
+},
+{id:"a-shriek-in-the-night-1933",ar:"صرخة في الليل",en:"A Shriek in the Night",year:1933,rating:null,type:"movie",free:true,short:false,len:"ساعة و٧ دقائق",lenEn:"1h 7m",q:"SD",genres:["جريمة", "إثارة", "كوميديا"],trend:559
+},
+{id:"this-is-the-army-1943",ar:"هذا هو الجيش",en:"This Is the Army",year:1943,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٤ دقيقة",lenEn:"1h 54m",q:"SD",genres:["كوميديا", "دراما", "عائلي"],trend:560
+},
+{id:"house-of-secrets-1936",ar:"بيت الأسرار",en:"House of Secrets",year:1936,rating:null,type:"movie",free:true,short:false,len:"ساعة و٨ دقائق",lenEn:"1h 8m",q:"SD",genres:["إثارة", "جريمة"],trend:561
+},
+{id:"war-comes-to-america-1945",ar:"الحرب تصل إلى أمريكا",en:"War Comes to America",year:1945,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["وثائقي"],trend:562
+});
 DATA.forEach(function(m){ byId[m.id]=m; m.country = COUNTRY_BY_ID[m.id] || "أمريكا"; });
 DATA.push(
-{id:"babes-in-toyland-1934",ar:"أطفال في بلاد الألعاب — لوريل وهاردي",en:"Babes in Toyland",year:1934,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"SD",genres:["كوميديا", "فانتازيا", "عائلي"],trend:563,
-ov:"لوريل وهاردي يعيشان في بلاد الألعاب الخيالية، ويحاولان إنقاذ صديقتهما من زواج قسري من الشرير بارنابي، قبل أن يهاجم جيش من الأشرار المدينة ويتصدى له جنود لعب خشبيون. من أحب أفلام لوريل وهاردي العائلية.",
-ovEn:"Laurel and Hardy live in the fairytale Toyland and try to save their friend from a forced marriage to the villain Barnaby, before an army of bogeymen attacks the town and wooden toy soldiers march to its defence. One of Laurel and Hardy's most beloved family films."},
-{id:"blue-steel-1934",ar:"الفولاذ الأزرق",en:"Blue Steel",year:1934,rating:null,type:"movie",free:true,short:false,len:"٥٤ دقيقة",lenEn:"54m",q:"SD",genres:["أكشن", "مغامرات"],trend:564,
-ov:"رجل قانون متخفٍّ يصل إلى بلدة حدودية تروّعها عصابة تسرق شحنات الرواتب، فيتظاهر بأنه خارج عن القانون ليتسلل بينهم ويكشف زعيمهم. جون وين الشاب في فيلم غربي سريع من سلسلة لون ستار.",
-ovEn:"An undercover lawman rides into a border town terrorised by a gang robbing payroll shipments, and poses as an outlaw to infiltrate them and unmask their leader. A young John Wayne in a fast Lone Star western."},
-{id:"too-late-for-tears-1949",ar:"فات الأوان للدموع",en:"Too Late for Tears",year:1949,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"HD",genres:["جريمة", "إثارة", "دراما"],trend:565,
-ov:"حقيبة مليئة بالمال تُلقى بالخطأ في سيارة زوجين، فتتمسك الزوجة بالثروة وترفض تسليمها للشرطة، وتنجرّ إلى سلسلة من الأكاذيب والجرائم. إليزابيث سكوت ودان دوريا في فيلم نوار مشدود من أجمل أفلام الأربعينيات.",
-ovEn:"A bag full of money is tossed by mistake into a couple's car, and the wife clings to the fortune, refuses to hand it to the police, and is dragged into a chain of lies and crimes. Lizabeth Scott and Dan Duryea in a tense film noir, one of the finest of the 1940s."},
-{id:"the-bat-whispers-1930",ar:"همسات الخفاش",en:"The Bat Whispers",year:1930,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"SD",genres:["إثارة", "جريمة", "رعب"],trend:566,
-ov:"لص غامض يلقّب نفسه «الخفاش» يهدد بسرقة مجوهرات في قصر ريفي، فيجتمع في القصر محققون وضيوف مشبوهون وكل واحد منهم يخفي سراً. لغز جريمة كلاسيكي مقتبس عن مسرحية ماري روبرتس راينهارت الشهيرة.",
-ovEn:"A mysterious thief calling himself The Bat threatens to steal jewels from a country mansion, where detectives and suspicious guests gather, each hiding a secret. A classic crime mystery adapted from Mary Roberts Rinehart's famous play."},
-{id:"q-planes-1939",ar:"طائرات كيو — غيوم فوق أوروبا",en:"Q Planes",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"SD",genres:["إثارة", "أكشن"],trend:567,
-ov:"طائرات تجريبية سرية تختفي في الجو دون أثر، فيكلَّف صحفي ومهندس طيران بكشف شبكة التجسس التي تسرق أسرار الطيران البريطاني قبل الحرب العالمية الثانية. لورانس أوليفييه ورالف ريتشاردسون في إثارة بريطانية أنيقة.",
-ovEn:"Secret experimental aircraft vanish in mid-air without a trace, and a journalist and an aircraft designer are tasked with exposing the spy ring stealing British aviation secrets on the eve of World War II. Laurence Olivier and Ralph Richardson in an elegant British thriller."},
-{id:"the-spy-in-black-1939",ar:"الجاسوس في الأسود",en:"The Spy in Black",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"SD",genres:["إثارة", "دراما"],trend:568,
-ov:"قائد غواصة ألماني يتسلل إلى جزر اسكتلندية نائية في الحرب العالمية الأولى للقاء عميلة سرية ومهاجمة الأسطول البريطاني، لكن الخيانة والشكوك تحاصرانه من كل جهة. أول تعاون بين مايكل باول وإيمريك بريسبورغر، وبطولة كونراد فايت.",
-ovEn:"A German U-boat captain infiltrates remote Scottish islands in World War I to meet a secret agent and attack the British fleet, but betrayal and suspicion close in from every side. The first Powell and Pressburger collaboration, starring Conrad Veidt."},
-{id:"went-the-day-well-1942",ar:"هل مرّ اليوم على ما يرام؟",en:"Went the Day Well?",year:1942,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"SD",genres:["دراما", "إثارة"],trend:569,
-ov:"جنود ألمان متنكرون في زي بريطاني يحتلون قرية إنجليزية هادئة تمهيداً لغزو، فيكتشف الأهالي الحقيقة ويتحولون إلى مقاومة شرسة دفاعاً عن بيوتهم. دراما حرب بريطانية مؤثرة عن قصة لجراهام غرين.",
-ovEn:"German soldiers disguised as British troops occupy a quiet English village ahead of an invasion, until the villagers discover the truth and turn into fierce resistance defending their homes. A moving British war drama from a story by Graham Greene."},
-{id:"the-count-of-monte-cristo-1934",ar:"الكونت دي مونت كريستو",en:"The Count of Monte Cristo",year:1934,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٣ دقيقة",lenEn:"1h 53m",q:"HD",genres:["مغامرات", "دراما", "رومانسي"],trend:570,
-ov:"إدموند دانتس يُسجن ظلماً في قلعة إيف سنوات طويلة بوشاية أصدقائه، فيهرب ويعثر على كنز جزيرة مونت كريستو ويعود متنكراً في صورة كونت غامض لينتقم ممن دمروا حياته. روبرت دونات في أشهر اقتباس لرواية ألكسندر دوما.",
-ovEn:"Edmond Dantès is unjustly imprisoned in the Château d'If for years after his friends betray him, escapes, finds the treasure of Monte Cristo island, and returns disguised as a mysterious count to take revenge on those who destroyed his life. Robert Donat in the most famous adaptation of Alexandre Dumas' novel."},
-{id:"the-man-in-the-iron-mask-1939",ar:"الرجل ذو القناع الحديدي",en:"The Man in the Iron Mask",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٢ دقيقة",lenEn:"1h 52m",q:"SD",genres:["مغامرات", "دراما", "أكشن"],trend:571,
-ov:"في فرنسا الملك لويس الرابع عشر، يُخفى شقيقه التوأم منذ الولادة ويُسجن بقناع حديدي حتى لا ينازعه العرش، فيهبّ الفرسان الثلاثة ودارتانيان لإنقاذه وفضح المؤامرة. لويس هايوارد وجوان بينيت في مغامرة كلاسيكية من إخراج جيمس ويل.",
-ovEn:"In the France of Louis XIV, the king's twin brother is hidden from birth and imprisoned in an iron mask so he cannot claim the throne, until the Three Musketeers and d'Artagnan rise to rescue him and expose the plot. Louis Hayward and Joan Bennett in a classic adventure directed by James Whale."},
-{id:"ghosts-on-the-loose-1943",ar:"أشباح طليقة",en:"Ghosts on the Loose",year:1943,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥ دقائق",lenEn:"1h 5m",q:"SD",genres:["كوميديا", "رعب", "عائلي"],trend:572,
-ov:"عصابة إيست سايد كيدز الشبابية تقضي ليلة في بيت يقال إنه مسكون، فيكتشفون أن «الأشباح» عملاء نازيون يختبئون هناك بقيادة بيلا لوغوسي. كوميديا رعب خفيفة من زمن الحرب العالمية الثانية.",
-ovEn:"The East Side Kids spend a night in a supposedly haunted house and discover the ghosts are Nazi agents hiding there, led by Bela Lugosi. A light horror comedy from the World War II era."},
-{id:"the-trail-beyond-1934",ar:"الدرب البعيد",en:"The Trail Beyond",year:1934,rating:null,type:"movie",free:true,short:false,len:"٥٥ دقيقة",lenEn:"55m",q:"SD",genres:["أكشن", "مغامرات"],trend:573,
-ov:"جون وين يبحث عن صديق قديم لعائلته في الشمال الكندي، فيجد نفسه مطارداً بتهمة قتل لم يرتكبها وبينه وبين منجم ذهب مفقود عصابة تريد الاستيلاء عليه. فيلم غربي مبكر مقتبس عن رواية جيمس أوليفر كوروود.",
-ovEn:"John Wayne searches for an old family friend in the Canadian north and finds himself hunted for a murder he did not commit, with a lost gold mine and a gang determined to seize it. An early western adapted from a James Oliver Curwood novel."},
-{id:"juggernaut-1936",ar:"العملاق المدمّر — بوريس كارلوف",en:"Juggernaut",year:1936,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["رعب", "إثارة"],trend:574,
-ov:"عالم مجنون يجري تجارب خطيرة على البشر بحثاً عن علاج يشفيه من مرضه، ويستدرج ضحاياه إلى مصحته المعزولة. بوريس كارلوف في فيلم رعب بريطاني نادر من الثلاثينيات.",
-ovEn:"A mad scientist conducts dangerous experiments on humans searching for a cure for his own illness, luring victims to his isolated clinic. Boris Karloff in a rare British horror film of the 1930s."},
-{id:"condemned-to-live-1935",ar:"محكوم عليه أن يعيش",en:"Condemned to Live",year:1935,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥ دقائق",lenEn:"1h 5m",q:"SD",genres:["رعب", "دراما"],trend:575,
-ov:"رجل محترم يعاني نوبات غامضة يفقد فيها وعيه، وتتزامن مع جرائم قتل وحشية ترعب القرية، فيشك في نفسه قبل أن يشك فيه أهلها. رعب كلاسيكي عن لعنة مصاص الدماء بروح مختلفة.",
-ovEn:"A respectable man suffers mysterious blackouts that coincide with savage murders terrifying his village, and begins to suspect himself before the villagers do. Classic horror with a different take on the vampire curse."});
+{id:"babes-in-toyland-1934",ar:"أطفال في بلاد الألعاب — لوريل وهاردي",en:"Babes in Toyland",year:1934,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"SD",genres:["كوميديا", "فانتازيا", "عائلي"],trend:563
+},
+{id:"blue-steel-1934",ar:"الفولاذ الأزرق",en:"Blue Steel",year:1934,rating:null,type:"movie",free:true,short:false,len:"٥٤ دقيقة",lenEn:"54m",q:"SD",genres:["أكشن", "مغامرات"],trend:564
+},
+{id:"too-late-for-tears-1949",ar:"فات الأوان للدموع",en:"Too Late for Tears",year:1949,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"HD",genres:["جريمة", "إثارة", "دراما"],trend:565
+},
+{id:"the-bat-whispers-1930",ar:"همسات الخفاش",en:"The Bat Whispers",year:1930,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"SD",genres:["إثارة", "جريمة", "رعب"],trend:566
+},
+{id:"q-planes-1939",ar:"طائرات كيو — غيوم فوق أوروبا",en:"Q Planes",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"SD",genres:["إثارة", "أكشن"],trend:567
+},
+{id:"the-spy-in-black-1939",ar:"الجاسوس في الأسود",en:"The Spy in Black",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"SD",genres:["إثارة", "دراما"],trend:568
+},
+{id:"went-the-day-well-1942",ar:"هل مرّ اليوم على ما يرام؟",en:"Went the Day Well?",year:1942,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"SD",genres:["دراما", "إثارة"],trend:569
+},
+{id:"the-count-of-monte-cristo-1934",ar:"الكونت دي مونت كريستو",en:"The Count of Monte Cristo",year:1934,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٣ دقيقة",lenEn:"1h 53m",q:"HD",genres:["مغامرات", "دراما", "رومانسي"],trend:570
+},
+{id:"the-man-in-the-iron-mask-1939",ar:"الرجل ذو القناع الحديدي",en:"The Man in the Iron Mask",year:1939,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٢ دقيقة",lenEn:"1h 52m",q:"SD",genres:["مغامرات", "دراما", "أكشن"],trend:571
+},
+{id:"ghosts-on-the-loose-1943",ar:"أشباح طليقة",en:"Ghosts on the Loose",year:1943,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥ دقائق",lenEn:"1h 5m",q:"SD",genres:["كوميديا", "رعب", "عائلي"],trend:572
+},
+{id:"the-trail-beyond-1934",ar:"الدرب البعيد",en:"The Trail Beyond",year:1934,rating:null,type:"movie",free:true,short:false,len:"٥٥ دقيقة",lenEn:"55m",q:"SD",genres:["أكشن", "مغامرات"],trend:573
+},
+{id:"juggernaut-1936",ar:"العملاق المدمّر — بوريس كارلوف",en:"Juggernaut",year:1936,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقتان",lenEn:"1h 2m",q:"SD",genres:["رعب", "إثارة"],trend:574
+},
+{id:"condemned-to-live-1935",ar:"محكوم عليه أن يعيش",en:"Condemned to Live",year:1935,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥ دقائق",lenEn:"1h 5m",q:"SD",genres:["رعب", "دراما"],trend:575
+});
 DATA.push(
-{id:"miss-london-ltd-1943",ar:"مس لندن المحدودة",en:"Miss London Ltd.",year:1943,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٥ دقيقة",lenEn:"1h 35m",q:"SD",genres:["كوميديا", "عائلي", "رومانسي"],trend:576,
-ov:"آرثر أسكي وإيفلين دال في كوميديا موسيقية بريطانية من زمن الحرب: رجل خفيف الظل يدير نزلاً لفتيات الخدمة في لندن، فتتحول الإقامة إلى سلسلة أغنيات ومواقف مضحكة وقصة حب، بمشاركة آن شيلتون وريتشارد هيرن.",
-ovEn:"Arthur Askey and Evelyn Dall in a British wartime musical comedy: a cheerful song plugger runs a London hostel for servicewomen, and the stay turns into songs, comic mishaps and romance, with Anne Shelton and Richard Hearne."},
-{id:"non-stop-new-york-1937",ar:"نيويورك بلا توقف",en:"Non-Stop New York",year:1937,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٢ دقيقة",lenEn:"1h 12m",q:"SD",genres:["إثارة", "جريمة", "خيال علمي"],trend:577,
-ov:"آنا لي وجون لودر في إثارة بريطانية من إخراج روبرت ستيفنسون: شابة تشهد جريمة قتل، فتطير عبر الأطلسي إلى نيويورك لإنقاذ بريء من الإعدام، لكن القاتل الحقيقي على الطائرة نفسها. خيال مستقبلي مبكر عن الطيران عبر المحيط.",
-ovEn:"Anna Lee and John Loder in a British thriller directed by Robert Stevenson: a young woman witnesses a murder and flies across the Atlantic to New York to save an innocent man from execution, but the real killer is on the same plane. Early futuristic flying adventure."},
-{id:"murder-baskervilles-1937",ar:"جريمة في باسكرفيل — شيرلوك هولمز",en:"Murder at the Baskervilles",year:1937,rating:null,type:"movie",free:true,short:false,len:"ساعة و٦ دقائق",lenEn:"1h 6m",q:"SD",genres:["جريمة", "إثارة"],trend:578,
-ov:"آرثر وونتنر في دور شيرلوك هولمز وإيان فليمنغ في دور الدكتور واطسون، عن قصة «الحصان الفضي» لآرثر كونان دويل: حصان سباق شهير يختفي ومدربه يُقتل، وهولمز يربط الخيوط في لغز بريطاني كلاسيكي.",
-ovEn:"Arthur Wontner as Sherlock Holmes and Ian Fleming as Dr Watson, from Arthur Conan Doyle's Silver Blaze: a famous racehorse vanishes and its trainer is murdered, and Holmes connects the clues in a classic British mystery."},
-{id:"cosmos-war-planets-1977",ar:"حرب الكواكب",en:"Cosmos: War of the Planets",year:1977,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"SD",genres:["خيال علمي", "مغامرات", "أكشن"],trend:579,
-ov:"خيال علمي إيطالي مدبلج إلى الإنجليزية من السبعينيات: طاقم سفينة فضاء يتلقى إشارة غامضة ويهبط على كوكب مجهول، فيواجه روبوتات وذكاءً غريباً يتحكم في المكان. مغامرة فضائية بروح أفلام السبعينيات.",
-ovEn:"A 1970s Italian science-fiction adventure dubbed into English: a spaceship crew follows a mysterious signal to an unknown planet and faces robots and a strange intelligence controlling the place. Space adventure in true seventies style."},
-{id:"wizard-of-oz-1925",ar:"ساحر أوز الصامت",en:"The Wizard of Oz",year:1925,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"SD",genres:["كوميديا", "فانتازيا", "عائلي"],trend:580,
-ov:"النسخة الصامتة من «ساحر أوز» قبل فيلم ١٩٣٩ الشهير: لاري سيمون في دور الفزاعة وأوليفر هاردي في دور الرجل الصفيح، في مغامرة كوميدية من مزرعة في كانساس إلى أرض أوز وثورة على الحكم. فيلم صامت بعناوين إنجليزية على الشاشة.",
-ovEn:"The silent Wizard of Oz from before the famous 1939 film: Larry Semon as the Scarecrow and Oliver Hardy as the Tin Woodman, in a comic adventure from a Kansas farm to the land of Oz and a revolt against its ruler. Silent, with English intertitles on screen."},
-{id:"under-california-stars-1948",ar:"تحت نجوم كاليفورنيا — روي روجرز",en:"Under California Stars",year:1948,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٢ دقيقة",lenEn:"1h 12m",q:"SD",genres:["أكشن", "مغامرات", "عائلي"],trend:581,
-ov:"روي روجرز وحصانه الشهير تريغر في مغامرة غربية ملونة: يعود روي إلى مزرعته فيجد عصابة تسرق الخيول وتطمع في تريغر نفسه، فيطاردها مع أصدقائه بين الأغنيات والمطاردات. فيلم عائلي من كلاسيكيات رعاة البقر.",
-ovEn:"Roy Rogers and his famous horse Trigger in a colour western adventure: Roy returns to his ranch to find a gang stealing horses and after Trigger himself, and rides after them with his friends amid songs and chases. A family cowboy classic."},
-{id:"private-buckaroo-1942",ar:"الجندي باكارو — الأخوات أندروز",en:"Private Buckaroo",year:1942,rating:null,type:"movie",free:true,short:false,len:"ساعة و٧ دقائق",lenEn:"1h 7m",q:"SD",genres:["كوميديا", "عائلي", "رومانسي"],trend:582,
-ov:"الأخوات أندروز وهاري جيمس وجو إي لويس في كوميديا موسيقية من زمن الحرب: جنود في معسكر تدريب يجهزون عرضاً غنائياً كبيراً، وبين البروفات تولد قصة حب ومواقف مضحكة. أغنيات شهيرة من الأربعينيات.",
-ovEn:"The Andrews Sisters, Harry James and Joe E. Lewis in a wartime musical comedy: soldiers at a training camp put on a big song-and-dance show, and between rehearsals romance and comic mishaps bloom. Famous forties songs."},
-{id:"the-quiet-one-1948",ar:"الولد الهادئ",en:"The Quiet One",year:1948,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤ دقائق",lenEn:"1h 4m",q:"SD",genres:["وثائقي", "دراما", "عائلي"],trend:583,
-ov:"وثائقي درامي مؤثر من هارلم: الولد دونالد، مهمل من أهله ومليء بالغضب الصامت، يصل إلى مدرسة للأولاد المضطربين فيتعلم ببطء أن يثق بالناس من جديد. من أهم الأفلام الأمريكية المستقلة في الأربعينيات.",
-ovEn:"A moving documentary drama from Harlem: Donald, a neglected boy full of silent anger, arrives at a school for troubled boys and slowly learns to trust people again. One of the most important American independent films of the forties."},
-{id:"cheers-miss-bishop-1941",ar:"تحية للآنسة بيشوب",en:"Cheers for Miss Bishop",year:1941,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٢ دقيقة",lenEn:"1h 22m",q:"SD",genres:["دراما", "رومانسي", "عائلي"],trend:584,
-ov:"مارثا سكوت في دور المعلمة إيلا بيشوب التي تكرس عمرها كله لطلابها وتضحي بزواجها من أجلهم، حتى يكرمها تلاميذ أجيال كاملة في نهاية خدمتها. دراما دافئة عن فضل المعلم، عن رواية بيس ستريتر ألدريتش.",
-ovEn:"Martha Scott as teacher Ella Bishop, who devotes her whole life to her students and gives up marriage for them, until generations of pupils honour her at the end of her service. A warm drama about a teacher's gift, from Bess Streeter Aldrich's novel."},
-{id:"the-brain-eaters-1958",ar:"آكلو الأدمغة",en:"The Brain Eaters",year:1958,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقة",lenEn:"1h 1m",q:"SD",genres:["خيال علمي", "رعب", "إثارة"],trend:585,
-ov:"خيال علمي ورعب من الخمسينيات: بلدة صغيرة هادئة تنقلب رأساً على عقب حين تسيطر مخلوقات طفيلية صغيرة على عقول أهلها، ويحاول طبيب وسيناتور كشف السر قبل فوات الأوان. من كلاسيكيات أفلام الخيال العلمي الرخيصة المحبوبة.",
-ovEn:"Fifties science-fiction horror: a quiet small town turns upside down when small parasitic creatures take control of people's minds, and a doctor and a senator try to uncover the secret before it is too late. A beloved low-budget sci-fi classic."},
-{id:"nanook-of-the-north-1922",ar:"نانوك الشمال",en:"Nanook of the North",year:1922,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"SD",genres:["وثائقي", "مغامرات", "عائلي"],trend:586,
-ov:"أشهر وثائقي في تاريخ السينما: روبرت فلاهرتي يرافق الصياد نانوك وعائلته من الإنويت في القطب الكندي، بين صيد الفقمة وبناء كوخ الثلج وحياة قاسية جميلة. فيلم صامت بعناوين إنجليزية على الشاشة.",
-ovEn:"The most famous documentary in cinema history: Robert Flaherty follows the Inuit hunter Nanook and his family in the Canadian Arctic, seal hunting, building an igloo and living a harsh, beautiful life. Silent, with English intertitles on screen."},
-{id:"destiny-1921",ar:"القدر — فريتز لانغ",en:"Destiny",year:1921,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٨ دقيقة",lenEn:"1h 38m",q:"SD",genres:["فانتازيا", "دراما", "رومانسي"],trend:587,
-ov:"تحفة فريتز لانغ الصامتة: فتاة يخطف الموت حبيبها، فتتوسل إليه أن يعيده، فيمنحها ثلاث فرص في ثلاث حكايات من فارس والبندقية والصين. من أعظم أفلام الفانتازيا الألمانية، وبترجمة عربية لعناوينه.",
-ovEn:"Fritz Lang's silent masterpiece: Death takes a young woman's lover, and when she begs for his return he gives her three chances in three tales from Persia, Venice and China. One of the greatest German fantasy films, with Arabic subtitles for its intertitles."},
-{id:"paris-qui-dort-1925",ar:"باريس النائمة — الشعاع المجنون",en:"The Crazy Ray (Paris qui dort)",year:1925,rating:null,type:"movie",free:true,short:false,len:"٥٢ دقيقة",lenEn:"52m",q:"SD",genres:["خيال علمي", "كوميديا", "رومانسي"],trend:588,
-ov:"رينيه كلير في خيال علمي كوميدي صامت من أجمل أفلام العشرينيات: شعاع غامض يجمد باريس كلها في مكانها، ولا يبقى مستيقظاً إلا حارس برج إيفل وقلة من الزوار، فيعيشون المدينة النائمة وحدهم. فيلم صامت بعناوين على الشاشة.",
-ovEn:"René Clair's silent science-fiction comedy, one of the loveliest films of the twenties: a mysterious ray freezes all Paris in place, leaving only the Eiffel Tower watchman and a few visitors awake to enjoy the sleeping city alone. Silent, with intertitles on screen."});
+{id:"miss-london-ltd-1943",ar:"مس لندن المحدودة",en:"Miss London Ltd.",year:1943,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٥ دقيقة",lenEn:"1h 35m",q:"SD",genres:["كوميديا", "عائلي", "رومانسي"],trend:576
+},
+{id:"non-stop-new-york-1937",ar:"نيويورك بلا توقف",en:"Non-Stop New York",year:1937,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٢ دقيقة",lenEn:"1h 12m",q:"SD",genres:["إثارة", "جريمة", "خيال علمي"],trend:577
+},
+{id:"murder-baskervilles-1937",ar:"جريمة في باسكرفيل — شيرلوك هولمز",en:"Murder at the Baskervilles",year:1937,rating:null,type:"movie",free:true,short:false,len:"ساعة و٦ دقائق",lenEn:"1h 6m",q:"SD",genres:["جريمة", "إثارة"],trend:578
+},
+{id:"cosmos-war-planets-1977",ar:"حرب الكواكب",en:"Cosmos: War of the Planets",year:1977,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"SD",genres:["خيال علمي", "مغامرات", "أكشن"],trend:579
+},
+{id:"wizard-of-oz-1925",ar:"ساحر أوز الصامت",en:"The Wizard of Oz",year:1925,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"SD",genres:["كوميديا", "فانتازيا", "عائلي"],trend:580
+},
+{id:"under-california-stars-1948",ar:"تحت نجوم كاليفورنيا — روي روجرز",en:"Under California Stars",year:1948,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٢ دقيقة",lenEn:"1h 12m",q:"SD",genres:["أكشن", "مغامرات", "عائلي"],trend:581
+},
+{id:"private-buckaroo-1942",ar:"الجندي باكارو — الأخوات أندروز",en:"Private Buckaroo",year:1942,rating:null,type:"movie",free:true,short:false,len:"ساعة و٧ دقائق",lenEn:"1h 7m",q:"SD",genres:["كوميديا", "عائلي", "رومانسي"],trend:582
+},
+{id:"the-quiet-one-1948",ar:"الولد الهادئ",en:"The Quiet One",year:1948,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤ دقائق",lenEn:"1h 4m",q:"SD",genres:["وثائقي", "دراما", "عائلي"],trend:583
+},
+{id:"cheers-miss-bishop-1941",ar:"تحية للآنسة بيشوب",en:"Cheers for Miss Bishop",year:1941,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٢ دقيقة",lenEn:"1h 22m",q:"SD",genres:["دراما", "رومانسي", "عائلي"],trend:584
+},
+{id:"the-brain-eaters-1958",ar:"آكلو الأدمغة",en:"The Brain Eaters",year:1958,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقة",lenEn:"1h 1m",q:"SD",genres:["خيال علمي", "رعب", "إثارة"],trend:585
+},
+{id:"nanook-of-the-north-1922",ar:"نانوك الشمال",en:"Nanook of the North",year:1922,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"SD",genres:["وثائقي", "مغامرات", "عائلي"],trend:586
+},
+{id:"destiny-1921",ar:"القدر — فريتز لانغ",en:"Destiny",year:1921,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٨ دقيقة",lenEn:"1h 38m",q:"SD",genres:["فانتازيا", "دراما", "رومانسي"],trend:587
+},
+{id:"paris-qui-dort-1925",ar:"باريس النائمة — الشعاع المجنون",en:"The Crazy Ray (Paris qui dort)",year:1925,rating:null,type:"movie",free:true,short:false,len:"٥٢ دقيقة",lenEn:"52m",q:"SD",genres:["خيال علمي", "كوميديا", "رومانسي"],trend:588
+});
 DATA.push(
-{id:"its-a-wonderful-life-1946",ar:"إنها حياة رائعة — جيمس ستيوارت",en:"It's a Wonderful Life",year:1946,rating:null,type:"movie",free:true,short:false,len:"ساعتين و١١ دقيقة",lenEn:"2h 11m",q:"SD",genres:["دراما", "رومانسي", "عائلي"],trend:589,
-ov:"فرانك كابرا في أجمل أفلام الكريسماس: جورج بايلي رجل طيب ضحّى بأحلامه عشان أهل بلدته، وفي ليلة يأس يتمنى لو لم يولد أبداً، فيريه ملاك كيف كانت ستكون حياة الجميع من غيره. فيلم دافئ عن قيمة الإنسان، مترجم عربياً.",
-ovEn:"Frank Capra's beloved Christmas classic: George Bailey, who gave up his dreams for his town, wishes he had never been born on a night of despair, and an angel shows him what everyone's life would have been without him. Arabic subtitles."},
-{id:"bicycle-thieves-1948",ar:"سارق الدراجة — دي سيكا",en:"Bicycle Thieves",year:1948,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"SD",genres:["دراما", "عائلي"],trend:590,
-ov:"فيتوريو دي سيكا في تحفة الواقعية الإيطالية: عامل فقير في روما بعد الحرب يجد أخيراً شغلاً يشترط دراجة، فتُسرق منه في أول يوم، فيدور مع ابنه الصغير في المدينة بحثاً عنها. من أعظم أفلام السينما، مترجم عربياً.",
-ovEn:"Vittorio De Sica's neorealist masterpiece: a poor Roman worker finally finds a job that requires a bicycle, it is stolen on his first day, and he searches the city with his little son. One of cinema's greatest films, with Arabic subtitles."},
-{id:"gospel-matthew-1964",ar:"إنجيل متى — بازوليني",en:"The Gospel According to St. Matthew",year:1964,rating:null,type:"movie",free:true,short:false,len:"ساعتين و١٧ دقيقة",lenEn:"2h 17m",q:"SD",genres:["دراما"],trend:591,
-ov:"بيير باولو بازوليني يروي حياة السيد المسيح كما في إنجيل متى حرفياً، بوجوه بسيطة من أهل جنوب إيطاليا وتصوير أبيض وأسود مهيب. فيلم روحي عظيم أهداه لذكرى البابا يوحنا الثالث والعشرين، مترجم عربياً.",
-ovEn:"Pier Paolo Pasolini tells the life of Jesus exactly as in Matthew's Gospel, with simple faces from southern Italy in majestic black and white. A great spiritual film dedicated to Pope John XXIII, with Arabic subtitles."},
-{id:"m-1931",ar:"إم — فريتز لانغ",en:"M",year:1931,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٩ دقيقة",lenEn:"1h 49m",q:"HD",genres:["جريمة", "إثارة", "دراما"],trend:592,
-ov:"فريتز لانغ في أول أفلامه الناطقة وأشهرها: مدينة ألمانية مرعوبة من قاتل أطفال مجهول، والشرطة وعصابات المدينة يطاردونه معاً حتى يُرسم حرف إم بالطباشير على ظهره. بيتر لوره في دور لا يُنسى، مترجم عربياً.",
-ovEn:"Fritz Lang's first sound film and his most famous: a German city terrified by an unknown child murderer, hunted by police and gangs alike until a chalk M is marked on his back. Peter Lorre unforgettable, with Arabic subtitles."},
-{id:"vampyr-1932",ar:"مصاص الدماء — دراير",en:"Vampyr",year:1932,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"SD",genres:["رعب", "فانتازيا"],trend:593,
-ov:"كارل دراير في فيلم رعب شاعري كالحلم: شاب مسافر يبيت في قرية غامضة تسيطر عليها مصاصة دماء عجوز، فيرى نفسه ميتاً في تابوت ويطارد الشر في ضباب لا ينتهي. نسخة بعناوين وترجمة إنجليزية على الشاشة.",
-ovEn:"Carl Dreyer's dreamlike horror poem: a young traveller lodges in a strange village ruled by an old vampire, sees himself dead in a coffin, and hunts evil through endless fog. English intertitles and subtitles on screen."},
-{id:"phantom-carriage-1921",ar:"عربة الشبح — شوستروم",en:"The Phantom Carriage",year:1921,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٦ دقيقة",lenEn:"1h 46m",q:"HD",genres:["دراما", "فانتازيا"],trend:594,
-ov:"فيكتور شوستروم في كلاسيكية سويدية صامتة ألهمت برغمان: أسطورة تقول إن آخر من يموت في السنة يقود عربة الموت، وسكير محطم يواجه شبح صديقه ليلة رأس السنة فيرى حياته كلها من جديد. فيلم صامت بعناوين إنجليزية.",
-ovEn:"Victor Sjöström's Swedish silent classic that inspired Bergman: legend says the last to die in the year drives Death's carriage, and a broken drunkard faces his friend's ghost on New Year's Eve. Silent, with English intertitles."},
-{id:"master-of-house-1925",ar:"سيد البيت — دراير",en:"Master of the House",year:1925,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٧ دقيقة",lenEn:"1h 47m",q:"HD",genres:["دراما", "كوميديا", "عائلي"],trend:595,
-ov:"كارل دراير في دراما عائلية دافئة: زوج متسلط يعامل زوجته كخادمة، فتتركه وتسافر، فيضطر أن يدير البيت وحده ويتعلم قيمة ما كانت تفعله كل يوم. فيلم صامت بعناوين إنجليزية.",
-ovEn:"Carl Dreyer's warm family drama: a domineering husband treats his wife like a servant, she leaves him, and he must run the house alone and learn the worth of her daily work. Silent, with English intertitles."},
-{id:"hunchback-notre-dame-1923",ar:"أحدب نوتردام — لون تشاني",en:"The Hunchback of Notre Dame",year:1923,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"SD",genres:["دراما", "رومانسي", "مغامرات"],trend:596,
-ov:"لون تشاني في دور كوازيمودو الأحدب قارع أجراس كاتدرائية نوتردام في باريس، يحب الغجرية إزميرالدا من بعيد ويحميها من الظلم. ملحمة صامتة ضخمة عن رواية فيكتور هوغو، بعناوين إنجليزية على الشاشة.",
-ovEn:"Lon Chaney as Quasimodo, the hunchback bell-ringer of Notre Dame in Paris, loving Esmeralda from afar and protecting her from injustice. A vast silent epic from Victor Hugo's novel, with English intertitles."},
-{id:"three-musketeers-1921",ar:"الفرسان الثلاثة — دوغلاس فيربانكس",en:"The Three Musketeers",year:1921,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٨ دقائق",lenEn:"2h 8m",q:"SD",genres:["مغامرات", "أكشن", "رومانسي"],trend:597,
-ov:"دوغلاس فيربانكس في دور دارتانيان الشاب الذي يصل باريس وينضم لفرسان الملك الثلاثة، مبارزات ومطاردات ومؤامرات الكاردينال ريشيليو في ملحمة صامتة مبهجة عن رواية ألكسندر دوما، بعناوين إنجليزية.",
-ovEn:"Douglas Fairbanks as young d'Artagnan arriving in Paris to join the King's three musketeers: duels, chases and Cardinal Richelieu's plots in a joyful silent epic from Alexandre Dumas, with English intertitles."},
-{id:"hot-water-1924",ar:"ماء ساخن — هارولد لويد",en:"Hot Water",year:1924,rating:null,type:"movie",free:true,short:false,len:"ساعة",lenEn:"1h",q:"SD",genres:["كوميديا", "عائلي", "رومانسي"],trend:598,
-ov:"هارولد لويد في كوميديا صامتة لطيفة: عريس جديد يعيش مع أهل زوجته في بيت واحد، فتتحول كل لحظة هادئة إلى كارثة مضحكة، من الديك الرومي الهارب إلى رحلة السيارة المجنونة. فيلم صامت بعناوين إنجليزية.",
-ovEn:"Harold Lloyd in a gentle silent comedy: a new husband lives with his in-laws under one roof, and every quiet moment turns into a funny disaster, from an escaped turkey to a mad car ride. Silent, with English intertitles."},
-{id:"tokyo-chorus-1931",ar:"جوقة طوكيو — أوزو",en:"Tokyo Chorus",year:1931,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣١ دقيقة",lenEn:"1h 31m",q:"SD",genres:["دراما", "كوميديا", "عائلي"],trend:599,
-ov:"ياسوجيرو أوزو في دراما يابانية صامتة مؤثرة: موظف شاب يفقد شغله في الكساد العالمي فيخفي الأمر عن زوجته وأولاده ويعمل أي شغل شريف ليحفظ كرامة أسرته. فيلم صامت بعناوين يابانية على الشاشة.",
-ovEn:"Yasujiro Ozu's touching Japanese silent drama: a young clerk loses his job in the Depression, hides it from his wife and children, and takes any honest work to keep his family's dignity. Silent, with Japanese intertitles."},
-{id:"yahya-el-hob-1938",ar:"يحيا الحب — محمد عبد الوهاب وليلى مراد",en:"Long Live Love (Yahya El Hob)",year:1938,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٧ دقائق",lenEn:"2h 7m",q:"SD",genres:["رومانسي", "كوميديا", "دراما"],trend:600,
-ov:"محمد عبد الوهاب وليلى مراد في أول لقاء بينهما على الشاشة: قصة حب خفيفة مليانة أغاني خالدة زي «يا دنيا يا غرامي» و«ياما أرق النسيم»، إخراج محمد كريم. الحوار عربي، والنسخة أصلية من سنة ١٩٣٨.",
-ovEn:"Mohamed Abdel Wahab and Leila Mourad in their first screen pairing: a light love story full of timeless songs, directed by Mohamed Karim. Arabic dialogue, original 1938 print."},
-{id:"anbar-1948",ar:"عنبر — ليلى مراد وأنور وجدي",en:"Anbar",year:1948,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٣ دقائق",lenEn:"2h 3m",q:"SD",genres:["رومانسي", "كوميديا", "دراما"],trend:601,
-ov:"ليلى مراد وأنور وجدي في فيلم غنائي فكاهي محبوب: عنبر محبوسة في قصر أبوها المريض وأقاربها يطاردون كنزاً مخفياً خريطته في فستان سهرة، وصاحب كازينو يسمع غناءها فيقع في حبها ويبدأ البحث عن الكنز. أغاني محمد عبد الوهاب الشهيرة، والحوار عربي.",
-ovEn:"Leila Mourad and Anwar Wagdi in a beloved Egyptian musical comedy: Anbar is locked in her sick father's mansion while relatives hunt a hidden treasure whose map is sewn into an evening dress, and a casino owner hears her singing and falls for her. Songs by Mohamed Abdel Wahab, Arabic dialogue."});
+{id:"its-a-wonderful-life-1946",ar:"إنها حياة رائعة — جيمس ستيوارت",en:"It's a Wonderful Life",year:1946,rating:null,type:"movie",free:true,short:false,len:"ساعتين و١١ دقيقة",lenEn:"2h 11m",q:"SD",genres:["دراما", "رومانسي", "عائلي"],trend:589
+},
+{id:"bicycle-thieves-1948",ar:"سارق الدراجة — دي سيكا",en:"Bicycle Thieves",year:1948,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"SD",genres:["دراما", "عائلي"],trend:590
+},
+{id:"gospel-matthew-1964",ar:"إنجيل متى — بازوليني",en:"The Gospel According to St. Matthew",year:1964,rating:null,type:"movie",free:true,short:false,len:"ساعتين و١٧ دقيقة",lenEn:"2h 17m",q:"SD",genres:["دراما"],trend:591
+},
+{id:"m-1931",ar:"إم — فريتز لانغ",en:"M",year:1931,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٩ دقيقة",lenEn:"1h 49m",q:"HD",genres:["جريمة", "إثارة", "دراما"],trend:592
+},
+{id:"vampyr-1932",ar:"مصاص الدماء — دراير",en:"Vampyr",year:1932,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٤ دقيقة",lenEn:"1h 14m",q:"SD",genres:["رعب", "فانتازيا"],trend:593
+},
+{id:"phantom-carriage-1921",ar:"عربة الشبح — شوستروم",en:"The Phantom Carriage",year:1921,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٦ دقيقة",lenEn:"1h 46m",q:"HD",genres:["دراما", "فانتازيا"],trend:594
+},
+{id:"master-of-house-1925",ar:"سيد البيت — دراير",en:"Master of the House",year:1925,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٧ دقيقة",lenEn:"1h 47m",q:"HD",genres:["دراما", "كوميديا", "عائلي"],trend:595
+},
+{id:"hunchback-notre-dame-1923",ar:"أحدب نوتردام — لون تشاني",en:"The Hunchback of Notre Dame",year:1923,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"SD",genres:["دراما", "رومانسي", "مغامرات"],trend:596
+},
+{id:"three-musketeers-1921",ar:"الفرسان الثلاثة — دوغلاس فيربانكس",en:"The Three Musketeers",year:1921,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٨ دقائق",lenEn:"2h 8m",q:"SD",genres:["مغامرات", "أكشن", "رومانسي"],trend:597
+},
+{id:"hot-water-1924",ar:"ماء ساخن — هارولد لويد",en:"Hot Water",year:1924,rating:null,type:"movie",free:true,short:false,len:"ساعة",lenEn:"1h",q:"SD",genres:["كوميديا", "عائلي", "رومانسي"],trend:598
+},
+{id:"tokyo-chorus-1931",ar:"جوقة طوكيو — أوزو",en:"Tokyo Chorus",year:1931,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣١ دقيقة",lenEn:"1h 31m",q:"SD",genres:["دراما", "كوميديا", "عائلي"],trend:599
+},
+{id:"yahya-el-hob-1938",ar:"يحيا الحب — محمد عبد الوهاب وليلى مراد",en:"Long Live Love (Yahya El Hob)",year:1938,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٧ دقائق",lenEn:"2h 7m",q:"SD",genres:["رومانسي", "كوميديا", "دراما"],trend:600
+},
+{id:"anbar-1948",ar:"عنبر — ليلى مراد وأنور وجدي",en:"Anbar",year:1948,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٣ دقائق",lenEn:"2h 3m",q:"SD",genres:["رومانسي", "كوميديا", "دراما"],trend:601
+});
 DATA.forEach(function(m){ byId[m.id]=m; m.country = COUNTRY_BY_ID[m.id] || "أمريكا"; });
 DATA.push(
-{id:"sahib-el-maqam-2020",ar:"صاحب المقام",en:"Sahib El Maqam",year:2020,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٦ دقيقة",lenEn:"1h 46m",q:"HD",genres:["دراما", "فانتازيا"],trend:45,
-ov:"رجل أعمال ناجح يهدم مقام وليّ صالح عشان يبني مشروعه، فتبدأ رسائل وطلبات الناس اللي كانت بتتحط في المقام تطارده وتقلب حياته رأساً على عقب. آسر ياسين ويسرا وأمينة خليل، تأليف إبراهيم عيسى. الحوار عربي، والتشغيل عبر قناة روتانا سينما الرسمية على يوتيوب.",
-ovEn:"A successful businessman demolishes a saint's shrine to build his project, and the letters people left at the shrine begin to haunt him and turn his life upside down. Asser Yassin, Yousra and Amina Khalil, written by Ibrahim Eissa. Arabic dialogue, playing via the official Rotana Cinema YouTube channel."},
-{id:"saba-el-baramba-2019",ar:"سبع البرمبة",en:"Saba El Baramba",year:2019,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٩ دقيقة",lenEn:"1h 39m",q:"HD",genres:["كوميديا", "أكشن"],trend:46,
-ov:"رامز جلال بيتنكر في سبع شخصيات مختلفة عشان يساعد حبيبته ويوصل لحلمه، في سلسلة مواقف كوميدية مجنونة. مع محمد ثروت وبيومي فؤاد وجميلة عوض. الحوار عربي، والتشغيل عبر قناة Rotana Studios الرسمية على يوتيوب.",
-ovEn:"Ramez Galal disguises himself as seven different characters to help the girl he loves and chase his dream, in a chain of mad comic situations. With Mohamed Tharwat, Bayoumi Fouad and Jamila Awad. Arabic dialogue, via the official Rotana Studios YouTube channel."},
-{id:"khayal-maata-2019",ar:"خيال مآتة",en:"Khayal Maata",year:2019,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٠ دقيقة",lenEn:"1h 30m",q:"HD",genres:["كوميديا", "دراما"],trend:47,
-ov:"أحمد حلمي لص محترف متقاعد بيجمع عصابة من الشباب لسرقة بروش أم كلثوم، وبيتنكر في صورة جده العجوز عشان يخدع الكل. مع منة شلبي وخالد الصاوي وبيومي فؤاد. الحوار عربي، والتشغيل عبر قناة Rotana Studios الرسمية على يوتيوب.",
-ovEn:"Ahmed Helmy is a retired master thief who assembles a young gang to steal Umm Kulthum's brooch, disguising himself as his own elderly grandfather. With Menna Shalaby, Khaled El Sawy and Bayoumi Fouad. Arabic dialogue, via the official Rotana Studios YouTube channel."},
-{id:"bani-adam-2018",ar:"بني آدم",en:"Bani Adam",year:2018,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"HD",genres:["إثارة", "جريمة", "دراما"],trend:48,
-ov:"رجل أعمال ناجح بيخفي ماضياً إجرامياً خطيراً، وحادث مفاجئ بيفتح أبواب الماضي وبيحط حياته وحياة أسرته في خطر، بينما محقق ذكي بيقرب من الحقيقة. يوسف الشريف وأحمد رزق ودينا الشربيني. الحوار عربي، والتشغيل عبر قناة Rotana Studios الرسمية على يوتيوب.",
-ovEn:"A successful businessman hides a dangerous criminal past; a sudden accident reopens it and puts his family at risk while a sharp investigator closes in. Youssef El Sherif, Ahmed Rizk and Dina El Sherbiny. Arabic dialogue, via the official Rotana Studios YouTube channel."},
-{id:"raghda-motawahisha-2018",ar:"رغدة متوحشة",en:"Raghda Motawahisha",year:2018,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"HD",genres:["كوميديا"],trend:49,
-ov:"رامز جلال بيتنكر في صورة سيدة عجوز اسمها رغدة عشان يورث ثروة كبيرة، وبيقع في مواقف كوميدية لا تنتهي مع عائلته. مع ريهام حجاج ومحمد ثروت وبيومي فؤاد. الحوار عربي، والتشغيل عبر قناة Rotana Studios الرسمية على يوتيوب.",
-ovEn:"Ramez Galal disguises himself as an elderly woman named Raghda to claim a big inheritance, landing in endless comic trouble with his family. With Reham Hagag, Mohamed Tharwat and Bayoumi Fouad. Arabic dialogue, via the official Rotana Studios YouTube channel."},
-{id:"el-khalia-2017",ar:"الخلية",en:"The Cell",year:2017,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٦ دقائق",lenEn:"2h 6m",q:"HD",genres:["أكشن", "إثارة", "جريمة"],trend:50,
-ov:"ضابط عمليات خاصة بيطارد خلية إرهابية خطيرة بعد استشهاد صديقه المقرب، في مطاردات ومواجهات نارية في شوارع القاهرة. أحمد عز ومحمد ممدوح وأمينة خليل وسامر المصري، إخراج طارق العريان. الحوار عربي، والتشغيل عبر قناة Rotana Studios الرسمية على يوتيوب.",
-ovEn:"A special-operations officer hunts a dangerous terrorist cell after his closest friend is killed, in chases and firefights across Cairo. Ahmed Ezz, Mohamed Mamdouh, Amina Khalil and Samer El Masry, directed by Tarek El Erian. Arabic dialogue, via the official Rotana Studios YouTube channel."},
-{id:"bank-el-haz-2017",ar:"بنك الحظ",en:"Bank of Luck",year:2017,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٠ دقيقة",lenEn:"1h 50m",q:"HD",genres:["كوميديا", "جريمة"],trend:51,
-ov:"تلاتة أصدقاء فاشلين بيخططوا لسرقة بنك عشان يغيروا حياتهم، وكل خطوة بتتحول لكارثة كوميدية. أكرم حسني ومحمد ممدوح ومحمد ثروت. الحوار عربي، والتشغيل عبر قناة Rotana Studios الرسمية على يوتيوب.",
-ovEn:"Three hapless friends plan to rob a bank to change their lives, and every step turns into a comic disaster. Akram Hosny, Mohamed Mamdouh and Mohamed Tharwat. Arabic dialogue, via the official Rotana Studios YouTube channel."},
-{id:"el-kenz-2017",ar:"الكنز: الحقيقة والخيال",en:"The Treasure: Truth and Imagination",year:2017,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣٧ دقيقة",lenEn:"2h 37m",q:"HD",genres:["دراما", "مغامرات", "إثارة"],trend:52,
-ov:"ملحمة شريف عرفة عبر تلات عصور: الفرعوني والعثماني والأربعينيات، وصراع على السلطة والحب والكنز بيربط الحكايات ببعضها. محمد رمضان ومحمد سعد وهند صبري وأحمد حاتم. الحوار عربي، والتشغيل عبر قناة روتانا سينما الرسمية على يوتيوب.",
-ovEn:"Sherif Arafa's epic across three eras — Pharaonic, Ottoman and the 1940s — where power, love and a treasure bind the stories together. Mohamed Ramadan, Mohamed Saad, Hend Sabry and Ahmed Hatem. Arabic dialogue, via the official Rotana Cinema YouTube channel."},
-{id:"gawab-eateqal-2017",ar:"جواب اعتقال",en:"Arrest Warrant",year:2017,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٩ دقيقة",lenEn:"1h 39m",q:"HD",genres:["أكشن", "جريمة", "دراما"],trend:53,
-ov:"شاب بينضم لجماعة متطرفة وبيتمرد عليها بعد ما يكتشف حقيقتها، فبيبقى مطارد من الجماعة ومن الأمن في نفس الوقت. محمد رمضان وإياد نصار ودينا الشربيني، إخراج محمد سامي. الحوار عربي، والتشغيل عبر قناة روتانا سينما الرسمية على يوتيوب.",
-ovEn:"A young man joins an extremist group, rebels when he sees its true face, and ends up hunted by both the group and the security forces. Mohamed Ramadan, Eyad Nassar and Dina El Sherbiny, directed by Mohamed Sami. Arabic dialogue, via the official Rotana Cinema YouTube channel."},
-{id:"horoub-edterary-2017",ar:"هروب اضطراري",en:"Forced Escape",year:2017,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٥ دقيقة",lenEn:"1h 45m",q:"HD",genres:["أكشن", "إثارة", "جريمة"],trend:54,
-ov:"أربعة أشخاص بيلاقوا نفسهم متهمين بقتل رجل أعمال، فبيهربوا مع بعض وكل واحد فيهم بيخفي سراً عن الباقيين. أحمد السقا وأمير كرارة وغادة عادل وأحمد العوضي. الحوار عربي، والتشغيل عبر قناة Oscar Pictures الرسمية على يوتيوب.",
-ovEn:"Four strangers find themselves accused of murdering a businessman and flee together, each hiding a secret from the others. Ahmed El Sakka, Amir Karara, Ghada Adel and Ahmed El Awady. Arabic dialogue, via the official Oscar Pictures YouTube channel."},
-{id:"kheir-we-baraka-2017",ar:"خير وبركة",en:"Kheir We Baraka",year:2017,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"HD",genres:["كوميديا"],trend:55,
-ov:"شقيقان بسيطان بيدخلوا بالصدفة عالم رجال الأعمال والأثرياء، وبيقلبوا الدنيا بمواقف كوميدية متتالية. علي ربيع ومحمد عبد الرحمن ودلال عبد العزيز وبيومي فؤاد. الحوار عربي، والتشغيل عبر قناة روتانا سينما الرسمية على يوتيوب.",
-ovEn:"Two simple brothers stumble into the world of businessmen and the rich, turning everything upside down with one comic situation after another. Ali Rabee, Mohamed Abdel Rahman, Dalal Abdel Aziz and Bayoumi Fouad. Arabic dialogue, via the official Rotana Cinema YouTube channel."},
-{id:"abu-shanab-2016",ar:"أبو شنب",en:"Abu Shanab",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٩ دقيقة",lenEn:"1h 49m",q:"HD",genres:["كوميديا", "أكشن"],trend:56,
-ov:"ضابطة شرطة بتتنكر في صورة رجل عشان تقدر تقبض على عصابة خطف أطفال، في مغامرة كوميدية مليانة مفاجآت. ياسمين عبد العزيز وظافر العابدين وبدرية طلبة وبيومي فؤاد. الحوار عربي، والتشغيل عبر قناة السبكي الرسمية على يوتيوب.",
-ovEn:"A police officer disguises herself as a man to catch a child-kidnapping gang, in a comedy adventure full of surprises. Yasmine Abdel Aziz, Dhafer L'Abidine, Badria Tolba and Bayoumi Fouad. Arabic dialogue, via the official El Sobky YouTube channel."},
-{id:"shadd-agzaa-2015",ar:"شد أجزاء",en:"Shadd Agzaa",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٩ دقيقة",lenEn:"1h 39m",q:"HD",genres:["أكشن", "دراما"],trend:57,
-ov:"ضابط شرطة بتقتل عصابة زوجته انتقاماً منه، فبيطارد أفرادها واحداً ورا التاني عشان ياخد حقه بنفسه. محمد رمضان ودنيا سمير غانم وياسر جلال ومحمد ممدوح. الحوار عربي، والتشغيل عبر قناة السبكي للإنتاج الفني الرسمية على يوتيوب.",
-ovEn:"A police officer whose wife is murdered by a gang in revenge hunts its members down one by one to take justice into his own hands. Mohamed Ramadan, Donia Samir Ghanem, Yasser Galal and Mohamed Mamdouh. Arabic dialogue, via the official El Sobky Production YouTube channel."},
-{id:"el-harb-el-alamia-el-talta-2014",ar:"الحرب العالمية الثالثة",en:"The Third World War",year:2014,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٦ دقيقة",lenEn:"1h 46m",q:"HD",genres:["كوميديا", "فانتازيا", "مغامرات"],trend:58,
-ov:"شاب بيشتغل في محل تحف وبيكتشف إن التماثيل التاريخية بتصحى بالليل وبتعيش حياتها، فبيتورط معاهم في مغامرة كوميدية مجنونة. أحمد فهمي وهشام ماجد وشيكو وبيومي فؤاد. الحوار عربي، والتشغيل عبر قناة السبكي للإنتاج الفني الرسمية على يوتيوب.",
-ovEn:"A young man working in an antiques shop discovers the historical statues come alive at night, and gets dragged into their mad comic adventure. Ahmed Fahmy, Hesham Maged, Chico and Bayoumi Fouad. Arabic dialogue, via the official El Sobky Production YouTube channel."});
+{id:"sahib-el-maqam-2020",ar:"صاحب المقام",en:"Sahib El Maqam",year:2020,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٦ دقيقة",lenEn:"1h 46m",q:"HD",genres:["دراما", "فانتازيا"],trend:45
+},
+{id:"saba-el-baramba-2019",ar:"سبع البرمبة",en:"Saba El Baramba",year:2019,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٩ دقيقة",lenEn:"1h 39m",q:"HD",genres:["كوميديا", "أكشن"],trend:46
+},
+{id:"khayal-maata-2019",ar:"خيال مآتة",en:"Khayal Maata",year:2019,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٠ دقيقة",lenEn:"1h 30m",q:"HD",genres:["كوميديا", "دراما"],trend:47
+},
+{id:"bani-adam-2018",ar:"بني آدم",en:"Bani Adam",year:2018,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"HD",genres:["إثارة", "جريمة", "دراما"],trend:48
+},
+{id:"raghda-motawahisha-2018",ar:"رغدة متوحشة",en:"Raghda Motawahisha",year:2018,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"HD",genres:["كوميديا"],trend:49
+},
+{id:"el-khalia-2017",ar:"الخلية",en:"The Cell",year:2017,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٦ دقائق",lenEn:"2h 6m",q:"HD",genres:["أكشن", "إثارة", "جريمة"],trend:50
+},
+{id:"bank-el-haz-2017",ar:"بنك الحظ",en:"Bank of Luck",year:2017,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٠ دقيقة",lenEn:"1h 50m",q:"HD",genres:["كوميديا", "جريمة"],trend:51
+},
+{id:"el-kenz-2017",ar:"الكنز: الحقيقة والخيال",en:"The Treasure: Truth and Imagination",year:2017,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣٧ دقيقة",lenEn:"2h 37m",q:"HD",genres:["دراما", "مغامرات", "إثارة"],trend:52
+},
+{id:"gawab-eateqal-2017",ar:"جواب اعتقال",en:"Arrest Warrant",year:2017,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٩ دقيقة",lenEn:"1h 39m",q:"HD",genres:["أكشن", "جريمة", "دراما"],trend:53
+},
+{id:"horoub-edterary-2017",ar:"هروب اضطراري",en:"Forced Escape",year:2017,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٥ دقيقة",lenEn:"1h 45m",q:"HD",genres:["أكشن", "إثارة", "جريمة"],trend:54
+},
+{id:"kheir-we-baraka-2017",ar:"خير وبركة",en:"Kheir We Baraka",year:2017,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"HD",genres:["كوميديا"],trend:55
+},
+{id:"abu-shanab-2016",ar:"أبو شنب",en:"Abu Shanab",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٩ دقيقة",lenEn:"1h 49m",q:"HD",genres:["كوميديا", "أكشن"],trend:56
+},
+{id:"shadd-agzaa-2015",ar:"شد أجزاء",en:"Shadd Agzaa",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٩ دقيقة",lenEn:"1h 39m",q:"HD",genres:["أكشن", "دراما"],trend:57
+},
+{id:"el-harb-el-alamia-el-talta-2014",ar:"الحرب العالمية الثالثة",en:"The Third World War",year:2014,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٦ دقيقة",lenEn:"1h 46m",q:"HD",genres:["كوميديا", "فانتازيا", "مغامرات"],trend:58
+});
 DATA.push(
-{id:"casablanca-2019",ar:"كازابلانكا",en:"Casablanca",year:2019,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٠ دقيقة",lenEn:"1h 40m",q:"HD",genres:["أكشن", "جريمة", "إثارة"],trend:59,
-ov:"تلاتة أصدقاء من إسكندرية بيسطوا على السفن وبيتكلفوا بمهمة خطيرة ضد المافيا بعد سرقة شحنة ألماس، فتبدأ تصفية الحسابات في كازابلانكا. أمير كرارة وغادة عادل وإياد نصار وعمرو عبد الجليل وخالد أرغنش، إخراج بيتر ميمي. الحوار عربي، والتشغيل عبر قناة Talent Media Production الرسمية — شركة إنتاج الفيلم — على يوتيوب.",
-ovEn:"Three Alexandrian friends who rob ships are hired for a dangerous job against the mafia after a diamond shipment is stolen, and scores are settled in Casablanca. Amir Karara, Ghada Adel, Eyad Nassar, Amr Abdel Gelil and Halit Ergenc, directed by Peter Mimi. Arabic dialogue, via the official Talent Media Production YouTube channel, the film's producer."},
-{id:"tattah-2013",ar:"تتح",en:"Tattah",year:2013,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥١ دقيقة",lenEn:"1h 51m",q:"HD",genres:["كوميديا", "أكشن"],trend:60,
-ov:"تتح شاب غلبان بيتحول بالصدفة لبطل شعبي بعد ما يتصدى لعصابة، فتنقلب حياته لمطاردات ومواقف كوميدية. محمد سعد ودوللي شاهين وهياتم. الحوار عربي، والتشغيل عبر قناة روتانا سينما الرسمية على يوتيوب.",
-ovEn:"Tattah, a humble young man, accidentally becomes a folk hero after standing up to a gang, and his life turns into chases and comic chaos. Mohamed Saad, Dolly Shaheen and Hayatem. Arabic dialogue, via the official Rotana Cinema YouTube channel."},
-{id:"teta-raheeba-2012",ar:"تيته رهيبة",en:"Teta Raheeba (My Horrible Grandma)",year:2012,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٠ دقيقة",lenEn:"1h 40m",q:"HD",genres:["كوميديا", "عائلي"],trend:61,
-ov:"رؤوف عايش تحت سيطرة جدته الصارمة اللي متحكمة في حياته وفلوسه، ولما يقرر يتجوز تبدأ معركة كوميدية بينه وبينها. محمد هنيدي وسميحة أيوب وإيمي سمير غانم. الحوار عربي، والتشغيل عبر قناة روتانا سينما الرسمية على يوتيوب.",
-ovEn:"Raouf lives under the thumb of his strict grandmother, who controls his life and money; when he decides to marry, a comic battle begins. Mohamed Henedi, Samiha Ayoub and Amy Samir Ghanem. Arabic dialogue, via the official Rotana Cinema YouTube channel."},
-{id:"el-anesa-mami-2012",ar:"الآنسة مامي",en:"El Anesa Mami (Miss Mami)",year:2012,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٠ دقيقة",lenEn:"1h 30m",q:"HD",genres:["كوميديا", "رومانسي", "عائلي"],trend:62,
-ov:"نبيلة بتحلم بحياة زوجية هادية، فبتشوف في المنام مستقبلها كأم مرهقة مع تلاتة عيال، وبتحاول تهرب من المصير ده بكل الطرق. ياسمين عبد العزيز وحسن الرداد. الحوار عربي، والتشغيل عبر قناة Rotana Studios الرسمية على يوتيوب.",
-ovEn:"Nabila dreams of a calm married life, then dreams of her future as an exhausted mother of three and tries every way to escape that fate. Yasmin Abdel Aziz and Hassan El Raddad. Arabic dialogue, via the official Rotana Studios YouTube channel."},
-{id:"x-large-2011",ar:"إكس لارج",en:"X-Large",year:2011,rating:null,type:"movie",free:true,short:false,len:"ساعتان و١٥ دقيقة",lenEn:"2h 15m",q:"HD",genres:["كوميديا", "رومانسي", "دراما"],trend:63,
-ov:"مجدي رسام كاريكاتير وزنه زايد جداً وبيحب بنت عمه من زمان، فبيقرر يخس عشان يقدر يصارحها، في رحلة كوميدية مؤثرة. أحمد حلمي ودنيا سمير غانم وإبراهيم نصر، إخراج شريف عرفة. الحوار عربي، والتشغيل عبر قناة روتانا سينما الرسمية على يوتيوب.",
-ovEn:"Magdy, a very overweight cartoonist in love with his cousin, decides to lose weight so he can confess his feelings, in a funny and touching journey. Ahmed Helmy, Donia Samir Ghanem and Ibrahim Nasr, directed by Sherif Arafa. Arabic dialogue, via the official Rotana Cinema YouTube channel."},
-{id:"asal-aswad-2010",ar:"عسل أسود",en:"Asal Aswad (Black Honey)",year:2010,rating:null,type:"movie",free:true,short:false,len:"ساعتان و١١ دقيقة",lenEn:"2h 11m",q:"HD",genres:["كوميديا", "دراما"],trend:64,
-ov:"مصري أمريكاني بيرجع مصر بعد سنين في أمريكا وبيفقد جواز سفره الأمريكي، فبيعيش معاناة المواطن العادي في مواقف كوميدية لاذعة. أحمد حلمي وإدوارد وإنعام سالوسة. الحوار عربي، والتشغيل عبر قناة Rotana Studios الرسمية على يوتيوب.",
-ovEn:"An Egyptian-American returns to Egypt after years in America and loses his US passport, then lives the ordinary citizen's struggles in sharp comic situations. Ahmed Helmy, Edward and Enaam Salousa. Arabic dialogue, via the official Rotana Studios YouTube channel."},
-{id:"omar-w-salma-2-2009",ar:"عمر وسلمى ٢",en:"Omar w Salma 2",year:2009,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٠ دقيقة",lenEn:"1h 40m",q:"HD",genres:["كوميديا", "رومانسي", "عائلي"],trend:65,
-ov:"عمر وسلمى اتجوزوا وبقى عندهم بنتين، بس عمر لسه مش قادر يبطل عاداته القديمة، فبتولع الغيرة والمواقف الكوميدية في البيت. تامر حسني ومي عز الدين وعزت أبو عوف. الحوار عربي، والتشغيل عبر قناة روتانا سينما الرسمية على يوتيوب.",
-ovEn:"Omar and Salma are married with two daughters, but Omar cannot drop his old habits, sparking jealousy and comic chaos at home. Tamer Hosny, Mai Ezz Eldin and Ezzat Abou Aouf. Arabic dialogue, via the official Rotana Cinema YouTube channel."},
-{id:"karkar-2007",ar:"كركر",en:"Karkar",year:2007,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٤ دقيقة",lenEn:"1h 44m",q:"HD",genres:["كوميديا"],trend:66,
-ov:"شاب غني بيتصاب بصعقة كهربا بتخليه يتصرف زي العيال، فبيحاول عمه وعمته يستولوا على ثروته، وبيقف جنبه الحناوي شبيهه. محمد سعد وحسن حسني وياسمين عبد العزيز. الحوار عربي، والتشغيل عبر قناة Rotana Studios الرسمية على يوتيوب.",
-ovEn:"A rich young man is struck by electricity and starts behaving like a child; his uncle and aunt try to seize his fortune while his lookalike El Henawy stands by him. Mohamed Saad, Hassan Hosny and Yasmin Abdel Aziz. Arabic dialogue, via the official Rotana Studios YouTube channel."},
-{id:"andaleeb-el-dokki-2007",ar:"عندليب الدقي",en:"Andaleeb El Dokki",year:2007,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٩ دقيقة",lenEn:"1h 59m",q:"HD",genres:["كوميديا", "رومانسي"],trend:67,
-ov:"فوزي مطرب شعبي بسيط بيحلم بالشهرة وبيسافر دبي، وهناك بيقابل توأمه الخليجي الغني فتتبدل حياتهما في مواقف كوميدية. محمد هنيدي وحنان ترك ولطفي لبيب. الحوار عربي، والتشغيل عبر قناة Rotana Studios الرسمية على يوتيوب.",
-ovEn:"Fawzy, a simple folk singer dreaming of fame, travels to Dubai and meets his rich Gulf twin, and their lives swap in comic situations. Mohamed Henedi, Hanan Turk and Lotfy Labib. Arabic dialogue, via the official Rotana Studios YouTube channel."},
-{id:"keda-reda-2007",ar:"كده رضا",en:"Keda Reda",year:2007,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٣ دقيقة",lenEn:"1h 53m",q:"HD",genres:["كوميديا", "جريمة"],trend:68,
-ov:"تلاتة توائم متطابقين بيستغلوا شبههم في عمليات نصب ذكية، لحد ما واحدة فيهم تقلب حياتهم كلهم. أحمد حلمي في تلاتة أدوار ومنة شلبي ولطفي لبيب. الحوار عربي، والتشغيل عبر قناة Rotana Studios الرسمية على يوتيوب.",
-ovEn:"Identical triplets use their likeness for clever scams, until one woman turns all their lives upside down. Ahmed Helmy in three roles, with Menna Shalaby and Lotfy Labib. Arabic dialogue, via the official Rotana Studios YouTube channel."},
-{id:"golmaal-again-2017",ar:"غولمال أغاين",en:"Golmaal Again",year:2017,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢٥ دقيقة",lenEn:"2h 25m",q:"HD",genres:["كوميديا", "رعب", "عائلي"],trend:69,
-ov:"خمسة أصدقاء أيتام بيرجعوا لدار الأيتام اللي اتربوا فيها، فبيقابلوا شبح صديقتهم القديمة وبيتورطوا في مؤامرة على الدار، في كوميديا هندية مشهورة مدبلجة عربي. أجاي ديفجان وتابو وبارينيتي تشوبرا. مدبلج بالعربية، والتشغيل عبر قناة Shemaroo الرسمية على يوتيوب.",
-ovEn:"Five orphan friends return to the orphanage where they grew up, meet their old friend's ghost and get tangled in a plot against the home, in the famous Hindi comedy dubbed into Arabic. Ajay Devgn, Tabu and Parineeti Chopra. Arabic dubbed, via the official Shemaroo YouTube channel."},
-{id:"khiladi-786-2012",ar:"خيلادي ٧٨٦",en:"Khiladi 786",year:2012,rating:null,type:"movie",free:true,short:false,len:"ساعتان و١٢ دقيقة",lenEn:"2h 12m",q:"HD",genres:["كوميديا", "أكشن", "رومانسي"],trend:70,
-ov:"ظابط شرطة بيدور على عريس لأخته، فبيقابل شاب من عيلة مجرمين بيخفي حقيقته، وتبدأ سلسلة مواقف كوميدية وأكشن. أكشاي كومار وأسين وميثون تشاكرابورتي. مترجم عربي، والتشغيل عبر قناة Eros Universe الرسمية على يوتيوب.",
-ovEn:"A police officer searching for a groom for his sister meets a young man from a criminal family hiding who he really is, sparking comic action. Akshay Kumar, Asin and Mithun Chakraborty. Arabic subtitles, via the official Eros Universe YouTube channel."},
-{id:"khatta-meetha-2010",ar:"كهاتا ميهتا — الحلو والحامض",en:"Khatta Meetha",year:2010,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣٠ دقيقة",lenEn:"2h 30m",q:"HD",genres:["كوميديا", "دراما"],trend:71,
-ov:"مقاول بسيط بيحاول ينجح بشرف وسط الفساد والمحسوبية، وبتعقّد حياته حبيبته القديمة اللي بقت مسؤولة كبيرة في البلدية. أكشاي كومار وتريشا كريشنان. مدبلج بالعربية، والتشغيل عبر قناة Shemaroo الرسمية على يوتيوب.",
-ovEn:"A simple contractor tries to succeed honestly amid corruption, while his old flame, now a senior municipal officer, complicates his life. Akshay Kumar and Trisha Krishnan. Arabic dubbed, via the official Shemaroo YouTube channel."},
-{id:"jab-we-met-2007",ar:"جب وي مت — عندما التقينا",en:"Jab We Met",year:2007,rating:null,type:"movie",free:true,short:false,len:"ساعتان و١٦ دقيقة",lenEn:"2h 16m",q:"HD",genres:["رومانسي", "كوميديا", "دراما"],trend:74,
-ov:"رجل أعمال محبط بيقابل في القطر بنت مرحة وثرثارة بتقلب رحلته وحياته كلها، في واحدة من أشهر الرومانسيات الهندية. كارينا كابور وشاهد كابور. مدبلج بالعربية، والتشغيل عبر قناة Shemaroo الرسمية على يوتيوب.",
-ovEn:"A depressed businessman meets a cheerful, talkative girl on a train who turns his journey and his whole life upside down, in one of Bollywood's most beloved romances. Kareena Kapoor and Shahid Kapoor. Arabic dubbed, via the official Shemaroo YouTube channel."},
-{id:"welcome-2007",ar:"ويلكم — أهلاً وسهلاً",en:"Welcome",year:2007,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢٩ دقيقة",lenEn:"2h 29m",q:"HD",genres:["كوميديا", "رومانسي", "جريمة"],trend:75,
-ov:"شاب محترم بيحب أخت زعيم عصابة، والعصابة مصممة تجوزه لأختهم بالعافية، فتولع المواقف الكوميدية. أكشاي كومار وكاترينا كيف وأنيل كابور ونانا باتيكار. مدبلج بالعربية، والتشغيل عبر قناة Shemaroo الرسمية على يوتيوب.",
-ovEn:"A respectable young man falls for a gangster's sister, and the gang insists on marrying her to him by force, igniting comic chaos. Akshay Kumar, Katrina Kaif, Anil Kapoor and Nana Patekar. Arabic dubbed, via the official Shemaroo YouTube channel."},
-{id:"dhamaal-2007",ar:"دهامال — الكنز",en:"Dhamaal",year:2007,rating:null,type:"movie",free:true,short:false,len:"ساعتان ودقيقة",lenEn:"2h 1m",q:"HD",genres:["كوميديا", "مغامرات"],trend:76,
-ov:"أربعة أصدقاء فاشلين بيعرفوا مكان كنز مخفي في جوا، فبيتسابقوا عليه وبيطاردهم ظابط شرطة عنيد، في كوميديا مطاردات مشهورة. سانجاي دات وأرشد وارسي وريتيش ديشموك. مدبلج بالعربية، والتشغيل عبر قناة Shemaroo الرسمية على يوتيوب.",
-ovEn:"Four failed friends learn where a hidden treasure lies in Goa and race for it, chased by a stubborn police officer, in the famous chase comedy. Sanjay Dutt, Arshad Warsi and Riteish Deshmukh. Arabic dubbed, via the official Shemaroo YouTube channel."});
+{id:"casablanca-2019",ar:"كازابلانكا",en:"Casablanca",year:2019,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٠ دقيقة",lenEn:"1h 40m",q:"HD",genres:["أكشن", "جريمة", "إثارة"],trend:59
+},
+{id:"tattah-2013",ar:"تتح",en:"Tattah",year:2013,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥١ دقيقة",lenEn:"1h 51m",q:"HD",genres:["كوميديا", "أكشن"],trend:60
+},
+{id:"teta-raheeba-2012",ar:"تيته رهيبة",en:"Teta Raheeba (My Horrible Grandma)",year:2012,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٠ دقيقة",lenEn:"1h 40m",q:"HD",genres:["كوميديا", "عائلي"],trend:61
+},
+{id:"el-anesa-mami-2012",ar:"الآنسة مامي",en:"El Anesa Mami (Miss Mami)",year:2012,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٠ دقيقة",lenEn:"1h 30m",q:"HD",genres:["كوميديا", "رومانسي", "عائلي"],trend:62
+},
+{id:"x-large-2011",ar:"إكس لارج",en:"X-Large",year:2011,rating:null,type:"movie",free:true,short:false,len:"ساعتان و١٥ دقيقة",lenEn:"2h 15m",q:"HD",genres:["كوميديا", "رومانسي", "دراما"],trend:63
+},
+{id:"asal-aswad-2010",ar:"عسل أسود",en:"Asal Aswad (Black Honey)",year:2010,rating:null,type:"movie",free:true,short:false,len:"ساعتان و١١ دقيقة",lenEn:"2h 11m",q:"HD",genres:["كوميديا", "دراما"],trend:64
+},
+{id:"omar-w-salma-2-2009",ar:"عمر وسلمى ٢",en:"Omar w Salma 2",year:2009,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٠ دقيقة",lenEn:"1h 40m",q:"HD",genres:["كوميديا", "رومانسي", "عائلي"],trend:65
+},
+{id:"karkar-2007",ar:"كركر",en:"Karkar",year:2007,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٤ دقيقة",lenEn:"1h 44m",q:"HD",genres:["كوميديا"],trend:66
+},
+{id:"andaleeb-el-dokki-2007",ar:"عندليب الدقي",en:"Andaleeb El Dokki",year:2007,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٩ دقيقة",lenEn:"1h 59m",q:"HD",genres:["كوميديا", "رومانسي"],trend:67
+},
+{id:"keda-reda-2007",ar:"كده رضا",en:"Keda Reda",year:2007,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٣ دقيقة",lenEn:"1h 53m",q:"HD",genres:["كوميديا", "جريمة"],trend:68
+},
+{id:"golmaal-again-2017",ar:"غولمال أغاين",en:"Golmaal Again",year:2017,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢٥ دقيقة",lenEn:"2h 25m",q:"HD",genres:["كوميديا", "رعب", "عائلي"],trend:69
+},
+{id:"khiladi-786-2012",ar:"خيلادي ٧٨٦",en:"Khiladi 786",year:2012,rating:null,type:"movie",free:true,short:false,len:"ساعتان و١٢ دقيقة",lenEn:"2h 12m",q:"HD",genres:["كوميديا", "أكشن", "رومانسي"],trend:70
+},
+{id:"khatta-meetha-2010",ar:"كهاتا ميهتا — الحلو والحامض",en:"Khatta Meetha",year:2010,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣٠ دقيقة",lenEn:"2h 30m",q:"HD",genres:["كوميديا", "دراما"],trend:71
+},
+{id:"jab-we-met-2007",ar:"جب وي مت — عندما التقينا",en:"Jab We Met",year:2007,rating:null,type:"movie",free:true,short:false,len:"ساعتان و١٦ دقيقة",lenEn:"2h 16m",q:"HD",genres:["رومانسي", "كوميديا", "دراما"],trend:74
+},
+{id:"welcome-2007",ar:"ويلكم — أهلاً وسهلاً",en:"Welcome",year:2007,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢٩ دقيقة",lenEn:"2h 29m",q:"HD",genres:["كوميديا", "رومانسي", "جريمة"],trend:75
+},
+{id:"dhamaal-2007",ar:"دهامال — الكنز",en:"Dhamaal",year:2007,rating:null,type:"movie",free:true,short:false,len:"ساعتان ودقيقة",lenEn:"2h 1m",q:"HD",genres:["كوميديا", "مغامرات"],trend:76
+});
 DATA.push(
-{id:"mohamed-hussein-2019",ar:"محمد حسين",en:"Mohamed Hussein",year:2019,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٧ دقيقة",lenEn:"1h 47m",q:"HD",genres:["كوميديا"],trend:35,
-ov:"محمد حسين سواق بسيط بيلاقي نفسه فجأة في قلب مؤامرة كبيرة بعد ما يتشابه مع شخصية مهمة، فتتقلب حياته لمطاردات ومواقف كوميدية. محمد سعد ومي سليم وسمير صبري وبيومي فؤاد. الحوار عربي، والتشغيل عبر قناة Rotana Studios الرسمية على يوتيوب.",
-ovEn:"Mohamed Hussein, a simple driver, suddenly finds himself at the heart of a big conspiracy after being mistaken for an important figure, and his life turns into chases and comic chaos. Mohamed Saad, Mai Selim, Samir Sabri and Bayoumi Fouad. Arabic dialogue, via the official Rotana Studios YouTube channel."},
-{id:"oqdet-el-khawaga-2018",ar:"عقدة الخواجة",en:"Oqdet El Khawaga (The Foreigner Complex)",year:2018,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"HD",genres:["كوميديا", "رومانسي"],trend:36,
-ov:"فارس شاب بيحب بنت من عيلة غنية وبيحاول يثبت نفسه قدام أهلها، فبيقع في سلسلة مواقف كوميدية ومطاردات. حسن الرداد وهنا الزاهد وحسن حسني وماجد المصري. الحوار عربي، والتشغيل عبر قناة Rotana Studios الرسمية على يوتيوب.",
-ovEn:"Fares falls for a girl from a wealthy family and tries to prove himself to them, landing in a chain of comic situations and chases. Hassan El Raddad, Hana El Zahed, Hassan Hosny and Maged El Masry. Arabic dialogue, via the official Rotana Studios YouTube channel."},
-{id:"men-30-sana-2016",ar:"من ٣٠ سنة",en:"Men 30 Sana (30 Years Ago)",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٢٥ دقيقة",lenEn:"2h 25m",q:"HD",genres:["دراما", "إثارة"],trend:37,
-ov:"عيلة كبيرة بتتفرق بسبب لعنة قديمة وصراع على الميراث، وكل واحد فيهم بيخفي سر من ٣٠ سنة. أحمد السقا وشريف منير ومنى زكي وميرفت أمين ونور. الحوار عربي، والتشغيل عبر قناة Talent Media Production الرسمية — شركة إنتاج الفيلم — على يوتيوب.",
-ovEn:"A large family is torn apart by an old curse and a fight over inheritance, each hiding a secret from 30 years ago. Ahmed El Sakka, Sherif Mounir, Mona Zaki, Mervat Amin and Nour. Arabic dialogue, via the official Talent Media Production YouTube channel, the film's producer."},
-{id:"hayaty-mbahdala-2015",ar:"حياتي مبهدلة",en:"Hayaty Mbahdala (My Life Is a Mess)",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٠ دقيقة",lenEn:"1h 40m",q:"HD",genres:["كوميديا", "أكشن"],trend:38,
-ov:"تتح بيشتغل حارس أمن في فندق وبيتورط بالصدفة في عملية خطيرة، فتبدأ مطاردات ومواقف كوميدية ما بتخلصش. محمد سعد ونيكول سابا وحسن حسني. الحوار عربي، والتشغيل عبر قناة السبكي للإنتاج الفني الرسمية على يوتيوب.",
-ovEn:"Tattah works as a hotel security guard and accidentally gets tangled in a dangerous operation, sparking endless chases and comic situations. Mohamed Saad, Nicole Saba and Hassan Hosny. Arabic dialogue, via the official El Sobky production YouTube channel."},
-{id:"tom-we-jimmy-2013",ar:"توم وجيمي",en:"Tom & Jimmy",year:2013,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٨ دقيقة",lenEn:"1h 48m",q:"HD",genres:["كوميديا", "عائلي"],trend:39,
-ov:"توم مهرج بسيط بيحلم يبقى نجم، وبيخوض مغامرات كوميدية مع الأطفال وصديقه جيمي عشان يحقق حلمه. هاني رمزي وحسن حسني وتيتيانا. الحوار عربي، والتشغيل عبر قناة Rotana Comedy الرسمية على يوتيوب.",
-ovEn:"Tom, a humble clown, dreams of stardom and goes on comic adventures with children and his friend Jimmy to make it happen. Hany Ramzy, Hassan Hosny and Titiana. Arabic dialogue, via the official Rotana Comedy YouTube channel."},
-{id:"housefull-3-2016",ar:"هاوسفول ٣",en:"Housefull 3",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٨ دقائق",lenEn:"2h 8m",q:"HD",genres:["كوميديا", "رومانسي"],trend:40,
-ov:"تلاتة شباب بيحاولوا يتجوزوا تلات بنات أبوهم رافض الجواز تماماً، فبيضطروا يمثلوا إعاقات مختلفة وتبدأ المفارقات. أكشاي كومار وأبهيشيك باتشان وريتيش ديشموخ. مترجم عربي، والتشغيل عبر قناة Eros Universe Bollywood Arabic الرسمية على يوتيوب.",
-ovEn:"Three young men try to marry three sisters whose father forbids marriage, so they fake different disabilities and the mix-ups begin. Akshay Kumar, Abhishek Bachchan and Riteish Deshmukh. Arabic subtitles, via the official Eros Universe Bollywood Arabic YouTube channel."},
-{id:"dishoom-2016",ar:"ديشوم",en:"Dishoom",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعتين ودقيقة",lenEn:"2h 1m",q:"HD",genres:["أكشن", "كوميديا"],trend:41,
-ov:"ظابطين بيحققوا في اختفاء نجم كريكيت قبل ماتش مهم، والمطاردة بتاخدهم في مغامرات خطيرة وكوميدية. جون أبراهام وفارون دهاوان وجاكلين فرنانديز. مترجم عربي، والتشغيل عبر قناة Eros Universe Bollywood Arabic الرسمية على يوتيوب.",
-ovEn:"Two officers investigate the disappearance of a cricket star before a big match, and the chase takes them through dangerous, funny adventures. John Abraham, Varun Dhawan and Jacqueline Fernandez. Arabic subtitles, via the official Eros Universe Bollywood Arabic YouTube channel."},
-{id:"housefull-2-2012",ar:"هاوسفول ٢",en:"Housefull 2",year:2012,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٣٣ دقيقة",lenEn:"2h 33m",q:"HD",genres:["كوميديا"],trend:42,
-ov:"أربع شباب وأربع بنات وأبهات متنافسين بيتلخبطوا في سلسلة كذب ومواقف كوميدية ما بتقفش. أكشاي كومار وجون أبراهام وريتيش ديشموخ. مدبلج عربي، والتشغيل عبر قناة Shemaroo Bollywood Arabic Dubbed الرسمية على يوتيوب.",
-ovEn:"Four young men, four young women and rival fathers get tangled in a nonstop chain of lies and comic mix-ups. Akshay Kumar, John Abraham and Riteish Deshmukh. Arabic dubbed, via the official Shemaroo Bollywood Arabic Dubbed YouTube channel."},
-{id:"de-dana-dan-2009",ar:"دي دانا دان",en:"De Dana Dan",year:2009,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٤٠ دقيقة",lenEn:"2h 40m",q:"HD",genres:["كوميديا"],trend:45,
-ov:"اتنين مفلسين بيخططوا لخطف كلب صاحبتهم الغنية عشان الفدية، فتتحول الخطة لفوضى كوميدية كبيرة. أكشاي كومار وكاترينا كيف وسونيل شيتي. مترجم عربي، والتشغيل عبر قناة Eros Universe Bollywood Arabic الرسمية على يوتيوب.",
-ovEn:"Two broke men plan to kidnap their rich employer's dog for ransom, and the plan turns into huge comic chaos. Akshay Kumar, Katrina Kaif and Suniel Shetty. Arabic subtitles, via the official Eros Universe Bollywood Arabic YouTube channel."},
-{id:"zarf-tarek-2006",ar:"ظرف طارق",en:"Zarf Tarek (Tarek's Situation)",year:2006,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٧ دقيقة",lenEn:"1h 17m",q:"HD",genres:["كوميديا", "رومانسي"],trend:47,
-ov:"طارق موظف في شركة اتصالات بيقع في حب صوت بنت بيكلمها في الشغل، وبيحاول يوصلها قبل ما تتجوز غيره. أحمد حلمي ونور وخالد الصاوي. الحوار عربي، والتشغيل عبر قناة Rotana Studios الرسمية على يوتيوب.",
-ovEn:"Tarek, a telecom employee, falls in love with the voice of a girl he talks to at work and tries to reach her before she marries someone else. Ahmed Helmy, Nour and Khaled El Sawy. Arabic dialogue, via the official Rotana Studios YouTube channel."},
-{id:"ya-ana-ya-khalty-2005",ar:"يا أنا يا خالتي",en:"Ya Ana Ya Khalty",year:2005,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٥ دقيقة",lenEn:"1h 45m",q:"HD",genres:["كوميديا"],trend:48,
-ov:"تيمور بيحب نوال وخالتها رافضة الجواز، فبيتنكر في شخصية عرافة عشان يقنعها، وتبدأ المفارقات. محمد هنيدي ودنيا سمير غانم وحسن حسني. الحوار عربي، والتشغيل عبر قناة Rotana Comedy الرسمية على يوتيوب.",
-ovEn:"Taymour loves Nawal but her aunt refuses the marriage, so he disguises himself as a fortune teller to convince her, and the mix-ups begin. Mohamed Henedi, Donia Samir Ghanem and Hassan Hosny. Arabic dialogue, via the official Rotana Comedy YouTube channel."},
-{id:"zaki-shan-2005",ar:"زكي شان",en:"Zaki Shan",year:2005,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٩ دقيقة",lenEn:"1h 49m",q:"HD",genres:["كوميديا", "أكشن"],trend:49,
-ov:"زكي شاب بسيط بيشتغل حارس شخصي لبنت رجل أعمال، وبيقع في مطاردات ومواقف كوميدية وبيحبها. أحمد حلمي وياسمين عبد العزيز وحسن حسني. الحوار عربي، والتشغيل عبر قناة أحمد حلمي الرسمية على يوتيوب.",
-ovEn:"Zaki, a simple young man, works as a bodyguard for a businessman's daughter, falls into chases and comic situations, and falls for her. Ahmed Helmy, Yasmin Abdel Aziz and Hassan Hosny. Arabic dialogue, via Ahmed Helmy's official YouTube channel."},
-{id:"saye-bahr-2004",ar:"صايع بحر",en:"Saye Bahr",year:2004,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥١ دقيقة",lenEn:"1h 51m",q:"HD",genres:["كوميديا", "دراما"],trend:50,
-ov:"حنتيرة شاب إسكندراني بيحلم بالسفر والغنى، وبيتورط في مغامرات كوميدية مع أصحابه. أحمد حلمي وياسمين عبد العزيز وريهام عبد الغفور. الحوار عربي، والتشغيل عبر قناة أحمد حلمي الرسمية على يوتيوب.",
-ovEn:"Hanteera, a young Alexandrian, dreams of travel and wealth and gets tangled in comic adventures with his friends. Ahmed Helmy, Yasmin Abdel Aziz and Reham Abdel Ghafour. Arabic dialogue, via Ahmed Helmy's official YouTube channel."},
-{id:"mujhse-shaadi-karogi-2004",ar:"هل تتزوجيني؟",en:"Mujhse Shaadi Karogi",year:2004,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٣١ دقيقة",lenEn:"2h 31m",q:"HD",genres:["كوميديا", "رومانسي"],trend:51,
-ov:"شابين بيتنافسوا على حب نفس البنت في منتجع على البحر، وكل واحد بيحاول يوقع التاني في مواقف محرجة. سلمان خان وأكشاي كومار وبريانكا تشوبرا. مدبلج عربي، والتشغيل عبر قناة Shemaroo Bollywood Arabic Dubbed الرسمية على يوتيوب.",
-ovEn:"Two young men compete for the same girl's love at a beach resort, each trying to embarrass the other. Salman Khan, Akshay Kumar and Priyanka Chopra. Arabic dubbed, via the official Shemaroo Bollywood Arabic Dubbed YouTube channel."},
-{id:"elly-baly-balk-2003",ar:"اللي بالي بالك",en:"Elly Baly Balk",year:2003,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٢ دقيقة",lenEn:"1h 52m",q:"HD",genres:["كوميديا", "أكشن"],trend:52,
-ov:"اللمبي بيقابل ظابط شرطة شبهه بالظبط، وبيتبدلوا الأماكن بالصدفة فتنقلب حياتهم لمطاردات وضحك. محمد سعد وحسن حسني وعبلة كامل. الحوار عربي، والتشغيل عبر قناة Rotana Studios الرسمية على يوتيوب.",
-ovEn:"El Limby meets a police officer who looks exactly like him, they swap places by accident, and their lives turn into chases and laughter. Mohamed Saad, Hassan Hosny and Abla Kamel. Arabic dialogue, via the official Rotana Studios YouTube channel."},
-{id:"ewa-weshak-2003",ar:"اوعى وشك",en:"Ewa Weshak",year:2003,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٥ دقيقة",lenEn:"1h 45m",q:"HD",genres:["كوميديا", "أكشن"],trend:53,
-ov:"اتنين أصحاب بيتورطوا بالصدفة مع عصابة خطيرة، وبيحاولوا يهربوا منها بمواقف كوميدية. أحمد رزق وأحمد عيد ومنة شلبي. الحوار عربي، والتشغيل عبر قناة Rotana Studios الرسمية على يوتيوب.",
-ovEn:"Two friends accidentally get tangled with a dangerous gang and try to escape through comic situations. Ahmed Rizk, Ahmed Eid and Menna Shalaby. Arabic dialogue, via the official Rotana Studios YouTube channel."},
-{id:"kallim-mama-2003",ar:"كلم ماما",en:"Kallim Mama",year:2003,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٦ دقيقة",lenEn:"1h 26m",q:"HD",genres:["كوميديا", "عائلي"],trend:54,
-ov:"أم قوية بتدير بيتها وبناتها بحزم وحب، وبتواجه مواقف كوميدية مع جوزها وبناتها. عبلة كامل وحسن حسني ومنة شلبي ومي عز الدين. الحوار عربي، والتشغيل عبر قناة السبكي للإنتاج الفني الرسمية على يوتيوب.",
-ovEn:"A strong mother runs her home and daughters with firmness and love, facing comic situations with her husband and girls. Abla Kamel, Hassan Hosny, Menna Shalaby and Mai Ezz El Din. Arabic dialogue, via the official El Sobky production YouTube channel."},
-{id:"mafia-2002",ar:"مافيا",en:"Mafia",year:2002,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٢ دقيقة",lenEn:"1h 52m",q:"HD",genres:["أكشن", "إثارة"],trend:55,
-ov:"ظابط مخابرات بيخترق عصابة مافيا عالمية عشان يوقف عملية خطيرة، في أشهر أفلام الأكشن المصرية. أحمد السقا ومنى زكي ومصطفى شعبان وأحمد رزق. الحوار عربي، والتشغيل عبر قناة ART أفلام الرسمية على يوتيوب.",
-ovEn:"An intelligence officer infiltrates a global mafia gang to stop a dangerous operation, in one of Egypt's most famous action films. Ahmed El Sakka, Mona Zaki, Mostafa Shaaban and Ahmed Rizk. Arabic dialogue, via the official ART Aflam YouTube channel."},
-{id:"el-limby-2002",ar:"اللمبي",en:"El Limby",year:2002,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"HD",genres:["كوميديا"],trend:56,
-ov:"اللمبي شاب شعبي غلبان بيحلم يتجوز حبيبته ويفتح مشروع، في الفيلم اللي عمل شخصية اللمبي الأسطورية. محمد سعد وحسن حسني وعبلة كامل وحلا شيحة. الحوار عربي، والتشغيل عبر قناة السبكي للإنتاج الفني الرسمية على يوتيوب.",
-ovEn:"El Limby, a humble popular young man, dreams of marrying his sweetheart and starting a business, in the film that created the legendary Limby character. Mohamed Saad, Hassan Hosny, Abla Kamel and Hala Shiha. Arabic dialogue, via the official El Sobky production YouTube channel."},
-{id:"devdas-2002",ar:"ديفداس",en:"Devdas",year:2002,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٥٥ دقيقة",lenEn:"2h 55m",q:"HD",genres:["دراما", "رومانسي"],trend:57,
-ov:"ديفداس بيحب بارو من طفولته، ولما أهله يرفضوا جوازهم بيضيع في الحزن، في ملحمة بوليوود الشهيرة. شاروخان وآيشواريا راي ومادهوري ديكسيت. مترجم عربي، والتشغيل عبر قناة Eros Universe Bollywood Arabic الرسمية على يوتيوب.",
-ovEn:"Devdas loves Paro since childhood, and when his family rejects their marriage he is lost in sorrow, in the famous Bollywood epic. Shah Rukh Khan, Aishwarya Rai and Madhuri Dixit. Arabic subtitles, via the official Eros Universe Bollywood Arabic YouTube channel."},
-{id:"hum-kisise-kum-nahin-2002",ar:"لسنا أقل من أحد",en:"Hum Kisise Kum Nahin",year:2002,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٣٧ دقيقة",lenEn:"2h 37m",q:"HD",genres:["كوميديا", "رومانسي", "أكشن"],trend:58,
-ov:"شاب بيحب بنت وبيتنافس عليها مع زعيم عصابة وظابط، فتتلخبط الأمور في كوميديا وأكشن. أميتاب باتشان وسانجاي دوت وأجاي ديفجان وآيشواريا راي. مدبلج عربي، والتشغيل عبر قناة Shemaroo Bollywood Arabic Dubbed الرسمية على يوتيوب.",
-ovEn:"A young man loves a girl and competes for her with a gang leader and an officer, and things tangle into comedy and action. Amitabh Bachchan, Sanjay Dutt, Ajay Devgn and Aishwarya Rai. Arabic dubbed, via the official Shemaroo Bollywood Arabic Dubbed YouTube channel."},
-{id:"aboud-ala-el-hodoud-1999",ar:"عبود على الحدود",en:"Aboud Ala El Hodoud",year:1999,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٥ دقيقة",lenEn:"1h 45m",q:"HD",genres:["كوميديا"],trend:59,
-ov:"عبود شاب مدلل بيدخل الجيش وبيتعلم الاعتماد على نفسه في مواقف كوميدية مع زمايله. علاء ولي الدين وأحمد حلمي وكريم عبد العزيز وحسن حسني. الحوار عربي، والتشغيل عبر قناة شركة أفلام النصر الرسمية على يوتيوب.",
-ovEn:"Aboud, a spoiled young man, joins the army and learns self-reliance through comic situations with his fellow soldiers. Alaa Waly El Din, Ahmed Helmy, Karim Abdel Aziz and Hassan Hosny. Arabic dialogue, via the official El Nasr Film Co. YouTube channel."});
+{id:"mohamed-hussein-2019",ar:"محمد حسين",en:"Mohamed Hussein",year:2019,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٧ دقيقة",lenEn:"1h 47m",q:"HD",genres:["كوميديا"],trend:35
+},
+{id:"oqdet-el-khawaga-2018",ar:"عقدة الخواجة",en:"Oqdet El Khawaga (The Foreigner Complex)",year:2018,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"HD",genres:["كوميديا", "رومانسي"],trend:36
+},
+{id:"men-30-sana-2016",ar:"من ٣٠ سنة",en:"Men 30 Sana (30 Years Ago)",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٢٥ دقيقة",lenEn:"2h 25m",q:"HD",genres:["دراما", "إثارة"],trend:37
+},
+{id:"hayaty-mbahdala-2015",ar:"حياتي مبهدلة",en:"Hayaty Mbahdala (My Life Is a Mess)",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٠ دقيقة",lenEn:"1h 40m",q:"HD",genres:["كوميديا", "أكشن"],trend:38
+},
+{id:"tom-we-jimmy-2013",ar:"توم وجيمي",en:"Tom & Jimmy",year:2013,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٨ دقيقة",lenEn:"1h 48m",q:"HD",genres:["كوميديا", "عائلي"],trend:39
+},
+{id:"housefull-3-2016",ar:"هاوسفول ٣",en:"Housefull 3",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٨ دقائق",lenEn:"2h 8m",q:"HD",genres:["كوميديا", "رومانسي"],trend:40
+},
+{id:"dishoom-2016",ar:"ديشوم",en:"Dishoom",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعتين ودقيقة",lenEn:"2h 1m",q:"HD",genres:["أكشن", "كوميديا"],trend:41
+},
+{id:"housefull-2-2012",ar:"هاوسفول ٢",en:"Housefull 2",year:2012,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٣٣ دقيقة",lenEn:"2h 33m",q:"HD",genres:["كوميديا"],trend:42
+},
+{id:"de-dana-dan-2009",ar:"دي دانا دان",en:"De Dana Dan",year:2009,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٤٠ دقيقة",lenEn:"2h 40m",q:"HD",genres:["كوميديا"],trend:45
+},
+{id:"zarf-tarek-2006",ar:"ظرف طارق",en:"Zarf Tarek (Tarek's Situation)",year:2006,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٧ دقيقة",lenEn:"1h 17m",q:"HD",genres:["كوميديا", "رومانسي"],trend:47
+},
+{id:"ya-ana-ya-khalty-2005",ar:"يا أنا يا خالتي",en:"Ya Ana Ya Khalty",year:2005,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٥ دقيقة",lenEn:"1h 45m",q:"HD",genres:["كوميديا"],trend:48
+},
+{id:"zaki-shan-2005",ar:"زكي شان",en:"Zaki Shan",year:2005,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٩ دقيقة",lenEn:"1h 49m",q:"HD",genres:["كوميديا", "أكشن"],trend:49
+},
+{id:"saye-bahr-2004",ar:"صايع بحر",en:"Saye Bahr",year:2004,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥١ دقيقة",lenEn:"1h 51m",q:"HD",genres:["كوميديا", "دراما"],trend:50
+},
+{id:"mujhse-shaadi-karogi-2004",ar:"هل تتزوجيني؟",en:"Mujhse Shaadi Karogi",year:2004,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٣١ دقيقة",lenEn:"2h 31m",q:"HD",genres:["كوميديا", "رومانسي"],trend:51
+},
+{id:"elly-baly-balk-2003",ar:"اللي بالي بالك",en:"Elly Baly Balk",year:2003,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٢ دقيقة",lenEn:"1h 52m",q:"HD",genres:["كوميديا", "أكشن"],trend:52
+},
+{id:"ewa-weshak-2003",ar:"اوعى وشك",en:"Ewa Weshak",year:2003,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٥ دقيقة",lenEn:"1h 45m",q:"HD",genres:["كوميديا", "أكشن"],trend:53
+},
+{id:"kallim-mama-2003",ar:"كلم ماما",en:"Kallim Mama",year:2003,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٦ دقيقة",lenEn:"1h 26m",q:"HD",genres:["كوميديا", "عائلي"],trend:54
+},
+{id:"mafia-2002",ar:"مافيا",en:"Mafia",year:2002,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٢ دقيقة",lenEn:"1h 52m",q:"HD",genres:["أكشن", "إثارة"],trend:55
+},
+{id:"el-limby-2002",ar:"اللمبي",en:"El Limby",year:2002,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"HD",genres:["كوميديا"],trend:56
+},
+{id:"devdas-2002",ar:"ديفداس",en:"Devdas",year:2002,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٥٥ دقيقة",lenEn:"2h 55m",q:"HD",genres:["دراما", "رومانسي"],trend:57
+},
+{id:"hum-kisise-kum-nahin-2002",ar:"لسنا أقل من أحد",en:"Hum Kisise Kum Nahin",year:2002,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٣٧ دقيقة",lenEn:"2h 37m",q:"HD",genres:["كوميديا", "رومانسي", "أكشن"],trend:58
+},
+{id:"aboud-ala-el-hodoud-1999",ar:"عبود على الحدود",en:"Aboud Ala El Hodoud",year:1999,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٥ دقيقة",lenEn:"1h 45m",q:"HD",genres:["كوميديا"],trend:59
+});
 DATA.forEach(function(m){ byId[m.id]=m; m.country = COUNTRY_BY_ID[m.id] || "أمريكا"; });
 DATA.push(
-{id:"tesbah-ala-kheir-2017",ar:"تصبح على خير",en:"Tesbah Ala Kheir (Good Night)",year:2017,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"HD",genres:["كوميديا", "رومانسية", "دراما"],trend:33,
-ov:"رجل أعمال غني بيخاف ينام لوحده، فبيستأجر ناس يناموا جنبه، وبتتقلب حياته لما يدخل حياته حب جديد ومفاجآت عائلية. تامر حسني ونور ودرة ومي عمر، إخراج محمد سامي. الحوار عربي، والتشغيل عبر قناة Talent Media Production الرسمية — شركة إنتاج الفيلم — على يوتيوب.",
-ovEn:"A rich businessman who is afraid to sleep alone hires people to sleep beside him, and his life turns upside down with a new love and family surprises. Tamer Hosny, Nour, Dorra and Mai Omar, directed by Mohamed Samy. Arabic dialogue, via the official Talent Media Production YouTube channel, the film's producer."},
-{id:"gulizar-2018",ar:"جوليزار",en:"Gülizar",year:2018,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥١ دقيقة",lenEn:"1h 51m",q:"HD",genres:["دراما", "رومانسية"],trend:34,
-ov:"مغنية شابة بتسافر تقابل خطيبها وأهله قبل الفرح، فبيحصلها حادث بيغيّر حياتها وبيحطها قدام اختيار صعب بين الحقيقة والستر. فرح زينب عبد الله وبيركان سوكولو، إخراج بلقيس بايرك. فيلم تركي مشهور مدبلج بالعربية، والتشغيل عبر قناة atv عربي الرسمية على يوتيوب.",
-ovEn:"A young singer travels to meet her fiancé and his family before the wedding, when an incident changes her life and forces a hard choice between truth and silence. Farah Zeynep Abdullah and Berkay Ateş, directed by Belkis Bayrak. Famous Turkish film dubbed into Arabic, via the official atv Arabic YouTube channel."},
-{id:"heyy-babyy-2007",ar:"هي بابي",en:"Heyy Babyy",year:2007,rating:null,type:"movie",free:true,short:false,len:"ساعتان و١٨ دقيقة",lenEn:"2h 18m",q:"HD",genres:["كوميديا", "دراما", "عائلي"],trend:36,
-ov:"تلاتة أصحاب عايشين حياتهم بالطول والعرض بيلاقوا طفلة رضيعة على بابهم، فبيتعلموا المسؤولية والحب وهم بيربوها. أكشاي كومار وفيديا بالان وريتيش ديشمك وفاردين خان. فيلم هندي مشهور مدبلج بالعربية، والتشغيل عبر قناة Shemaroo الرسمية على يوتيوب.",
-ovEn:"Three carefree friends find a baby girl on their doorstep and learn responsibility and love while raising her. Akshay Kumar, Vidya Balan, Riteish Deshmukh and Fardeen Khan. Famous Hindi film dubbed into Arabic, via the official Shemaroo YouTube channel."},
-{id:"hamaty-bethebny-2014",ar:"حماتي بتحبني",en:"Hamaty Bethebny (My Mother-in-Law Loves Me)",year:2014,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٦ دقيقة",lenEn:"1h 36m",q:"HD",genres:["كوميديا", "رومانسية", "عائلي"],trend:37,
-ov:"طبيب تجميل بيقع في حب بنت، فبتدخل حماته في حياته وبتقلبها كوميديا ومقالب ما بتخلصش. حمادة هلال وإيمان العاصي وسمير غانم وميرفت أمين. الحوار عربي، والتشغيل عبر قناة السبكي للإنتاج الفني الرسمية على يوتيوب.",
-ovEn:"A plastic surgeon falls in love, and his mother-in-law enters his life turning it into endless comedy and pranks. Hamada Helal, Iman El Assi, Samir Ghanem and Mervat Amin. Arabic dialogue, via the official El Sobky Production YouTube channel."},
-{id:"men-dahr-ragel-2015",ar:"من ضهر راجل",en:"Men Dahr Ragel (From a Man's Back)",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢٣ دقيقة",lenEn:"2h 23m",q:"HD",genres:["دراما", "أكشن", "رياضة"],trend:38,
-ov:"ملاكم شاب من حي شعبي بيحلم يوصل للعالمية، وبيواجه الفقر والعصابات وصراعات عيلته في طريقه للقمة. آسر ياسين وياسمين رئيس ومحمود حميدة وصبري فواز. الحوار عربي، والتشغيل عبر قناة السبكي للإنتاج الفني الرسمية على يوتيوب.",
-ovEn:"A young boxer from a poor neighbourhood dreams of going global, facing poverty, gangs and family struggles on his way to the top. Asser Yassin, Yasmine Rais, Mahmoud Hemida and Sabry Fawaz. Arabic dialogue, via the official El Sobky Production YouTube channel."},
-{id:"phir-hera-pheri-2006",ar:"فير هيرا فيري",en:"Phir Hera Pheri",year:2006,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٨ دقائق",lenEn:"2h 8m",q:"HD",genres:["كوميديا", "جريمة"],trend:39,
-ov:"التلاتة المشهورين راجو وشيام وبابوراو بيقعوا في نصباية استثمار بتخسرهم كل فلوسهم، فبيحاولوا يرجعوها بخطط مجنونة. أكشاي كومار وسونيل شيتي وباريش راوال. فيلم هندي كوميدي مشهور مدبلج بالعربية، والتشغيل عبر قناة Shemaroo الرسمية على يوتيوب.",
-ovEn:"The famous trio Raju, Shyam and Baburao fall for an investment scam that wipes out their money, and try to win it back with crazy schemes. Akshay Kumar, Suniel Shetty and Paresh Rawal. Famous Hindi comedy dubbed into Arabic, via the official Shemaroo YouTube channel."},
-{id:"anjaana-anjaani-2010",ar:"أنجانا أنجاني",en:"Anjaana Anjaani",year:2010,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢٥ دقيقة",lenEn:"2h 25m",q:"HD",genres:["رومانسية", "كوميديا", "دراما"],trend:40,
-ov:"شاب وبنت بيقابلوا بعض في لحظة يأس في نيويورك، فبيقرروا يعيشوا آخر أيامهم بمغامرات مجنونة قبل ما يقرروا مصيرهم. رانبير كابور وبريانكا تشوبرا. فيلم هندي رومانسي مشهور مدبلج بالعربية، والتشغيل عبر قناة Eros Universe Bollywood Arabic الرسمية على يوتيوب.",
-ovEn:"A young man and woman meet at a moment of despair in New York and decide to live their last days with wild adventures before deciding their fate. Ranbir Kapoor and Priyanka Chopra. Famous Hindi romance dubbed into Arabic, via the official Eros Universe Bollywood Arabic YouTube channel."},
-{id:"maraty-w-zawgaty-2014",ar:"مراتي وزوجتي",en:"Maraty W Zawgaty (My Wife and My Spouse)",year:2014,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٠ دقيقة",lenEn:"1h 30m",q:"HD",genres:["كوميديا", "رومانسية"],trend:41,
-ov:"شاب بيحاول يوازن بين مراته وحياته، فبتدخل مفاجآت ومواقف كوميدية بتقلب بيته وحياته الزوجية. رامز جلال وشيرين عادل وحسن حسني وإيمي سمير غانم. الحوار عربي، والتشغيل عبر قناة Rotana Studios الرسمية على يوتيوب.",
-ovEn:"A young man tries to balance his wife and his life, when surprises and comic situations turn his home and marriage upside down. Ramez Galal, Shereen Adel, Hassan Hosny and Amy Samir Ghanem. Arabic dialogue, via the official Rotana Studios YouTube channel."},
-{id:"el-thaman-2016",ar:"الثمن",en:"El Thaman (The Price)",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٢ دقيقة",lenEn:"1h 32m",q:"HD",genres:["دراما", "غموض", "إثارة"],trend:42,
-ov:"سائق تاكسي مراته مريضة ومحتاج فلوس علاجها، ولاجئة سورية بتهرب من الحرب، وبتتقاطع حياتهم في مهمة خطيرة تمنها غالي. عمرو يوسف وصبا مبارك وصلاح عبد الله، إخراج هشام عيسوي. الحوار عربي، والتشغيل عبر قناة Rotana Studios الرسمية على يوتيوب.",
-ovEn:"A taxi driver whose wife is ill and needs treatment money, and a Syrian refugee fleeing war, whose lives cross in a dangerous mission with a heavy price. Amr Youssef, Saba Mubarak and Salah Abdallah, directed by Hesham Issawi. Arabic dialogue, via the official Rotana Studios YouTube channel."},
-{id:"teri-meri-kahaani-2012",ar:"تيري ميري كاهاني",en:"Teri Meri Kahaani (Your Story, My Story)",year:2012,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٢ دقيقة",lenEn:"1h 52m",q:"HD",genres:["رومانسية", "دراما", "كوميديا"],trend:43,
-ov:"قصة حب واحدة بتتكرر في تلات أزمنة مختلفة: ١٩١٠ و١٩٦٠ و٢٠١٢، وكل مرة القدر بيجمع البطلين من جديد. شاهد كابور وبريانكا تشوبرا. فيلم هندي رومانسي مشهور مترجم عربي، والتشغيل عبر قناة Eros Universe Bollywood Arabic الرسمية على يوتيوب.",
-ovEn:"One love story repeats across three eras — 1910, 1960 and 2012 — and fate brings the couple together each time. Shahid Kapoor and Priyanka Chopra. Famous Hindi romance with Arabic subtitles, via the official Eros Universe Bollywood Arabic YouTube channel."},
-{id:"road-to-berlin-2015",ar:"الطريق إلى برلين",en:"Road to Berlin",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٦ دقيقة",lenEn:"1h 26m",q:"HD",genres:["حرب", "دراما", "تاريخي"],trend:44,
-ov:"ضابط شاب وجندي بسيط بيعبروا جبهة الحرب العالمية التانية في مهمة خطيرة، وبتتولد بينهم صداقة في قلب النار. فيلم روسي حديث مترجم عربي، والتشغيل عبر قناة Mosfilm الرسمية على يوتيوب.",
-ovEn:"A young officer and a simple soldier cross the Second World War front on a dangerous mission, and a friendship is born in the heart of fire. Modern Russian film with Arabic subtitles, via the official Mosfilm YouTube channel."},
-{id:"jaan-e-mann-2006",ar:"جانيمان",en:"Jaan-E-Mann",year:2006,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٥١ دقيقة",lenEn:"2h 51m",q:"HD",genres:["رومانسية", "كوميديا", "دراما"],trend:45,
-ov:"نجم سينما سابق بيحاول يخلص من نفقة طليقته فيساعد شاب خجول يحبها، فبتتقلب الخطة لحب حقيقي وندم. سلمان خان وأكشاي كومار وبريتي زينتا. فيلم هندي رومانسي مشهور مدبلج بالعربية، والتشغيل عبر قناة Shemaroo الرسمية على يوتيوب.",
-ovEn:"A former film star tries to escape his ex-wife's alimony by helping a shy young man woo her, and the plan turns into real love and regret. Salman Khan, Akshay Kumar and Preity Zinta. Famous Hindi romance dubbed into Arabic, via the official Shemaroo YouTube channel."},
-{id:"khakee-2004",ar:"كهاكي",en:"Khakee",year:2004,rating:null,type:"movie",free:true,short:false,len:"٣ ساعات ودقيقة",lenEn:"3h 1m",q:"HD",genres:["أكشن", "إثارة", "جريمة"],trend:47,
-ov:"فريق شرطة بيكلف بنقل إرهابي خطير عبر الهند، وبيواجه كمائن وخيانة في رحلة مليانة أكشن. أميتاب باتشان وأكشاي كومار وآيشواريا راي وأجاي ديفجان. فيلم هندي أكشن مشهور مدبلج بالعربية، والتشغيل عبر قناة Shemaroo الرسمية على يوتيوب.",
-ovEn:"A police team is tasked with transporting a dangerous terrorist across India, facing ambushes and betrayal on an action-packed journey. Amitabh Bachchan, Akshay Kumar, Aishwarya Rai and Ajay Devgn. Famous Hindi action film dubbed into Arabic, via the official Shemaroo YouTube channel."},
-{id:"sayed-el-atefy-2005",ar:"سيد العاطفي",en:"Sayed El Atefy",year:2005,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٧ دقيقة",lenEn:"1h 27m",q:"HD",genres:["كوميديا", "رومانسية", "دراما"],trend:48,
-ov:"شاب رومانسي بيشتغل في مكتبة وبيقع في حب بنت، وبيحاول يوصلها وسط مواقف كوميدية وأغاني مشهورة. تامر حسني ونور وزينة وطلعت زكريا. الحوار عربي، والتشغيل عبر قناة Rotana Studios الرسمية على يوتيوب.",
-ovEn:"A romantic young man who works in a bookshop falls in love and tries to reach the girl through comic situations and famous songs. Tamer Hosny, Nour, Zeina and Talaat Zakaria. Arabic dialogue, via the official Rotana Studios YouTube channel."},
-{id:"had-samea-haga-2009",ar:"حد سامع حاجة؟",en:"Had Samea Haga? (Can Anyone Hear Anything?)",year:2009,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٤ دقيقة",lenEn:"1h 24m",q:"HD",genres:["كوميديا", "رعب", "غموض"],trend:49,
-ov:"شاب بيسمع أصوات غريبة وبيشوف حاجات محدش غيره شايفها، فبيفتكر إن البيت مسكون وتبدأ الكوميديا والرعب. رامز جلال وماجد الكدواني ومحيي إسماعيل ولاميتا فرنجية. الحوار عربي، والتشغيل عبر قناة السبكي للإنتاج الفني الرسمية على يوتيوب.",
-ovEn:"A young man hears strange voices and sees things nobody else sees, thinks the house is haunted, and comedy and horror begin. Ramez Galal, Maged El Kedwany, Mohie Ismail and Lamita Frangieh. Arabic dialogue, via the official El Sobky Production YouTube channel."},
-{id:"ezbet-adam-2009",ar:"عزبة آدم",en:"Ezbet Adam",year:2009,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٥ دقيقة",lenEn:"1h 35m",q:"HD",genres:["دراما", "كوميديا"],trend:50,
-ov:"في عزبة ريفية، صراع على الأرض والسلطة بيقلب حياة أهلها، وبنت قوية بتواجه الظلم بشجاعة. دنيا سمير غانم ومحمود ياسين وماجد الكدواني وهالة فاخر. الحوار عربي، والتشغيل عبر قناة السبكي للإنتاج الفني الرسمية على يوتيوب.",
-ovEn:"In a rural estate, a struggle over land and power turns its people's lives upside down, and a strong girl faces injustice bravely. Donia Samir Ghanem, Mahmoud Yassin, Maged El Kedwany and Hala Fakher. Arabic dialogue, via the official El Sobky Production YouTube channel."},
-{id:"deewane-huye-pagal-2005",ar:"ديواني هوي باغال",en:"Deewane Huye Paagal",year:2005,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣١ دقيقة",lenEn:"2h 31m",q:"HD",genres:["كوميديا", "رومانسية", "أكشن"],trend:51,
-ov:"تلاتة رجالة بيتنافسوا على حب بنت واحدة في دبي، وكل واحد بيحاول يوقع التاني في مواقف كوميدية مجنونة. أكشاي كومار وشاهد كابور وسونيل شيتي وريمي سين. فيلم هندي كوميدي مشهور مدبلج بالعربية، والتشغيل عبر قناة Shemaroo الرسمية على يوتيوب.",
-ovEn:"Three men compete for one girl's love in Dubai, each trying to trip up the others in crazy comic situations. Akshay Kumar, Shahid Kapoor, Suniel Shetty and Rimi Sen. Famous Hindi comedy dubbed into Arabic, via the official Shemaroo YouTube channel."},
-{id:"ask-yolu-2006",ar:"طريق الحب",en:"Aşk Yolu (The Road of Love)",year:2006,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٩ دقيقة",lenEn:"1h 39m",q:"HD",genres:["دراما", "رومانسية"],trend:52,
-ov:"بنت بترجع لبلدها بعد غياب طويل فبتلاقي ذكريات العيلة والأرض والحب القديم مستنيينها. توبا بويوك أوستون وبولنت إينال. فيلم تركي مدبلج بالعربية، والتشغيل عبر قناة atv عربي الرسمية على يوتيوب.",
-ovEn:"A girl returns home after a long absence to find family memories, the land and an old love waiting for her. Tuba Büyüküstün and Bülent İnal. Turkish film dubbed into Arabic, via the official atv Arabic YouTube channel."},
-{id:"vaada-raha-2009",ar:"وعد راها",en:"Vaada Raha (I Promise)",year:2009,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٢ دقيقة",lenEn:"1h 42m",q:"HD",genres:["دراما", "رومانسية"],trend:54,
-ov:"طبيب ناجح بيتصاب في حادث وبيفقد الأمل، فبيدخل حياته طفل صغير بيعلّمه معنى الوعد والحياة من جديد. بوبي ديول وكانغانا رانوت. فيلم هندي مدبلج بالعربية، والتشغيل عبر قناة Eros Universe Bollywood Arabic الرسمية على يوتيوب.",
-ovEn:"A successful doctor is injured in an accident and loses hope, until a small child enters his life and teaches him the meaning of a promise and of life again. Bobby Deol and Kangana Ranaut. Hindi film dubbed into Arabic, via the official Eros Universe Bollywood Arabic YouTube channel."},
-{id:"hizli-adimlar-2004",ar:"خطوات سريعة",en:"Hızlı Adımlar (Fast Steps)",year:2004,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٦ دقيقة",lenEn:"1h 26m",q:"HD",genres:["كوميديا", "دراما"],trend:56,
-ov:"كوميديا تركية عن عالم السينما القديمة وناسها، وخطوات سريعة ورا الحلم والحب. ألتان إرككلي وتوبا أونسال وتولغا تشيفيك وإزغي مولا. فيلم تركي مدبلج بالعربية، والتشغيل عبر قناة atv عربي الرسمية على يوتيوب.",
-ovEn:"A Turkish comedy about the old cinema world and its people, and fast steps chasing dreams and love. Altan Erkekli, Tuba Ünsal, Tolga Çevik and Ezgi Mola. Turkish film dubbed into Arabic, via the official atv Arabic YouTube channel."});
+{id:"tesbah-ala-kheir-2017",ar:"تصبح على خير",en:"Tesbah Ala Kheir (Good Night)",year:2017,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"HD",genres:["كوميديا", "رومانسي", "دراما"],trend:33
+},
+{id:"gulizar-2018",ar:"جوليزار",en:"Gülizar",year:2018,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥١ دقيقة",lenEn:"1h 51m",q:"HD",genres:["دراما", "رومانسي"],trend:34
+},
+{id:"heyy-babyy-2007",ar:"هي بابي",en:"Heyy Babyy",year:2007,rating:null,type:"movie",free:true,short:false,len:"ساعتان و١٨ دقيقة",lenEn:"2h 18m",q:"HD",genres:["كوميديا", "دراما", "عائلي"],trend:36
+},
+{id:"hamaty-bethebny-2014",ar:"حماتي بتحبني",en:"Hamaty Bethebny (My Mother-in-Law Loves Me)",year:2014,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٦ دقيقة",lenEn:"1h 36m",q:"HD",genres:["كوميديا", "رومانسي", "عائلي"],trend:37
+},
+{id:"men-dahr-ragel-2015",ar:"من ضهر راجل",en:"Men Dahr Ragel (From a Man's Back)",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢٣ دقيقة",lenEn:"2h 23m",q:"HD",genres:["دراما", "أكشن", "رياضة"],trend:38
+},
+{id:"phir-hera-pheri-2006",ar:"فير هيرا فيري",en:"Phir Hera Pheri",year:2006,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٨ دقائق",lenEn:"2h 8m",q:"HD",genres:["كوميديا", "جريمة"],trend:39
+},
+{id:"anjaana-anjaani-2010",ar:"أنجانا أنجاني",en:"Anjaana Anjaani",year:2010,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢٥ دقيقة",lenEn:"2h 25m",q:"HD",genres:["رومانسي", "كوميديا", "دراما"],trend:40
+},
+{id:"maraty-w-zawgaty-2014",ar:"مراتي وزوجتي",en:"Maraty W Zawgaty (My Wife and My Spouse)",year:2014,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٠ دقيقة",lenEn:"1h 30m",q:"HD",genres:["كوميديا", "رومانسي"],trend:41
+},
+{id:"el-thaman-2016",ar:"الثمن",en:"El Thaman (The Price)",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٢ دقيقة",lenEn:"1h 32m",q:"HD",genres:["دراما", "غموض", "إثارة"],trend:42
+},
+{id:"teri-meri-kahaani-2012",ar:"تيري ميري كاهاني",en:"Teri Meri Kahaani (Your Story, My Story)",year:2012,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٢ دقيقة",lenEn:"1h 52m",q:"HD",genres:["رومانسي", "دراما", "كوميديا"],trend:43
+},
+{id:"road-to-berlin-2015",ar:"الطريق إلى برلين",en:"Road to Berlin",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٦ دقيقة",lenEn:"1h 26m",q:"HD",genres:["حرب", "دراما", "تاريخي"],trend:44
+},
+{id:"jaan-e-mann-2006",ar:"جانيمان",en:"Jaan-E-Mann",year:2006,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٥١ دقيقة",lenEn:"2h 51m",q:"HD",genres:["رومانسي", "كوميديا", "دراما"],trend:45
+},
+{id:"khakee-2004",ar:"كهاكي",en:"Khakee",year:2004,rating:null,type:"movie",free:true,short:false,len:"٣ ساعات ودقيقة",lenEn:"3h 1m",q:"HD",genres:["أكشن", "إثارة", "جريمة"],trend:47
+},
+{id:"sayed-el-atefy-2005",ar:"سيد العاطفي",en:"Sayed El Atefy",year:2005,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٧ دقيقة",lenEn:"1h 27m",q:"HD",genres:["كوميديا", "رومانسي", "دراما"],trend:48
+},
+{id:"had-samea-haga-2009",ar:"حد سامع حاجة؟",en:"Had Samea Haga? (Can Anyone Hear Anything?)",year:2009,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٤ دقيقة",lenEn:"1h 24m",q:"HD",genres:["كوميديا", "رعب", "غموض"],trend:49
+},
+{id:"ezbet-adam-2009",ar:"عزبة آدم",en:"Ezbet Adam",year:2009,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٥ دقيقة",lenEn:"1h 35m",q:"HD",genres:["دراما", "كوميديا"],trend:50
+},
+{id:"deewane-huye-pagal-2005",ar:"ديواني هوي باغال",en:"Deewane Huye Paagal",year:2005,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣١ دقيقة",lenEn:"2h 31m",q:"HD",genres:["كوميديا", "رومانسي", "أكشن"],trend:51
+},
+{id:"ask-yolu-2006",ar:"طريق الحب",en:"Aşk Yolu (The Road of Love)",year:2006,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٩ دقيقة",lenEn:"1h 39m",q:"HD",genres:["دراما", "رومانسي"],trend:52
+},
+{id:"vaada-raha-2009",ar:"وعد راها",en:"Vaada Raha (I Promise)",year:2009,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٢ دقيقة",lenEn:"1h 42m",q:"HD",genres:["دراما", "رومانسي"],trend:54
+},
+{id:"hizli-adimlar-2004",ar:"خطوات سريعة",en:"Hızlı Adımlar (Fast Steps)",year:2004,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٦ دقيقة",lenEn:"1h 26m",q:"HD",genres:["كوميديا", "دراما"],trend:56
+});
 DATA.forEach(function(m){ byId[m.id]=m; m.country = COUNTRY_BY_ID[m.id] || "أمريكا"; });
 DATA.push(
-{id:"abla-tamtam-2018",ar:"الأبلة طم طم",en:"Abla Tamtam",year:2018,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"HD",genres:["كوميديا", "عائلي"],trend:31,
-ov:"مدرّسة جديدة بتوصل مدرسة أطفال مشاغبين، فبتحاول تكسب قلوبهم وتغيّرهم بالحب والضحك بدل العقاب. ياسمين عبد العزيز وبيومي فؤاد وحمدي الميرغني ومصطفى أبو سريع. الحوار عربي، والتشغيل عبر قناة Oscar Series الرسمية على يوتيوب.",
-ovEn:"A new teacher arrives at a school of naughty children and tries to win their hearts and change them with love and laughter instead of punishment. Yasmine Abdel Aziz, Bayoumi Fouad, Hamdy El Marghany and Mostafa Abu Srea. Arabic dialogue, via the official Oscar Series YouTube channel."},
-{id:"ahwak-2015",ar:"أهواك",en:"Ahwak",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٤ دقيقة",lenEn:"1h 34m",q:"HD",genres:["رومانسية", "كوميديا", "دراما"],trend:32,
-ov:"طبيب تجميل بيقع في حب بنت أصغر منه بكتير، وبيحاول يثبت إن الحب ملوش سن وسط مواقف كوميدية ورومانسية. تامر حسني وغادة عادل ومحمود حميدة وانتصار. الحوار عربي، والتشغيل عبر قناة Oscar Series الرسمية على يوتيوب.",
-ovEn:"A plastic surgeon falls for a much younger girl and tries to prove love has no age, through comic and romantic situations. Tamer Hosny, Ghada Adel, Mahmoud Hemida and Entessar. Arabic dialogue, via the official Oscar Series YouTube channel."},
-{id:"taht-el-tarabeza-2016",ar:"تحت الترابيزة",en:"Taht El Tarabeza (Under the Table)",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٣ دقيقة",lenEn:"1h 43m",q:"HD",genres:["كوميديا", "دراما"],trend:57,
-ov:"محامي بسيط بيحاول ينجح في شغله وحياته، فبيتورط في قضايا ومواقف كوميدية بتقلب حياته. محمد سعد ومنة فضالي ونيرمين الفقي وحسن حسني. الحوار عربي، والتشغيل عبر قناة Oscar Pictures الرسمية على يوتيوب.",
-ovEn:"A simple lawyer tries to succeed in his work and life, and gets tangled in cases and comic situations that turn his life upside down. Mohamed Saad, Menna Fadaly, Nermine El Feky and Hassan Hosny. Arabic dialogue, via the official Oscar Pictures YouTube channel."},
-{id:"ocean-14-2016",ar:"أوشن ١٤",en:"Ocean 14",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٧ دقيقة",lenEn:"1h 37m",q:"HD",genres:["كوميديا", "أكشن"],trend:58,
-ov:"عصابة هواة بتخطط لسرقة كبيرة على طريقة أفلام أوشن، وكل خطوة بتتحول لفوضى كوميدية. بيومي فؤاد ومصطفى خاطر وحمدي الميرغني ومحمد أنور. الحوار عربي، والتشغيل عبر قناة Oscar Pictures الرسمية على يوتيوب.",
-ovEn:"A gang of amateurs plans a big heist in the style of the Ocean films, and every step turns into comic chaos. Bayoumi Fouad, Mostafa Khater, Hamdy El Marghany and Mohamed Anwar. Arabic dialogue, via the official Oscar Pictures YouTube channel."},
-{id:"qosty-biyoujaany-2018",ar:"قسطي بيوجعني",en:"Qosty Biyoujaany (My Installment Hurts)",year:2018,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٣ دقيقة",lenEn:"1h 53m",q:"HD",genres:["كوميديا", "دراما"],trend:59,
-ov:"موظف بسيط غرقان في الأقساط والديون بيحاول يهرب من المحصلين ويظبط حياته، في كوميديا اجتماعية عن حال ناس كتير. هاني رمزي ومايا نصري وحسن حسني ومصطفى أبو سريع. الحوار عربي، والتشغيل عبر قناة Oscar Comedy الرسمية على يوتيوب.",
-ovEn:"A simple employee drowning in installments and debts tries to escape collectors and fix his life, in a social comedy about many people's reality. Hany Ramzy, Maya Nasri, Hassan Hosny and Mostafa Abu Srea. Arabic dialogue, via the official Oscar Comedy YouTube channel."});
+{id:"abla-tamtam-2018",ar:"الأبلة طم طم",en:"Abla Tamtam",year:2018,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"HD",genres:["كوميديا", "عائلي"],trend:31
+},
+{id:"ahwak-2015",ar:"أهواك",en:"Ahwak",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٤ دقيقة",lenEn:"1h 34m",q:"HD",genres:["رومانسي", "كوميديا", "دراما"],trend:32
+},
+{id:"taht-el-tarabeza-2016",ar:"تحت الترابيزة",en:"Taht El Tarabeza (Under the Table)",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٣ دقيقة",lenEn:"1h 43m",q:"HD",genres:["كوميديا", "دراما"],trend:57
+},
+{id:"ocean-14-2016",ar:"أوشن ١٤",en:"Ocean 14",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٧ دقيقة",lenEn:"1h 37m",q:"HD",genres:["كوميديا", "أكشن"],trend:58
+},
+{id:"qosty-biyoujaany-2018",ar:"قسطي بيوجعني",en:"Qosty Biyoujaany (My Installment Hurts)",year:2018,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٣ دقيقة",lenEn:"1h 53m",q:"HD",genres:["كوميديا", "دراما"],trend:59
+});
 DATA.push(
-{id:"el-ferqa-16-egram-2022",ar:"الفرقة ١٦ إجرام",en:"El Ferqa 16 Egram (Squad 16 Crime)",year:2022,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٢ دقيقة",lenEn:"1h 32m",q:"HD",genres:["كوميديا", "أكشن"],trend:30,
-ov:"فرقة شرطة غريبة الأطوار بتطارد عصابة خطيرة، وكل مهمة بتتحول لفوضى كوميدية. صلاح عبد الله وأميرة فتحي وعصام كاريكا وريكو. الحوار عربي، والتشغيل عبر قناة El Sobky Production الرسمية على يوتيوب.",
-ovEn:"An oddball police squad chases a dangerous gang, and every mission turns into comic chaos. Salah Abdallah, Amira Fathy, Essam Karika and Rico. Arabic dialogue, via the official El Sobky Production YouTube channel."},
-{id:"welcome-back-2015",ar:"ويلكم باك",en:"Welcome Back",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٢٦ دقيقة",lenEn:"2h 26m",q:"HD",genres:["كوميديا", "أكشن"],trend:31,
-ov:"عودة عصابة ويلكم الشهيرة في مغامرة كوميدية جديدة مليانة مطاردات ومواقف مجنونة. أنيل كابور ونانا باتيكار وجون أبراهام وشروتي حسن. مدبلج بالعربية، والتشغيل عبر قناة Shemaroo Bollywood Arabic Dubbed الرسمية على يوتيوب.",
-ovEn:"The famous Welcome gang returns in a new comic adventure full of chases and mad situations. Anil Kapoor, Nana Patekar, John Abraham and Shruti Haasan. Dubbed in Arabic, via the official Shemaroo Bollywood Arabic Dubbed YouTube channel."},
-{id:"shamitabh-2015",ar:"شاميتاب",en:"Shamitabh",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعتين و١٩ دقيقة",lenEn:"2h 19m",q:"HD",genres:["دراما", "كوميديا"],trend:32,
-ov:"ممثل شاب أخرس بيستعير صوت نجم سينمائي قديم عشان يحقق حلمه، فتنجح الخطة وتنقلب حياتهما. أميتاب باتشان ودانوش وأكشارا حسن. مترجم عربي، والتشغيل عبر قناة Eros Universe Bollywood Arabic الرسمية على يوتيوب.",
-ovEn:"A mute young actor borrows the voice of an old film star to chase his dream; the plan works and turns both their lives upside down. Amitabh Bachchan, Dhanush and Akshara Haasan. Arabic subtitles, via the official Eros Universe Bollywood Arabic YouTube channel."},
-{id:"raanjhanaa-2013",ar:"رانجهانا",en:"Raanjhanaa",year:2013,rating:null,type:"movie",free:true,short:false,len:"ساعتين و١٣ دقيقة",lenEn:"2h 13m",q:"HD",genres:["رومانسية", "دراما"],trend:33,
-ov:"شاب بسيط بيحب بنت من صغره حب من طرف واحد، وبيفضل يطارد قلبها سنين وسط السياسة والقدر. دانوش وسونام كابور وأبهاي ديول. مترجم عربي، والتشغيل عبر قناة Eros Universe Bollywood Arabic الرسمية على يوتيوب.",
-ovEn:"A simple young man loves a girl since childhood, one-sided, and keeps chasing her heart for years amid politics and fate. Dhanush, Sonam Kapoor and Abhay Deol. Arabic subtitles, via the official Eros Universe Bollywood Arabic YouTube channel."},
-{id:"golmaal-fun-unlimited-2006",ar:"غولمال — ضحك بلا حدود",en:"Golmaal: Fun Unlimited",year:2006,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٢٩ دقيقة",lenEn:"2h 29m",q:"HD",genres:["كوميديا"],trend:34,
-ov:"أربعة أصحاب عاطلين بيخدعوا رجل أعمى غني ويمثلوا إنهم شخص واحد، فتبدأ سلسلة مواقف كوميدية لا تنتهي. أجاي ديفجان وأرشاد وارسي وشارمان جوشي وتوشار كابور. مدبلج بالعربية، والتشغيل عبر قناة Shemaroo Bollywood Arabic Dubbed الرسمية على يوتيوب.",
-ovEn:"Four unemployed friends trick a rich blind man by pretending to be one person, starting an endless chain of comic situations. Ajay Devgn, Arshad Warsi, Sharman Joshi and Tusshar Kapoor. Dubbed in Arabic, via the official Shemaroo Bollywood Arabic Dubbed YouTube channel."},
-{id:"partner-2007",ar:"الشريك",en:"Partner",year:2007,rating:null,type:"movie",free:true,short:false,len:"ساعتين و١٧ دقيقة",lenEn:"2h 17m",q:"HD",genres:["كوميديا", "رومانسية"],trend:35,
-ov:"خبير علاقات عاطفية بيساعد شاب خجول يكسب قلب حبيبته، لكن خططه بتوقعه هو نفسه في الحب. سلمان خان وغوفيندا وكاترينا كايف ولارا دوتا. مترجم عربي، والتشغيل عبر قناة Eros Universe Bollywood Arabic الرسمية على يوتيوب.",
-ovEn:"A love guru helps a shy young man win his sweetheart's heart, but his own plans make him fall in love himself. Salman Khan, Govinda, Katrina Kaif and Lara Dutta. Arabic subtitles, via the official Eros Universe Bollywood Arabic YouTube channel."},
-{id:"khaly-men-el-kolesterol-2005",ar:"خالي من الكوليسترول",en:"Khaly Men El Kolesterol (Cholesterol Free)",year:2005,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٨ دقيقة",lenEn:"1h 28m",q:"HD",genres:["كوميديا", "دراما"],trend:37,
-ov:"شاب بيحاول ينجح في شغله وحياته وسط ضغوط أهله ومواقف كوميدية، وحلم الوكالة الإعلانية بيطارده. أشرف عبد الباقي وإلهام شاهين وحسن حسني. الحوار عربي، والتشغيل عبر قناة ART أفلام الرسمية على يوتيوب.",
-ovEn:"A young man tries to succeed at work and in life amid family pressure and comic situations, haunted by his advertising-agency dream. Ashraf Abdel Baqi, Elham Shahin and Hassan Hosny. Arabic dialogue, via the official ART Aflam YouTube channel."},
-{id:"gawaz-beqarar-gomhory-2001",ar:"جواز بقرار جمهوري",en:"Gawaz Beqarar Gomhory (Marriage by Presidential Decree)",year:2001,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٤ دقيقة",lenEn:"1h 44m",q:"HD",genres:["كوميديا", "رومانسية"],trend:38,
-ov:"عريس وعروسة بسيطين بيلاقوا نفسهم فجأة في فرح رسمي ضخم بقرار جمهوري، فتبدأ المفارقات. هاني رمزي وحنان ترك وحسن حسني. الحوار عربي، والتشغيل عبر قناة El Nasr Film الرسمية على يوتيوب.",
-ovEn:"A simple bride and groom suddenly find themselves in a huge official wedding by presidential decree, and the comic mishaps begin. Hany Ramzy, Hanan Turk and Hassan Hosny. Arabic dialogue, via the official El Nasr Film YouTube channel."},
-{id:"el-hob-el-awal-2000",ar:"الحب الأول",en:"El Hob El Awal (First Love)",year:2000,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٤ دقائق",lenEn:"2h 4m",q:"HD",genres:["رومانسية", "كوميديا", "دراما"],trend:39,
-ov:"شاب بيحب بنت من أول نظرة وبيحاول يكسب قلبها رغم العوائق والمواقف الكوميدية. مصطفى قمر ومنى زكي وهاني رمزي وحنان ترك. الحوار عربي، والتشغيل عبر قناة El Nasr Film الرسمية على يوتيوب.",
-ovEn:"A young man falls in love at first sight and tries to win the girl's heart despite obstacles and comic situations. Mostafa Qamar, Mona Zaki, Hany Ramzy and Hanan Turk. Arabic dialogue, via the official El Nasr Film YouTube channel."},
-{id:"deewana-1992",ar:"ديوانا",en:"Deewana",year:1992,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٣٦ دقيقة",lenEn:"2h 36m",q:"HD",genres:["رومانسية", "دراما", "أكشن"],trend:40,
-ov:"أرملة شابة بتتجوز من جديد، ثم يظهر زوجها الأول حياً، فتتصارع القلوب والواجب. شاروخان وريشي كابور وديفيا بهارتي. مدبلج بالعربية، والتشغيل عبر قناة Shemaroo Bollywood Arabic Dubbed الرسمية على يوتيوب.",
-ovEn:"A young widow remarries, then her first husband turns up alive, and hearts and duty collide. Shah Rukh Khan, Rishi Kapoor and Divya Bharti. Dubbed in Arabic, via the official Shemaroo Bollywood Arabic Dubbed YouTube channel."},
-{id:"american-daughter-1995",ar:"الابنة الأمريكية",en:"American Daughter",year:1995,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"HD",genres:["دراما", "عائلي"],trend:41,
-ov:"أب روسي بيسافر أمريكا عشان يشوف بنته اللي عايشة هناك، في رحلة مؤثرة مليانة مواقف إنسانية وكوميدية. فلاديمير ماشكوف وإليزابيث شو. مترجم عربي، والتشغيل عبر قناة Mosfilm الرسمية على يوتيوب.",
-ovEn:"A Russian father travels to America to see his daughter who lives there, in a touching journey full of human and comic moments. Vladimir Mashkov and Elizabeth Shue. Arabic subtitles, via the official Mosfilm YouTube channel."},
-{id:"america-shika-bika-1993",ar:"أمريكا شيكا بيكا",en:"America Shika Bika",year:1993,rating:null,type:"movie",free:true,short:false,len:"ساعتين ودقيقة",lenEn:"2h 1m",q:"HD",genres:["كوميديا", "دراما"],trend:42,
-ov:"شاب مصري بيحلم بالهجرة لأمريكا، فبيسافر وبيكتشف إن الحلم مش زي ما تخيل. محمد فؤاد وشويكار ونهلة سلامة. الحوار عربي، والتشغيل عبر قناة El Nasr Film الرسمية على يوتيوب.",
-ovEn:"An Egyptian young man dreams of emigrating to America, travels there, and discovers the dream is not what he imagined. Mohamed Fouad, Shweikar and Nahla Salama. Arabic dialogue, via the official El Nasr Film YouTube channel."},
-{id:"ya-azizi-kolna-losous-1989",ar:"يا عزيزي كلنا لصوص",en:"Ya Azizi Kolna Losous (My Dear, We Are All Thieves)",year:1989,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٣ دقيقة",lenEn:"1h 53m",q:"HD",genres:["كوميديا", "جريمة"],trend:43,
-ov:"موظف بسيط بيكتشف فساد الكبار حوالينه، فبيقرر يلعب لعبتهم ويواجههم بدهاء وكوميديا. محمود عبد العزيز وليلى علوي وصلاح قابيل. الحوار عربي، والتشغيل عبر قناة ART أفلام الرسمية على يوتيوب.",
-ovEn:"A simple employee discovers the corruption of the powerful around him and decides to play their game, facing them with cunning and comedy. Mahmoud Abdel Aziz, Laila Elwi and Salah Qabil. Arabic dialogue, via the official ART Aflam YouTube channel."},
-{id:"karakon-fel-sharea-1986",ar:"كراكون في الشارع",en:"Karakon Fel Sharea (A Police Station in the Street)",year:1986,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٦ دقيقة",lenEn:"1h 46m",q:"HD",genres:["كوميديا", "دراما"],trend:44,
-ov:"أسرة بسيطة بتتهد شقتها فبتسكن في الشارع قدام قسم الشرطة، في كوميديا اجتماعية شهيرة. عادل إمام ويسرا. الحوار عربي، والتشغيل عبر قناة El Nasr Film الرسمية على يوتيوب.",
-ovEn:"A simple family's flat is demolished, so they live in the street in front of the police station, in a famous social comedy. Adel Imam and Yousra. Arabic dialogue, via the official El Nasr Film YouTube channel."},
-{id:"el-touq-wel-eswera-1986",ar:"الطوق والأسورة",en:"El Touq Wel Eswera (The Collar and the Bracelet)",year:1986,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٢ دقيقة",lenEn:"1h 52m",q:"HD",genres:["دراما"],trend:45,
-ov:"في قرية صعيدية، عادات قديمة بتتحكم في مصير النساء، وحكاية مؤثرة عن الظلم والصبر. شريهان وفردوس عبد الحميد وعزت العلايلي. الحوار عربي، والتشغيل عبر قناة ART أفلام الرسمية على يوتيوب.",
-ovEn:"In an Upper Egyptian village, old customs control women's fates, in a moving story of injustice and patience. Sherihan, Ferdous Abdel Hamid and Ezzat El Alaili. Arabic dialogue, via the official ART Aflam YouTube channel."},
-{id:"mamnoua-fi-madrasat-el-banat-1986",ar:"ممنوع في مدرسة البنات",en:"Mamnoua Fi Madrasat El Banat (Forbidden in the Girls' School)",year:1986,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"HD",genres:["كوميديا"],trend:46,
-ov:"مدرّس جديد بيوصل مدرسة بنات مشاغبات، فبيحاول يكسب احترامهم وسط مقالب ومواقف كوميدية. محمد عوض وحسن يوسف ونهى العمروسي. الحوار عربي، والتشغيل عبر قناة ART أفلام الرسمية على يوتيوب.",
-ovEn:"A new teacher arrives at a school of mischievous girls and tries to win their respect amid pranks and comic situations. Mohamed Awad, Hassan Youssef and Noha El Amrousy. Arabic dialogue, via the official ART Aflam YouTube channel."},
-{id:"el-halafout-1985",ar:"الهلفوت",en:"El Halafout",year:1985,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٦ دقيقة",lenEn:"1h 56m",q:"HD",genres:["كوميديا", "أكشن"],trend:47,
-ov:"رجل بسيط بيتنكر في شخصية فتوة الحارة عشان يحمي أهله، فبيتورط في مواجهات كوميدية. عادل إمام وإلهام شاهين وسعيد صالح. الحوار عربي، والتشغيل عبر قناة ART أفلام الرسمية على يوتيوب.",
-ovEn:"A simple man disguises himself as the neighbourhood strongman to protect his family, and gets tangled in comic confrontations. Adel Imam, Elham Shahin and Said Saleh. Arabic dialogue, via the official ART Aflam YouTube channel."},
-{id:"talateen-yom-fel-segn-1966",ar:"ثلاثون يوم في السجن",en:"Talateen Yom Fel Segn (Thirty Days in Prison)",year:1966,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٥ دقيقة",lenEn:"1h 45m",q:"HD",genres:["كوميديا"],trend:48,
-ov:"رجل بيتحبس بدل غيره ثلاثين يوم، فبتتحول أيامه في السجن لمواقف كوميدية ومفارقات. فريد شوقي وأبو بكر عزت. الحوار عربي، والتشغيل عبر قناة ART أفلام الرسمية على يوتيوب.",
-ovEn:"A man serves thirty days in prison in someone else's place, and his days inside turn into comic situations and mishaps. Farid Shawqi and Abu Bakr Ezzat. Arabic dialogue, via the official ART Aflam YouTube channel."});
+{id:"el-ferqa-16-egram-2022",ar:"الفرقة ١٦ إجرام",en:"El Ferqa 16 Egram (Squad 16 Crime)",year:2022,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٢ دقيقة",lenEn:"1h 32m",q:"HD",genres:["كوميديا", "أكشن"],trend:30
+},
+{id:"welcome-back-2015",ar:"ويلكم باك",en:"Welcome Back",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٢٦ دقيقة",lenEn:"2h 26m",q:"HD",genres:["كوميديا", "أكشن"],trend:31
+},
+{id:"shamitabh-2015",ar:"شاميتاب",en:"Shamitabh",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعتين و١٩ دقيقة",lenEn:"2h 19m",q:"HD",genres:["دراما", "كوميديا"],trend:32
+},
+{id:"raanjhanaa-2013",ar:"رانجهانا",en:"Raanjhanaa",year:2013,rating:null,type:"movie",free:true,short:false,len:"ساعتين و١٣ دقيقة",lenEn:"2h 13m",q:"HD",genres:["رومانسي", "دراما"],trend:33
+},
+{id:"golmaal-fun-unlimited-2006",ar:"غولمال — ضحك بلا حدود",en:"Golmaal: Fun Unlimited",year:2006,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٢٩ دقيقة",lenEn:"2h 29m",q:"HD",genres:["كوميديا"],trend:34
+},
+{id:"partner-2007",ar:"الشريك",en:"Partner",year:2007,rating:null,type:"movie",free:true,short:false,len:"ساعتين و١٧ دقيقة",lenEn:"2h 17m",q:"HD",genres:["كوميديا", "رومانسي"],trend:35
+},
+{id:"khaly-men-el-kolesterol-2005",ar:"خالي من الكوليسترول",en:"Khaly Men El Kolesterol (Cholesterol Free)",year:2005,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٨ دقيقة",lenEn:"1h 28m",q:"HD",genres:["كوميديا", "دراما"],trend:37
+},
+{id:"gawaz-beqarar-gomhory-2001",ar:"جواز بقرار جمهوري",en:"Gawaz Beqarar Gomhory (Marriage by Presidential Decree)",year:2001,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٤ دقيقة",lenEn:"1h 44m",q:"HD",genres:["كوميديا", "رومانسي"],trend:38
+},
+{id:"el-hob-el-awal-2000",ar:"الحب الأول",en:"El Hob El Awal (First Love)",year:2000,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٤ دقائق",lenEn:"2h 4m",q:"HD",genres:["رومانسي", "كوميديا", "دراما"],trend:39
+},
+{id:"deewana-1992",ar:"ديوانا",en:"Deewana",year:1992,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٣٦ دقيقة",lenEn:"2h 36m",q:"HD",genres:["رومانسي", "دراما", "أكشن"],trend:40
+},
+{id:"american-daughter-1995",ar:"الابنة الأمريكية",en:"American Daughter",year:1995,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"HD",genres:["دراما", "عائلي"],trend:41
+},
+{id:"america-shika-bika-1993",ar:"أمريكا شيكا بيكا",en:"America Shika Bika",year:1993,rating:null,type:"movie",free:true,short:false,len:"ساعتين ودقيقة",lenEn:"2h 1m",q:"HD",genres:["كوميديا", "دراما"],trend:42
+},
+{id:"ya-azizi-kolna-losous-1989",ar:"يا عزيزي كلنا لصوص",en:"Ya Azizi Kolna Losous (My Dear, We Are All Thieves)",year:1989,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٣ دقيقة",lenEn:"1h 53m",q:"HD",genres:["كوميديا", "جريمة"],trend:43
+},
+{id:"karakon-fel-sharea-1986",ar:"كراكون في الشارع",en:"Karakon Fel Sharea (A Police Station in the Street)",year:1986,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٦ دقيقة",lenEn:"1h 46m",q:"HD",genres:["كوميديا", "دراما"],trend:44
+},
+{id:"el-touq-wel-eswera-1986",ar:"الطوق والأسورة",en:"El Touq Wel Eswera (The Collar and the Bracelet)",year:1986,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٢ دقيقة",lenEn:"1h 52m",q:"HD",genres:["دراما"],trend:45
+},
+{id:"mamnoua-fi-madrasat-el-banat-1986",ar:"ممنوع في مدرسة البنات",en:"Mamnoua Fi Madrasat El Banat (Forbidden in the Girls' School)",year:1986,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"HD",genres:["كوميديا"],trend:46
+},
+{id:"el-halafout-1985",ar:"الهلفوت",en:"El Halafout",year:1985,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٦ دقيقة",lenEn:"1h 56m",q:"HD",genres:["كوميديا", "أكشن"],trend:47
+},
+{id:"talateen-yom-fel-segn-1966",ar:"ثلاثون يوم في السجن",en:"Talateen Yom Fel Segn (Thirty Days in Prison)",year:1966,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٥ دقيقة",lenEn:"1h 45m",q:"HD",genres:["كوميديا"],trend:48
+});
 DATA.forEach(function(m){ byId[m.id]=m; m.country = COUNTRY_BY_ID[m.id] || "أمريكا"; });
 DATA.push(
-{id:"yom-lel-setat-2016",ar:"يوم للستات",en:"A Day for Women",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٦ دقيقة",lenEn:"1h 46m",q:"HD",genres:["دراما"],trend:29,
-ov:"في حي شعبي بالقاهرة، حمّام سباحة بيفتح أبوابه للستات يوم الأحد، فبتتقاطع حكايات نساء من أعمار وطبقات مختلفة حوالين الحب والحرية والكرامة. نيللي كريم وإلهام شاهين ومحمود حميدة وفاروق الفيشاوي وهالة صدقي وإياد نصار، إخراج كاملة أبو ذكري. الحوار عربي، والتشغيل عبر قناة Oscar Pictures الرسمية على يوتيوب.",
-ovEn:"In a popular Cairo neighbourhood, a swimming pool opens its doors to women on Sundays, and the stories of women of different ages and classes cross around love, freedom and dignity. Nelly Karim, Elham Shahin, Mahmoud Hemida, Farouk El Fishawy, Hala Sedky and Eyad Nassar, directed by Kamla Abu Zekry. Arabic dialogue, via the official Oscar Pictures YouTube channel."},
-{id:"warda-2014",ar:"وردة",en:"Warda",year:2014,rating:null,type:"movie",free:true,short:false,len:"٤٦ دقيقة",lenEn:"46m",q:"HD",genres:["رعب", "إثارة"],trend:42,
-ov:"شاب راجع من هولندا لقرية أهله، فيلاقي أخته وردة تعبانة بحالة غريبة شبه المس، فيقرر يوثّق كل حاجة بكاميرته. أول فيلم رعب مصري بأسلوب اللقطات الحقيقية، إخراج هادي الباجوري وتأليف محمد حفظي. الحوار عربي، والتشغيل عبر قناة Rotana Studios الرسمية على يوتيوب.",
-ovEn:"A young man returns from the Netherlands to his family's village and finds his sister Warda suffering a strange, possession-like illness, so he documents everything with his camera. Egypt's first found-footage horror film, directed by Hadi El Bagoury and written by Mohamed Hefzy. Arabic dialogue, via the official Rotana Studios YouTube channel."},
-{id:"halahal-2020",ar:"حلال",en:"Halahal",year:2020,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"HD",genres:["إثارة", "جريمة", "دراما"],trend:34,
-ov:"طالبة طب بتموت وبيتقال إنها انتحرت، فأبوها الدكتور بيشك وبيستعين بظابط عشان يكشفوا شبكة فساد كبيرة ورا كليات الطب. بارون سوبتي وساشين خيديكار في إثارة هندية مشوقة. مترجم عربي، والتشغيل عبر قناة Eros Universe Bollywood Arabic الرسمية على يوتيوب.",
-ovEn:"A medical student dies and it is ruled a suicide, so her doctor father doubts the story and joins a police inspector to expose a big corruption racket behind medical colleges. Barun Sobti and Sachin Khedekar in a gripping Indian thriller. Arabic subtitles, via the official Eros Universe Bollywood Arabic YouTube channel."},
-{id:"sniff-2017",ar:"شم",en:"Sniff",year:2017,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"HD",genres:["عائلي", "مغامرات", "كوميديا"],trend:35,
-ov:"ولد صغير مولود ما بيشمش خالص، وفجأة بتجيله حاسة شم خارقة توصله لعصابة سرقة عربيات، فبيتحول لبطل الحي. فيلم عائلي هندي لطيف من إخراج أمول غوبتي. مترجم عربي، والتشغيل عبر قناة Eros Universe Bollywood Arabic الرسمية على يوتيوب.",
-ovEn:"A little boy born unable to smell suddenly gains a superhuman sense of smell that leads him to a car-theft gang, turning him into the neighbourhood hero. A sweet Indian family film directed by Amole Gupte. Arabic subtitles, via the official Eros Universe Bollywood Arabic YouTube channel."},
-{id:"coffee-bloom-2015",ar:"زهرة القهوة",en:"Coffee Bloom",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٠ دقيقة",lenEn:"1h 30m",q:"HD",genres:["رومانسي", "دراما"],trend:40,
-ov:"شاب بيرجع لمزرعة قهوة عيلته اللي اتباعت، فيلاقي حبيبته القديمة بقت مرات صاحب المزرعة الجديد، وبتولع المشاعر القديمة من تاني. أرجون ماثور وسوغاندا غارغ في دراما رومانسية هادية. مترجم عربي، والتشغيل عبر قناة Eros Universe Bollywood Arabic الرسمية على يوتيوب.",
-ovEn:"A young man returns to his family's coffee estate after it was sold, and finds his old love is now the new owner's wife, as old feelings flare up again. Arjun Mathur and Sugandha Garg in a gentle romantic drama. Arabic subtitles, via the official Eros Universe Bollywood Arabic YouTube channel."},
-{id:"jamun-2021",ar:"جامون",en:"Jamun",year:2021,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"HD",genres:["دراما", "عائلي"],trend:29,
-ov:"أب عجوز مريض بالشلل الرعاش بيدوّر على عريس لبنته اللي الناس بترفضها عشان حول في عينها، في حكاية إنسانية دافية عن الحب والكرامة. راغوبير ياداف وشويتا باسو براساد. مترجم عربي، والتشغيل عبر قناة Eros Universe Bollywood Arabic الرسمية على يوتيوب.",
-ovEn:"An elderly father with Parkinson's searches for a groom for his daughter, whom people reject because of her squint eye, in a warm human story about love and dignity. Raghubir Yadav and Shweta Basu Prasad. Arabic subtitles, via the official Eros Universe Bollywood Arabic YouTube channel."},
-{id:"anwar-ka-ajab-kissa-2020",ar:"قصة أنور الغريبة",en:"Anwar Ka Ajab Kissa",year:2020,rating:null,type:"movie",free:true,short:false,len:"ساعتين ودقيقتين",lenEn:"2h 2m",q:"HD",genres:["دراما", "كوميديا", "جريمة"],trend:41,
-ov:"محقق خاص وحيد في كولكاتا بيتدخل في حياة عملائه أكتر ما ينبغي، ومعاه كلبه الوفي، فبتتحول قضاياه لحكايات إنسانية غريبة ومضحكة. نواز الدين صديقي وبانكاج تريباثي، إخراج بوداديب داسغوبتا. مترجم عربي، والتشغيل عبر قناة Eros Universe Bollywood Arabic الرسمية على يوتيوب.",
-ovEn:"A lonely private detective in Kolkata gets too involved in his clients' lives, with his loyal dog beside him, and his cases turn into strange, funny human stories. Nawazuddin Siddiqui and Pankaj Tripathi, directed by Buddhadeb Dasgupta. Arabic subtitles, via the official Eros Universe Bollywood Arabic YouTube channel."},
-{id:"r-rajkumar-2013",ar:"راج كومار",en:"R... Rajkumar",year:2013,rating:null,type:"movie",free:true,short:false,len:"ساعتين و١٩ دقيقة",lenEn:"2h 19m",q:"HD",genres:["أكشن", "رومانسي", "جريمة"],trend:43,
-ov:"شاب شقي بيشتغل عند تاجر مخدرات كبير، وبيقع في حب بنت أخو عدوه اللدود، فبتولع الحرب بين العصابتين. شاهيد كابور وسوناكشي سينها وسونو سود في أكشن هندي مشهور إخراج برابهو ديفا. مترجم عربي، والتشغيل عبر قناة Eros Universe Bollywood Arabic الرسمية على يوتيوب.",
-ovEn:"A ruffian working for a big drug baron falls in love with the niece of his boss's sworn rival, igniting a war between the two gangs. Shahid Kapoor, Sonakshi Sinha and Sonu Sood in a famous Indian action film directed by Prabhu Deva. Arabic subtitles, via the official Eros Universe Bollywood Arabic YouTube channel."},
-{id:"koyelaanchal-2014",ar:"كويلانشال",en:"Koyelaanchal",year:2014,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٢٠ دقيقة",lenEn:"2h 20m",q:"HD",genres:["أكشن", "جريمة", "إثارة"],trend:47,
-ov:"محافظ شريف بيتصدى لمافيا الفحم اللي مسيطرة على المنطقة، فبينتقموا منه بخطف ابنه الرضيع وإصابة مراته. فينود خانا وسونيل شيتي في فيلم جريمة وإثارة قوي. مترجم عربي، والتشغيل عبر قناة Eros Universe Bollywood Arabic الرسمية على يوتيوب.",
-ovEn:"An honest district collector stands up to the coal mafia ruling the region, and they take revenge by abducting his infant son and injuring his wife. Vinod Khanna and Suniel Shetty in a powerful crime thriller. Arabic subtitles, via the official Eros Universe Bollywood Arabic YouTube channel."},
-{id:"main-aur-mr-riight-2014",ar:"أنا ومستر رايت",en:"Main Aur Mr Riight",year:2014,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٣ دقائق",lenEn:"2h 3m",q:"HD",genres:["رومانسي", "كوميديا"],trend:46,
-ov:"مخرجة كاستينج في مومباي بتدوّر على الرجل المثالي، فبتأجّر ممثل مكافح يمثل دور حبيبها قدام صحابها، لكن التمثيل بيقلب حب حقيقي. بارون سوبتي وشيناز تريجري في كوميديا رومانسية. مدبلج بالعربية، والتشغيل عبر قناة Shemaroo Bollywood Arabic Dubbed الرسمية على يوتيوب.",
-ovEn:"A Mumbai casting director searching for Mr Right hires a struggling actor to play her boyfriend in front of her friends, but the act turns into real love. Barun Sobti and Shenaz Treasury in a romantic comedy. Dubbed in Arabic, via the official Shemaroo Bollywood Arabic Dubbed YouTube channel."},
-{id:"ankhon-dekhi-2014",ar:"بعينيّ",en:"Ankhon Dekhi",year:2014,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٤ دقيقة",lenEn:"1h 44m",q:"HD",genres:["كوميديا", "دراما"],trend:45,
-ov:"رجل بسيط في دلهي القديمة بيقرر فجأة إنه مش هيصدق غير اللي يشوفه بعينيه، فبتتقلب حياته وحياة عيلته في مواقف مضحكة ومؤثرة. سانجاي ميشرا في فيلم هندي حائز على جوائز إخراج راجات كابور. مدبلج بالعربية، والتشغيل عبر قناة Shemaroo Bollywood Arabic Dubbed الرسمية على يوتيوب.",
-ovEn:"A simple man in old Delhi suddenly decides to believe only what he sees with his own eyes, turning his and his family's life upside down in funny, moving situations. Sanjay Mishra in an award-winning Indian film directed by Rajat Kapoor. Dubbed in Arabic, via the official Shemaroo Bollywood Arabic Dubbed YouTube channel."},
-{id:"aarakshan-2011",ar:"آراكشهان",en:"Aarakshan",year:2011,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٣٨ دقيقة",lenEn:"2h 38m",q:"HD",genres:["دراما"],trend:44,
-ov:"مدير كلية عظيم بيتمسك بالعدل في قبول الطلاب، فبيدخل في صراع كبير مع سياسيين ومراكز دروس خصوصية حوالين نظام الحصص في التعليم. أميتاب باتشان وسيف علي خان وديبيكا بادوكون ومانوج باجبايي، إخراج براكاش جها. مدبلج بالعربية، والتشغيل عبر قناة Shemaroo Bollywood Arabic Dubbed الرسمية على يوتيوب.",
-ovEn:"A great college principal stands by fairness in student admissions and enters a big fight with politicians and private coaching empires over the reservation system in education. Amitabh Bachchan, Saif Ali Khan, Deepika Padukone and Manoj Bajpayee, directed by Prakash Jha. Dubbed in Arabic, via the official Shemaroo Bollywood Arabic Dubbed YouTube channel."},
-{id:"mutluluk-zamani-2017",ar:"زمن السعادة",en:"Mutluluk Zamanı (Time of Happiness)",year:2017,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٤ دقيقة",lenEn:"1h 44m",q:"HD",genres:["رومانسي", "كوميديا"],trend:30,
-ov:"صاحب شركة «إسعاد الناس» بيهرب من ماضيه، وبيقابل بنت عايشة على ذكريات الماضي، فبيتعلموا مع بعض معنى السعادة الحقيقي. باريش أردوتش وإلتشين سانجو، ثنائي «حب للإيجار» الشهير، في كوميديا رومانسية تركية. مدبلج بالعربية، والتشغيل عبر قناة NuLook Production الرسمية على يوتيوب.",
-ovEn:"The owner of a company that makes people happy runs from his past, and meets a girl who lives by her past memories; together they learn the true meaning of happiness. Barış Arduç and Elçin Sangu, the famous Rental Love couple, in a Turkish romantic comedy. Dubbed in Arabic, via the official NuLook Production YouTube channel."},
-{id:"pek-yakinda-2014",ar:"بالقريب العاجل",en:"Pek Yakında (Coming Soon)",year:2014,rating:null,type:"movie",free:true,short:false,len:"ساعتين و١٤ دقيقة",lenEn:"2h 14m",q:"HD",genres:["كوميديا", "دراما"],trend:32,
-ov:"بائع أقراص مقرصنة مراته عايزة تطلقه، فبيقرر ينتج فيلم خيالي قديم ما اتعملش من السبعينات عشان يرجّع عيلته وحلم مراته في التمثيل. جيم يلماز كتابة وإخراجاً وبطولة في كوميديا تركية مشهورة. مترجم عربي، والتشغيل عبر قناة NuLook Production الرسمية على يوتيوب.",
-ovEn:"A pirated-DVD seller whose wife wants a divorce decides to produce an old fantasy film unmade since the seventies, to win back his family and his wife's acting dream. Written, directed by and starring Cem Yılmaz in a famous Turkish comedy. Arabic subtitles, via the official NuLook Production YouTube channel."},
-{id:"gorumce-2016",ar:"أخت الزوج",en:"Görümce (Sister-in-Law)",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٣ دقيقة",lenEn:"1h 53m",q:"HD",genres:["كوميديا", "رومانسي"],trend:31,
-ov:"يليز متعلقة بأخوها أحمد جداً وطردت كل حبيباته قبل كده، فلما بيخطب دينيز بتبدأ تخطط مع صحباتها عشان تفرّقهم. غوبسي أوزاي وبوغرا غولسوي وإيدا إيجه في كوميديا تركية ضاحكة. مترجم عربي، والتشغيل عبر قناة NuLook Production الرسمية على يوتيوب.",
-ovEn:"Yeliz is extremely attached to her brother Ahmet and has driven off all his girlfriends before; when he proposes to Deniz, she starts plotting with her friends to break them up. Gupse Özay, Buğra Gülsoy and Eda Ece in a hilarious Turkish comedy. Arabic subtitles, via the official NuLook Production YouTube channel."},
-{id:"karakomik-2-arada-2019",ar:"ما بين اثنين",en:"Karakomik Filmler: 2 Arada",year:2019,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣ دقائق",lenEn:"1h 3m",q:"HD",genres:["كوميديا", "دراما"],trend:36,
-ov:"آيزك بيشتغل جرسون في عبّارة بإسطنبول وعايش فيها، وبيحلم يصلّح سنانه ويتجوز حبيبته، لكن إدارة جديدة ومقابلات للطاقم بتقلب حياته. جيم يلماز في كوميديا درامية إنسانية. مترجم عربي، والتشغيل عبر قناة NuLook Production الرسمية على يوتيوب.",
-ovEn:"Ayzek works as a waiter on an Istanbul ferry and lives on it, dreaming of fixing his teeth and marrying his girlfriend, but a new management and crew interviews turn his life upside down. Cem Yılmaz in a humane comedy-drama. Arabic subtitles, via the official NuLook Production YouTube channel."},
-{id:"karakomik-kacamak-2019",ar:"الهروب",en:"Karakomik Filmler: Kaçamak",year:2019,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقة",lenEn:"1h 1m",q:"HD",genres:["كوميديا"],trend:37,
-ov:"أربعة صحاب بيهربوا في إجازة بعيد عن روتينهم، فبتقابلهم مفاجآت غريبة بتقلب الرحلة لمغامرة كوميدية مجنونة. جيم يلماز ورفاقه في الجزء الثاني من أفلام كاراكوميك. مترجم عربي، والتشغيل عبر قناة NuLook Production الرسمية على يوتيوب.",
-ovEn:"Four friends escape on a holiday away from their routine, and strange surprises turn the trip into a mad comic adventure. Cem Yılmaz and friends in the second Karakomik film. Arabic subtitles, via the official NuLook Production YouTube channel."},
-{id:"su-ve-ates-2013",ar:"الماء والنار",en:"Su ve Ateş (Water and Fire)",year:2013,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٩ دقيقة",lenEn:"1h 49m",q:"HD",genres:["رومانسي", "دراما"],trend:48,
-ov:"بنت بتسافر لندن تتعلم لغة، وبتقابل في الطيارة رجل غامض وبتحبه، لكنه مخبي سر كبير: هو وريث عيلة في قلب ثأر دموي. أوزجان دينيز وياسمين ألين في دراما رومانسية تركية مشهورة. مترجم عربي، والتشغيل عبر قناة Avşar Film الرسمية على يوتيوب.",
-ovEn:"A girl travels to London to study a language and meets a mysterious man on the plane and falls for him, but he hides a big secret: he is heir to a family at the heart of a blood feud. Özcan Deniz and Yasemin Allen in a famous Turkish romantic drama. Arabic subtitles, via the official Avşar Film YouTube channel."},
-{id:"ikinci-sans-2016",ar:"فرصة ثانية",en:"İkinci Şans (Second Chance)",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٢ دقيقة",lenEn:"1h 32m",q:"HD",genres:["رومانسي", "دراما"],trend:38,
-ov:"مدرّسة رياضيات طالعة من جواز فاشل بتقابل صاحب مطعم لحوم مرح بيهرب من ماضيه، وبيبدأ بينهم حب صعب وفرصة تانية للحياة. نورغول يشيلتشاي وأوزجان دينيز كتابة وإخراجاً وبطولة. مترجم عربي، والتشغيل عبر قناة Avşar Film الرسمية على يوتيوب.",
-ovEn:"A maths teacher healing from a failed marriage meets a cheerful steakhouse owner running from his past, and a difficult love and a second chance at life begin between them. Nurgül Yeşilçay and Özcan Deniz, who also wrote and directed. Arabic subtitles, via the official Avşar Film YouTube channel."},
-{id:"cocuklar-sana-emanet-2018",ar:"الأطفال أمانة عندك",en:"Çocuklar Sana Emanet (Entrusted)",year:2018,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٧ دقيقة",lenEn:"1h 37m",q:"HD",genres:["دراما", "إثارة"],trend:33,
-ov:"مهندس ناجح بيفقد مراته في حادثة عربية وبيحمّل نفسه الذنب، فبيروح قرية غامضة وبيقابل معالجة عجوزة بتفتح له أبواب ماضيه. إنجين أكيوريك وهيلال ألتينبيليك، إخراج تشاغان إرماك. مترجم عربي، والتشغيل عبر قناة Avşar Film الرسمية على يوتيوب.",
-ovEn:"A successful architect loses his wife in a car accident and blames himself, then goes to a mysterious village and meets an old healer who opens the doors of his past. Engin Akyürek and Hilal Altınbilek, directed by Çağan Irmak. Arabic subtitles, via the official Avşar Film YouTube channel."},
-{id:"her-sey-asktan-2016",ar:"كل شيء بسبب الحب",en:"Her Şey Aşktan (All Because of Love)",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٧ دقيقة",lenEn:"1h 37m",q:"HD",genres:["رومانسي", "كوميديا"],trend:39,
-ov:"بيلين بتكتشف خيانة خطيبها قبل الفرح بأيام وبتغرق في ديون تجهيزات الجواز، فبيدخل حياتها عازف طبول مرح بيساعدها تقوم على رجليها من تاني. هاندا دوغانديمير وشوكرو أوزيلديز في كوميديا رومانسية تركية. مترجم عربي، والتشغيل عبر قناة Avşar Film الرسمية على يوتيوب.",
-ovEn:"Pelin discovers her fiancé's betrayal days before the wedding and drowns in wedding-preparation debts, then a cheerful drummer enters her life and helps her get back on her feet. Hande Doğandemir and Şükrü Özyıldız in a Turkish romantic comedy. Arabic subtitles, via the official Avşar Film YouTube channel."});
+{id:"yom-lel-setat-2016",ar:"يوم للستات",en:"A Day for Women",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٦ دقيقة",lenEn:"1h 46m",q:"HD",genres:["دراما"],trend:29
+},
+{id:"warda-2014",ar:"وردة",en:"Warda",year:2014,rating:null,type:"movie",free:true,short:false,len:"٤٦ دقيقة",lenEn:"46m",q:"HD",genres:["رعب", "إثارة"],trend:42
+},
+{id:"halahal-2020",ar:"حلال",en:"Halahal",year:2020,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"HD",genres:["إثارة", "جريمة", "دراما"],trend:34
+},
+{id:"sniff-2017",ar:"شم",en:"Sniff",year:2017,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٥ دقيقة",lenEn:"1h 25m",q:"HD",genres:["عائلي", "مغامرات", "كوميديا"],trend:35
+},
+{id:"coffee-bloom-2015",ar:"زهرة القهوة",en:"Coffee Bloom",year:2015,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٠ دقيقة",lenEn:"1h 30m",q:"HD",genres:["رومانسي", "دراما"],trend:40
+},
+{id:"jamun-2021",ar:"جامون",en:"Jamun",year:2021,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٩ دقيقة",lenEn:"1h 29m",q:"HD",genres:["دراما", "عائلي"],trend:29
+},
+{id:"anwar-ka-ajab-kissa-2020",ar:"قصة أنور الغريبة",en:"Anwar Ka Ajab Kissa",year:2020,rating:null,type:"movie",free:true,short:false,len:"ساعتين ودقيقتين",lenEn:"2h 2m",q:"HD",genres:["دراما", "كوميديا", "جريمة"],trend:41
+},
+{id:"r-rajkumar-2013",ar:"راج كومار",en:"R... Rajkumar",year:2013,rating:null,type:"movie",free:true,short:false,len:"ساعتين و١٩ دقيقة",lenEn:"2h 19m",q:"HD",genres:["أكشن", "رومانسي", "جريمة"],trend:43
+},
+{id:"koyelaanchal-2014",ar:"كويلانشال",en:"Koyelaanchal",year:2014,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٢٠ دقيقة",lenEn:"2h 20m",q:"HD",genres:["أكشن", "جريمة", "إثارة"],trend:47
+},
+{id:"main-aur-mr-riight-2014",ar:"أنا ومستر رايت",en:"Main Aur Mr Riight",year:2014,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٣ دقائق",lenEn:"2h 3m",q:"HD",genres:["رومانسي", "كوميديا"],trend:46
+},
+{id:"ankhon-dekhi-2014",ar:"بعينيّ",en:"Ankhon Dekhi",year:2014,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٤ دقيقة",lenEn:"1h 44m",q:"HD",genres:["كوميديا", "دراما"],trend:45
+},
+{id:"aarakshan-2011",ar:"آراكشهان",en:"Aarakshan",year:2011,rating:null,type:"movie",free:true,short:false,len:"ساعتين و٣٨ دقيقة",lenEn:"2h 38m",q:"HD",genres:["دراما"],trend:44
+},
+{id:"mutluluk-zamani-2017",ar:"زمن السعادة",en:"Mutluluk Zamanı (Time of Happiness)",year:2017,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٤ دقيقة",lenEn:"1h 44m",q:"HD",genres:["رومانسي", "كوميديا"],trend:30
+},
+{id:"pek-yakinda-2014",ar:"بالقريب العاجل",en:"Pek Yakında (Coming Soon)",year:2014,rating:null,type:"movie",free:true,short:false,len:"ساعتين و١٤ دقيقة",lenEn:"2h 14m",q:"HD",genres:["كوميديا", "دراما"],trend:32
+},
+{id:"gorumce-2016",ar:"أخت الزوج",en:"Görümce (Sister-in-Law)",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٣ دقيقة",lenEn:"1h 53m",q:"HD",genres:["كوميديا", "رومانسي"],trend:31
+},
+{id:"karakomik-2-arada-2019",ar:"ما بين اثنين",en:"Karakomik Filmler: 2 Arada",year:2019,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣ دقائق",lenEn:"1h 3m",q:"HD",genres:["كوميديا", "دراما"],trend:36
+},
+{id:"karakomik-kacamak-2019",ar:"الهروب",en:"Karakomik Filmler: Kaçamak",year:2019,rating:null,type:"movie",free:true,short:false,len:"ساعة ودقيقة",lenEn:"1h 1m",q:"HD",genres:["كوميديا"],trend:37
+},
+{id:"su-ve-ates-2013",ar:"الماء والنار",en:"Su ve Ateş (Water and Fire)",year:2013,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٩ دقيقة",lenEn:"1h 49m",q:"HD",genres:["رومانسي", "دراما"],trend:48
+},
+{id:"ikinci-sans-2016",ar:"فرصة ثانية",en:"İkinci Şans (Second Chance)",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٢ دقيقة",lenEn:"1h 32m",q:"HD",genres:["رومانسي", "دراما"],trend:38
+},
+{id:"cocuklar-sana-emanet-2018",ar:"الأطفال أمانة عندك",en:"Çocuklar Sana Emanet (Entrusted)",year:2018,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٧ دقيقة",lenEn:"1h 37m",q:"HD",genres:["دراما", "إثارة"],trend:33
+},
+{id:"her-sey-asktan-2016",ar:"كل شيء بسبب الحب",en:"Her Şey Aşktan (All Because of Love)",year:2016,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٧ دقيقة",lenEn:"1h 37m",q:"HD",genres:["رومانسي", "كوميديا"],trend:39
+});
 DATA.forEach(function(m){ byId[m.id]=m; m.country = COUNTRY_BY_ID[m.id] || "أمريكا"; });
 
 /* إضافة مراجعة: فيلم تركي مترجم عربي من قناة Avşar Film الرسمية */
-DATA.push({id:"ruzgar-2018",ar:"رياح",en:"Rüzgar (Wind)",year:2018,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"HD",genres:["كوميديا","رومانسي","عائلي"],trend:30,
-ov:"إيجي، مديرة ناجحة في شركة حفاضات أطفال، عايشة قصة حب سعيدة مع ألبر بس الجواز واقف بسبب خوفها من فكرة الخلفة والشغل اللي واكل وقتها. فجأة بيدخل حياتهم ريحان، طفل عنده عشر سنين من عصابة نشالين صغيرين، وبيقلب حياتهم وبيعلّمهم معنى العيلة الحقيقي. بطولة بلشيم بيلجين وخليل سيزاي وأتا بيرك موتلو، إخراج سركان أكار. مترجم عربي، والتشغيل عبر قناة Avşar Film الرسمية على يوتيوب، وقد تظهر إعلانات يوتيوب.",
-ovEn:"Ece, a successful manager at a baby-diaper company, is happily in love with Alper, but marriage is stalled by her fear of having a child and a job that eats her time. Then Rüzgar, a ten-year-old boy from a young pickpocket gang, enters their lives and teaches them what family really means. Starring Belçim Bilgin, Halil Sezai and Ata Berk Mutlu, directed by Serkan Acar. Arabic subtitles, via the official Avşar Film YouTube channel; YouTube ads may appear."});
+DATA.push({id:"ruzgar-2018",ar:"رياح",en:"Rüzgar (Wind)",year:2018,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٣ دقيقة",lenEn:"1h 33m",q:"HD",genres:["كوميديا","رومانسي","عائلي"],trend:30
+});
 COUNTRY_BY_ID["ruzgar-2018"]="تركيا";
 POSTER_CHUNK["ruzgar-2018"]=156;
 WATCH["ruzgar-2018"]={p:"YouTube — Avşar Film",url:"https://www.youtube.com/watch?v=2KZEnKDuGCw",kind:"youtube",yt:"2KZEnKDuGCw",channel:"Avşar Film"};
@@ -2681,15 +2141,12 @@ DATA.forEach(function(m){ byId[m.id]=m; m.country = COUNTRY_BY_ID[m.id] || "أم
 
 /* إضافات مراجعة: أفلام مشهورة مترجمة عربي من قنوات رسمية */
 DATA.push(
-{id:"color-of-paradise-1999",ar:"لون الله",en:"The Color of Paradise (Rang-e Khoda)",year:1999,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٠ دقيقة",lenEn:"1h 30m",q:"HD",genres:["دراما","عائلي"],trend:28,
-ov:"محمد، طفل كفيف عنده تمن سنين، بيرجع من مدرسته الداخلية في طهران لقريته في إجازة الصيف، وبيشوف الدنيا بقلبه وإيديه. أبوه الأرمل هاشم شايفه عبء بيهدد جوازه الجديد وبيحاول يبعده عنه، في دراما إنسانية مؤثرة من أشهر أفلام السينما الإيرانية. بطولة محسن رمضاني وحسين محجوب، إخراج مجيد مجيدي. مترجم عربي، والتشغيل عبر قناة إشراق ISHRAQ Production على يوتيوب، وقد تظهر إعلانات يوتيوب.",
-ovEn:"Mohammad, a blind eight-year-old, returns from his Tehran boarding school to his village for the summer, seeing the world through his heart and hands. His widowed father Hashem sees him as a burden threatening his new marriage and tries to push him away, in one of Iranian cinema's most beloved human dramas. Starring Mohsen Ramezani and Hossein Mahjoub, directed by Majid Majidi. Arabic subtitles, via ISHRAQ Production on YouTube; YouTube ads may appear."},
-{id:"god-is-close-2006",ar:"الله قريب",en:"God Is Close (Khoda Nazdik Ast)",year:2006,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٢ دقيقة",lenEn:"1h 22m",q:"HD",genres:["دراما","رومانسي"],trend:29,
-ov:"رضا، شاب طيب بسيط بيشتغل في نقل الركاب بموتوسيكله في قريته، بيقع في حب ليلى، المعلمة الجديدة في مدرسة القرية، وحبه الصادق بيقلب حياته ويدخله في أزمة روحية ما ينقذه منها غير معجزة. بطولة بابك حميديان وإلناز شاكردوست، إخراج علي وزيريان. مترجم عربي، والتشغيل عبر قناة إشراق ISHRAQ Production على يوتيوب، وقد تظهر إعلانات يوتيوب.",
-ovEn:"Reza, a kind simple young man who carries passengers on his motorbike in his village, falls in love with Leila, the village school's new teacher. His pure love turns his life upside down and pushes him into a spiritual crisis only a miracle can save him from. Starring Babak Hamidian and Elnaz Shakerdoost, directed by Ali Vazirian. Arabic subtitles, via ISHRAQ Production on YouTube; YouTube ads may appear."},
-{id:"bhoot-returns-2012",ar:"عودة بهوت",en:"Bhoot Returns",year:2012,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٨ دقيقة",lenEn:"1h 28m",q:"HD",genres:["رعب","إثارة"],trend:31,
-ov:"تارون ونامراتا بينقلوا مع أولادهم لفيلا فخمة إيجارها رخيص بشكل مريب، وبنتهم الصغيرة نيمي بتلاقي عروسة وبتبدأ تتكلم عن صديقتها الخفية «شابو» اللي محدش شايفها غيرها. الأهل فاكرينها خيال أطفال، لحد ما الكاميرات تصور اللي بيحصل بجد. بطولة مانيشا كويرالا وجي دي تشاكرافارتي، إخراج رام غوبال فارما. مترجم عربي، والتشغيل عبر قناة Eros Universe Bollywood Arabic الرسمية على يوتيوب، وقد تظهر إعلانات يوتيوب.",
-ovEn:"Tarun and Namrata move with their children into a luxurious bungalow offered at a suspiciously low rent. Their little daughter Nimmi finds a doll and starts talking about her invisible friend Shabbu, whom only she can see. The parents blame childish imagination, until cameras record what is really happening. Starring Manisha Koirala and J. D. Chakravarthy, directed by Ram Gopal Varma. Arabic subtitles, via the official Eros Universe Bollywood Arabic YouTube channel; YouTube ads may appear."});
+{id:"color-of-paradise-1999",ar:"لون الله",en:"The Color of Paradise (Rang-e Khoda)",year:1999,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٠ دقيقة",lenEn:"1h 30m",q:"HD",genres:["دراما","عائلي"],trend:28
+},
+{id:"god-is-close-2006",ar:"الله قريب",en:"God Is Close (Khoda Nazdik Ast)",year:2006,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٢ دقيقة",lenEn:"1h 22m",q:"HD",genres:["دراما","رومانسي"],trend:29
+},
+{id:"bhoot-returns-2012",ar:"عودة بهوت",en:"Bhoot Returns",year:2012,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٨ دقيقة",lenEn:"1h 28m",q:"HD",genres:["رعب","إثارة"],trend:31
+});
 COUNTRY_BY_ID["color-of-paradise-1999"]="إيران";
 COUNTRY_BY_ID["god-is-close-2006"]="إيران";
 COUNTRY_BY_ID["bhoot-returns-2012"]="الهند";
@@ -2703,78 +2160,54 @@ DATA.forEach(function(m){ byId[m.id]=m; m.country = COUNTRY_BY_ID[m.id] || "أم
 
 /* دفعة جديدة: أفلام مشهورة مترجمة ومدبلجة عربي من قنوات رسمية، تمثيل حقيقي */
 DATA.push(
-{id:"evim-sensin-2012",ar:"أنت موطني (أنت منزلي)",en:"Evim Sensin (You Are My Home)",year:2012,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٨ دقيقة",lenEn:"1h 38m",q:"HD",genres:["دراما", "رومانسي"],trend:6,featured:false,
-ov:"ليلى بترجع بيت أبوها بعد قصة حب اتكسرت، وبتقابل إسكندر، راجل قاسي من بره وطيب من جوه نشأ في دار أيتام. بيبنوا حب كبير بيتهز لما مرض مفاجئ يدخل حياتهم. بطولة أوزجان دنيز وفهرية إفجن، إخراج أوزجان دنيز. مترجم عربي، والتشغيل جوه الموقع، وقد تظهر إعلانات.",
-ovEn:"Leyla returns to her father's home after a broken love story and meets İskender, hard on the outside and kind within, raised in an orphanage. Their deep love is shaken by a sudden illness. Starring Özcan Deniz and Fahriye Evcen, directed by Özcan Deniz. Arabic subtitles, plays inside the site; ads may appear."},
-{id:"sadece-sen-2014",ar:"أنت فقط",en:"Sadece Sen (Only You)",year:2014,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"HD",genres:["دراما", "رومانسي"],trend:7,featured:false,
-ov:"علي، ملاكم سابق عايش لوحده وماضيه بيطارده، بيقابل هازال، بنت كفيفة مليانة حياة، وبيقعوا في الحب. لما يعرف إن عملية ممكن ترجع لها بصرها، بيخاطر بكل حاجة عشانها. بطولة إبراهيم تشيليكول وبلشيم بيلجين، إخراج هاكان يونات. مترجم عربي، والتشغيل جوه الموقع، وقد تظهر إعلانات.",
-ovEn:"Ali, a former boxer haunted by his past, meets Hazal, a blind young woman full of life, and they fall in love. When an operation could restore her sight, he risks everything for her. Starring İbrahim Çelikkol and Belçim Bilgin, directed by Hakan Yonat. Arabic subtitles, plays inside the site; ads may appear."},
-{id:"gunesi-gordum-2009",ar:"رأيت الشمس",en:"Güneşi Gördüm (I Saw the Sun)",year:2009,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٦ دقيقة",lenEn:"1h 56m",q:"HD",genres:["دراما"],trend:8,featured:false,
-ov:"عيلة كبيرة من شرق تركيا بتتهجر من قريتها وبتتفرق بين إسطنبول والنرويج، وكل واحد فيهم بيدور على الشمس والأمان بطريقته. دراما إنسانية مشهورة من ماهسون قرمزغول، بطولة ماهسون وحالوك بيلجينر. مترجم عربي، والتشغيل جوه الموقع، وقد تظهر إعلانات.",
-ovEn:"A large family from eastern Turkey is displaced from its village and scattered between Istanbul and Norway, each searching for sun and safety in their own way. A famous human drama by Mahsun Kırmızıgül, starring Mahsun and Haluk Bilginer. Arabic subtitles, plays inside the site; ads may appear."},
-{id:"beyaz-melek-2007",ar:"الملاك الأبيض",en:"Beyaz Melek (White Angel)",year:2007,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٧ دقيقة",lenEn:"1h 57m",q:"HD",genres:["دراما", "عائلي"],trend:9,featured:false,
-ov:"علي بيودي أبوه المريض لدار مسنين في إسطنبول وهو متردد، وهناك بيقابل نزلاء كل واحد فيهم عنده حكاية ووجع وأمل. فيلم دافئ عن الأبوة والوفاء. بطولة ماهسون قرمزغول ويلدز كنتر، إخراج ماهسون. مترجم عربي، والتشغيل جوه الموقع، وقد تظهر إعلانات.",
-ovEn:"Ali reluctantly takes his sick father to a nursing home in Istanbul, where every resident carries a story of pain and hope. A warm film about fatherhood and loyalty. Starring Mahsun Kırmızıgül and Yıldız Kenter, directed by Mahsun. Arabic subtitles, plays inside the site; ads may appear."},
-{id:"bes-minare-2010",ar:"خمس مآذن في نيويورك",en:"New York'ta Beş Minare (Five Minarets in New York)",year:2010,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٢ دقيقة",lenEn:"1h 52m",q:"HD",genres:["أكشن", "جريمة", "إثارة"],trend:10,featured:false,
-ov:"ضابطين أتراك بيروحوا نيويورك يقبضوا على زعيم ديني متهم بالإرهاب، لكن الحقيقة بتطلع أعقد بكتير من اللي كانوا فاكرينه. بطولة ماهسون قرمزغول وحالوك بيلجينر وداني جلوفر وجينا غيرشون. مترجم عربي، والتشغيل جوه الموقع، وقد تظهر إعلانات.",
-ovEn:"Two Turkish officers travel to New York to arrest a religious leader accused of terrorism, but the truth proves far more complex than they thought. Starring Mahsun Kırmızıgül, Haluk Bilginer, Danny Glover and Gina Gershon. Arabic subtitles, plays inside the site; ads may appear."},
-{id:"hijack-2008",ar:"اختطاف",en:"Hijack",year:2008,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٧ دقيقة",lenEn:"1h 57m",q:"HD",genres:["إثارة", "أكشن"],trend:11,featured:false,
-ov:"طيارة بتتخطف وعلى متنها بنت فيكرام، فني الصيانة اللي كان جندي قوات خاصة، فبيقرر ينقذ الركاب بنفسه من غير ما يستنى حد. بطولة شايني أهوجا وإيشا ديول. مترجم عربي، والتشغيل جوه الموقع، وقد تظهر إعلانات.",
-ovEn:"A plane is hijacked with Vikram's daughter on board. Vikram, a maintenance technician and former special-forces soldier, decides to save the passengers himself. Starring Shiney Ahuja and Esha Deol. Arabic subtitles, plays inside the site; ads may appear."},
-{id:"hum-tumhare-hain-sanam-2002",ar:"هم تمهاري هين سانام",en:"Hum Tumhare Hain Sanam",year:2002,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٤٨ دقيقة",lenEn:"2h 48m",q:"HD",genres:["دراما", "رومانسي"],trend:12,featured:false,
-ov:"جوبال بيغير من صداقة مراته رادا بصديق طفولتها سوراج، والغيرة بتكبر لحد ما تهدد جوازهم كله. لقاء نجوم كبير: سلمان خان وشاه روخ خان ومادهوري ديكسيت. مترجم عربي، والتشغيل جوه الموقع، وقد تظهر إعلانات.",
-ovEn:"Gopal grows jealous of his wife Radha's friendship with her childhood friend Suraj, until the jealousy threatens their whole marriage. A star meeting of Salman Khan, Shah Rukh Khan and Madhuri Dixit. Arabic subtitles, plays inside the site; ads may appear."},
-{id:"filhaal-2001",ar:"فيلهال",en:"Filhaal",year:2001,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣١ دقيقة",lenEn:"2h 31m",q:"HD",genres:["دراما"],trend:13,featured:false,
-ov:"ريوا وسيا صحاب عمر، ولما ريوا ما تقدرش تخلف، سيا بتعرض تحمل بدالها، فبتدخل صداقتهم وجواز كل واحدة فيهم في اختبار صعب. بطولة تابو وسوشميتا سين. مدبلج عربي، والتشغيل جوه الموقع، وقد تظهر إعلانات.",
-ovEn:"Rewa and Sia are lifelong friends. When Rewa cannot have a child, Sia offers to carry the baby for her, putting their friendship and both marriages to a hard test. Starring Tabu and Sushmita Sen. Arabic dubbed, plays inside the site; ads may appear."},
-{id:"ekkees-tareekh-2018",ar:"٢١ تاريخ",en:"Ekkees Tareekh Shubh Muhurat",year:2018,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٤ دقيقة",lenEn:"1h 34m",q:"HD",genres:["كوميديا", "دراما"],trend:14,featured:false,
-ov:"جوبال، كاهن بسيط في مدينة ماتورا، بيجري ورا تجهيز جواز بنته بفلوس قليلة وديون كتير، وكل ما يقرب المعاد تحصل مصيبة جديدة. كوميديا اجتماعية بطولة سانجاي ميشرا. مدبلج عربي، والتشغيل جوه الموقع، وقد تظهر إعلانات.",
-ovEn:"Gopal, a simple priest in Mathura, scrambles to arrange his daughter's wedding with little money and many debts, and a new disaster strikes as the date nears. A social comedy starring Sanjay Mishra. Arabic dubbed, plays inside the site; ads may appear."},
-{id:"fida-2004",ar:"فدا",en:"Fida",year:2004,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٦ دقيقة",lenEn:"1h 56m",q:"HD",genres:["إثارة", "رومانسي"],trend:15,featured:false,
-ov:"جاي بيحب نيها من أول نظرة وبيضحي بكل حاجة عشانها، لحد ما يكتشف إنها خدعته، فبيقلب الحب لخطة انتقام ذكية. بطولة شاهد كابور وكارينا كابور وفردين خان. مدبلج عربي، والتشغيل جوه الموقع، وقد تظهر إعلانات.",
-ovEn:"Jai falls for Neha at first sight and sacrifices everything for her, until he discovers she deceived him and love turns into a clever revenge plan. Starring Shahid Kapoor, Kareena Kapoor and Fardeen Khan. Arabic dubbed, plays inside the site; ads may appear."},
-{id:"har-dil-jo-pyar-karega-2000",ar:"هار دل جو بيار كاريجا",en:"Har Dil Jo Pyar Karega",year:2000,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣١ دقيقة",lenEn:"2h 31m",q:"HD",genres:["رومانسي", "كوميديا", "دراما"],trend:16,featured:false,
-ov:"راج بيحلم يبقى مغني مشهور، وبالصدفة بينقذ بوجا من حادث وبيضطر يمثل إنه جوزها قدام عيلتها، فبيقع في حب أختها جانفي. بطولة سلمان خان وراني موكرجي وبريتي زينتا. مدبلج عربي، والتشغيل جوه الموقع، وقد تظهر إعلانات.",
-ovEn:"Raj dreams of becoming a famous singer. He saves Pooja from an accident and must pretend to be her husband before her family, then falls for her sister Jahnvi. Starring Salman Khan, Rani Mukerji and Preity Zinta. Arabic dubbed, plays inside the site; ads may appear."},
-{id:"fury-12-hours-2024",ar:"غضب ١٢ ساعة",en:"Fury 12 Hours",year:2024,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٣ دقيقة",lenEn:"1h 23m",q:"HD",genres:["أكشن", "إثارة"],trend:17,featured:false,
-ov:"جندي متقاعد عنده ١٢ ساعة بس ينقذ سكان مدينة من عصابة خطيرة، وكل دقيقة بتفرق بين الحياة والموت. أكشن صيني سريع مترجم عربي، والتشغيل جوه الموقع، وقد تظهر إعلانات.",
-ovEn:"A retired soldier has only 12 hours to save a city's residents from a dangerous gang, where every minute counts. Fast Chinese action with Arabic subtitles, plays inside the site; ads may appear."},
-{id:"snake-2022",ar:"الثعبان",en:"Snake",year:2022,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"HD",genres:["أكشن", "مغامرات", "رعب"],trend:18,featured:false,
-ov:"لين تشي بينضم لفريق مغامرين بيدوروا على ثمرة الحياة في غابة خطيرة عشان ينقذ بنته المريضة، لكن وحش عملاق بيصطادهم واحد ورا التاني. مترجم عربي، والتشغيل جوه الموقع، وقد تظهر إعلانات.",
-ovEn:"Lin Qi joins adventurers searching for the fruit of life in a dangerous jungle to save his sick daughter, but a giant monster hunts them one by one. Arabic subtitles, plays inside the site; ads may appear."},
-{id:"mountain-king-2021",ar:"ملك الجبل",en:"Mountain King",year:2021,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٧ دقيقة",lenEn:"1h 27m",q:"HD",genres:["أكشن", "مغامرات"],trend:19,featured:false,
-ov:"شان كوي، راجل متوحش عايش في جبل تيان مو مع إنسان غاب، بينقذ البنت كونغ من أعدائها وبيعلمها القتال، فبيبقى هو نفسه هدفهم. أكشن ومغامرات مترجم عربي، والتشغيل جوه الموقع، وقد تظهر إعلانات.",
-ovEn:"Shan Kui, a wild man living on Tianmu Mountain with an orangutan, rescues the girl Kong from her enemies and teaches her to fight, becoming their target himself. Action-adventure with Arabic subtitles, plays inside the site; ads may appear."},
-{id:"the-fighter-china-2022",ar:"المقاتل",en:"The Fighter",year:2022,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣١ دقيقة",lenEn:"1h 31m",q:"HD",genres:["أكشن", "دراما"],trend:20,featured:false,
-ov:"مقاتل بيحاول يثبت نفسه ويحمي اللي بيحبهم في مواجهات قوية ما بترحمش. فيلم أكشن صيني مترجم عربي من القناة الرسمية لأفلام الصين، والتشغيل جوه الموقع، وقد تظهر إعلانات.",
-ovEn:"A fighter struggles to prove himself and protect those he loves in unforgiving confrontations. A Chinese action film with Arabic subtitles from the official China Movies channel, plays inside the site; ads may appear."},
-{id:"walking-to-school-2022",ar:"الذهاب إلى المدرسة",en:"Walking to School",year:2022,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٦ دقيقة",lenEn:"1h 26m",q:"HD",genres:["دراما", "عائلي"],trend:21,featured:false,
-ov:"طفل صغير في قرية جبلية بيقطع طريق طويل وخطير كل يوم عشان يوصل مدرسته، في حكاية مؤثرة عن الإصرار وحب التعلم. مترجم عربي، والتشغيل جوه الموقع، وقد تظهر إعلانات.",
-ovEn:"A little boy in a mountain village crosses a long, dangerous road every day to reach his school, in a touching story of determination and love of learning. Arabic subtitles, plays inside the site; ads may appear."},
-{id:"oversize-love-2020",ar:"الحب الكبير",en:"Oversize Love",year:2020,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٤ دقيقة",lenEn:"1h 44m",q:"HD",genres:["كوميديا", "رومانسي"],trend:22,featured:false,
-ov:"لين شياوشي، مصورة طيبة، بتتمنى تبقى رفيعة عشان تكسب قلب مغني مشهور، وبتاخد جرعة سحرية بتخليها رفيعة عشر ساعات بس، بينما صديق عمرها هان بينغ بيحبها زي ما هي. بطولة غوان شياوتونغ وهوانغ جينغيو ودارين تشن. مترجم عربي، والتشغيل جوه الموقع، وقد تظهر إعلانات.",
-ovEn:"Lin Xiaoxi, a kind photographer, wishes to be slim to win a famous singer's heart and takes a magic potion that works for ten hours, while her lifelong friend Han Bing loves her as she is. Starring Guan Xiaotong, Huang Jingyu and Darren Chen. Arabic subtitles, plays inside the site; ads may appear."},
-{id:"i-want-to-go-to-your-world-2022",ar:"أريد أن أذهب إلى عالمك",en:"I Want to Go to Your World",year:2022,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٤ دقيقة",lenEn:"1h 34m",q:"HD",genres:["رومانسي", "كوميديا", "خيال علمي"],trend:23,featured:false,
-ov:"حادث بيخلي مهندسة معمارية وعازف بيانو يتواصلوا بموجات الدماغ وهم في أماكن مختلفة، فبتتلخبط حياتهم وبيقربوا من بعض يوم بعد يوم. رومانسية خفيفة مترجمة عربي، والتشغيل جوه الموقع، وقد تظهر إعلانات.",
-ovEn:"An accident links an architect and a pianist through brain waves while they live in different places, tangling their lives as they grow closer day by day. A light romance with Arabic subtitles, plays inside the site; ads may appear."},
-{id:"scent-of-josephs-shirt-1995",ar:"رائحة قميص يوسف",en:"The Scent of Joseph's Shirt",year:1995,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٥ دقيقة",lenEn:"1h 35m",q:"HD",genres:["دراما"],trend:24,featured:false,
-ov:"سائق تاكسي في المطار رافض يصدق إن ابنه يوسف مات في الحرب ومستني رجوعه، وبيقابل شيرين اللي رجعت من أوروبا تدور على أخوها المفقود. من أشهر أفلام إبراهيم حاتمي كيا، بطولة علي نصيريان ونيكي كريمي. مترجم عربي، والتشغيل جوه الموقع، وقد تظهر إعلانات.",
-ovEn:"An airport taxi driver refuses to believe his son Yousef died in the war and awaits his return, meeting Shirin, back from Europe to search for her missing brother. One of Ebrahim Hatamikia's most famous films, starring Ali Nasirian and Niki Karimi. Arabic subtitles, plays inside the site; ads may appear."},
-{id:"aboud-2008",ar:"عبود",en:"Aboud",year:2008,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"HD",genres:["دراما", "عائلي"],trend:25,featured:false,
-ov:"علي رضا، طالب مدرسة، بيلاقي طفل ضائع اسمه عبود فقد عيلته في غزو العراق وما بيتكلمش غير عربي، فبيقرر يساعده وبيكتشف إن جرحهم واحد. بطولة محمد شاداني ورامبد جوان. مترجم عربي، والتشغيل جوه الموقع، وقد تظهر إعلانات.",
-ovEn:"Alireza, a schoolboy, finds a lost child named Aboud who lost his family in the invasion of Iraq and speaks only Arabic. He decides to help him and discovers they share the same wound. Starring Mohammad Shadani and Rambod Javan. Arabic subtitles, plays inside the site; ads may appear."},
-{id:"farewell-my-friend-2003",ar:"وداعاً يا صديقي",en:"Farewell, My Friend",year:2003,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٦ دقيقة",lenEn:"1h 26m",q:"HD",genres:["دراما"],trend:26,featured:false,
-ov:"أربع حكايات مترابطة عن شباب الجبهة والفراق والشوق: جندي فقد رفاقه، ومراسل ومصور، وبنت بتوزع ورد على المجاهدين، وشاب من زمننا بيتبدل حاله. إخراج بهزاد بهزادبور. مترجم عربي، والتشغيل جوه الموقع، وقد تظهر إعلانات.",
-ovEn:"Four linked stories of front-line youth, separation and longing: a soldier who lost his comrades, a reporter and cameraman, a girl giving roses to fighters, and a young man of our time transformed. Directed by Behzad Behzadpour. Arabic subtitles, plays inside the site; ads may appear."},
-{id:"moscow-does-not-believe-in-tears-1980",ar:"موسكو لا تؤمن بالدموع",en:"Moscow Does Not Believe in Tears",year:1980,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢٨ دقيقة",lenEn:"2h 28m",q:"HD",genres:["دراما", "رومانسي"],trend:27,featured:false,
-ov:"ثلاث بنات بيوصلوا موسكو يدوروا على الحب والنجاح، وبعد عشرين سنة كل واحدة فيهم دفعت تمن اختياراتها. الفيلم الروسي الحائز على الأوسكار، بطولة فيرا ألينتوفا وأليكسي باتالوف. ترجمة عربية من المشغّل، والتشغيل جوه الموقع، وقد تظهر إعلانات.",
-ovEn:"Three young women arrive in Moscow seeking love and success, and twenty years later each has paid the price of her choices. The Oscar-winning Russian film, starring Vera Alentova and Aleksey Batalov. Arabic captions in the player, plays inside the site; ads may appear."},
-{id:"railway-station-for-two-1982",ar:"محطة قطار لاثنين",en:"Railway Station for Two",year:1982,rating:null,type:"movie",free:true,short:false,len:"ساعتان و١٨ دقيقة",lenEn:"2h 18m",q:"HD",genres:["دراما", "رومانسي"],trend:28,featured:false,
-ov:"عازف بيانو بيضيع قطاره في مدينة صغيرة وبيقابل نادلة في محطة القطر، فبتتولد بينهم حكاية حب هادية ومؤثرة. بطولة ليودميلا غورتشينكو وأوليغ باسيلاشفيلي. ترجمة عربية من المشغّل، والتشغيل جوه الموقع، وقد تظهر إعلانات.",
-ovEn:"A pianist misses his train in a small town and meets a waitress at the station, where a quiet, touching love story is born. Starring Lyudmila Gurchenko and Oleg Basilashvili. Arabic captions in the player, plays inside the site; ads may appear."},
-{id:"love-and-doves-1984",ar:"الحب والحمام",en:"Love and Doves",year:1984,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٥ دقيقة",lenEn:"1h 45m",q:"HD",genres:["كوميديا", "رومانسي", "دراما"],trend:29,featured:false,
-ov:"فاسيلي، راجل بسيط بيحب الحمام، بيروح مصحة في الجنوب وبيقع في حب امرأة تانية، فبيتوه بين بيته وحبه الجديد في كوميديا روسية محبوبة. بطولة ألكسندر ميخائيلوف وليودميلا غورتشينكو. ترجمة عربية من المشغّل، والتشغيل جوه الموقع، وقد تظهر إعلانات.",
-ovEn:"Vasily, a simple man who loves pigeons, goes to a southern resort and falls for another woman, torn between his home and new love in a beloved Russian comedy. Starring Aleksandr Mikhaylov and Lyudmila Gurchenko. Arabic captions in the player, plays inside the site; ads may appear."});
+{id:"evim-sensin-2012",ar:"أنت موطني (أنت منزلي)",en:"Evim Sensin (You Are My Home)",year:2012,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٨ دقيقة",lenEn:"1h 38m",q:"HD",genres:["دراما", "رومانسي"],trend:6,featured:false
+},
+{id:"sadece-sen-2014",ar:"أنت فقط",en:"Sadece Sen (Only You)",year:2014,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤١ دقيقة",lenEn:"1h 41m",q:"HD",genres:["دراما", "رومانسي"],trend:7,featured:false
+},
+{id:"gunesi-gordum-2009",ar:"رأيت الشمس",en:"Güneşi Gördüm (I Saw the Sun)",year:2009,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٦ دقيقة",lenEn:"1h 56m",q:"HD",genres:["دراما"],trend:8,featured:false
+},
+{id:"beyaz-melek-2007",ar:"الملاك الأبيض",en:"Beyaz Melek (White Angel)",year:2007,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٧ دقيقة",lenEn:"1h 57m",q:"HD",genres:["دراما", "عائلي"],trend:9,featured:false
+},
+{id:"bes-minare-2010",ar:"خمس مآذن في نيويورك",en:"New York'ta Beş Minare (Five Minarets in New York)",year:2010,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٢ دقيقة",lenEn:"1h 52m",q:"HD",genres:["أكشن", "جريمة", "إثارة"],trend:10,featured:false
+},
+{id:"hijack-2008",ar:"اختطاف",en:"Hijack",year:2008,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٧ دقيقة",lenEn:"1h 57m",q:"HD",genres:["إثارة", "أكشن"],trend:11,featured:false
+},
+{id:"hum-tumhare-hain-sanam-2002",ar:"هم تمهاري هين سانام",en:"Hum Tumhare Hain Sanam",year:2002,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٤٨ دقيقة",lenEn:"2h 48m",q:"HD",genres:["دراما", "رومانسي"],trend:12,featured:false
+},
+{id:"filhaal-2001",ar:"فيلهال",en:"Filhaal",year:2001,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣١ دقيقة",lenEn:"2h 31m",q:"HD",genres:["دراما"],trend:13,featured:false
+},
+{id:"ekkees-tareekh-2018",ar:"٢١ تاريخ",en:"Ekkees Tareekh Shubh Muhurat",year:2018,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٤ دقيقة",lenEn:"1h 34m",q:"HD",genres:["كوميديا", "دراما"],trend:14,featured:false
+},
+{id:"fida-2004",ar:"فدا",en:"Fida",year:2004,rating:null,type:"movie",free:true,short:false,len:"ساعة و٥٦ دقيقة",lenEn:"1h 56m",q:"HD",genres:["إثارة", "رومانسي"],trend:15,featured:false
+},
+{id:"har-dil-jo-pyar-karega-2000",ar:"هار دل جو بيار كاريجا",en:"Har Dil Jo Pyar Karega",year:2000,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٣١ دقيقة",lenEn:"2h 31m",q:"HD",genres:["رومانسي", "كوميديا", "دراما"],trend:16,featured:false
+},
+{id:"fury-12-hours-2024",ar:"غضب ١٢ ساعة",en:"Fury 12 Hours",year:2024,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٣ دقيقة",lenEn:"1h 23m",q:"HD",genres:["أكشن", "إثارة"],trend:17,featured:false
+},
+{id:"snake-2022",ar:"الثعبان",en:"Snake",year:2022,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٩ دقيقة",lenEn:"1h 19m",q:"HD",genres:["أكشن", "مغامرات", "رعب"],trend:18,featured:false
+},
+{id:"mountain-king-2021",ar:"ملك الجبل",en:"Mountain King",year:2021,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٧ دقيقة",lenEn:"1h 27m",q:"HD",genres:["أكشن", "مغامرات"],trend:19,featured:false
+},
+{id:"the-fighter-china-2022",ar:"المقاتل",en:"The Fighter",year:2022,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣١ دقيقة",lenEn:"1h 31m",q:"HD",genres:["أكشن", "دراما"],trend:20,featured:false
+},
+{id:"walking-to-school-2022",ar:"الذهاب إلى المدرسة",en:"Walking to School",year:2022,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٦ دقيقة",lenEn:"1h 26m",q:"HD",genres:["دراما", "عائلي"],trend:21,featured:false
+},
+{id:"oversize-love-2020",ar:"الحب الكبير",en:"Oversize Love",year:2020,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٤ دقيقة",lenEn:"1h 44m",q:"HD",genres:["كوميديا", "رومانسي"],trend:22,featured:false
+},
+{id:"i-want-to-go-to-your-world-2022",ar:"أريد أن أذهب إلى عالمك",en:"I Want to Go to Your World",year:2022,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٤ دقيقة",lenEn:"1h 34m",q:"HD",genres:["رومانسي", "كوميديا", "خيال علمي"],trend:23,featured:false
+},
+{id:"scent-of-josephs-shirt-1995",ar:"رائحة قميص يوسف",en:"The Scent of Joseph's Shirt",year:1995,rating:null,type:"movie",free:true,short:false,len:"ساعة و٣٥ دقيقة",lenEn:"1h 35m",q:"HD",genres:["دراما"],trend:24,featured:false
+},
+{id:"aboud-2008",ar:"عبود",en:"Aboud",year:2008,rating:null,type:"movie",free:true,short:false,len:"ساعة و١٨ دقيقة",lenEn:"1h 18m",q:"HD",genres:["دراما", "عائلي"],trend:25,featured:false
+},
+{id:"farewell-my-friend-2003",ar:"وداعاً يا صديقي",en:"Farewell, My Friend",year:2003,rating:null,type:"movie",free:true,short:false,len:"ساعة و٢٦ دقيقة",lenEn:"1h 26m",q:"HD",genres:["دراما"],trend:26,featured:false
+},
+{id:"moscow-does-not-believe-in-tears-1980",ar:"موسكو لا تؤمن بالدموع",en:"Moscow Does Not Believe in Tears",year:1980,rating:null,type:"movie",free:true,short:false,len:"ساعتان و٢٨ دقيقة",lenEn:"2h 28m",q:"HD",genres:["دراما", "رومانسي"],trend:27,featured:false
+},
+{id:"railway-station-for-two-1982",ar:"محطة قطار لاثنين",en:"Railway Station for Two",year:1982,rating:null,type:"movie",free:true,short:false,len:"ساعتان و١٨ دقيقة",lenEn:"2h 18m",q:"HD",genres:["دراما", "رومانسي"],trend:28,featured:false
+},
+{id:"love-and-doves-1984",ar:"الحب والحمام",en:"Love and Doves",year:1984,rating:null,type:"movie",free:true,short:false,len:"ساعة و٤٥ دقيقة",lenEn:"1h 45m",q:"HD",genres:["كوميديا", "رومانسي", "دراما"],trend:29,featured:false
+});
 COUNTRY_BY_ID["evim-sensin-2012"]="تركيا";
 POSTER_CHUNK["evim-sensin-2012"]=157;
 WATCH["evim-sensin-2012"]={p:"YouTube — Avşar Film",url:"https://www.youtube.com/watch?v=cvTVQs-n54Q",kind:"youtube",yt:"cvTVQs-n54Q",channel:"Avşar Film"};
