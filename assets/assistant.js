@@ -4,7 +4,7 @@ var btn=document.getElementById("manoAiBtn"), panel=document.getElementById("man
 msgs=document.getElementById("manoAiMsgs"), chipsBox=document.getElementById("manoAiChips"),
 form=document.getElementById("manoAiForm"), input=document.getElementById("manoAiInput"),
 greeted=false;
-var ctx={list:[],shown:{},criteria:null,film:null};
+var ctx={list:[],shown:{},criteria:null,film:null,history:[],lang:"ar"};
 function esc2(t){return String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;");}
 function addMsg(text,who,extraHTML){
 var d=document.createElement("div"); d.className="mano-ai-msg "+who;
@@ -18,7 +18,7 @@ t=t.replace(/[٠-٩]/g,function(c){return "٠١٢٣٤٥٦٧٨٩".indexOf(c);});
 t=t.replace(/[ً-ٰٟ]/g,"").replace(/ـ/g,"");
 t=t.replace(/[إأآٱ]/g,"ا").replace(/ة/g,"ه").replace(/ى/g,"ي").replace(/ؤ/g,"و").replace(/ئ/g,"ي");
 try{ t=t.normalize("NFD").replace(/[\u0300-\u036f]/g,""); }catch(e){}
-t=t.replace(/[!-/:-@\[-`{-~\u060c\u061b\u061f\u00ab\u00bb\u201c\u201d\u2018\u2019\u2026\u2022|\\]+/g," ").replace(/\s+/g," ").trim();
+t=t.replace(/[!-/:-@\[-`{-~\u060c\u061b\u061f\u00ab\u00bb\u201c\u201d\u2018\u2019\u2026\u2022\u00a1\u00bf|\\]+/g," ").replace(/\s+/g," ").trim();
 t=t.replace(/(.)\1{2,}/g,"$1$1");
 return t;
 }
@@ -82,6 +82,18 @@ var LANG_WORDS={
 "qui es tu":"مين انت","quien eres":"مين انت","wer bist du":"مين انت","kimsin":"مين انت","chi sei":"مين انت","quem e voce":"مين انت","siapa kamu":"مين انت","кто ты":"مين انت","तुम कौन हो":"مين انت","آپ کون ہیں":"مين انت","شما کی هستید":"مين انت","wie ben je":"مين انت","kim jestes":"مين انت","你是谁":"مين انت","あなたは誰":"مين انت","누구세요":"مين انت",
 "similaire":"زيه","similar":"زيه","ahnlich":"زيه","benzer":"زيه","simile":"زيه","semelhante":"زيه","serupa":"زيه","похожий":"زيه","जैसा":"زيه","مشابه":"زيه","类似":"زيه","似た":"زيه","비슷한":"زيه"
 };
+
+/* صيغ مؤنثة ومزاج ومدة وبلاد أكتر، عشان «película de terror india» وأخواتها تتفهم صح */
+Object.assign(LANG_WORDS,{
+"india":"هندي","hindu":"هندي","indienne":"هندي","egipcia":"مصري","egyptienne":"مصري","turca":"تركي","turque":"تركي","americana":"امريكي","americaine":"امريكي","coreana":"كوري","coreenne":"كوري","china":"صيني","chinoise":"صيني","rusa":"روسي","russe":"روسي","francesa":"فرنسي","italiana":"ايطالي","alemana":"الماني","japonesa":"ياباني","japonaise":"ياباني","misir filmi":"مصري","hint filmi":"هندي","turk filmi":"تركي","kore":"كوري","cin":"صيني",
+"triste":"حزين","aburrido":"زهقان","feliz":"مبسوط","cansado":"زهقان","quiero llorar":"اعيط","para llorar":"اعيط","ennuye":"زهقان","heureux":"مبسوط","fatigue":"زهقان","uzgun":"حزين","sikildim":"زهقان","mutlu":"مبسوط","yorgun":"زهقان","bored":"زهقان","sad":"حزين","happy":"مبسوط","tired":"زهقان","cry":"اعيط","उदास":"حزين","बोर":"زهقان","खुश":"مبسوط","traurig":"حزين","gelangweilt":"زهقان","tristeza":"حزين",
+"corta":"قصير","corto":"قصير","courte":"قصير","court":"قصير","kisa":"قصير","short":"قصير","larga":"طويل","longue":"طويل","uzun":"طويل","long":"طويل","छोटी":"قصير","लंबी":"طويل",
+"clasica":"كلاسيكي","classique":"كلاسيكي","klasik":"كلاسيكي","vieja":"قديم","ancienne":"قديم","eski":"قديم","reciente":"حديث","nueva":"حديث","nouvelle":"حديث","yeni":"حديث",
+"accion":"اكشن","aksiyon":"اكشن","action":"اكشن","suspenso":"اثاره","suspense":"اثاره","gerilim":"اثاره","thriller":"اثاره","crimen":"جريمه","bilim kurgu":"خيال علمي","ciencia ficcion":"خيال علمي","science fiction":"خيال علمي","animada":"انيميشن","dibujos":"انيميشن","familiar":"عائلي","para ninos":"عائلي","pour enfants":"عائلي","cocuklar":"عائلي","for kids":"عائلي","romantica":"رومانسي","romantique":"رومانسي","de amor":"رومانسي","d amour":"رومانسي","de guerra":"حرب","de guerre":"حرب","savas":"حرب","historica":"تاريخي","historique":"تاريخي","tarihi":"تاريخي","historical":"تاريخي","deportes":"رياضه","sport":"رياضه","spor":"رياضه","misterio":"غموض","mystere":"غموض","gizem":"غموض","mystery":"غموض","aventuras":"مغامرات","fantasia":"فانتازيا","fantastique":"فانتازيا","fantastik":"فانتازيا",
+"sin anuncios":"بدون اعلانات","sans pub":"بدون اعلانات","reklamsiz":"بدون اعلانات","con subtitulos":"مترجم","avec sous titres":"مترجم","altyazili":"مترجم","doblada":"مدبلج","dublaj":"مدبلج","mejor":"احسن","meilleur":"احسن","en iyi":"احسن","famosa":"مشهور","unlu":"مشهور",
+"otra":"غيرهم","otras":"غيرهم","d autres":"غيرهم","encore":"غيرهم","baska":"غيرهم","daha":"غيرهم","और":"غيرهم",
+"pero":"بس","mais":"بس","ama":"بس","but":"بس","लेकिन":"بس","mas corta":"اقصر","plus court":"اقصر","daha kisa":"اقصر","shorter":"اقصر","mas nueva":"احدث","plus recent":"احدث","daha yeni":"احدث","newer":"احدث"
+});
 function translateQuery(q){
 var extra=[];
 Object.keys(LANG_WORDS).forEach(function(k){
@@ -106,10 +118,10 @@ if(/[\u067e\u0686\u06af\u0698]/.test(t))return "fa";
 return "ar";
 }
 var q=" "+norm(t)+" ";
-var marks={fr:[" je "," veux "," voudrais "," bonjour "," merci "," comedie "," horreur "," egyptien "," film "],
-es:[" quiero "," hola "," gracias "," pelicula "," comedia "," egipcio "," una "],
-de:[" ich "," mochte "," hallo "," danke "," komodie "," agyptisch "," einen "],
-tr:[" istiyorum "," merhaba "," tesekkur "," komedi "," korku "," turk "," bir "],
+var marks={fr:[" je "," veux "," voudrais "," bonjour "," merci "," comedie "," horreur "," egyptien "," pourquoi "," comment "," ecris "," explique "," un film "," des "," est ce "," dis moi "],
+es:[" quiero "," hola "," gracias "," pelicula "," comedia "," egipcio "," una "," por que "," como "," que es "," escribe "," explica "," pelicula de "," terror "," india "," dime "," necesito "," puedes "," pero "," otros "," otra "," mas "," corta "," gracias "],
+de:[" ich "," mochte "," hallo "," danke "," komodie "," agyptisch "," einen "," warum "," wie "," schreib "," erklar "," was ist "],
+tr:[" istiyorum "," merhaba "," tesekkur "," komedi "," korku "," turk "," bir "," neden "," nasil "," film "," yaz "," anlat "," nedir "," bana "],
 it:[" voglio "," ciao "," grazie "," commedia "," egiziano "," un film "," vorrei "],
 pt:[" quero "," ola "," obrigado "," filme "," comedia "," egipcio "," um "],
 id:[" saya "," mau "," halo "," terima kasih "," komedi "," mesir "," film "],
@@ -158,7 +170,7 @@ var l=(ctx.lang&&L10N[ctx.lang])?L10N[ctx.lang]:(ctx.lang&&ctx.lang!=="ar"?L10N.
 return l&&l[key]?l[key]:arText;
 }
 var GENRE_WORDS=[
-["أكشن",["اكشن","قتال","ضرب","مطاردات","مطاردة","action","حماس","ادرينالين","انفجارات","حرب","معارك"]],
+["أكشن",["اكشن","قتال","ضرب","مطاردات","مطاردة","action","حماس","ادرينالين","انفجارات","ضرب نار"]],
 ["كوميديا",["كوميدي","كوميديا","ضحك","اضحك","مضحك","هزار","فكاهي","comedy","funny","نكت","مسخره"]],
 ["رعب",["رعب","خوف","اخاف","مرعب","مخيف","horror","اشباح","شبح","زومبي","مصاص","فامباير","جن","عفاريت"]],
 ["دراما",["دراما","حزين","زعلان","مشاعر","drama","ابكي","عياط","مؤثر","انساني","اجتماعي"]],
@@ -170,7 +182,11 @@ var GENRE_WORDS=[
 ["رومانسي",["رومانسي","رومانسيه","حب","عشق","romance","غرام","قلب"]],
 ["عائلي",["عائلي","اطفال","عيال","family","للعيله","مع العيله","ابني","بنتي","صغيرين"]],
 ["مغامرات",["مغامرات","مغامره","adventure","رحله","كنز","بحر","قراصنه","سفر"]],
-["فانتازيا",["فانتازيا","سحر","fantasy","تنين","ساحر","اسطوري","خيالي"]]
+["فانتازيا",["فانتازيا","سحر","fantasy","تنين","ساحر","اسطوري","خيالي"]],
+["حرب",["حرب","حربي","حربيه","معارك","جيش","عسكري","war","العالميه التانيه","الحرب العالميه"]],
+["تاريخي",["تاريخي","تاريخيه","تاريخ","ملوك","فرعوني","قديم تاريخي","historical","history"]],
+["رياضة",["رياضه","رياضي","كوره","كرة قدم","ملاكمه","سباق","sport","boxing"]],
+["غموض",["غموض","غامض","لغز","اسرار","mystery","محقق غامض"]]
 ];
 var COUNTRY_WORDS=[
 ["مصر",["مصري","مصريه","مصر","egyptian","egypt","القاهره"]],
@@ -190,7 +206,21 @@ var COUNTRY_WORDS=[
 ["العراق",["عراقي","العراق"]],
 ["البرازيل",["برازيلي","البرازيل"]],
 ["كندا",["كندي","كندا"]],
-["هولندا",["هولندي","هولندا"]]
+["هولندا",["هولندي","هولندا"]],
+["إيران",["ايراني","ايران","iranian","iran"]],["تونس",["تونسي","تونس","tunisian"]],["المغرب",["مغربي","المغرب","moroccan","morocco"]],
+["إسبانيا",["اسباني","اسبانيا","spanish","spain","espanola"]],["السويد",["سويدي","السويد","swedish"]],["الدنمارك",["دنماركي","الدنمارك","danish"]],
+["فنلندا",["فنلندي","فنلندا","finnish"]],["النمسا",["نمساوي","النمسا","austrian"]],
+["الجزائر",["جزائري","الجزائر","algerian","algeria"]],["لبنان",["لبناني","لبنان","lebanese","lebanon"]],["سوريا",["سوري","سوريا","syrian","syria"]],
+["السعودية",["سعودي","السعوديه","saudi"]],["الإمارات",["اماراتي","الامارات","emirati","uae"]],["تايلاند",["تايلاندي","تايلاند","thai","thailand"]],
+["فيتنام",["فيتنامي","فيتنام","vietnamese","vietnam"]],["باكستان",["باكستاني","باكستان","pakistani","pakistan"]],["بنجلاديش",["بنجلاديش","بنغالي","bangladeshi","bangladesh"]],
+["الفلبين",["فلبيني","الفلبين","filipino","philippines"]],["هونج كونج",["هونج كونج","hong kong"]],["تايوان",["تايواني","تايوان","taiwanese","taiwan"]],
+["بولندا",["بولندي","بولندا","polish","poland"]],["النرويج",["نرويجي","النرويج","norwegian","norway"]],["بلجيكا",["بلجيكي","بلجيكا","belgian"]],
+["سويسرا",["سويسري","سويسرا","swiss"]],["اليونان",["يوناني","اليونان","greek","greece"]],["البرتغال",["برتغالي","البرتغال","portuguese","portugal"]],
+["أوكرانيا",["اوكراني","اوكرانيا","ukrainian","ukraine"]],["رومانيا",["روماني","رومانيا","romanian","romania"]],["المجر",["مجري","المجر","hungarian","hungary"]],
+["التشيك",["تشيكي","التشيك","czech"]],["أيرلندا",["ايرلندي","ايرلندا","irish","ireland"]],["المكسيك",["مكسيكي","المكسيك","mexican","mexico"]],
+["الأرجنتين",["ارجنتيني","الارجنتين","argentine","argentina"]],["تشيلي",["تشيلي","chilean","chile"]],["كولومبيا",["كولومبي","كولومبيا","colombian"]],
+["نيجيريا",["نيجيري","نيجيريا","nigerian","nigeria","nollywood"]],["جنوب أفريقيا",["جنوب افريقيا","south african"]],["كينيا",["كيني","كينيا","kenyan","kenya"]],
+["أستراليا",["استرالي","استراليا","australian","australia"]],["نيوزيلندا",["نيوزيلندا","new zealand"]]
 ];
 function parseCriteria(q){
 var c={genres:[],country:null,year:null,yearMin:null,yearMax:null,arOnly:false,ytOnly:false,short:false,feature:false,best:false,recent:false,classic:false,long:false};
@@ -219,12 +249,22 @@ if(has(q,["اكتر من ساعتين","أكتر من ساعتين","طويل ا
 var yr2=q.match(/(?:بعد|من بعد)\s*(19\d\d|20[0-2]\d)/); if(yr2)c.yearMin=parseInt(yr2[1],10)+1;
 var yr3=q.match(/(?:قبل|لحد)\s*(19\d\d|20[0-2]\d)/); if(yr3)c.yearMax=parseInt(yr3[1],10)-1;
 var yr4=q.match(/بين\s*(19\d\d|20[0-2]\d)\s*و\s*(19\d\d|20[0-2]\d)/); if(yr4){c.yearMin=parseInt(yr4[1],10);c.yearMax=parseInt(yr4[2],10);c.year=null;}
+var dm=q.match(/(\d{2,3})\s*(?:دقيقه|دقائق|دقايق|min|mins|minutes|minutos|dakika|मिनट)/);
+if(dm){var dv=parseInt(dm[1],10); if(has(q,["اقل","under","menos","moins","az","max","بالكتير","لحد"]))c.maxMins=dv; else if(has(q,["اكتر","over","mas de","plus de","fazla","على الاقل"]))c.minMins=dv; else {c.minMins=Math.max(20,dv-25);c.maxMins=dv+25;}}
+var hm=q.match(/(\d(?:\.5)?)\s*(?:ساعه|ساعات|hour|hours|hora|horas|heure|heures|saat)/);
+if(hm&&!dm){var hv=Math.round(parseFloat(hm[1])*60); if(has(q,["اقل","under","menos","moins","az","بالكتير"]))c.maxMins=hv; else if(has(q,["اكتر","over","mas","plus","fazla"]))c.minMins=hv;}
+if(has(q,["اقصر","shorter"])){c.maxMins=Math.min(c.maxMins||110,110);c.short=false;}
+if(has(q,["احدث","newer","اجدد"])){c.recent=true;c.yearMin=Math.max(c.yearMin||0,2023);}
+var yr5=q.match(/(?:after|despues de|apres|sonra|desde|depuis|since)\s*(19\d\d|20[0-2]\d)/); if(yr5){c.yearMin=parseInt(yr5[1],10);c.year=null;}
+var yr6=q.match(/(?:before|antes de|avant|once|hasta|jusqu)\s*(19\d\d|20[0-2]\d)/); if(yr6){c.yearMax=parseInt(yr6[1],10);c.year=null;}
+var yr7=q.match(/\b(19\d0|20[0-2]0)s\b/); if(yr7){c.yearMin=parseInt(yr7[1],10);c.yearMax=c.yearMin+9;c.year=null;}
+if(has(q,["مسلسل","series","serie","dizi","حلقات","episodes"]))c.series=true;
 c.excludeGenres=[]; c.excludeCountry=null;
 GENRE_WORDS.forEach(function(g){ g[1].forEach(function(w){ var nw=norm(w); ["مش عايز ","مش عاوز ","من غير ","بلاش ","مش ","لا "].forEach(function(pre){ if(q.indexOf(pre+nw)>=0&&c.excludeGenres.indexOf(g[0])<0)c.excludeGenres.push(g[0]); }); }); });
 c.excludeGenres.forEach(function(g){ var ix=c.genres.indexOf(g); if(ix>=0)c.genres.splice(ix,1); });
 return c;
 }
-function hasCriteria(c){return c.genres.length||c.country||c.year||c.yearMin||c.yearMax||c.arOnly||c.ytOnly||c.short||c.long||c.best||c.recent||c.classic;}
+function hasCriteria(c){return c.genres.length||c.country||c.year||c.yearMin||c.yearMax||c.arOnly||c.ytOnly||c.short||c.long||c.best||c.recent||c.classic||c.maxMins||c.minMins||c.series||c.noAds;}
 function lenMins(m){
 var t=m.lenEn||"";var h=t.match(/(\d+)h/),mm=t.match(/(\d+)m/);
 return (h?parseInt(h[1],10)*60:0)+(mm?parseInt(mm[1],10):0);
@@ -244,10 +284,11 @@ if(c.family&&(m.genres.indexOf("رعب")>=0||m.genres.indexOf("جريمة")>=0))
 if(c.excludeGenres&&c.excludeGenres.some(function(g){return m.genres.indexOf(g)>=0;}))return -1;
 if(c.maxMins&&lenMins(m)>c.maxMins)return -1;
 if(c.minMins&&lenMins(m)<c.minMins)return -1;
+if(c.series&&!(m.series||m.type==="series"||m.seriesFilm))return -1;
 if(c.short&&!(m.short||lenMins(m)<=35))return -1;
 if(c.long&&lenMins(m)<110)return -1;
-c.genres.forEach(function(g){if(m.genres.indexOf(g)>=0)s+=26+(m.genres[0]===g?8:0);});
-if(c.genres.length&&s<26)return -1;
+var gs=0; c.genres.forEach(function(g){if(m.genres.indexOf(g)>=0)gs+=26+(m.genres[0]===g?8:0);});
+if(c.genres.length&&!gs)return -1; s+=gs;
 if(c.genres.indexOf("عائلي")>=0&&m.genres.indexOf("رعب")>=0)return -1;
 if(!c.short&&m.short)s-=7;
 if(c.recent)s+=Math.max(0,(m.year-2023))*7;
@@ -276,7 +317,7 @@ return scored.slice(0,limit||3).map(function(x){return x.m;});
 }
 function titleSearch(q){
 var toks=tokens(q).filter(function(w){return w.length>=3;}).filter(function(w){
-return !GENRE_WORDS.some(function(g){return has(w,g[1]);})&&!COUNTRY_WORDS.some(function(x){return has(w,x[1]);})&&!/^\d{4}$/.test(w);
+return !GENRE_WORDS.some(function(g){return has(w,g[1]);})&&!COUNTRY_WORDS.some(function(x){return has(w,x[1]);})&&!/^\d{4}$/.test(w)&&["short","long","under","over","minutes","minute","mins","recent","classic","famous","best","arabic","subtitles","dubbed","قصير","قصيره","طويل","حديث","جديد","مشهور","مترجم","مدبلج","مسلسل","حلقات","دقيقه","دقائق","اقل","اكتر","كلاسيكي","قديم","ساعه","ساعات","corta","corto","larga","nueva","reciente","kisa","uzun","yeni","courte","longue"].indexOf(w)<0;
 });
 if(!toks.length)return null;
 var phrase=toks.join(" ");
@@ -290,6 +331,7 @@ if(ar.split(" ").indexOf(w)>=0)s+=34;
 else if(ar.indexOf(w)>=0)s+=20;
 if(en.split(" ").indexOf(w)>=0)s+=30;
 else if(en.indexOf(w)>=0)s+=16;
+else if(w.length>=4&&(ar+" "+en).split(" ").some(function(x){return x.length>=4&&lev(w,x)<=1;}))s+=14;
 });
 if(toks.length>1&&s>0)s+=toks.length*4;
 if(s>bestScore){bestScore=s;best=m;}
@@ -305,19 +347,71 @@ var sb=(b.country===m.country?3:0)+(isYtM(b)===isYtM(m)?1:0)+Math.min(4,Math.abs
 return sb-sa||b.year-a.year;
 }).slice(0,limit||3);
 }
+/* أسماء الأنواع والدول وسطر «ليه اخترته» بلغة الزائر نفسها، مش إنجليزي في نص إسباني */
+var GENRE_L10N={
+es:{"أكشن":"Acción","كوميديا":"Comedia","رعب":"Terror","دراما":"Drama","خيال علمي":"Ciencia ficción","جريمة":"Crimen","إثارة":"Suspenso","أنيميشن":"Animación","وثائقي":"Documental","رومانسي":"Romance","عائلي":"Familiar","مغامرات":"Aventura","فانتازيا":"Fantasía","حرب":"Guerra","تاريخي":"Histórica","رياضة":"Deporte","غموض":"Misterio"},
+fr:{"أكشن":"Action","كوميديا":"Comédie","رعب":"Horreur","دراما":"Drame","خيال علمي":"Science-fiction","جريمة":"Crime","إثارة":"Thriller","أنيميشن":"Animation","وثائقي":"Documentaire","رومانسي":"Romance","عائلي":"Familial","مغامرات":"Aventure","فانتازيا":"Fantastique","حرب":"Guerre","تاريخي":"Historique","رياضة":"Sport","غموض":"Mystère"},
+tr:{"أكشن":"Aksiyon","كوميديا":"Komedi","رعب":"Korku","دراما":"Dram","خيال علمي":"Bilim kurgu","جريمة":"Suç","إثارة":"Gerilim","أنيميشن":"Animasyon","وثائقي":"Belgesel","رومانسي":"Romantik","عائلي":"Aile","مغامرات":"Macera","فانتازيا":"Fantastik","حرب":"Savaş","تاريخي":"Tarihi","رياضة":"Spor","غموض":"Gizem"},
+hi:{"أكشن":"एक्शन","كوميديا":"कॉमेडी","رعب":"डरावनी","دراما":"ड्रामा","خيال علمي":"विज्ञान कथा","جريمة":"अपराध","إثارة":"थ्रिलर","أنيميشن":"एनिमेशन","وثائقي":"वृत्तचित्र","رومانسي":"रोमांस","عائلي":"पारिवारिक","مغامرات":"रोमांच","فانتازيا":"फंतासी","حرب":"युद्ध","تاريخي":"ऐतिहासिक","رياضة":"खेल","غموض":"रहस्य"},
+de:{"أكشن":"Action","كوميديا":"Komödie","رعب":"Horror","دراما":"Drama","خيال علمي":"Sci-Fi","جريمة":"Krimi","إثارة":"Thriller","أنيميشن":"Animation","وثائقي":"Doku","رومانسي":"Romanze","عائلي":"Familie","مغامرات":"Abenteuer","فانتازيا":"Fantasy","حرب":"Krieg","تاريخي":"Historisch","رياضة":"Sport","غموض":"Mystery"},
+it:{"أكشن":"Azione","كوميديا":"Commedia","رعب":"Horror","دراما":"Dramma","خيال علمي":"Fantascienza","جريمة":"Crimine","إثارة":"Thriller","أنيميشن":"Animazione","وثائقي":"Documentario","رومانسي":"Romantico","عائلي":"Famiglia","مغامرات":"Avventura","فانتازيا":"Fantasy","حرب":"Guerra","تاريخي":"Storico","رياضة":"Sport","غموض":"Mistero"},
+pt:{"أكشن":"Ação","كوميديا":"Comédia","رعب":"Terror","دراما":"Drama","خيال علمي":"Ficção científica","جريمة":"Crime","إثارة":"Suspense","أنيميشن":"Animação","وثائقي":"Documentário","رومانسي":"Romance","عائلي":"Família","مغامرات":"Aventura","فانتازيا":"Fantasia","حرب":"Guerra","تاريخي":"Histórico","رياضة":"Desporto","غموض":"Mistério"},
+ru:{"أكشن":"Боевик","كوميديا":"Комедия","رعب":"Ужасы","دراما":"Драма","خيال علمي":"Фантастика","جريمة":"Криминал","إثارة":"Триллер","أنيميشن":"Анимация","وثائقي":"Документальный","رومانسي":"Мелодрама","عائلي":"Семейный","مغامرات":"Приключения","فانتازيا":"Фэнтези","حرب":"Военный","تاريخي":"Исторический","رياضة":"Спорт","غموض":"Мистика"},
+id:{"أكشن":"Aksi","كوميديا":"Komedi","رعب":"Horor","دراما":"Drama","خيال علمي":"Fiksi ilmiah","جريمة":"Kriminal","إثارة":"Thriller","أنيميشن":"Animasi","وثائقي":"Dokumenter","رومانسي":"Romantis","عائلي":"Keluarga","مغامرات":"Petualangan","فانتازيا":"Fantasi","حرب":"Perang","تاريخي":"Sejarah","رياضة":"Olahraga","غموض":"Misteri"}};
+var COUNTRY_L10N={
+es:{"مصر":"Egipto","الهند":"India","تركيا":"Turquía","أمريكا":"EE. UU.","الصين":"China","كوريا الجنوبية":"Corea del Sur","روسيا":"Rusia","فرنسا":"Francia","ألمانيا":"Alemania","بريطانيا":"Reino Unido","اليابان":"Japón","إيطاليا":"Italia","إيران":"Irán","إسبانيا":"España","المكسيك":"México","الأرجنتين":"Argentina","تشيلي":"Chile","كولومبيا":"Colombia","البرازيل":"Brasil","كندا":"Canadá","أستراليا":"Australia","نيجيريا":"Nigeria","تايلاند":"Tailandia","فيتنام":"Vietnam","باكستان":"Pakistán","الفلبين":"Filipinas","بولندا":"Polonia","النرويج":"Noruega","اليونان":"Grecia","البرتغال":"Portugal","أوكرانيا":"Ucrania","لبنان":"Líbano","سوريا":"Siria","الجزائر":"Argelia","المغرب":"Marruecos","تونس":"Túnez","السعودية":"Arabia Saudí","الإمارات":"Emiratos"},
+fr:{"مصر":"Égypte","الهند":"Inde","تركيا":"Turquie","أمريكا":"États-Unis","الصين":"Chine","كوريا الجنوبية":"Corée du Sud","روسيا":"Russie","فرنسا":"France","ألمانيا":"Allemagne","بريطانيا":"Royaume-Uni","اليابان":"Japon","إيطاليا":"Italie","إيران":"Iran","إسبانيا":"Espagne","المكسيك":"Mexique","البرازيل":"Brésil","كندا":"Canada","أستراليا":"Australie","تايلاند":"Thaïlande","باكستان":"Pakistan","بولندا":"Pologne","النرويج":"Norvège","اليونان":"Grèce","البرتغال":"Portugal","أوكرانيا":"Ukraine","لبنان":"Liban","سوريا":"Syrie","الجزائر":"Algérie","المغرب":"Maroc","تونس":"Tunisie","بلجيكا":"Belgique","سويسرا":"Suisse"},
+tr:{"مصر":"Mısır","الهند":"Hindistan","تركيا":"Türkiye","أمريكا":"ABD","الصين":"Çin","كوريا الجنوبية":"Güney Kore","روسيا":"Rusya","فرنسا":"Fransa","ألمانيا":"Almanya","بريطانيا":"İngiltere","اليابان":"Japonya","إيطاليا":"İtalya","إيران":"İran","إسبانيا":"İspanya","المكسيك":"Meksika","البرازيل":"Brezilya","كندا":"Kanada","أستراليا":"Avustralya","تايلاند":"Tayland","باكستان":"Pakistan","بولندا":"Polonya","النرويج":"Norveç","اليونان":"Yunanistan","البرتغال":"Portekiz","أوكرانيا":"Ukrayna","لبنان":"Lübnan","سوريا":"Suriye","الجزائر":"Cezayir","المغرب":"Fas","تونس":"Tunus"},
+hi:{"مصر":"मिस्र","الهند":"भारत","تركيا":"तुर्की","أمريكا":"अमेरिका","الصين":"चीन","كوريا الجنوبية":"दक्षिण कोरिया","روسيا":"रूस","فرنسا":"फ्रांस","ألمانيا":"जर्मनी","بريطانيا":"ब्रिटेन","اليابان":"जापान","إيطاليا":"इटली","إيران":"ईरान","باكستان":"पाकिस्तान","بنجلاديش":"बांग्लादेश","تايلاند":"थाईलैंड","كندا":"कनाडा","أستراليا":"ऑस्ट्रेलिया","المكسيك":"मैक्सिको","البرازيل":"ब्राज़ील","لبنان":"लेबनान","الجزائر":"अल्जीरिया"}};
+var WHY_L10N={ar:"ليه اخترته لك: ",en:"Why this one: ",es:"Por qué esta: ",fr:"Pourquoi celui-ci : ",tr:"Neden bu: ",hi:"यह क्यों: ",de:"Warum dieser: ",it:"Perché questo: ",pt:"Porquê este: ",ru:"Почему этот: ",id:"Kenapa ini: ",uk:"Чому цей: ",ur:"یہ کیوں: ",fa:"چرا این: ",nl:"Waarom deze: ",pl:"Dlaczego ten: ",zh:"为什么选它: ",ja:"おすすめ理由: ",ko:"추천 이유: ",th:"ทำไมเรื่องนี้: "};
+var TAG_L10N={
+en:{recent:"recent",classic:"classic",rated:"highly rated",yt:"official YouTube",noads:"no ads",ar:"Arabic available",short:"short",series:"full series"},
+es:{recent:"reciente",classic:"clásica",rated:"muy bien valorada",yt:"YouTube oficial",noads:"sin anuncios",ar:"en árabe / subtítulos en árabe",short:"corta",series:"serie completa"},
+fr:{recent:"récent",classic:"classique",rated:"très bien noté",yt:"YouTube officiel",noads:"sans pub",ar:"en arabe / sous-titres arabes",short:"court",series:"série complète"},
+tr:{recent:"yeni",classic:"klasik",rated:"yüksek puanlı",yt:"resmî YouTube",noads:"reklamsız",ar:"Arapça / Arapça altyazı",short:"kısa",series:"tam dizi"},
+hi:{recent:"नई",classic:"क्लासिक",rated:"ऊँची रेटिंग",yt:"आधिकारिक YouTube",noads:"बिना विज्ञापन",ar:"अरबी में / अरबी उपशीर्षक",short:"छोटी",series:"पूरी सीरीज़"},
+de:{recent:"neu",classic:"Klassiker",rated:"top bewertet",yt:"offizielles YouTube",noads:"keine Werbung",ar:"Arabisch verfügbar",short:"kurz",series:"ganze Serie"},
+it:{recent:"recente",classic:"classico",rated:"molto votato",yt:"YouTube ufficiale",noads:"senza annunci",ar:"in arabo",short:"corto",series:"serie completa"},
+pt:{recent:"recente",classic:"clássico",rated:"bem avaliado",yt:"YouTube oficial",noads:"sem anúncios",ar:"em árabe",short:"curto",series:"série completa"},
+ru:{recent:"новый",classic:"классика",rated:"высокий рейтинг",yt:"официальный YouTube",noads:"без рекламы",ar:"на арабском",short:"короткий",series:"весь сериал"},
+id:{recent:"baru",classic:"klasik",rated:"rating tinggi",yt:"YouTube resmi",noads:"tanpa iklan",ar:"bahasa Arab",short:"pendek",series:"serial lengkap"}};
+function genreLoc(g){var l=ctx.lang;if(!l||l==="ar")return g;if(GENRE_L10N[l]&&GENRE_L10N[l][g])return GENRE_L10N[l][g];return (typeof GENRE_EN!=="undefined"&&GENRE_EN[g])||g;}
+function countryLoc(c){var l=ctx.lang;if(!c)return "";if(!l||l==="ar")return c;if(COUNTRY_L10N[l]&&COUNTRY_L10N[l][c])return COUNTRY_L10N[l][c];return (typeof COUNTRY_EN!=="undefined"&&COUNTRY_EN[c])||c;}
+function whyLine(m){
+var l=ctx.lang||"ar", T=TAG_L10N[l]||TAG_L10N.en, c=ctx.pendingCriteria||{}, bits=[];
+var gs=m.genres.filter(function(g){return !c.genres||!c.genres.length||c.genres.indexOf(g)>=0;});
+if(!gs.length)gs=m.genres.slice(0,2);
+bits.push(gs.slice(0,2).map(genreLoc).join(l==="ar"?" و":" + "));
+if(m.country)bits.push(countryLoc(m.country));
+bits.push(String(m.year));
+if(l==="ar"){
+if(m.year>=2024)bits.push("حديث"); else if(m.year<1970)bits.push("كلاسيكي");
+if(m.rating&&m.rating>=7.5)bits.push("تقييمه "+m.rating);
+if(m.series||m.type==="series")bits.push("مسلسل كامل بحلقاته");
+else if(m.short)bits.push("قصير وخفيف");
+bits.push(isYtM(m)?"بيشتغل كامل من يوتيوب الرسمي":"بدون إعلانات خالص");
+if(arOk(m))bits.push("والعربي جاهز فيه");
+}else{
+if(m.year>=2024)bits.push(T.recent); else if(m.year<1970)bits.push(T.classic);
+if(m.rating&&m.rating>=7.5)bits.push(T.rated+" ("+m.rating+")");
+if(m.series||m.type==="series")bits.push(T.series); else if(m.short)bits.push(T.short);
+bits.push(isYtM(m)?T.yt:T.noads);
+if(arOk(m))bits.push(T.ar);
+}
+return (WHY_L10N[l]||WHY_L10N.en)+bits.filter(Boolean).join(" • ");
+}
 /* ---------- كروت الأفلام ---------- */
 function filmCards(list){
 return list.map(function(m){
-var w=(typeof WATCH!=="undefined")?WATCH[m.id]:null;
 var badge=isYtM(m)?loc("yt","▶ عبر يوتيوب — قد تظهر إعلانات"):(arOk(m)?loc("ar","💬 بالعربية / مترجم عربي"):loc("free","🆓 مجاني • بدون إعلانات"));
 var foreign=!!(ctx.lang&&ctx.lang!=="ar");
-var ov=foreign?(m.ovEn||m.ov||""):(m.ov||""); if(ov.length>118)ov=ov.slice(0,118).trim()+"…";
-var genres=foreign&&typeof GENRE_EN!=="undefined"?m.genres.map(function(g){return GENRE_EN[g]||g;}):m.genres;
+var ov=!foreign?(m.ov||""):(ctx.lang==="en"?(m.ovEn||""):""); if(ov.length>118)ov=ov.slice(0,118).trim()+"…";
+var genres=m.genres.map(genreLoc);
 return '<div class="mano-ai-film"><img data-pid="'+m.id+'" alt="" decoding="async">'
 +'<span class="fi"><b>'+esc2(foreign?m.en:m.ar)+'</b>'
-+'<small>'+m.year+' • '+esc2(foreign?(m.lenEn||m.len):m.len)+' • '+esc2(genres.join(foreign?", ":"، "))+' • '+((typeof COUNTRY_FLAG!=="undefined"&&COUNTRY_FLAG[m.country])||"🌍")+' '+esc2(foreign&&typeof COUNTRY_EN!=="undefined"?(COUNTRY_EN[m.country]||m.country||""):(m.country||""))+'<br>'+badge+'</small>'
-+'<span class="ov">'+esc2(ov)+'</span>'
-+'<span class="ov" style="color:#f5c518">'+esc2(loc("why","ليه اخترته لك: "))+(foreign?esc2(genres.join(", "))+" • "+m.year+" • "+esc2((typeof COUNTRY_EN!=="undefined"&&COUNTRY_EN[m.country])||m.country||""):esc2(m.genres.join(" و"))+" • "+m.year+" • "+esc2(m.country||"")+(isYtM(m)?" • عبر يوتيوب الرسمي":" • بدون إعلانات"))+'</span>'
++'<small>'+m.year+' • '+esc2(foreign?(m.lenEn||m.len):m.len)+' • '+esc2(genres.join(foreign?", ":"، "))+' • '+((typeof COUNTRY_FLAG!=="undefined"&&COUNTRY_FLAG[m.country])||"🌍")+' '+esc2(countryLoc(m.country))+'<br>'+badge+'</small>'
++(ov?'<span class="ov">'+esc2(ov)+'</span>':"")
++'<span class="ov" style="color:#f5c518">'+esc2(whyLine(m))+'</span>'
 +'<span class="fbtns"><button type="button" class="mano-ai-play" data-ai-play="'+m.id+'">'+loc("watch","▶ شاهد")+'</button>'
 +'<button type="button" class="mano-ai-det" data-ai-det="'+m.id+'">'+loc("det","التفاصيل")+'</button></span></span></div>';
 }).join("");
@@ -344,6 +438,7 @@ if(c.long)parts.push("طويلة");
 return parts.join(" ");
 }
 function recommend(c,q,excludeShown,intro){
+ctx.pendingCriteria=c;
 var list=pickFilms(c,tokens(q),excludeShown,3);
 if(!list.length&&excludeShown){ctx.shown={};list=pickFilms(c,tokens(q),false,3);
 if(list.length)return {t:loc("more","خلصت الترشيحات اللي عندي بالمواصفات دي، فهنبدأ من الأول بأحسن اختيارات:"),a:filmCards(list),list:list,criteria:c,chips:"films"};}
@@ -360,9 +455,39 @@ return {t:intro||defIntro,a:filmCards(list),list:list,criteria:c,chips:"films"};
 }
 /* ---------- الرد ---------- */
 var TYPO={"كوميدى":"كوميديا","كومدي":"كوميديا","اكشنن":"اكشن","رعبب":"رعب","مصرى":"مصري","هندى":"هندي","تركى":"تركي","مترجمم":"مترجم","مدبلجه":"مدبلج","رومانسى":"رومانسي","درامى":"دراما","عائلى":"عائلي","حديثه":"حديث","جديده":"جديد","مشهوره":"مشهور","افلامم":"افلام","فيلمم":"فيلم","عاوزز":"عايز","عايزز":"عايز"};
-function fixTypos(q){ return q.split(" ").map(function(w){ return TYPO[w]||w; }).join(" "); }
+function fixTypos(q){ return fuzzyFix(q.split(" ").map(function(w){ return TYPO[w]||w; }).join(" ")); }
+function lev(a,b){
+if(Math.abs(a.length-b.length)>2)return 9;
+var prev=[],i,j; for(j=0;j<=b.length;j++)prev[j]=j;
+for(i=1;i<=a.length;i++){var cur=[i];
+for(j=1;j<=b.length;j++)cur[j]=Math.min(prev[j]+1,cur[j-1]+1,prev[j-1]+(a[i-1]===b[j-1]?0:1));
+prev=cur;}
+return prev[b.length];
+}
+var FUZZY_VOCAB=null;
+function fuzzyVocab(){
+if(FUZZY_VOCAB)return FUZZY_VOCAB;
+var seen={},out=[];
+function add(w){w=norm(w); if(w.length>=4&&w.indexOf(" ")<0&&!seen[w]){seen[w]=1;out.push(w);}}
+GENRE_WORDS.forEach(function(g){g[1].forEach(add);});
+COUNTRY_WORDS.forEach(function(c){c[1].forEach(add);});
+["مترجم","مدبلج","حديث","كلاسيكي","مشهور","قصير","طويل","مسلسل","يوتيوب","غيرهم","horror","comedy","terror","pelicula","egipcia","india","korku","komedi"].forEach(add);
+return FUZZY_VOCAB=out;
+}
+function fuzzyFix(q){
+var vocab=fuzzyVocab();
+return q.split(" ").map(function(w){
+if(w.length<4||vocab.indexOf(w)>=0||/^\d+$/.test(w))return w;
+var best=null,bd=9;
+for(var i=0;i<vocab.length;i++){var d=lev(w,vocab[i]); if(d<bd){bd=d;best=vocab[i]; if(d===1)break;}}
+return (best&&(bd===1||(bd===2&&w.length>=7)))?best:w;
+}).join(" ");
+}
+
 function reply(raw){
-ctx.lang=detectLang(raw);
+var detected=detectLang(raw);
+if(detected==="en"&&ctx.lang&&ctx.lang!=="en"&&norm(raw).split(" ").length<=4&&!has(norm(raw),["the","want","movie","please","what","how","why","thanks","hello","more","another","short","long"]))detected=ctx.lang;
+ctx.lang=detected;
 var q=fixTypos(translateQuery(norm(raw)));
 if(has(q,["زي اخر مره","نفس طلب المره اللي فاتت","اخر طلب","اللي طلبته قبل كده","كرر الطلب"])&&ctx.lastCriteria){
 return recommend(ctx.lastCriteria,q,true,loc("more","حاضر، زي آخر مرة بالظبط، دي اختيارات جديدة بنفس المواصفات:"));
@@ -430,19 +555,27 @@ if(has(q,["كام فيلم","عدد الافلام","في كام","المكتب�
 return {t:"مكتبة MANO فيها أفلام مصرية وهندية وتركية وعالمية، حديثة وكلاسيكية، وكثير منها بالعربية أو مترجم عربي، ولسه بنضيف أفلام جديدة على طول. تحب أرشح لك من أي قسم؟",chips:"main"};
 }
 if(has(q,["تقدر تعمل ايه","تساعدني في ايه","بتعمل ايه","ازاي استخدمك","مساعده","help","امكانياتك"])){
-return {t:"أقدر أساعدك في حاجات كتير:\n🎬 أرشح لك فيلم بالنوع أو البلد أو السنة أو مزاجك — جرّب: «عايز فيلم مصري كوميدي» أو «رعب مترجم عربي» أو «حاجة تضحكني».\n🔎 أدوّر لك على فيلم باسمه العربي أو الإنجليزي أو باسم ممثل.\n🇪🇬 أجيب لك الأفلام المصرية المشهورة اللي عندنا.\n🔁 تقولي «غيرهم» أجيب اختيارات تانية، و«شغّله» أشغّل أول ترشيح.\n🛠️ وأحل مشاكل التشغيل والجودة وملء الشاشة والتثبيت.",chips:"main"};
+return {t:"أقدر أساعدك في حاجات كتير:\n🎬 أرشح لك فيلم بالنوع أو البلد أو السنة أو مزاجك — جرّب: «عايز فيلم مصري كوميدي» أو «رعب مترجم عربي» أو «حاجة تضحكني».\n🔎 أدوّر لك على فيلم باسمه العربي أو الإنجليزي أو باسم ممثل.\n🇪🇬 أجيب لك الأفلام المصرية المشهورة اللي عندنا.\n🔁 تقولي «غيرهم» أجيب اختيارات تانية، و«شغّله» أشغّل أول ترشيح.\n🛠️ وأحل مشاكل التشغيل والجودة وملء الشاشة والتثبيت.\n💡 وكمان أجاوب على أي سؤال عام: اشرح لي، اكتب لي، احسب، ترجم، كود، خطة مذاكرة، وصفة أكل — بأي لغة.",chips:"main"};
 }
-if(has(q,["سلام","اهلا","هاي","hello","صباح الخير","مساء الخير","ازيك","عامل ايه"])){
+if(has(q,["سلام","اهلا","هاي","hello","صباح الخير","مساء الخير","ازيك","عامل ايه"])&&q.split(" ").length<=7){
 return {t:loc("hello","أهلاً بيك في MANO CINEMA 🎬 أنا مساعد، جاهز أرشح لك فيلم على مزاجك أو أحل أي مشكلة في الموقع. تحب نتفرج على إيه النهارده؟"),chips:"main"};
 }
-if(has(q,["شكرا","تسلم","تمام كده","thanks","thank you","ممتاز","برافو"])){
+if(has(q,["شكرا","تسلم","تمام كده","thanks","thank you","ممتاز","برافو"])&&q.split(" ").length<=7){
 return {t:loc("thanks","العفو، ده واجبي 🎬 استمتع بالمشاهدة، ولو احتجت ترشيح تاني أو واجهتك أي مشكلة أنا موجود هنا على الجنب."),chips:"main"};
 }
 if(has(q,["مين انت","انت مين","اسمك ايه","who are you"])){
-return {t:loc("who","أنا مساعد موقع MANO CINEMA. شغلتي أرشح لك أفلام حقيقية من مكتبتنا وأساعدك في أي مشكلة في الموقع. قولي مزاجك إيه وأنا أظبطك بفيلم."),chips:"main"};
+return {t:loc("who","أنا مساعد موقع MANO CINEMA 🎬 أرشح لك أفلام حقيقية من مكتبتنا وأشغّلها لك بدوسة، وأحل أي مشكلة في الموقع، وكمان أجاوبك على أي سؤال تاني — شرح وكتابة وحساب وترجمة وكود ونصايح — بأي لغة تكتب بيها. جرّب تسألني أي حاجة."),chips:"main"};
 }
 /* طلبات الأفلام */
 var c=parseCriteria(q);
+if(ctx.criteria&&has(q,["بس ","لكن","خليه","خليها","يكون","تكون","اقصر","احدث","اطول","من غير","بدل كده","زيهم بس"])&&hasCriteria(c)&&q.split(" ").length<=9){
+var merged=Object.assign({},ctx.criteria);
+merged.genres=c.genres.length?c.genres:(ctx.criteria.genres||[]).slice();
+["country","year","yearMin","yearMax","maxMins","minMins"].forEach(function(k){if(c[k])merged[k]=c[k];});
+["arOnly","ytOnly","short","long","best","recent","classic","noAds","series","family"].forEach(function(k){if(c[k])merged[k]=true;});
+if(c.excludeGenres&&c.excludeGenres.length){merged.excludeGenres=c.excludeGenres;merged.genres=merged.genres.filter(function(g){return c.excludeGenres.indexOf(g)<0;});}
+return recommend(merged,q,true,loc("more","تمام، ظبطتها على طلبك الأخير:"));
+}
 if(has(q,["فاجئني","اي حاجه","اختار انت","على ذوقك","مش عارف اتفرج","random","surprise"])){
 var pool=DATA.filter(function(m){return !m.short&&!ctx.shown[m.id];});
 var picks=[];
@@ -450,7 +583,7 @@ for(var i=0;i<3&&pool.length;i++){var j=Math.floor(Math.random()*pool.length);pi
 return {t:"تمام، سبتها عليّا 🎲 دي ٣ اختيارات مختلفة من المكتبة، اختار اللي يشدك:",a:filmCards(picks),list:picks,criteria:{genres:[]},chips:"films"};
 }
 var ts=titleSearch(q);
-var wantsTitle=has(q,["فيلم اسمه","اسمه","بتاع","بطوله","بطولة","تمثيل","اخراج","إخراج"])||(ts&&ts.score>=60);
+var wantsTitle=has(q,["فيلم اسمه","اسمه","بتاع","بطوله","بطولة","تمثيل","اخراج","إخراج"])||(ts&&ts.score>=(hasCriteria(c)?120:60));
 if(ts&&ts.film&&(wantsTitle||!hasCriteria(c))){
 var f=ts.film;
 return {t:"لقيته عندنا 🎬 «"+f.ar+"» ("+f.year+") — "+(f.ov||"")+(isYtM(f)?"\nده بيشتغل عبر يوتيوب الرسمي، فممكن تظهر إعلانات يوتيوب.":""),a:filmCards([f]),list:[f],criteria:c,chips:"films"};
@@ -482,18 +615,169 @@ var nearList=pickFilms(nearCriteria,[],false,3);
 if(!nearList.length)nearList=pickFilms({genres:[],best:true},ts.toks,false,3);
 var searched=ts.toks.join(" ");
 var nfText=(ctx.lang&&ctx.lang!=="ar")?loc("notfound",""):("دوّرت على «"+searched+"» في مكتبة MANO، والفيلم ده مش موجود عندنا دلوقتي — إحنا بنضيف بس الأفلام المتاحة قانونياً مجاناً، ولسه بنزوّد المكتبة على طول.\nبس دي أقرب اختيارات حلوة ممكن تعجبك، ولو تقولي نوعه أو بلده أرشح لك بديل أدق:");
-return {t:nfText,a:filmCards(nearList),list:nearList,criteria:{genres:[],best:true},chips:"films"};
+return {t:nfText,a:filmCards(nearList),list:nearList,criteria:{genres:[],best:true},chips:"films",kind:"notfound"};
 }
 if(has(q,["فيلم","رشح","اقترح","اتفرج","اشوف","movie","سهره","الليله"])){
 return recommend({genres:[],best:true},q,false,"على مزاجك إيه النهارده؟ دي ٣ اختيارات من أحسن ما عندنا عشان مشهورة وتقييمها عالي، وقولي: تحب تضحك ولا تخاف ولا دراما؟ ومن بلد معينة؟ وأنا أظبط الترشيح على طول:");
 }
 /* أي كلام تاني: بحث حر في المكتبة + ترشيح */
 var freeList=pickFilms({genres:[],best:true},tokens(q),false,3);
-return {t:loc("fallback","تمام، فهمت عليك. دي اختيارات من مكتبة MANO ممكن تناسبك، ولو عايز أدق قولي النوع أو البلد أو اسم ممثل بتحبه:"),a:filmCards(freeList),list:freeList,criteria:{genres:[],best:true},chips:"films"};
+return {t:loc("fallback","تمام، فهمت عليك. دي اختيارات من مكتبة MANO ممكن تناسبك، ولو عايز أدق قولي النوع أو البلد أو اسم ممثل بتحبه:"),a:filmCards(freeList),list:freeList,criteria:{genres:[],best:true},chips:"films",kind:"weak"};
 }
+/* ================= الطبقة الذكية =================
+   الأفلام ومشاكل الموقع بالعربي بيرد عليها المحرك المحلي فوراً من الكتالوج
+   الحقيقي، وأي سؤال تاني — شرح، كتابة، حساب، ترجمة، كود، نصيحة، كلام عام
+   بأي لغة — بيروح لنموذج ذكاء اصطناعي مجاني بيشتغل من المتصفح من غير مفتاح،
+   وبعده بدائل، ولو كلهم وقعوا المحرك المحلي بيرد بصراحة من غير ما يخترع.
+   المزودين اتجرّبوا حياً: Kilo Gateway (kilo-auto/free، بدون مفتاح، CORS
+   مفتوح، بيوجّه لأقوى نموذج مجاني متاح) ثم نموذج NVIDIA على نفس البوابة،
+   ثم OVHcloud gpt-oss-120b. ده مش ChatGPT نفسه ومش بنقول إنه كده. */
+var AI_PROVIDERS=[
+{url:"https://api.kilo.ai/api/gateway/chat/completions",model:"kilo-auto/free",stream:true,timeout:40000},
+{url:"https://api.kilo.ai/api/gateway/chat/completions",model:"kilo-auto/free",stream:false,timeout:25000},
+{url:"https://api.kilo.ai/api/gateway/chat/completions",model:"nvidia/nemotron-3.5-lightning:free",stream:false,timeout:25000},
+{url:"https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/chat/completions",model:"gpt-oss-120b",stream:false,timeout:18000}
+];
+var AI_DOWN={ar:"الجزء الذكي مني مش واصل دلوقتي — النت أو المزود المجاني واقف لحظة. جرّب تاني بعد ثواني، وأنا في الوقت ده أقدر أرشح لك أفلام حقيقية من المكتبة وأحل أي مشكلة في الموقع على طول.",
+en:"My smart side can't connect right now — the network or the free provider is pausing. Try again in a few seconds; meanwhile I can recommend real films from the library and fix any site problem instantly.",
+es:"Mi parte inteligente no conecta ahora mismo: la red o el proveedor gratuito está en pausa. Inténtalo en unos segundos; mientras tanto puedo recomendarte películas reales de la biblioteca y resolver cualquier problema del sitio.",
+fr:"Ma partie intelligente ne se connecte pas pour le moment — le réseau ou le fournisseur gratuit est en pause. Réessaie dans quelques secondes ; en attendant je peux te recommander de vrais films et régler tout problème du site.",
+tr:"Akıllı tarafım şu an bağlanamıyor — ağ ya da ücretsiz sağlayıcı durakladı. Birkaç saniye sonra tekrar dene; bu arada kütüphaneden gerçek filmler önerebilir ve site sorunlarını hemen çözebilirim.",
+hi:"मेरा स्मार्ट हिस्सा अभी जुड़ नहीं पा रहा — नेटवर्क या मुफ़्त प्रदाता रुका है। कुछ सेकंड बाद फिर कोशिश करो; तब तक मैं लाइब्रेरी की असली फिल्में सुझा सकता हूँ और साइट की हर समस्या तुरंत हल कर सकता हूँ।"};
+function filmWordsQ(q){return has(q,["فيلم","افلام","مسلسل","سينما","اتفرج","رشح","اقترح","movie","film","pelicula","series","serie","dizi","sinema","फिल्म","حلقه","حلقات","بوستر","مخرج","ممثل","watch","ver una","regarder","izle"]);}
+function siteWordsQ(q){return has(q,["الموقع","المشغل","التطبيق","مانو","mano","بنات الشمس","مش بيشتغل","مش شغال","شاشه سودا","ملء الشاشه","تنزيل التطبيق","ثبت التطبيق","no funciona","ne marche pas","calismiyor","not working","black screen","fullscreen","subtitles not","الترجمه مش","الصوت مش","بيعلق","بيقطع","لودينج","loading","site","sitio","uygulama","aplicacion","application"]);}
+function questionQ(raw,q){return /[?؟]/.test(raw)||has(q,["ليه","لماذا","ازاي","كيف","امتى","متي","فين","اين","مين","من هو","من هي","ما هو","ما هي","يعني ايه","ايه هو","ايه هي","هل ","كام ","قد ايه","why","how","what is","who is","when","where","which","por que","como","que es","quien","cuando","donde","pourquoi","comment","qu est","qui est","quand","neden","nasil","nedir","kim","ne zaman","क्यों","कैसे","क्या है","कौन","warum","wie ","was ist"]);}
+function taskQ(q){return has(q,["اشرح","اكتب","ترجم","احسب","حل ","حلل","كود","برمج","وصفه","اطبخ","نكت","قصه قصيره","احكي","شعر","قصيده","رساله","ايميل","خطة","خطه","نصيحه","لخص","صحح","اعمل لي","ساعدني اكتب","علم","اتعلم","ذاكر","مذاكره","تمرين","دايت","سفر","explain","write","translate","calculate","code","recipe","joke","story","poem","email","plan","advice","summarize","teach","learn","escribe","explica","traduce","calcula","receta","chiste","historia","plan de","ecris","explique","traduis","calcule","recette","blague","histoire","yaz","anlat","cevir","hesapla","tarif","saka","hikaye","लिखो","समझाओ","अनुवाद","कहानी","मजाक","schreib","erklar","ubersetz"]);}
+function filmRecQ(q){return has(q,["عايز","عاوز","رشح","اقترح","هات","وريني","احسن","افضل","want","recommend","suggest","best","quiero","recomienda","mejor","veux","voudrais","recommande","meilleur","istiyorum","oner","en iyi","चाहिए","बताओ","famous","مشهور"])&&!has(q,["ليه","اشرح","قارن","نهايه","نهاية","مين افضل","why","explain","compare","ending","por que","pourquoi","neden","analy","حلل","نقد"]);}
+function aiWanted(raw,local){
+var q=fixTypos(translateQuery(norm(raw)));
+var c=parseCriteria(q);
+var filmQ=filmWordsQ(q)||hasCriteria(c);
+var siteQ=siteWordsQ(q);
+var ask=questionQ(raw,q), task=taskQ(q);
+if(local&&local.play)return false;
+if(has(q,["مين انت","انت مين","اسمك ايه","who are you","quien eres","qui es tu","sen kimsin"]))return false;
+if(ctx.lang&&ctx.lang!=="ar"&&siteQ&&!filmRecQ(q))return true;
+if(local&&local.kind==="weak")return true;
+if(local&&local.kind==="notfound")return ask||task;
+if((ask||task)&&!siteQ){
+if(filmQ&&filmRecQ(q)&&!task)return false;
+if(filmQ&&filmRecQ(q)&&has(q,["رشح","recommend","recomienda","recommande","oner"]))return false;
+return true;
+}
+if(q.split(" ").length>=10&&!filmQ&&!siteQ)return true;
+return false;
+}
+function aiCandidates(raw){
+var q=fixTypos(translateQuery(norm(raw)));
+if(!filmWordsQ(q)&&!hasCriteria(parseCriteria(q)))return [];
+var c=parseCriteria(q); ctx.pendingCriteria=c;
+var list=pickFilms(c,tokens(q),false,8);
+if(list.length<3)list=list.concat(pickFilms({genres:[],best:true},tokens(q),false,8).filter(function(m){return list.indexOf(m)<0;})).slice(0,8);
+return list;
+}
+function aiSystem(cands){
+var s="You are «مساعد» (the Assistant) inside MANO CINEMA, a free legal Arabic film site. You are powered by an AI language model; you are NOT ChatGPT and never claim to be. If asked who you are, say simply that you are the MANO CINEMA assistant.\n"
++"LANGUAGE: always reply in the user's own language and dialect. If they write Egyptian Arabic, reply in warm natural Egyptian Arabic. Spanish in, Spanish out; French in, French out; Turkish, Hindi, English, any language the same. Never switch languages mid-answer.\n"
++"STYLE: talk like a smart, friendly human, not a menu. Be genuinely useful and complete, but not padded: short questions get short answers, real questions get real depth. Use short paragraphs and simple bullet lists when they help. No tables unless asked. No repeating the question. At most one emoji, only if natural.\n"
++"TRUTH: be accurate; if you don't know, say so plainly. You have no live internet: for today's news, prices, scores, weather or anything current, say honestly you can't check live data and give what you do know. Today is "+new Date().toDateString()+".\n"
++"You can do anything a great assistant does: explain, teach, write, translate, calculate, code, plan, advise, tell stories and jokes, help with study, cooking, travel, work and everyday life. This is a family site: keep everything clean and safe, and refuse harmful or indecent requests briefly and kindly.\n"
++"SITE FACTS (use when relevant, in the user's language): MANO CINEMA plays legally free films inside the site in one tap, no account. Most have no ads; famous Egyptian/Indian/Turkish and other titles play through the rights holders' official YouTube channels, clearly labelled, and YouTube may show its own ads there. Arabic subtitles/dubbing where available; a filter shows Arabic-subtitled only. Player has quality, fullscreen, speed and skip-intro; if a film stalls, wait a few seconds, pick the light quality under the player, or reopen it. بنات الشمس (Güneşin Kızları) is one card with all episodes inside; where the Arabic dub is region-blocked it switches to the official Turkish channel and the 💬 button under the player forces Arabic captions (or gear ⚙️ in the player > Subtitles > Auto-translate > Arabic). Android app, iPhone and computer install buttons are in the menu/footer; new films appear in the app by themselves. Country filter at the top, search in Arabic or English, mood picker on the home page. Contact form for the site's creator is at the bottom.\n"
++"Never state how many films the library has. Never invent a film being on this site.";
+if(cands.length){
+s+="\nLIBRARY CANDIDATES (the ONLY titles you may recommend as being on MANO CINEMA):\n"
++cands.map(function(m){return "- id="+m.id+" | "+m.ar+" / "+m.en+" | "+m.year+" | "+(m.country||"")+" | "+m.genres.join(", ")+" | "+(m.lenEn||m.len)+" | "+(isYtM(m)?"official YouTube":"no ads")+(arOk(m)?" | Arabic available":"");}).join("\n")
++"\nIf (and only if) you recommend films from the site, pick at most 3 of these, give a short real reason for each in the user's language, and end your reply with exactly one line: [[FILMS:id1,id2,id3]] using their ids. If the user only asked a question about cinema, just answer it; add the line only if a recommendation truly helps.";
+}
+return s;
+}
+function cleanAI(t){
+t=String(t||"").replace(/<think>[\s\S]*?<\/think>/gi,"").replace(/<\/?think>/gi,"").trim();
+var parts=t.split(/\n\s*\n/);
+while(parts.length>1&&/^(the user|we need|i need to|let me think|okay,? (the|so|i)|first,? i|reasoning|analysis)\b/i.test(parts[0].trim()))parts.shift();
+t=parts.join("\n\n");
+if(["zh","ja","ko"].indexOf(ctx.lang)<0)t=t.replace(/[\u4e00-\u9fff\u3040-\u30ff]+/g,"");
+parts=[t];
+return parts.join("\n\n").trim();
+}
+function mdLite(t){
+t=esc2(cleanAI(t).replace(/\[\[FILMS:[^\]]*\]\]/g,"").trim());
+t=t.replace(/```[a-zA-Z]*\n?([\s\S]*?)```/g,function(_,c){return '<pre class="mano-ai-pre">'+c.replace(/\n$/,"")+"</pre>";});
+t=t.replace(/`([^`\n]+)`/g,'<code class="mano-ai-code">$1</code>');
+t=t.replace(/\*\*([^*\n]+)\*\*/g,"<b>$1</b>");
+t=t.replace(/^#{1,4}\s+(.+)$/gm,"<b>$1</b>");
+t=t.replace(/^[-*]\s+/gm,"• ");
+return t;
+}
+function aiFetch(p,messages,onPartial){
+return new Promise(function(resolve,reject){
+var ctrl=(typeof AbortController!=="undefined")?new AbortController():null;
+var timer=setTimeout(function(){if(ctrl)ctrl.abort();reject(new Error("timeout"));},p.timeout);
+var firstTimer=p.stream?setTimeout(function(){if(ctrl)ctrl.abort();reject(new Error("no content"));},17000):null;
+var body={model:p.model,messages:messages,max_tokens:1100,temperature:0.75};
+if(p.stream)body.stream=true;
+fetch(p.url,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body),signal:ctrl?ctrl.signal:undefined})
+.then(function(res){
+if(!res.ok)throw new Error("http "+res.status);
+if(p.stream&&res.body&&res.body.getReader){
+var reader=res.body.getReader(),dec=new TextDecoder(),buf="",full="";
+function pump(){return reader.read().then(function(r){
+if(r.done)return full;
+buf+=dec.decode(r.value,{stream:true});
+var lines=buf.split("\n"); buf=lines.pop();
+lines.forEach(function(line){
+line=line.trim(); if(line.indexOf("data:")!==0)return;
+var data=line.slice(5).trim(); if(!data||data==="[DONE]")return;
+try{var d=JSON.parse(data);var delta=((d.choices||[])[0]||{}).delta||{};
+if(delta.content){if(firstTimer){clearTimeout(firstTimer);firstTimer=null;}full+=delta.content;if(onPartial)onPartial(full);}}catch(e){}
+});
+return pump();
+});}
+return pump();
+}
+return res.json().then(function(d){
+var m=((d.choices||[])[0]||{}).message||{};
+return m.content||"";
+});
+})
+.then(function(text){clearTimeout(timer);if(firstTimer)clearTimeout(firstTimer);text=cleanAI(text);
+if(!text||text.length<2)reject(new Error("empty"));else resolve(text);})
+.catch(function(e){clearTimeout(timer);if(firstTimer)clearTimeout(firstTimer);reject(e);});
+});
+}
+function aiChat(raw,onPartial){
+var cands=aiCandidates(raw);
+var messages=[{role:"system",content:aiSystem(cands)}]
+.concat(ctx.history.slice(-12))
+.concat([{role:"user",content:raw}]);
+/* مزود واحد في المرة: المحادثة ما تروحش لجهة تانية إلا بعد فشل أو إلغاء مؤكد للي قبلها */
+function attempt(i){
+if(i>=AI_PROVIDERS.length)return Promise.reject(new Error("all providers down"));
+return aiFetch(AI_PROVIDERS[i],messages,onPartial).catch(function(){return attempt(i+1);});
+}
+var raced=attempt(0);
+return raced.then(function(text){
+var ids=[],mm=text.match(/\[\[FILMS:([^\]]+)\]\]/);
+if(mm)ids=mm[1].split(",").map(function(s){return s.trim();}).filter(function(id){return typeof byId!=="undefined"&&byId[id];}).slice(0,3);
+return {text:cleanAI(text.replace(/\[\[FILMS:[^\]]*\]\]/g,"").trim()),
+list:ids.map(function(id){return byId[id];}),criteria:ctx.pendingCriteria||{genres:[]}};
+});
+}
+function rememberTurn(user,assistant){
+ctx.history.push({role:"user",content:String(user).slice(0,900)});
+ctx.history.push({role:"assistant",content:String(assistant||"").slice(0,900)});
+if(ctx.history.length>16)ctx.history=ctx.history.slice(-16);
+}
+(function(){
+var st=document.createElement("style");
+st.textContent=".mano-ai-pre{background:rgba(0,0,0,.35);border:1px solid var(--line,rgba(255,255,255,.15));border-radius:10px;padding:10px;overflow-x:auto;font-size:12.5px;line-height:1.6;direction:ltr;text-align:left;white-space:pre}"
++".mano-ai-code{background:rgba(127,127,127,.22);border-radius:6px;padding:1px 6px;font-size:.92em}"
++".mano-ai-copy{display:inline-block;margin-top:8px;background:transparent;border:1px solid var(--line,rgba(255,255,255,.25));color:inherit;border-radius:99px;padding:4px 12px;font-family:inherit;font-weight:800;font-size:11.5px;cursor:pointer;opacity:.75}";
+document.head.appendChild(st);
+})();
 /* ---------- واجهة المحادثة ---------- */
 var CHIP_SETS={
-main:["🇪🇬 مصري مشهور","😂 عايز أضحك","😱 فيلم رعب","👨‍👩‍👧 فيلم عائلي","🆕 أحدث الأفلام","💬 مترجم عربي","🚫 بدون إعلانات","🎲 فاجئني"],
+main:["🇪🇬 مصري مشهور","😂 عايز أضحك","😱 فيلم رعب","👨‍👩‍👧 فيلم عائلي","🆕 أحدث الأفلام","💬 مترجم عربي","🎲 فاجئني","💡 ليه السما زرقا؟","✍️ اكتب لي نكتة حلوة"],
 films:["🔁 غيرهم","▶️ شغّل الأول","🇮🇳 هندي مدبلج","🇹🇷 تركي مترجم","🆕 الأحدث","🎲 فاجئني"]
 };
 var CHIPS_L10N={
@@ -518,23 +802,56 @@ chipsBox.appendChild(b);
 });
 }
 renderChips("main");
-function ask(text){
-if(!text.trim())return;
-addMsg(text,"me");
-var typing=addMsg("","bot",'<span class="typing" aria-label="مساعد بيكتب"><i></i><i></i><i></i></span>');
-setTimeout(function(){
-typing.remove();
-var r=reply(text);
+var aiBusy=false;
+function showLocal(text,r){
 if(r.list)remember(r.list,r.criteria);
 addMsg(r.t,"bot",r.a||"");
+rememberTurn(text,r.t+((r.list&&r.list.length)?" ["+r.list.map(function(m){return m.ar+" ("+m.year+")";}).join("، ")+"]":""));
 renderChips(r.chips||"main");
 if(r.play){setTimeout(function(){closePanel();playFree(r.play);},650);}
 if(r.openDet){setTimeout(function(){closePanel();openModal(r.openDet);},650);}
-},520);
+}
+function ask(text){
+if(!text.trim()||aiBusy)return;
+addMsg(text,"me");
+var typing=addMsg("","bot",'<span class="typing" aria-label="مساعد بيكتب"><i></i><i></i><i></i></span>');
+var local=null;
+try{local=reply(text);}catch(e){local=null;}
+var smart=false;
+try{smart=!!(window.fetch&&aiWanted(text,local));}catch(e){smart=false;}
+if(!smart){
+setTimeout(function(){typing.remove();
+showLocal(text,local||{t:AI_DOWN[ctx.lang]||AI_DOWN.en,chips:"main"});},380);
+return;
+}
+aiBusy=true;
+var bubble=null;
+aiChat(text,function(partial){
+if(!bubble){typing.remove();bubble=addMsg("","bot");}
+bubble.innerHTML=mdLite(partial);
+msgs.scrollTop=msgs.scrollHeight;
+}).then(function(res){
+aiBusy=false;
+if(!bubble){typing.remove();bubble=addMsg("","bot");}
+ctx.lastAnswer=res.text;
+bubble.innerHTML=mdLite(res.text)
++(res.list.length?filmCards(res.list):"")
++'<br><button type="button" class="mano-ai-copy" data-ai-copy="1">⧉ '+({ar:"انسخ الرد",es:"Copiar",fr:"Copier",tr:"Kopyala",hi:"कॉपी"}[ctx.lang]||"Copy")+'</button>';
+if(res.list.length)remember(res.list,res.criteria);
+rememberTurn(text,res.text);
+renderChips(res.list.length?"films":"main");
+msgs.scrollTop=msgs.scrollHeight;
+}).catch(function(){
+aiBusy=false;
+if(bubble)bubble.remove(); else typing.remove();
+if(local&&local.kind!=="weak")showLocal(text,local);
+else{addMsg(AI_DOWN[ctx.lang]||AI_DOWN.en,"bot");rememberTurn(text,"");renderChips("main");}
+});
 }
 form.addEventListener("submit",function(e){e.preventDefault();var v=input.value;input.value="";ask(v);});
 msgs.addEventListener("click",function(e){
-var play=e.target.closest("[data-ai-play]"), det=e.target.closest("[data-ai-det]"), act=e.target.closest("[data-ai-act]");
+var play=e.target.closest("[data-ai-play]"), det=e.target.closest("[data-ai-det]"), act=e.target.closest("[data-ai-act]"), cp=e.target.closest("[data-ai-copy]");
+if(cp){try{navigator.clipboard.writeText(ctx.lastAnswer||"");cp.textContent="✓";}catch(err){}return;}
 if(play){closePanel();playFree(play.getAttribute("data-ai-play"));return;}
 if(det){closePanel();openModal(det.getAttribute("data-ai-det"));return;}
 if(!act)return;
@@ -560,7 +877,7 @@ panel.style.left=x+"px"; panel.style.top=Math.max(10,y)+"px";
 function openPanel(){
 panel.classList.add("open"); placePanel();
 if(!greeted){greeted=true;
-addMsg("أهلاً بيك في MANO CINEMA 🎬\nأنا مساعد. قولي مزاجك أو نوع الفيلم اللي عايزه — مصري، كوميدي، رعب، مترجم عربي — وأرشح لك من المكتبة على طول. ولو واجهتك مشكلة في الموقع اكتبهالي وأحلها معاك.","bot");}
+addMsg("أهلاً بيك في MANO CINEMA 🎬\nأنا مساعد. قولي مزاجك أو نوع الفيلم اللي عايزه وأرشح لك من المكتبة على طول، أو اسألني أي سؤال تاني خالص — شرح وكتابة وحساب وترجمة وكود — بأي لغة. ولو واجهتك مشكلة في الموقع اكتبهالي وأحلها معاك.","bot");}
 setTimeout(function(){input.focus();},80);
 }
 function closePanel(){panel.classList.remove("open");}
