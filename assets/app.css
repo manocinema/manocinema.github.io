@@ -49,3 +49,7 @@ section{content-visibility:auto;contain-intrinsic-size:auto 600px}#library,.hero
 .hero-strip{position:absolute;z-index:4;top:calc(var(--nav-h) + 12px);inset-inline:0;margin:0 auto;width:fit-content;max-width:calc(100% - 24px);text-align:center;padding:8px 18px;border-radius:99px;background:rgba(8,8,14,.62);border:1px solid rgba(255,255,255,.16);color:#f4f4f8;font-weight:700;font-size:clamp(13.5px,2.6vw,17px);line-height:1.55;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 .hero-strip b{color:var(--gold)}
 .hero-strip a{color:inherit;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--gold)}
+
+/* الأقوى ١٠ وأقدم الأفلام دايماً مرسومين بطولهم الحقيقي: من غير
+   content-visibility اللي كان بيقصّ كروتهم على الموبايل */
+#top10,#oldest{content-visibility:visible;contain-intrinsic-size:none}
