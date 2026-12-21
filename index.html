@@ -154,7 +154,7 @@ later(function(){finish(true);},5000);
 });
 })();
 </script>
-<link rel="stylesheet" href="assets/app.css?v=20261221-6">
+<link rel="stylesheet" href="assets/app.css?v=20261221-9">
 <header class="topbar">
 <div class="wrap topbar-in">
 <button class="menu-btn" id="menuBtn" aria-label="القائمة" aria-haspopup="true">
@@ -542,12 +542,12 @@ mu.addedNodes.forEach(function(node){ if(node.nodeType === 1) scanPosters(node);
 }
 document.querySelectorAll("[data-logo]").forEach(function(el){ el.decoding = "async"; el.src = LOGO; });
 </script>
-<script src="assets/hero-data.js?v=20261221-6"></script>
-<script src="assets/catalog-first.js?v=20261221-6"></script>
+<script src="assets/hero-data.js?v=20261221-9"></script>
+<script src="assets/catalog-first.js?v=20261221-9"></script>
 <script>
 /* أول فتح = الشاشة الأولى بس. باقي العناوين توصل لوحدها بعد الفتح،
    أو فوراً مع أول بحث أو فلتر أو سكرول أو دوسة محتاجاها. */
-var __MANO_V = "20261221-6";
+var __MANO_V = "20261221-9";
 var __restPromise = null;
 function loadCatalogRest(){
 if(window.__catalogRestDone) return Promise.resolve();
@@ -878,6 +878,8 @@ $("oldestGrid").innerHTML = list.slice(0, __oldestShown).map(function(m){
 return '<div class="oldest-item"><span class="oldest-num">' + m.oldest + '</span>' + cardHTML(m) + '</div>';
 }).join("");
 bindCards($("oldestGrid"));
+/* بوسترات أقدم الأفلام تتحمّل على طول، مش تستنى السكرول وتبان سودا */
+$("oldestGrid").querySelectorAll("img[data-pid]").forEach(fillPoster);
 var more = $("oldestMore");
 /* زرار ذهبي باين بسهم: لتحت يفتح باقي المجموعة، وبعد ما تنزل تحت خالص
    تلاقيه بسهم لفوق يرجّعك لأول القسم ويقفل الباقي تاني */
@@ -939,7 +941,7 @@ var counts = {};
 DATA.forEach(function(m){ var c = m.country || "غير معروف"; counts[c] = (counts[c]||0)+1; });
 var list = window.__catalogRestDone ? Object.keys(counts).sort(function(a,b){ return counts[b]-counts[a] || a.localeCompare(b); }) : __COUNTRIES.slice();
 var opts = '<option value="all">'+t("countryAll")+'</option>'
-+ list.map(function(c){ return '<option value="'+c+'">'+(COUNTRY_FLAG[c]||"🌍")+' '+countryLabel(c)+'</option>'; }).join("");
++ list.map(function(c){ return '<option value="'+c+'">'+(COUNTRY_FLAG[c]||"🌍")+' '+countryLabel(c)+(window.__catalogRestDone && counts[c] ? ' ('+counts[c]+')' : '')+'</option>'; }).join("");
 ["countrySelTop","countrySelHero","countrySelLib"].forEach(function(id){
 var el = $(id); if(!el) return;
 el.innerHTML = opts; el.value = state.country; el.setAttribute("aria-label", t("countryLbl"));
