@@ -1,6 +1,5 @@
 # مانو سينما MANO CINEMA — القائمة الكاملة للأفلام / Full film catalogue
 
-> مانو سينما MANO CINEMA منصة عربية لمشاهدة أفلام مجانية قانونية داخل الموقع بدوسة واحدة، بدون تسجيل وبدون اشتراك، وأغلبها بدون إعلانات. فيها أفلام حديثة مشهورة وكلاسيكية مترجمة عربي ومدبلجة من مصر وتركيا والهند وأمريكا وحول العالم — أكشن ورعب وكوميديا ودراما ووثائقيات وأنيميشن — بجودة HD، وتشتغل بخفة على الموبايل والكمبيوتر.
 >
 > MANO CINEMA (مانو سينما) is an Arabic-first platform for watching free, legal movies inside the site with one click — no sign-up, no subscription, and most titles with no ads. It offers modern famous and classic films with Arabic subtitles and dubbing from Egypt, Turkey, India, the United States and around the world — action, horror, comedy, drama, documentaries and animation — in HD, running lightly on phones and computers.
 
@@ -793,3 +792,4 @@ Each line is one film: Arabic and English title, year, direct link, genre, count
 - [قلب مدينة فاس (The Heart of Fes, 2020)](https://manocinema.dpdns.org/?film=heart-of-fes-2020): وثائقي/تاريخي، المغرب، بالعربية أو بترجمة عربية / Arabic, عبر يوتيوب الرسمي (قد تظهر إعلانات يوتيوب) / official YouTube. أقدم عواصم المغرب وحكاية ١٢ قرن من الحضارة، وثائقي الجزيرة.
 - [الباحثون عن النيازك (The Meteor Hunters, 2021)](https://manocinema.dpdns.org/?film=meteor-hunters-2021): وثائقي، المغرب، بالعربية أو بترجمة عربية / Arabic, عبر يوتيوب الرسمي (قد تظهر إعلانات يوتيوب) / official YouTube. كنوز من الفضاء في صحراء المغرب، وناس عايشة على صيد النيازك.
 - [قرى جبال الأطلس (Villages of the Atlas, 2017)](https://manocinema.dpdns.org/?film=atlas-villages-2017): وثائقي، المغرب، بالعربية أو بترجمة عربية / Arabic, عبر يوتيوب الرسمي (قد تظهر إعلانات يوتيوب) / official YouTube. نساء جبال الأطلس بيكدحوا ويقاوموا الشقاء بعد ما الشغل خطف الرجالة للمدن.
+عندنا أفلام من 197 دولة حول العالم، وعندنا أقدم الأفلام حول العالم من 1888.
