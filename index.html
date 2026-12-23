@@ -152,17 +152,26 @@ finish(true); /* الدخلة مرة واحدة بس، ما تتكررش مع ا
 });
 })();
 </script>
-<link rel="stylesheet" href="assets/app.css?v=20261223-2">
+<link rel="stylesheet" href="assets/app.css?v=20261223-3">
 <style>.player-box{width:min(1020px,100%,calc((100svh - 210px)*16/9))}section[id]{scroll-margin-top:84px}</style>
 <style>
 /* زر التنزيل + نافذة اختيار الجودة */
-.btn-dl{background:linear-gradient(145deg,#ffd23e,#e0a100);color:#231300;box-shadow:0 14px 34px rgba(245,197,24,.4)}
-.btn-dl:hover{transform:translateY(-2px);box-shadow:0 18px 42px rgba(245,197,24,.5)}
-.btn-dl svg,.card-dl svg,.dl-opt-ic svg{fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
-.card-dl{position:absolute;top:9px;inset-inline-end:9px;z-index:3;width:38px;height:38px;min-height:38px;border-radius:11px;background:linear-gradient(145deg,#ffd23e,#e0a100);color:#231300;display:grid;place-items:center;box-shadow:0 8px 20px rgba(245,197,24,.5);transition:transform .3s var(--ease)}
-.card-dl:hover{transform:scale(1.12)}
-.card-dl svg{width:18px;height:18px}
-.card-dl.yt{width:auto;padding:0 11px;gap:6px;display:inline-flex;align-items:center;background:linear-gradient(145deg,#ff4d4d,#c1111b);color:#fff;font-weight:900;font-size:12.5px;box-shadow:0 8px 20px rgba(232,38,47,.5)}
+.btn-dl{background:linear-gradient(145deg,#ffe14d,#f0aa00);color:#1d1000;border:2px solid #fff6cf;font-size:18px;padding:15px 34px;min-height:58px;box-shadow:0 14px 34px rgba(245,197,24,.45)}
+.btn-dl:hover{transform:translateY(-2px);box-shadow:0 18px 42px rgba(245,197,24,.55)}
+.btn-dl svg{width:24px;height:24px}
+.btn-dl svg,.card-dl svg,.dl-opt-ic svg{fill:none;stroke:currentColor;stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round}
+.btn-dl:focus-visible,.card-dl:focus-visible,.q-btn.dl-foot:focus-visible{outline:3px solid #fff;outline-offset:2px}
+/* زر التنزيل على كل كارت: شريط ذهبي عريض تحت بيانات الفيلم مكتوب عليه «تنزيل الفيلم» */
+.card-dl{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:46px;margin-top:10px;padding:10px 12px;border-radius:13px;border:2px solid #fff6cf;background:linear-gradient(145deg,#ffe14d,#f0aa00);color:#1d1000;font-family:inherit;font-weight:900;font-size:16px;line-height:1.3;cursor:pointer;box-shadow:0 10px 24px rgba(245,197,24,.4);transition:transform .25s var(--ease),box-shadow .25s}
+.card-dl:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(245,197,24,.55)}
+.card-dl:active{transform:scale(.98)}
+.card-dl svg{width:21px;height:21px;flex:none}
+.card-dl.yt{background:linear-gradient(145deg,#ff5252,#c1111b);border-color:#ffd7d7;color:#fff;box-shadow:0 10px 24px rgba(232,38,47,.45)}
+.card-dl.yt:hover{box-shadow:0 14px 30px rgba(232,38,47,.55)}
+@media(max-width:640px){.card-dl{min-height:44px;font-size:14px;line-height:1.2;padding:7px 6px;gap:5px}.card-dl svg{width:18px;height:18px}.card-dl.yt{font-size:13px}}
+/* زر التنزيل جوه المشغّل: ذهبي صريح وكبير بدل زر صغير */
+.q-btn.dl-foot{background:linear-gradient(145deg,#ffe14d,#f0aa00);color:#1d1000;border:2px solid #fff6cf;border-radius:99px;padding:11px 24px;min-height:48px;font-size:16.5px;font-weight:900;box-shadow:0 10px 24px rgba(245,197,24,.45)}
+.q-btn.dl-foot:hover{background:linear-gradient(145deg,#ffe970,#ffb400)}
 .dl-back{position:fixed;inset:0;z-index:300;background:rgba(4,4,9,.74);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:none;align-items:end;justify-items:center}
 .dl-back.open{display:grid}
 .dl-box{position:relative;width:min(500px,100%);max-height:92svh;overflow-y:auto;background:linear-gradient(165deg,#1b1b28,#101018);color:#f4f4f8;border:1px solid rgba(245,197,24,.45);border-radius:26px 26px 0 0;padding:22px 20px calc(20px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));box-shadow:0 -18px 60px rgba(0,0,0,.65);animation:dlUp .38s var(--ease)}
@@ -366,7 +375,7 @@ finish(true); /* الدخلة مرة واحدة بس، ما تتكررش مع ا
 <div class="mood-sub" id="moodSub" data-i18n="moodHint">دوّس الزرار وسيب الباقي عليّا</div>
 <div class="mood-actions" id="moodActions" hidden>
 <a class="btn btn-free" id="moodWatch" href="#" style="padding:11px 24px;min-height:48px">▶ شاهد الآن مجاناً</a>
-<button class="btn btn-dl" id="moodDl" style="padding:11px 24px;min-height:48px">⬇ تنزيل</button>
+<button class="btn btn-dl" id="moodDl" style="padding:14px 30px;min-height:56px;font-size:18px">⬇ تنزيل الفيلم</button>
 <button class="btn btn-play" id="moodOpen" style="padding:11px 24px;min-height:48px" data-i18n="details">التفاصيل</button>
 <button class="btn btn-ghost" id="moodAdd" style="padding:11px 24px;min-height:48px;background:var(--chip);color:var(--text);border-color:var(--line)" data-i18n="addList">أضف لقائمتي</button>
 </div>
@@ -585,12 +594,12 @@ mu.addedNodes.forEach(function(node){ if(node.nodeType === 1) scanPosters(node);
 }
 document.querySelectorAll("[data-logo]").forEach(function(el){ el.decoding = "async"; el.src = LOGO; });
 </script>
-<script src="assets/hero-data.js?v=20261223-2"></script>
-<script src="assets/catalog-first.js?v=20261223-2"></script>
+<script src="assets/hero-data.js?v=20261223-3"></script>
+<script src="assets/catalog-first.js?v=20261223-3"></script>
 <script>
 /* أول فتح = الشاشة الأولى بس. باقي العناوين توصل لوحدها بعد الفتح،
    أو فوراً مع أول بحث أو فلتر أو سكرول أو دوسة محتاجاها. */
-var __MANO_V = "20261223-2";
+var __MANO_V = "20261223-3";
 var __restPromise = null;
 function loadCatalogRest(){
 if(window.__catalogRestDone) return Promise.resolve();
@@ -724,12 +733,12 @@ return '<article class="card" data-open="'+m.id+'" tabindex="0" role="button" ar
 +   (m.rating ? '<span class="card-rate">'+starSvg+' '+m.rating.toFixed(1)+'</span>' : '')
 +   '<span class="card-play"><span>'+playSvg+'</span></span>'
 +   (playableW(w) ? '<button class="card-watch free" data-playfree="'+m.id+'" aria-label="'+(isYt(w)?t("ytPlay"):t("watchNowFree"))+' — '+esc(titleOf(m))+'" title="'+(isYt(w)?t("ytPlay"):t("watchNowFree"))+'">'+playSvg+'</button>' : '')
-+   (playableW(w) ? '<button class="card-dl'+(isYt(w)?" yt":"")+'" data-dl="'+m.id+'" aria-label="'+(isYt(w)?(LANG==="ar"?"تنزيل من يوتيوب":"Download from YouTube"):(LANG==="ar"?"تنزيل":"Download"))+' — '+esc(titleOf(m))+'" title="'+(isYt(w)?(LANG==="ar"?"تنزيل من يوتيوب":"Download from YouTube"):(LANG==="ar"?"تنزيل الفيلم":"Download film"))+'">'+dlSvg+(isYt(w)?'<span>'+(LANG==="ar"?"يوتيوب":"YouTube")+'</span>':'')+'</button>' : '')
 +   '<button class="card-add'+(added?" added":"")+'" data-add="'+m.id+'" aria-label="'+(added?t("removedToast"):t("addToList"))+'">'+(added?checkSvg:plusSvg)+'</button>'
 + '</div>'
 + '<div class="card-info"><h3>'+esc(titleOf(m))+'</h3>'
 + '<div class="meta"><span>'+m.year+'</span><span>•</span><span>'+genreLabel(m.genres[0])+'</span><span>•</span><span>'+(COUNTRY_FLAG[m.country]||"🌍")+' '+countryLabel(m.country||"أمريكا")+'</span></div>'
 + '<div class="watch-on">'+(m.series?'<span class="sub-chip ar">📺 '+(LANG==="ar"?"مسلسل كامل — ٣٩ حلقة":"Full series — 39 episodes")+'</span>':'')+(m.seriesFilm?'<span class="sub-chip ar">📺 '+(LANG==="ar"?"فيلم/ملخص المسلسل":"Series film")+'</span>':'')+subLabel(m)+(isYt(w)?'<span class="sub-chip yt">'+t("ytBadge")+'</span>':'')+'</div>'
++ (playableW(w) ? '<button type="button" class="card-dl'+(isYt(w)?" yt":"")+'" data-dl="'+m.id+'" aria-label="'+(isYt(w)?(LANG==="ar"?"تنزيل من يوتيوب":"Download from YouTube"):(LANG==="ar"?"تنزيل الفيلم":"Download film"))+' — '+esc(titleOf(m))+'">'+dlSvg+'<span>'+(isYt(w)?(LANG==="ar"?"تنزيل من يوتيوب":"Download from YouTube"):(LANG==="ar"?"تنزيل الفيلم":"Download film"))+'</span></button>' : '')
 + '</div>'
 + '</article>';
 }
@@ -860,7 +869,7 @@ $("heroContent").innerHTML =
 + '<span>'+m.year+'</span><span>'+lenOf(m)+'</span><span>'+m.genres.map(genreLabel).join(" • ")+'</span>'+(w?accessBadge(w):'')+subLabel(m)+'</div>'
 + '<div class="hero-btns">'
 +   (playableW(w) ? '<button class="btn btn-free" id="heroWatchFree">'+playSvg+' '+(isYt(w)?t("ytPlay"):t("watchNowFree")+' — '+t("noAds"))+'</button>' : '')
-+   (playableW(w) ? '<button class="btn btn-dl" data-dl="'+m.id+'">'+dlSvg+' '+(isYt(w)?(LANG==="ar"?"تنزيل من يوتيوب":"Download from YouTube"):(LANG==="ar"?"تنزيل":"Download"))+'</button>' : '')
++   (playableW(w) ? '<button class="btn btn-dl" data-dl="'+m.id+'">'+dlSvg+' '+(isYt(w)?(LANG==="ar"?"تنزيل من يوتيوب":"Download from YouTube"):(LANG==="ar"?"تنزيل الفيلم":"Download film"))+'</button>' : '')
 +   '<button class="btn btn-play" id="heroPlay">'+t("detailsBtn")+'</button>'
 +   '<button class="btn btn-ghost'+(added?" added":"")+'" id="heroListBtn" data-id="'+m.id+'">'+(added?checkSvg:plusSvg)+' '+(added?t("inList"):t("addList"))+'</button>'
 + '</div></div>';
@@ -1218,7 +1227,7 @@ $("modalBox").innerHTML =
 + (playableW(w) ? '<div class="watch-panel free-panel">'
 + '<span class="avail">'+(isYt(w)?t("ytAvail"):t("freeAvail"))+'</span>'
 + '<button class="btn btn-free" data-playfree="'+id+'" style="width:100%;justify-content:center;font-size:18px;padding:16px 24px">'+playSvg+' '+(isYt(w)?t("ytPlay"):t("watchNowFree"))+'</button>'
-+ '<button class="btn btn-dl" data-dl="'+id+'" style="width:100%;justify-content:center;font-size:17px;padding:14px 24px;margin-top:11px">'+dlSvg+' '+(isYt(w)?(LANG==="ar"?"تنزيل من يوتيوب":"Download from YouTube"):(LANG==="ar"?"تنزيل الفيلم — اختر الجودة":"Download film — pick quality"))+'</button>'
++ '<button class="btn btn-dl" data-dl="'+id+'" style="width:100%;justify-content:center;font-size:19px;padding:16px 24px;min-height:60px;margin-top:12px">'+dlSvg+' '+(isYt(w)?(LANG==="ar"?"تنزيل من يوتيوب":"Download from YouTube"):(LANG==="ar"?"تنزيل الفيلم — اختر الجودة":"Download film — pick quality"))+'</button>'
 + '<div class="watch-meta">'+accessBadge(w)+subLabel(m)+'<span>🌍 '+countryLabel(m.country||"غير معروف")+'</span>'+(isYt(w)?'<span>📺 '+t("ytBadge")+'</span>':'<span>🚫📺 '+t("noAds")+'</span>')+'<span>🎬 '+esc(platformName(w))+'</span></div>'
 + '<p class="watch-note">'+(isYt(w)?t("ytNote"):t("playHere"))+' <a href="'+w.url+'" target="_blank" rel="noopener" style="color:#25c05f;text-decoration:underline">'+(isYt(w)?t("ytSrc"):t("archiveSrc"))+'</a></p>'
 + (subCredit(m) ? '<p class="sub-credit">💬 '+esc(subCredit(m))+'</p>' : '')
@@ -1379,7 +1388,7 @@ $("moodPoster").classList.add("landed");
 $("moodSub").innerHTML = t("moodPick") + (m.rating ? " • ⭐ " + m.rating.toFixed(1) : " • " + (WATCH[m.id] && WATCH[m.id].yt ? "▶ " + t("ytBadge") : "🆓 " + t("freeFull"))) + " • " + m.year;
 var mw = WATCH[m.id];
 if(mw){ $("moodWatch").href = "#"; $("moodWatch").innerHTML = "▶ " + t("watchNowFree") + " • " + kindLabel(mw); }
-$("moodDl").textContent = LANG==="ar" ? (mw && mw.yt ? "⬇ تنزيل من يوتيوب" : "⬇ تنزيل") : (mw && mw.yt ? "⬇ Download from YouTube" : "⬇ Download");
+$("moodDl").textContent = LANG==="ar" ? (mw && mw.yt ? "⬇ تنزيل من يوتيوب" : "⬇ تنزيل الفيلم") : (mw && mw.yt ? "⬇ Download from YouTube" : "⬇ Download film");
 $("moodActions").hidden = false;
 toast(t("moodChose")+" «"+titleOf(m)+"» 🎬");
 }
@@ -1407,7 +1416,7 @@ Array.prototype.forEach.call($("sortSel").options, function(o){ o.textContent = 
 $("genreChips").querySelectorAll("[data-genre]").forEach(function(chip){ chip.textContent = genreLabel(chip.getAttribute("data-genre")); });
 populateCountrySelects();
 $("moodChips").querySelectorAll("[data-mood]").forEach(function(chip){ chip.textContent = I18N[LANG].moods[chip.getAttribute("data-mood")]; });
-$("moodDl").textContent = LANG==="ar" ? (moodPick && WATCH[moodPick.id] && WATCH[moodPick.id].yt ? "⬇ تنزيل من يوتيوب" : "⬇ تنزيل") : (moodPick && WATCH[moodPick.id] && WATCH[moodPick.id].yt ? "⬇ Download from YouTube" : "⬇ Download");
+$("moodDl").textContent = LANG==="ar" ? (moodPick && WATCH[moodPick.id] && WATCH[moodPick.id].yt ? "⬇ تنزيل من يوتيوب" : "⬇ تنزيل الفيلم") : (moodPick && WATCH[moodPick.id] && WATCH[moodPick.id].yt ? "⬇ Download from YouTube" : "⬇ Download film");
 if(moodPick){
 $("moodTitle").textContent = titleOf(moodPick);
 $("moodSub").innerHTML = t("moodPick") + (moodPick.rating ? " • ⭐ " + moodPick.rating.toFixed(1) : " • " + (WATCH[moodPick.id] && WATCH[moodPick.id].yt ? "▶ " + t("ytBadge") : "🆓 " + t("freeFull"))) + " • " + moodPick.year;
@@ -1959,7 +1968,7 @@ $("playerTitle").textContent = titleOf(m) + " (" + m.year + ")";
 $("playerBadge").textContent = "▶ " + t("ytBadge");
 $("playerFoot").innerHTML = t("ytNote") + ' <a href="'+w.url+'" target="_blank" rel="noopener">'+t("ytSrc")+'</a> &nbsp;•&nbsp; ' + subLabel(m) + ' &nbsp;•&nbsp; 🎬 ' + esc(w.channel || w.p)
 + (LANG === "ar" && (w.ccFrom || w.ccAr) ? ' <button type="button" id="ytCcBtn" style="background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.3);border-radius:10px;padding:7px 13px;font-weight:800;font-family:inherit;cursor:pointer">💬 الترجمة العربية</button>' : '')
-+ qualityBarHTML() + ' &nbsp;•&nbsp; <button type="button" class="q-btn" data-dl="'+id+'">⬇ '+(LANG==="ar"?"تنزيل من يوتيوب":"Download from YouTube")+'</button>';
++ qualityBarHTML() + ' &nbsp;•&nbsp; <button type="button" class="q-btn dl-foot" data-dl="'+id+'">⬇ '+(LANG==="ar"?"تنزيل من يوتيوب":"Download from YouTube")+'</button>';
 setupQuality("yt");
 var ccb = $("ytCcBtn");
 if(ccb) ccb.addEventListener("click", function(){
@@ -1980,7 +1989,7 @@ $("playerTitle").textContent = titleOf(m) + " (" + m.year + ")";
 $("playerBadge").textContent = "🆓 " + t("freeFull");
 var foot = t("playHere") + ' <a href="'+w.url+'" target="_blank" rel="noopener">'+t("archiveSrc")+'</a>' + ' &nbsp;•&nbsp; ' + subLabel(m)
 + (AR_SUBS[m.id] ? ' &nbsp;•&nbsp; ' + t("arSubOn") : (w.subs ? ' &nbsp;•&nbsp; ' + t("enOpt") : ''));
-foot += qualityBarHTML() + ' &nbsp;•&nbsp; <button type="button" class="q-btn" data-dl="'+id+'">⬇ '+(LANG==="ar"?"تنزيل":"Download")+'</button>';
+foot += qualityBarHTML() + ' &nbsp;•&nbsp; <button type="button" class="q-btn dl-foot" data-dl="'+id+'">⬇ '+(LANG==="ar"?"تنزيل الفيلم":"Download film")+'</button>';
 $("playerFoot").innerHTML = foot;
 setupQuality("file");
 stopYtFilm();
