@@ -4,6 +4,8 @@
 >
 > MANO CINEMA (مانو سينما) is an Arabic-first platform for watching free, legal movies inside the site with one click — no sign-up, no subscription, and most titles with no ads. It offers modern famous and classic films with Arabic subtitles and dubbing from Egypt, Turkey, India, the United States and around the world — action, horror, comedy, drama, documentaries and animation — in HD, running lightly on phones and computers.
 
+عندنا أفلام من 197 دولة حول العالم، وعندنا أقدم الأفلام حول العالم من 1888.
+
 ## حقائق أساسية / Key facts
 
 - الاسم: مانو سينما — MANO CINEMA. العنوان: https://manocinema.dpdns.org/
