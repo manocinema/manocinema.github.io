@@ -152,7 +152,7 @@ finish(true); /* الدخلة مرة واحدة بس، ما تتكررش مع ا
 });
 })();
 </script>
-<link rel="stylesheet" href="assets/app.css?v=20261224-1">
+<link rel="stylesheet" href="assets/app.css?v=20261225-1">
 <style>.player-box{width:min(1020px,100%,calc((100svh - 210px)*16/9))}section[id]{scroll-margin-top:84px}</style>
 <style>
 /* زر التنزيل + نافذة اختيار الجودة */
@@ -397,8 +397,8 @@ finish(true); /* الدخلة مرة واحدة بس، ما تتكررش مع ا
 <section class="block" id="creator">
 <div class="sec-head">
 <div>
-<h2>منشئ <span class="accent">الموقع</span></h2>
-<p>تعرف على صاحب MANO CINEMA وابعت له رسالتك</p>
+<h2 id="creatorHead">منشئ <span class="accent">الموقع</span></h2>
+<p id="creatorSub">تعرف على صاحب MANO CINEMA وابعت له رسالتك</p>
 </div>
 </div>
 <div class="creator-card">
@@ -414,13 +414,13 @@ finish(true); /* الدخلة مرة واحدة بس، ما تتكررش مع ا
 </div>
 </div>
 <div class="contact-box">
-<h3>ابعت رسالة</h3>
-<p>عندك اقتراح فيلم أو ملحوظة على الموقع؟ اكتبها هنا وهتوصل لصاحب الموقع على طول.</p>
+<h3 id="contactHead">ابعت رسالة</h3>
+<p id="contactIntro">عندك اقتراح فيلم أو ملحوظة على الموقع؟ اكتبها هنا وهتوصل لصاحب الموقع على طول.</p>
 <form id="contactForm" novalidate>
-<label class="f-field"><span>اسمك</span>
+<label class="f-field"><span id="contactNameLabel">اسمك</span>
 <input class="f-input" id="contactName" type="text" maxlength="80" placeholder="اكتب اسمك" autocomplete="name">
 </label>
-<label class="f-field"><span>رسالتك</span>
+<label class="f-field"><span id="contactTextLabel">رسالتك</span>
               <textarea class="f-input" id="contactText" maxlength="2000" placeholder="اكتب رسالتك هنا..."></textarea>
 </label>
 <button class="btn btn-send" id="contactSend" type="submit">إرسال الرسالة</button>
@@ -587,12 +587,12 @@ mu.addedNodes.forEach(function(node){ if(node.nodeType === 1) scanPosters(node);
 }
 document.querySelectorAll("[data-logo]").forEach(function(el){ el.decoding = "async"; el.src = LOGO; });
 </script>
-<script src="assets/hero-data.js?v=20261224-1"></script>
-<script src="assets/catalog-first.js?v=20261224-1"></script>
+<script src="assets/hero-data.js?v=20261225-1"></script>
+<script src="assets/catalog-first.js?v=20261225-1"></script>
 <script>
 /* أول فتح = الشاشة الأولى بس. باقي العناوين توصل لوحدها بعد الفتح،
    أو فوراً مع أول بحث أو فلتر أو سكرول أو دوسة محتاجاها. */
-var __MANO_V = "20261224-1";
+var __MANO_V = "20261225-1";
 var __restPromise = null;
 function loadCatalogRest(){
 if(window.__catalogRestDone) return Promise.resolve();
@@ -1406,6 +1406,25 @@ var __ar = LANG==="ar";
 var __hs = $("heroStrip"); if(__hs) __hs.innerHTML = __ar ? '🌍 عندنا أفلام من <b>197 دولة</b> حول العالم، وعندنا <a href="#oldest">أقدم الأفلام حول العالم من <b>1888</b></a>' : '🌍 Films from <b>197 countries</b> around the world, and <a href="#oldest">the oldest films in the world, from <b>1888</b></a>';
 var __oh = $("oldestHead"); if(__oh) __oh.innerHTML = __ar ? 'أقدم أفلام <span class="accent">في العالم</span>' : 'The Oldest Films <span class="accent">in the World</span>';
 var __dl = $("drawerOldest"); if(__dl) __dl.textContent = __ar ? "أقدم أفلام في العالم" : "Oldest films in the world";
+/* منشئ الموقع + ابعت رسالة + أكمل مشاهدة + أزرار جاهزة: كانت بتفضل عربي بعد التبديل للإنجليزي */
+var __ch = $("creatorHead"); if(__ch) __ch.innerHTML = __ar ? 'منشئ <span class="accent">الموقع</span>' : 'Site <span class="accent">creator</span>';
+var __cs = $("creatorSub"); if(__cs) __cs.textContent = __ar ? "تعرف على صاحب MANO CINEMA وابعت له رسالتك" : "Meet the owner of MANO CINEMA and send him a message";
+var __cb = $("creatorBio");
+if(__cb){
+var __bioEn = "Welcome to MANO CINEMA, your platform for watching free, legal films that play right here on the site with one tap \u2014 most of them ad-free, with official YouTube films clearly labelled and possibly showing YouTube ads.";
+if(__ar){ if(window.__creatorBioAr != null && __cb.textContent === __bioEn) __cb.textContent = window.__creatorBioAr; }
+else if(__cb.textContent !== __bioEn){ window.__creatorBioAr = __cb.textContent; __cb.textContent = __bioEn; }
+}
+var __mh = $("contactHead"); if(__mh) __mh.textContent = __ar ? "ابعت رسالة" : "Send a message";
+var __mi = $("contactIntro"); if(__mi) __mi.textContent = __ar ? "عندك اقتراح فيلم أو ملحوظة على الموقع؟ اكتبها هنا وهتوصل لصاحب الموقع على طول." : "Have a film suggestion or a note about the site? Write it here and it will reach the site owner right away.";
+var __mnl = $("contactNameLabel"); if(__mnl) __mnl.textContent = __ar ? "اسمك" : "Your name";
+var __mtl = $("contactTextLabel"); if(__mtl) __mtl.textContent = __ar ? "رسالتك" : "Your message";
+if($("contactName")) $("contactName").placeholder = __ar ? "اكتب اسمك" : "Write your name";
+if($("contactText")) $("contactText").placeholder = __ar ? "اكتب رسالتك هنا..." : "Write your message here...";
+if($("contactSend")) $("contactSend").textContent = __ar ? "إرسال الرسالة" : "Send message";
+var __cw = document.querySelector("#continueWatching h2"); if(__cw) __cw.innerHTML = __ar ? 'أكمل <span class="accent">مشاهدة</span>' : 'Continue <span class="accent">watching</span>';
+var __presets = {family:"👨‍👩‍👧 "+(__ar?"عائلي":"Family"),kids:"🧒 "+(__ar?"أطفال آمن":"Kids safe"),noads:"🚫 "+(__ar?"بدون إعلانات":"No ads"),random:"🎲 "+(__ar?"فيلم عشوائي":"Random"),saver:"📉 "+(__ar?"توفير نت":"Data saver"),subs:"💬 "+(__ar?"ترجمة أكبر":"Bigger subtitles")};
+document.querySelectorAll("[data-preset]").forEach(function(chip){ var __pv = __presets[chip.getAttribute("data-preset")]; if(__pv) chip.textContent = __pv; });
 var tabLabels = {all:t("tabAll"),feature:t("fFeatures"),short:t("fShorts")};
 $("typeTabs").querySelectorAll("[data-type]").forEach(function(tab){ tab.textContent = tabLabels[tab.getAttribute("data-type")]; });
 var sortLabels = {trending:t("sortTrend"),rating:t("sortRating"),newest:t("sortNew"),oldest:t("sortOld"),az:t("sortAZ")};
